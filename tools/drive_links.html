@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>動画のリンクを入れる（Googleドライブ・YouTube）｜模擬国連COP総括Webサイト</title>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.row{display:grid;grid-template-columns:12em 1fr 6em;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line2)}
+.row input{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;width:100%}
+.ok{color:var(--ok);font-weight:800}.ng{color:var(--warn);font-weight:800}
+ol.steps li{margin:6px 0}
+@media(max-width:600px){.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<h1 class="ptitle">動画のリンクを入れる</h1>
+<p>Googleドライブ（またはYouTube）に置いた動画のリンクを貼ると、サイトの動画がそちらから再生されるようになります。このページはパソコンの中だけで動き、どこにも送信しません。</p>
+<ol class="steps">
+<li>Googleドライブで動画を右クリック →「共有」→「リンクをコピー」（一般的なアクセスは「リンクを知っている全員」）</li>
+<li>下の同じ名前の欄に貼る（右に「OK」と出ればよい）</li>
+<li>全部貼ったら「保存用のファイルを作る」を押し、出てきた <b>videos.json</b> と <b>videos.js</b> の2つを、<code>mun_site/data/</code> の同じ名前のファイルと入れ替える</li>
+<li><code>index.html</code> を開き直して、動画が再生されるか確かめる</li>
+</ol>
+<div id="list"><p class="muted">読み込み中…</p></div>
+<p><button type="button" class="btn share" id="make">保存用のファイルを作る</button> <span id="msg" class="meta" style="display:inline"></span></p>
+<p id="dl"></p>
+<p class="meta">空欄の動画は、これまでどおり videos フォルダの mp4 を再生します。リンクを消したいときは欄を空にしてください。</p>
+</main>
+<script src="../data/videos.js"></script>
+<script src="../data/countries.js"></script>
+<script>
+(function () {
+  var D = window.MUN_DATA || {}, v = D.videos, cs = D.countries || [];
+  var list = document.getElementById("list");
+  if (!v) { list.innerHTML = "<p>data/videos.js が見つかりません。mun_site/tools/ の中からこのファイルを開いてください。</p>"; return; }
+  var name = {}; cs.forEach(function (c) { name[c.id] = c["国旗"] + " " + c["国名"]; });
+  var items = [["overview", "全体の動画", v["全体の動画"]]];
+  Object.keys(v["国別"] || {}).forEach(function (id) { items.push([id, name[id] || id, v["国別"][id]]); });
+  function check(u) {
+    u = (u || "").trim();
+    if (!u) return "";
+    if (/^https:\/\/drive\.google\.com\/(file\/d\/[\w-]{10,}|open\?id=[\w-]{10,})/.test(u)) return "ok";
+    if (/^https:\/\/(youtu\.be\/|(www\.)?youtube\.com\/(watch\?|embed\/|shorts\/))/.test(u)) return "ok";
+    if (/^https:\/\/drive\.google\.com\/drive\/folders\//.test(u)) return "フォルダのリンクです。動画1本ずつのリンクを貼ってください";
+    return "ドライブかYouTubeの動画のリンクではありません";
+  }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  list.innerHTML = items.map(function (it) {
+    return '<div class="row"><label for="u-' + it[0] + '"><b>' + esc(it[1]) + '</b><br><span class="meta">' + esc((it[2] || {})["動画ファイル"] || "") + '</span></label>' +
+      '<input id="u-' + it[0] + '" data-id="' + it[0] + '" type="url" placeholder="https://drive.google.com/file/d/…/view?usp=sharing" value="' + esc((it[2] || {})["外部URL"] || "") + '">' +
+      '<span id="s-' + it[0] + '"></span></div>';
+  }).join("");
+  function mark(inp) {
+    var r = check(inp.value), s = document.getElementById("s-" + inp.getAttribute("data-id"));
+    s.className = r === "ok" ? "ok" : (r ? "ng" : "");
+    s.textContent = r === "ok" ? "OK" : (r ? r : "（空欄）");
+    return r;
+  }
+  var inputs = list.querySelectorAll("input");
+  inputs.forEach(function (i) { mark(i); i.addEventListener("input", function () { mark(i); }); });
+  document.getElementById("make").addEventListener("click", function () {
+    var bad = 0, n = 0;
+    inputs.forEach(function (i) {
+      var r = mark(i), id = i.getAttribute("data-id"), u = i.value.trim();
+      if (r && r !== "ok") { bad++; return; }
+      if (u) n++;
+      if (id === "overview") v["全体の動画"]["外部URL"] = u; else v["国別"][id]["外部URL"] = u;
+    });
+    var msg = document.getElementById("msg");
+    if (bad) { msg.textContent = "直すところが " + bad + " か所あります（右側の説明を見てください）。"; return; }
+    var body = JSON.stringify(v, null, 2);
+    var js = "// このファイルは data/videos.json から自動で作られます。直接書き換えず、JSONを直して make_data_js を実行してください。\n" +
+      "window.MUN_DATA = window.MUN_DATA || {};\nwindow.MUN_DATA[\"videos\"] = " + body + ";\n";
+    function link(text, fname, type) {
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([text], { type: type + ";charset=utf-8" }));
+      a.download = fname; a.className = "btn"; a.textContent = fname + " を保存";
+      return a;
+    }
+    var dl = document.getElementById("dl");
+    dl.innerHTML = "";
+    dl.appendChild(link(body + "\n", "videos.json", "application/json"));
+    dl.appendChild(document.createTextNode(" "));
+    dl.appendChild(link(js, "videos.js", "text/javascript"));
+    msg.textContent = "リンクが入った動画：" + n + " / " + items.length + " 本。下の2つを保存して、mun_site/data/ のファイルと入れ替えてください。";
+  });
+})();
+</script>
+</body>
+</html>

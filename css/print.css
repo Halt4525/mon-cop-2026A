@@ -1,0 +1,19 @@
+/* 印刷用：国別ページは「交渉での立場」タブだけを1〜2枚にまとめる */
+@media print{
+  @page{size:A4;margin:12mm}
+  body{font-size:10.5pt;line-height:1.5;background:#fff;color:#000}
+  .site-head,nav.main,.site-foot,.search,.tabs,.pn,.filters,.no-print{display:none!important}
+  main{padding:0}
+  .wrap{max-width:none;padding:0}
+  h2{font-size:13pt;margin:10pt 0 4pt;border-bottom:1pt solid #999}
+  h3{font-size:11pt;margin:8pt 0 3pt;color:#000}
+  .c-head .flag{font-size:28pt}
+  .c-head h1{font-size:20pt}
+  body.country .tabpanel{display:none!important}
+  body.country .tabpanel[data-tab=stance]{display:block!important}
+  .claim{background:none;border-left:2pt solid #666;padding:3pt 8pt}
+  .ph{background:none;border:none;padding:0;color:#555}
+  .box,.tw,figure.slot{break-inside:avoid;border-color:#bbb}
+  a{color:#000;text-decoration:none}
+  .two{grid-template-columns:1fr 1fr}
+}

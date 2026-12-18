@@ -1,0 +1,31 @@
+# Rebuild data/*.js from data/*.json (for opening the site by double-click).
+$ErrorActionPreference = "Stop"
+$root = Split-Path -Parent $PSScriptRoot
+$data = Join-Path $root "data"
+$names = @("site", "countries", "videos", "rankings", "glossary", "sources", "prep")
+$enc = New-Object System.Text.UTF8Encoding $false
+$ng = 0
+foreach ($n in $names) {
+  $src = Join-Path $data ($n + ".json")
+  try {
+    $text = [System.IO.File]::ReadAllText($src, [System.Text.Encoding]::UTF8)
+    $text = $text.TrimStart([char]0xFEFF)
+    $null = $text | ConvertFrom-Json
+  } catch {
+    Write-Host ("NG  " + $n + ".json : " + $_.Exception.Message) -ForegroundColor Red
+    $ng++
+    continue
+  }
+  $js = "// Generated from data/" + $n + ".json. Edit the JSON and run make_data_js again.`n" +
+        "window.MUN_DATA = window.MUN_DATA || {};`n" +
+        "window.MUN_DATA[""" + $n + """] = " + $text.Trim() + ";`n"
+  [System.IO.File]::WriteAllText((Join-Path $data ($n + ".js")), $js, $enc)
+  Write-Host ("OK  data/" + $n + ".js")
+}
+if ($ng -gt 0) {
+  Write-Host ""
+  Write-Host ("" + $ng + " file(s) could not be read. Fix the JSON (commas, quotes, brackets) and run again.") -ForegroundColor Red
+} else {
+  Write-Host ""
+  Write-Host "Done. Open index.html again (or press F5)."
+}
