@@ -1,4 +1,4 @@
-/* 共通の部品：ヘッダー・ナビ・検索・共有・データの読み込み・本文（ブロック）・表・動画
+/* 共通の部品：ローディング画面・ヘッダー・ナビ・検索・データの読み込み・本文（ブロック）・表・動画
    中身は data/*.json だけを書き換えれば全ページに反映されます。 */
 (function () {
   "use strict";
@@ -232,37 +232,14 @@
     return h + "</div>";
   }
 
-  /* 共有（LINEなど）。パソコンの中のファイルは、そのままでは送れない */
-  function shareURL() { return location.href.split("#")[0] + location.hash; }
-  function shareHandler(e) {
-    var b = e.target.closest("#share");
-    if (!b) return;
-    var box = document.getElementById("sharebox");
-    if (LOCAL) {
-      box.innerHTML = "<p><b>このページはパソコンの中のファイルなので、このままではスマホやLINEに送れません。</b></p><p>サイトをネット上に置くと送れるようになります。やり方は README.md の「スマホやLINEで見られるようにする」にあります。</p>";
-      box.hidden = !box.hidden;
-      return;
-    }
-    var url = shareURL(), title = document.title;
-    if (navigator.share) { navigator.share({ title: title, url: url }).catch(function () {}); return; }
-    box.innerHTML = '<p><a class="btn line" href="https://social-plugins.line.me/lineit/share?url=' + encodeURIComponent(url) + '" target="_blank" rel="noopener">LINEで送る</a> ' +
-      '<button type="button" class="btn" id="copyurl">URLをコピー</button></p><p class="meta">' + esc(url) + "</p>";
-    box.hidden = !box.hidden;
-  }
-  function copyHandler(e) {
-    if (!e.target.closest("#copyurl")) return;
-    var url = shareURL(), btn = e.target.closest("#copyurl");
-    var done = function () { btn.textContent = "コピーしました"; };
-    if (navigator.clipboard) navigator.clipboard.writeText(url).then(done, function () {}); else { window.prompt("このURLをコピーしてください", url); }
-  }
-
   /* ヘッダー・ナビ・フッター */
   function shell(active, site) {
     var head = document.createElement("header");
     head.className = "site-head";
     head.innerHTML = '<div class="wrap"><a class="brand" href="index.html"><span class="dot" aria-hidden="true"></span>' + esc(site["サイト名"]) + "</a>" +
-      '<div class="search" role="search"><input type="search" id="q" placeholder="国名・キーワードで検索" aria-label="国名・キーワードで検索" autocomplete="off"><div class="search-res" id="qres" role="listbox"></div></div>' +
-      '<button type="button" class="btn share no-print" id="share" aria-controls="sharebox">共有</button></div><div class="wrap"><div id="sharebox" class="sharebox" hidden></div></div>';
+      '<div class="search no-print" role="search"><label class="search-box" for="q"><svg class="search-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>' +
+      '<span class="search-lbl">検索</span><input type="search" id="q" placeholder="国名・キーワード" aria-label="サイト内を検索（国名・キーワード）" autocomplete="off" enterkeyhint="search"></label>' +
+      '<div class="search-res" id="qres" role="listbox" aria-label="検索結果"></div></div></div>';
     var nav = document.createElement("nav");
     nav.className = "main";
     nav.setAttribute("aria-label", "ページ");
@@ -342,13 +319,23 @@
       initSearch(site, countries, glossary);
       document.addEventListener("click", playHandler);
       document.addEventListener("click", sortHandler);
-      document.addEventListener("click", shareHandler);
-      document.addEventListener("click", copyHandler);
       return render({ site: site, countries: countries, glossary: glossary });
     }).then(function () {
+      hideLoader();
       var id = decodeURIComponent(location.hash.slice(1));
       if (id && active !== "country") { var el = document.getElementById(id); if (el) el.scrollIntoView(); }
-    }).catch(fail);
+    }).catch(function (err) { hideLoader(); fail(err); });
+  }
+
+  /* ローディング画面：読み込みが終わったら消す（短すぎると一瞬だけ光るので、最低0.9秒は見せる） */
+  var T0 = Date.now();
+  function hideLoader() {
+    var el = document.getElementById("loader");
+    if (!el) return;
+    setTimeout(function () {
+      el.classList.add("done");
+      setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 600);
+    }, Math.max(0, 900 - (Date.now() - T0)));
   }
 
   window.MUN = {

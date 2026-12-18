@@ -24,9 +24,12 @@ img{max-width:100%}
 .brand{font-weight:800;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:8px;font-size:17px}
 .brand .dot{width:26px;height:26px;border-radius:50%;background:var(--un);display:inline-block;box-shadow:inset 0 0 0 4px var(--sky)}
 .search{margin-left:auto;position:relative}
-.search input{font:inherit;font-size:16px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;width:min(260px,60vw);background:var(--bg2);color:var(--ink)}
-.search input:focus{outline:2px solid var(--un);outline-offset:1px}
-.search-res{position:absolute;right:0;top:calc(100% + 6px);width:min(360px,92vw);background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(10,60,100,.15);max-height:60vh;overflow:auto;display:none}
+.search-box{display:flex;align-items:center;gap:6px;width:min(320px,60vw);min-height:42px;padding:0 6px 0 12px;border:2px solid var(--un);border-radius:999px;background:var(--bg);cursor:text}
+.search-box:focus-within{box-shadow:0 0 0 3px var(--sky)}
+.search-ico{width:20px;height:20px;flex:none;fill:none;stroke:var(--un-dk);stroke-width:2.4;stroke-linecap:round}
+.search-lbl{flex:none;font-weight:800;font-size:14px;color:var(--un-dk);padding-right:6px;border-right:1px solid var(--line)}
+.search input{flex:1;font:inherit;font-size:16px;padding:6px 4px;border:0;background:transparent;color:var(--ink);outline:0;width:100%}
+.search-res{position:absolute;right:0;top:calc(100% + 6px);width:max(100%,360px);background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(10,60,100,.15);max-height:60vh;overflow:auto;display:none;z-index:30}
 .search-res.on{display:block}
 .search-res a{display:block;padding:10px 14px;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line2)}
 .search-res a:hover,.search-res a:focus{background:var(--bg2)}
@@ -69,7 +72,7 @@ h3{font-size:18px;margin:24px 0 8px;color:var(--un-dk)}
 /* 4分類の色 */
 .cat{--c:var(--un)}
 .cat-先進国{--c:var(--c-developed)} .cat-新興排出国{--c:var(--c-emerging)} .cat-化石燃料生産国{--c:var(--c-fossil)} .cat-脆弱国{--c:var(--c-vulnerable)}
-.chip{display:inline-block;font-size:12.5px;font-weight:700;border-radius:999px;padding:2px 10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);margin:2px 4px 2px 0}
+.chip{display:inline-block;white-space:nowrap;font-size:12.5px;font-weight:700;border-radius:999px;padding:2px 10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);margin:2px 4px 2px 0}
 .chip.cat{background:var(--c);color:#fff;border-color:var(--c)}
 .chip.group{background:var(--bg2)}
 
@@ -191,12 +194,9 @@ h4{font-size:16px;margin:18px 0 6px}
 .video details summary{cursor:pointer;font-weight:700;color:var(--un-dk);min-height:40px;display:flex;align-items:center}
 .vitem h3{margin:8px 0}
 
-/* 共有 */
+/* ボタン */
 .btn{font:inherit;font-weight:800;font-size:14px;min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--un);background:var(--bg);color:var(--un-dk);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
-.btn.share{background:var(--un);color:#fff}
 .btn.line{background:#06c755;border-color:#06c755;color:#fff}
-.sharebox{border:1px solid var(--line);border-radius:12px;background:var(--bg2);padding:4px 14px;margin:8px 0}
-.sharebox p{margin:8px 0}
 
 @media(max-width:600px){
   body{font-size:15.5px}
@@ -207,8 +207,11 @@ h4{font-size:16px;margin:18px 0 6px}
   .stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--muted);font-size:12px}
   .filters .lbl{width:100%}
   .site-head .wrap{gap:8px;padding-block:6px}
-  .search{margin-left:0;flex:1}
-  .search input{width:100%}
+  .search{margin-left:0;flex:1 1 100%;position:static}
+  .search-box{width:100%}
+  .site-head .wrap{position:relative}
+  .search-res{left:12px;right:12px;width:auto;top:calc(100% - 2px)}
+  td .chip,td .chip.cat{font-size:11.5px;padding:1px 8px}
   .vplay{width:64px;height:64px}
   .vplay::after{left:26px;top:18px;border-width:14px 0 14px 23px}
   th{white-space:normal}
@@ -218,3 +221,27 @@ h4{font-size:16px;margin:18px 0 6px}
   .toc ol{columns:1}
 }
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* ローディング画面（水色パステルのグラデーション、回る地球、周回する飛行機、まわりに6つのアイコン） */
+.loader{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+  background:radial-gradient(circle at 50% 42%,rgba(255,255,255,.85),rgba(255,255,255,0) 45%),linear-gradient(160deg,#e3f5ff 0%,#c9ecfb 45%,#dff1ff 70%,#eef8ff 100%);
+  transition:opacity .5s ease,visibility .5s;animation:ld-safety .5s ease 10s forwards}
+.loader.done{opacity:0;visibility:hidden}
+.ld-stage{--r:118px;position:relative;width:300px;height:300px}
+.ld-globe{position:absolute;left:50%;top:50%;width:132px;height:132px;margin:-66px 0 0 -66px;filter:drop-shadow(0 10px 18px rgba(30,120,180,.25))}
+.ld-land,.ld-cloud{animation:ld-spin 9s linear infinite}
+.ld-cloud{animation-duration:14s}
+.ld-orbit{position:absolute;left:50%;top:50%;width:190px;height:190px;margin:-95px 0 0 -95px;border:2px dashed rgba(0,158,219,.35);border-radius:50%;animation:ld-orbit 4.5s linear infinite}
+.ld-orbit2{width:250px;height:250px;margin:-125px 0 0 -125px;border:1px solid rgba(0,158,219,.15);animation:none}
+.ld-plane{position:absolute;left:50%;top:-14px;width:28px;height:28px;margin-left:-14px;fill:#0b6fa4;transform:rotate(90deg);filter:drop-shadow(0 2px 2px rgba(11,111,164,.3))}
+.ld-ico{position:absolute;left:50%;top:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:rgba(255,255,255,.92);box-shadow:0 4px 12px rgba(30,120,180,.18);display:flex;align-items:center;justify-content:center;
+  transform:rotate(var(--a)) translate(var(--r)) rotate(calc(-1 * var(--a)));animation:ld-bob 2.4s ease-in-out var(--d) infinite}
+.ld-ico svg{width:24px;height:24px;fill:none;stroke:#0b8fcb;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ld-text{margin:0;font-weight:800;color:#0b6fa4;letter-spacing:.1em}
+@keyframes ld-spin{from{transform:translateX(0)}to{transform:translateX(-120px)}}
+@keyframes ld-orbit{to{transform:rotate(360deg)}}
+@keyframes ld-bob{0%,100%{transform:rotate(var(--a)) translate(var(--r)) rotate(calc(-1 * var(--a))) translateY(0)}50%{transform:rotate(var(--a)) translate(var(--r)) rotate(calc(-1 * var(--a))) translateY(-6px)}}
+@keyframes ld-safety{to{opacity:0;visibility:hidden}}
+@media(max-width:380px){.ld-stage{--r:100px;width:260px;height:260px}.ld-orbit{width:170px;height:170px;margin:-85px 0 0 -85px}.ld-orbit2{width:220px;height:220px;margin:-110px 0 0 -110px}}
+@media (prefers-reduced-motion:reduce){.ld-land,.ld-cloud,.ld-orbit,.ld-ico{animation:none}}
+@media print{.loader{display:none}}
