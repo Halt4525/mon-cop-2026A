@@ -245,3 +245,6 @@ h4{font-size:16px;margin:18px 0 6px}
 @media(max-width:380px){.ld-stage{--r:100px;width:260px;height:260px}.ld-orbit{width:170px;height:170px;margin:-85px 0 0 -85px}.ld-orbit2{width:220px;height:220px;margin:-110px 0 0 -110px}}
 @media (prefers-reduced-motion:reduce){.ld-land,.ld-cloud,.ld-orbit,.ld-ico{animation:none}}
 @media print{.loader{display:none}}
+
+/* 早見表：国名を途中で折り返さない */
+#quick td:first-child{white-space:nowrap}
