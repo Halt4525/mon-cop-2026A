@@ -11,6 +11,7 @@
     { href: "data.html", name: "データ比較", key: "data", words: "ランキング 累積排出 年間排出 一人あたり 削減 除去 方法" },
     { href: "conflicts.html", name: "対立軸と派閥", key: "conflicts", words: "2軸 交渉グループ 交渉の派閥 主戦場 落としどころ" },
     { href: "country.html", name: "13か国", key: "country", words: "国別 基本情報 立場 準備シート" },
+    { href: "australia.html", name: "オーストラリア深掘り", key: "australia", words: "担当国 豪州 本冊 50項目 別冊 COP28での動き 20項目 交渉カード 会議カード 用語 略語" },
     { href: "videos.html", name: "動画", key: "videos", words: "動画 入門編 解説" },
     { href: "glossary.html", name: "キーワード", key: "glossary", words: "用語 キーワード" },
     { href: "sources.html", name: "出典", key: "sources", words: "出典 参考文献" }
@@ -391,6 +392,34 @@
         });
         if (q.value.trim()) run();
       }).catch(function () {});
+      loadJSON("aus_index").then(function (ix) {
+        var strip = function (h) { return String(h || "").replace(/<sup[\s\S]*?<\/sup>/g, "").replace(/<[^>]+>/g, " ").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&amp;/g, "&").replace(/\s+/g, " "); };
+        var cs = [];
+        ["本冊", "別冊"].forEach(function (b) {
+          (ix[b] || []).forEach(function (c) {
+            cs.push(c.id);
+            c.items.forEach(function (x) { add(x.no + ". " + x.t, "オーストラリア深掘り・" + c.cn, "australia.html#" + x.id, x.no + " " + x.t + " " + x.lead, 1); });
+          });
+        });
+        /* 本文は量が多いので、検索欄を使い始めてから章ごとに読む */
+        cs.forEach(function (id) {
+          loadJSON("aus_" + id).then(function (d) {
+            d.items.forEach(function (x) {
+              var nm = x.no + ". " + x.t, u = "australia.html#" + x.id, k = "オーストラリア深掘り";
+              add(nm + "：会議でどう使うか", k, u, strip(x.use), 2);
+              x.s.forEach(function (s) { add(nm + (s.t ? "：" + s.t : ""), k, u, strip(s.h), 2); });
+            });
+            if (q.value.trim()) run();
+          }).catch(function () {});
+        });
+        loadJSON("aus_pages").then(function (p) {
+          p.words.forEach(function (w, i) { add(strip(w[0]), "オーストラリア深掘り・用語", "australia.html#w-" + (i + 1), strip(w[0] + " " + w[1]), 1); });
+          p.abbr.forEach(function (a, i) { add(strip(a[0]), "オーストラリア深掘り・略語", "australia.html#a-" + (i + 1), strip(a.join(" ")), 1); });
+          add("交渉カード", "オーストラリア深掘り", "australia.html#cards", strip(p.cards.h), 1);
+          add("COP28での動きの総括", "オーストラリア深掘り", "australia.html#summary", strip(p.summary2[0].h), 1);
+          if (q.value.trim()) run();
+        }).catch(function () {});
+      }).catch(function () {});
     }
     function terms() { return q.value.trim().toLowerCase().split(/[\s　]+/).filter(Boolean); }
     function snippet(t, ws) {
@@ -439,8 +468,10 @@
         if (e) e.preventDefault();
         res.classList.remove("on");
         var hash = href.indexOf("#") >= 0 ? href.slice(href.indexOf("#")) : "";
-        if (hash && hash !== location.hash) location.hash = hash;
-        setTimeout(findTerm, 150);
+        var moved = hash && hash !== location.hash;
+        if (moved) location.hash = hash;
+        /* オーストラリア深掘りは本文を後から読むので、読み終わってからページ側で語を探す */
+        if (!(moved && page === "australia.html")) setTimeout(findTerm, 150);
       }
     }
     q.addEventListener("input", run);
@@ -744,6 +775,6 @@
   window.MUN = {
     boot: boot, loadJSON: loadJSON, esc: esc, md: md, plain: plain, isEmpty: isEmpty, safeURL: safeURL,
     table: table, blocks: blocks, section: section, toc: toc, addInfo: addInfo, sourceList: sourceList,
-    countryLink: countryLink, catClass: catClass, videoBlock: videoBlock, ASOF: ASOF, enhance: function () { enhance(document.body.className.split(" ")[0]); }
+    countryLink: countryLink, catClass: catClass, videoBlock: videoBlock, findTerm: findTerm, ASOF: ASOF, enhance: function () { enhance(document.body.className.split(" ")[0]); }
   };
 })();

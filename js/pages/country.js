@@ -86,6 +86,7 @@ MUN.boot("country", function (d) {
         "<div><dt>一番強いカード</dt><dd>" + (M.md(q["一番強いカード"]) || none("")) + "</dd></div>" +
         "<div><dt>担当の難しさ（目安）</dt><dd>" + (M.md(q["担当の難しさ"]) || none("")) + "</dd></div></dl>";
       h += '<p class="page-asof">情報の時点：' + M.esc(c["情報の時点"]) + "（「追加情報」の印はガイドに加えて調べたこと）</p>";
+      if (c.id === "australia") h += '<p><a class="btn primary" href="australia.html">オーストラリア深掘り（本冊50項目・COP28での動き20項目）を読む</a></p>';
       var tabs = TABS.filter(function (tb) { return !tb.only || c[tb.only]; });
       if (!tabs.some(function (tb) { return tb.key === p.tab; })) p.tab = "stance";
       h += '<div class="tabs" role="tablist">' + tabs.map(function (tb) {

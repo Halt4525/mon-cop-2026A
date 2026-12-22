@@ -4,7 +4,8 @@
 import json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "..", "data")
-NAMES = ["site", "countries", "videos", "rankings", "glossary", "sources", "prep", "terms20"]
+NAMES = ["site", "countries", "videos", "rankings", "glossary", "sources", "prep", "terms20",
+         "aus_index", "aus_ch1", "aus_ch2", "aus_ch3", "aus_ch4", "aus_ch5", "aus_ch6", "aus_p1", "aus_p2", "aus_p3", "aus_p4", "aus_pages"]
 ng = 0
 for n in NAMES:
     src = os.path.join(DATA, n + ".json")
@@ -13,7 +14,7 @@ for n in NAMES:
             obj = json.load(f)
     except Exception as e:
         print("NG  %s.json : %s" % (n, e)); ng += 1; continue
-    body = json.dumps(obj, ensure_ascii=False, indent=2)
+    body = json.dumps(obj, ensure_ascii=False, indent=None if n.startswith("aus_") else 2)
     js = ("// このファイルは data/%s.json から自動で作られます。直接書き換えず、JSONを直して make_data_js を実行してください。\n"
           "window.MUN_DATA = window.MUN_DATA || {};\nwindow.MUN_DATA[\"%s\"] = %s;\n" % (n, n, body))
     with open(os.path.join(DATA, n + ".js"), "w", encoding="utf-8", newline="\n") as f:
