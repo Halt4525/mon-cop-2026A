@@ -410,6 +410,7 @@ a.ooa:hover,a.ooa:focus{text-decoration:underline}
 
 /* オーストラリア深掘り（australia.html） */
 .aus-intro{max-width:760px}
+@media(min-width:601px){.aus-tabs{overflow-y:hidden}}
 .aus-tabs a{flex:none;font-weight:800;min-height:44px;padding:9px 16px;border-radius:10px 10px 0 0;color:var(--muted);text-decoration:none;border:1px solid transparent;border-bottom:0;display:flex;align-items:center;justify-content:center;text-align:center}
 .aus-tabs a:hover{color:var(--un-dk)}
 .aus-tabs a[aria-current=page]{background:var(--bg);border-color:var(--line);color:var(--un-dk);margin-bottom:-2px;border-bottom:2px solid var(--bg);box-shadow:inset 0 3px 0 var(--un-dk)}

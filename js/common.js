@@ -412,8 +412,11 @@
             if (q.value.trim()) run();
           }).catch(function () {});
         });
+        loadJSON("aus_terms").then(function (d) {
+          d.terms.forEach(function (t) { add(t.n, "オーストラリア深掘り・用語", "australia.html#t-" + t.id, [t.f.join(" "), t.en, t.m, t.w].join(" "), 1); });
+          if (q.value.trim()) run();
+        }).catch(function () {});
         loadJSON("aus_pages").then(function (p) {
-          p.words.forEach(function (w, i) { add(strip(w[0]), "オーストラリア深掘り・用語", "australia.html#w-" + (i + 1), strip(w[0] + " " + w[1]), 1); });
           p.abbr.forEach(function (a, i) { add(strip(a[0]), "オーストラリア深掘り・略語", "australia.html#a-" + (i + 1), strip(a.join(" ")), 1); });
           add("交渉カード", "オーストラリア深掘り", "australia.html#cards", strip(p.cards.h), 1);
           add("COP28での動きの総括", "オーストラリア深掘り", "australia.html#summary", strip(p.summary2[0].h), 1);

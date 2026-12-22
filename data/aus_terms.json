@@ -1,0 +1,3531 @@
+{
+ "cats": [
+  "国内の政治",
+  "国内の制度",
+  "電力",
+  "石炭・ガス・水素・鉱物",
+  "炭素クレジットと土地",
+  "会社とお金",
+  "太平洋と外交",
+  "COPの交渉",
+  "自然と裁判"
+ ],
+ "terms": [
+  {
+   "id": "netzero",
+   "c": 0,
+   "n": "ネットゼロ",
+   "en": "Net Zero",
+   "f": [
+    "net zero",
+    "Net Zero",
+    "ネットゼロ",
+    "実質ゼロ",
+    "正味ゼロ"
+   ],
+   "m": "温室効果ガスを出す量と、森林や技術で取り除く量をつり合わせて、差し引きゼロにすることです。まず出す量をできるだけ減らし、残った分だけを取り除きます。",
+   "w": "オーストラリアは2050年のネットゼロを2022年に法律で定めました。会議では「遠い目標だけか」と問われやすいので、2030年の43%削減と組にして話します。",
+   "o": "",
+   "i": [
+    "i01",
+    "i02",
+    "i18"
+   ],
+   "s": [
+    [
+     "オックスフォード大学 Oxford Net Zero「What is Net Zero?」",
+     "https://netzeroclimate.org/what-is-net-zero/"
+    ],
+    [
+     "豪連邦立法登録簿「Climate Change Act 2022」（2022年9月）",
+     "https://www.legislation.gov.au/C2022A00037/asmade/2022-09-13/text/original/epub/OEBPS/document_1/document_1.html"
+    ]
+   ]
+  },
+  {
+   "id": "ccact",
+   "c": 0,
+   "n": "気候変動法（2022年）",
+   "en": "Climate Change Act 2022",
+   "f": [
+    "気候変動法（2022年）",
+    "2022年気候変動法",
+    "気候変動法2022",
+    "気候変動法"
+   ],
+   "m": "2030年までに2005年より43%減らすことと、2050年のネットゼロを、国の目標として定めたオーストラリアの法律です。",
+   "w": "政府は毎年、進み具合を議会に報告しなければなりません。「目標は口約束ではなく法律です」と言える根拠ですが、輸出した石炭やガスが海外で出す排出は対象外です。",
+   "o": "",
+   "i": [
+    "i01",
+    "i03",
+    "i29"
+   ],
+   "s": [
+    [
+     "豪連邦立法登録簿「Climate Change Act 2022」（2022年9月）",
+     "https://www.legislation.gov.au/C2022A00037/asmade/2022-09-13/text/original/epub/OEBPS/document_1/document_1.html"
+    ]
+   ]
+  },
+  {
+   "id": "coalition",
+   "c": 0,
+   "n": "連合（自由党・国民党）",
+   "en": "the Coalition",
+   "f": [
+    "連合（自由党・国民党）",
+    "自由党・国民党連合",
+    "保守連合",
+    "連合政権",
+    "連合"
+   ],
+   "m": "都市部に強い自由党と、農村や鉱山の地域に強い国民党が、長く組んでいる保守の協力関係です。2013年から政権を担い、2022年5月の選挙で野党になりました。",
+   "w": "43%目標の法律にもセーフガード改革にも反対しました。今の政府の立場ではないので、会議で連合の主張を自国の方針として話さないように注意します。",
+   "o": "",
+   "i": [
+    "i02",
+    "i29",
+    "i30"
+   ],
+   "s": [
+    [
+     "豪議会図書館「2022 Australian Federal Election」",
+     "https://aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/Research/Research_Papers/2024-25/2022_Australian_Federal_Election"
+    ],
+    [
+     "豪議会教育局（PEO）「Why do the Nationals and Liberals work together…」",
+     "https://peo.gov.au/understand-our-parliament/your-questions-on-notice/questions/why-do-the-nationals-and-liberals-work-together-while-the-other-parties-labor-greens-etc-are-by-themselves"
+    ]
+   ]
+  },
+  {
+   "id": "teal",
+   "c": 0,
+   "n": "ティール系独立議員",
+   "en": "teal independents",
+   "f": [
+    "ティール系独立議員",
+    "ティール系",
+    "ティール"
+   ],
+   "m": "気候対策の強化や清潔な政治を訴え、自由党が強かった都市部の議席を取った無所属の議員たちです。自由党の青と環境の緑を混ぜた色が名前の由来です。",
+   "w": "政党ではなく、ゆるやかな集まりです。2022年の選挙で議席を増やし、43%目標の引き上げや気候変動庁の強化を政府に求めました。国内に「もっと高い目標を」という声があると示す例です。",
+   "o": "",
+   "i": [
+    "i03",
+    "i02"
+   ],
+   "s": [
+    [
+     "メルボルン大学 Pursuit「Fifty shades of teal」（2022年）",
+     "https://pursuit.unimelb.edu.au/articles/fifty-shades-of-teal"
+    ],
+    [
+     "The Conversation「Halfway through their term, the 'teal' MPs look here to stay」（2023年11月12日）",
+     "https://theconversation.com/halfway-through-their-term-the-teal-mps-look-here-to-stay-and-may-present-a-huge-challenge-in-2025-216528"
+    ]
+   ]
+  },
+  {
+   "id": "voice",
+   "c": 0,
+   "n": "先住民の「声」",
+   "en": "Aboriginal and Torres Strait Islander Voice",
+   "f": [
+    "先住民の「声」",
+    "議会への「声」",
+    "「声」"
+   ],
+   "m": "先住民の代表が、自分たちに関わる問題について議会と政府に意見を伝える機関を、憲法に書いて作ろうという案です。法律を止める権限はない設計でした。",
+   "w": "2023年10月14日の国民投票で否決され、設置されませんでした。COP28の約2か月前のことなので、先住民の参加について聞かれたら、結果を事実として短く伝えます。",
+   "o": "",
+   "i": [
+    "i05"
+   ],
+   "s": [
+    [
+     "豪選挙管理委員会（AEC）「Your official Yes/No referendum pamphlet」（2023年）",
+     "https://www.aec.gov.au/referendums/files/pamphlet/your-official-yes-no-referendum-pamphlet.pdf"
+    ],
+    [
+     "AEC「2023 Referendum: National results」",
+     "https://results.aec.gov.au/29581/Website/ReferendumNationalResults-29581.htm"
+    ]
+   ]
+  },
+  {
+   "id": "doublemaj",
+   "c": 0,
+   "n": "二重の多数",
+   "en": "double majority",
+   "f": [
+    "二重の多数"
+   ],
+   "m": "オーストラリアの憲法を変えるときの条件です。国民投票で、全国の過半数と、6つの州のうち4州以上での過半数の両方が必要です。",
+   "w": "先住民の「声」の国民投票は、全国でもすべての州でも賛成が過半数に届かず否決されました。憲法改正がとても難しい国だと分かる言葉です。",
+   "o": "",
+   "i": [
+    "i05"
+   ],
+   "s": [
+    [
+     "豪選挙管理委員会（AEC）「Double majority factsheet」",
+     "https://aec.gov.au/indigenous/files/factsheets/Double-majority-factsheet.pdf"
+    ],
+    [
+     "The Conversation「Explainer: Australia has voted against an Indigenous Voice to Parliament」（2023年10月14日）",
+     "https://theconversation.com/explainer-australia-has-voted-against-an-indigenous-voice-to-parliament-heres-what-happened-215155"
+    ]
+   ]
+  },
+  {
+   "id": "uluru",
+   "c": 0,
+   "n": "ウルル声明",
+   "en": "Uluru Statement from the Heart",
+   "f": [
+    "ウルル声明"
+   ],
+   "m": "2017年に、先住民の代表たちが聖地ウルルに集まって出した声明です。議会に意見を伝える「声」と、条約、歴史の真実を語り合う取り組みを求めました。",
+   "w": "アルバニージー首相が全面的に実行すると公約し、2023年の国民投票のもとになりました。先住民の参加や権利の話で、背景として知っておくと役立ちます。",
+   "o": "",
+   "i": [
+    "i05"
+   ],
+   "s": [
+    [
+     "豪議会教育局（PEO）「Uluru Statement from the Heart」",
+     "https://peo.gov.au/understand-our-parliament/history-of-parliament/history-milestones/australian-parliament-history-timeline/events/uluru-statement-from-the-heart"
+    ],
+    [
+     "The Conversation「Explainer: Australia has voted against an Indigenous Voice to Parliament」（2023年10月14日）",
+     "https://theconversation.com/explainer-australia-has-voted-against-an-indigenous-voice-to-parliament-heres-what-happened-215155"
+    ]
+   ]
+  },
+  {
+   "id": "nativetitle",
+   "c": 0,
+   "n": "先住権原",
+   "en": "native title",
+   "f": [
+    "先住権原"
+   ],
+   "m": "先住民が昔から自分たちの法と慣習にもとづいて持ってきた、土地や水についての権利を、オーストラリアの法律が認めたものです。",
+   "w": "資源事業の60%以上が、この権利が認められた、または申し立て中の土地で行われています。重要鉱物や再エネの開発でも、先住民との話し合いが欠かせません。",
+   "o": "",
+   "i": [
+    "i05",
+    "i17",
+    "c15"
+   ],
+   "s": [
+    [
+     "先住権原審判所（NNTT）「Native Title: an overview」",
+     "https://www.nntt.gov.au/Information%20Publications/Native%20Title%20an%20overview.pdf"
+    ],
+    [
+     "豪法改革委員会（ALRC）「Defining native title」",
+     "https://www.alrc.gov.au/?p=11212"
+    ]
+   ]
+  },
+  {
+   "id": "natcab",
+   "c": 0,
+   "n": "国家内閣",
+   "en": "National Cabinet",
+   "f": [
+    "国家内閣"
+   ],
+   "m": "オーストラリアの首相と、6つの州と2つの準州の首相が集まり、国と州の対応をそろえる会議です。2020年に新型コロナへの対応のために始まりました。",
+   "w": "2022年12月には、この会議でガスと石炭の価格上限をふくむ計画がまとまりました。エネルギー政策は、国だけでなく州との合意で動くことが分かります。",
+   "o": "",
+   "i": [
+    "i11"
+   ],
+   "s": [
+    [
+     "豪議会教育局（PEO）「National Cabinet」",
+     "https://peo.gov.au/understand-our-parliament/how-parliament-works/three-levels-of-government/national-cabinet"
+    ],
+    [
+     "豪首相府「Energy Price Relief Plan」（2022年12月9日）",
+     "https://www.pm.gov.au/media/energy-price-relief-plan"
+    ]
+   ]
+  },
+  {
+   "id": "cca",
+   "c": 0,
+   "n": "気候変動庁（CCA）",
+   "en": "Climate Change Authority",
+   "f": [
+    "気候変動庁（CCA）",
+    "気候変動庁",
+    "CCA"
+   ],
+   "m": "気候変動の目標や政策について、政府に専門的な助言をする、法律で作られた独立の機関です。民間団体の気候評議会（Climate Council）とは別のものです。",
+   "w": "2023年11月に「2030年目標の達成に向かう軌道にはまだない」と報告しました。政府から独立した点検役がいることは、透明性を示す例として使えます。",
+   "o": "",
+   "i": [
+    "i01",
+    "i29",
+    "c16"
+   ],
+   "s": [
+    [
+     "気候変動庁（CCA）「About the Authority」",
+     "https://www.climatechangeauthority.gov.au/about-cca"
+    ],
+    [
+     "CCA「2023 Annual Progress Report」メディアリリース（2023年11月30日）",
+     "https://www.climatechangeauthority.gov.au/sites/default/files/documents/2023-11/CCA%20APR%20Media%20Release_1.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "cprice",
+   "c": 0,
+   "n": "炭素価格制度",
+   "en": "carbon pricing mechanism",
+   "f": [
+    "炭素価格制度",
+    "炭素価格",
+    "炭素税"
+   ],
+   "m": "温室効果ガスを1トン出すごとに会社がお金を払うようにして、排出を減らす方向へ動かす制度です。オーストラリアでは2012年7月に始まりました。",
+   "w": "当時の野党が「炭素税」と呼んで反対し、政権交代後の2014年7月に廃止されました。今の政府が、炭素税ではなくセーフガードを使う背景を知る手がかりです。",
+   "o": "",
+   "i": [
+    "i37",
+    "i02",
+    "i40"
+   ],
+   "s": [
+    [
+     "ICAP「Abolition of Australian Carbon Pricing Mechanism」（2014年7月）",
+     "https://icapcarbonaction.com/en/news/abolition-australian-carbon-pricing-mechanism-0"
+    ]
+   ]
+  },
+  {
+   "id": "safeguard",
+   "c": 1,
+   "n": "セーフガード・メカニズム",
+   "en": "Safeguard Mechanism",
+   "f": [
+    "セーフガード・メカニズム",
+    "セーフガードメカニズム",
+    "セーフガード制度",
+    "セーフガード改革",
+    "セーフガード"
+   ],
+   "m": "年10万トンを超える温室効果ガスを出す鉱山や工場などに、排出の上限をかけるオーストラリアの制度です。上限を超えた分は、クレジットなどで埋め合わせます。",
+   "w": "2023年7月に強化され、上限が毎年4.9%ずつ下がるようになりました。43%目標を実行する中心の制度として示せますが、クレジット頼みだという批判もあります。",
+   "o": "",
+   "i": [
+    "i01",
+    "c16",
+    "i50"
+   ],
+   "s": [
+    [
+     "クリーンエネルギー規制機関（CER）「What is the Safeguard Mechanism?」",
+     "https://cer.gov.au/schemes/safeguard-mechanism"
+    ],
+    [
+     "クリーンエネルギー規制機関（CER）「Safeguard baselines」",
+     "https://cer.gov.au/schemes/safeguard-mechanism/safeguard-baselines"
+    ]
+   ]
+  },
+  {
+   "id": "baseline",
+   "c": 1,
+   "n": "ベースライン",
+   "en": "baseline",
+   "f": [
+    "ベースライン"
+   ],
+   "m": "セーフガード・メカニズムで、大きな工場や鉱山ごとに決められる「これ以上は出してはいけない」という排出の上限です。",
+   "w": "2030年まで毎年4.9%ずつ下がります。超えた分は炭素クレジットで埋めてもよいので、「本当に現場で減っているのか」という質問が出やすいところです。",
+   "o": "※アウトオブアジェンダ⑤",
+   "i": [
+    "i01",
+    "c16",
+    "i50"
+   ],
+   "s": [
+    [
+     "クリーンエネルギー規制機関（CER）「Safeguard baselines」",
+     "https://cer.gov.au/schemes/safeguard-mechanism/safeguard-baselines"
+    ]
+   ]
+  },
+  {
+   "id": "epbc",
+   "c": 1,
+   "n": "EPBC法",
+   "en": "Environment Protection and Biodiversity Conservation Act 1999",
+   "f": [
+    "環境保護・生物多様性保全法",
+    "EPBC法",
+    "EPBC"
+   ],
+   "m": "環境保護・生物多様性保全法の略です。世界遺産や絶滅のおそれがある生き物などに大きく影響する開発を、国が審査するための法律です。",
+   "w": "審査で守る対象に「気候」が入っていないため、温室効果ガスを理由に炭鉱を止める仕組みがありません。新しい炭鉱の承認を批判されたときの背景になります。",
+   "o": "※アウトオブアジェンダ⑤",
+   "i": [
+    "i07",
+    "i06",
+    "i04"
+   ],
+   "s": [
+    [
+     "DCCEEW「EPBC Act: What is protected」",
+     "https://www.dcceew.gov.au/environment/epbc/our-role/what-is-protected"
+    ],
+    [
+     "豪議会図書館「Reforming Australia's national environmental law」（2023年）",
+     "https://aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/Research/Research_Papers/2023-24/NationalEnvironmentLawSamuelReview"
+    ]
+   ]
+  },
+  {
+   "id": "trigger",
+   "c": 1,
+   "n": "気候トリガー",
+   "en": "climate trigger",
+   "f": [
+    "気候トリガー"
+   ],
+   "m": "温室効果ガスを多く出す開発を、国の環境法（EPBC法）の審査の対象に加えようという案です。まだ法律にはなっていません。",
+   "w": "緑の党や環境団体が求めていますが、政府は入れない方針で、大きな施設の排出はセーフガード・メカニズムで管理すると説明しています。立場を取りちがえないようにします。",
+   "o": "",
+   "i": [
+    "i07",
+    "i06",
+    "i03"
+   ],
+   "s": [
+    [
+     "豪上院委員会「Climate Trigger Bill 2022 報告書 第1章」",
+     "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/ClimateTriggerBill2022/Report/Chapter_1_-_Introduction"
+    ],
+    [
+     "The Conversation「The Greens' climate trigger policy could become law」（2022年）",
+     "https://theconversation.com/the-greens-climate-trigger-policy-could-become-law-experts-explain-how-it-could-help-cut-emissions-and-why-we-should-be-cautious-187998"
+    ]
+   ]
+  },
+  {
+   "id": "envoffset",
+   "c": 1,
+   "n": "環境オフセット",
+   "en": "environmental offsets",
+   "f": [
+    "生物多様性オフセット",
+    "環境オフセット"
+   ],
+   "m": "開発でどうしても失われる自然を、別の場所の自然を守ったり増やしたりして埋め合わせることです。まず被害を避け、減らしたうえで、残った分に使います。",
+   "w": "政府は環境法の改革で、埋め合わせの基準を国としてきびしくすると約束しました。CO2の埋め合わせに使う炭素クレジットとは別の話なので、混同に注意します。",
+   "o": "※アウトオブアジェンダ⑤",
+   "i": [
+    "i07"
+   ],
+   "s": [
+    [
+     "豪上院委員会「Environmental Offsets 報告書 第2章」",
+     "https://aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/Environmental_Offsets/Report/c02"
+    ],
+    [
+     "Allens「Government announces major reforms to EPBC Act」（2022年12月）",
+     "https://www.allens.com.au/insights-news/insights/2022/12/government-announces-major-reforms-to-epbc-act"
+    ]
+   ]
+  },
+  {
+   "id": "natpos",
+   "c": 1,
+   "n": "実質プラス計画",
+   "en": "Nature Positive Plan",
+   "f": [
+    "Nature Positive",
+    "「自然の実質プラス」計画",
+    "ネイチャー・ポジティブ",
+    "自然の実質プラス計画",
+    "実質プラス計画",
+    "実質プラス"
+   ],
+   "m": "自然がこれ以上減るのを止め、回復して増える方向へ変えることをめざす、オーストラリア政府の環境法の改革計画です。2022年12月に発表されました。",
+   "w": "古くなったEPBC法を作り直す約束ですが、2023年12月の時点で大きな改正は終わっていません。「計画はあるが実行は途中」と正直に説明するのが安全です。",
+   "o": "",
+   "i": [
+    "i07"
+   ],
+   "s": [
+    [
+     "プリバーセク環境・水相 演説「Labor's Nature Positive Plan」（2022年12月）",
+     "https://minister.dcceew.gov.au/plibersek/speeches/labors-nature-positive-plan-better-environment-better-business"
+    ],
+    [
+     "豪議会図書館「Reforming Australia's national environmental law」（2023年）",
+     "https://aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/Research/Research_Papers/2023-24/NationalEnvironmentLawSamuelReview"
+    ]
+   ]
+  },
+  {
+   "id": "nzea",
+   "c": 1,
+   "n": "ネットゼロ経済庁",
+   "en": "Net Zero Economy Agency",
+   "f": [
+    "ネットゼロ経済庁",
+    "ネットゼロ庁"
+   ],
+   "m": "脱炭素で産業が変わる地域を助けるため、2023年7月に首相・内閣省の中に置かれた組織です。働く人の再就職、地域への投資、国と州の調整を支えます。",
+   "w": "石炭で働いてきた人や地域を取り残さない「公正な移行」の、国内での実例として紹介できます。法律にもとづく本格的な庁を作るための、準備の組織です。",
+   "o": "",
+   "i": [
+    "i18",
+    "i36"
+   ],
+   "s": [
+    [
+     "豪首相府「National Net Zero Authority」（2023年5月5日）",
+     "https://www.pm.gov.au/media/national-net-zero-authority"
+    ],
+    [
+     "豪議会図書館「Bills Digest No. 70, 2023–24」",
+     "https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/bd/bd2324a/24bd070"
+    ]
+   ]
+  },
+  {
+   "id": "gascode",
+   "c": 1,
+   "n": "ガス市場規範",
+   "en": "Gas Market Code",
+   "f": [
+    "ガス市場規範"
+   ],
+   "m": "ガスを国内に売る会社が守る、価格と契約のルールです。卸売の価格に1ギガジュール（熱の量の単位）あたり12豪ドルの上限を設け、2023年7月に始まりました。",
+   "w": "世界有数のガス輸出国が、国内の値上がりを抑えるために市場に手を入れた例です。エネルギーの値段と脱炭素をどう両立させるかを話すときの背景になります。",
+   "o": "※アウトオブアジェンダ⑤",
+   "i": [
+    "i11"
+   ],
+   "s": [
+    [
+     "豪財務相ほか「Finalised Gas Code delivers for Australians」（2023年7月10日）",
+     "https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/finalised-gas-code-delivers-australians"
+    ]
+   ]
+  },
+  {
+   "id": "fuelstd",
+   "c": 1,
+   "n": "燃費基準",
+   "en": "fuel efficiency standard",
+   "f": [
+    "燃費基準"
+   ],
+   "m": "新しく売る車が走るときに出すCO2の量に、国が限度を決める制度です。燃料をあまり使わない車や電気自動車が、国内でもっと売られるようにするねらいがあります。",
+   "w": "先進国でこの基準がないのは、オーストラリアとロシアくらいだとされてきました。政府は導入を約束しましたが、COP28の時点で具体案はまだ出ていません。",
+   "o": "",
+   "i": [
+    "i10"
+   ],
+   "s": [
+    [
+     "豪インフラ・運輸相ほか「Australia's first National Electric Vehicle Strategy」（2023年4月）",
+     "https://minister.infrastructure.gov.au/c-king/media-release/australias-first-national-electric-vehicle-strategy-drive-cleaner-cheaper-run-vehicles"
+    ]
+   ]
+  },
+  {
+   "id": "cis",
+   "c": 1,
+   "n": "キャパシティ投資制度（CIS）",
+   "en": "Capacity Investment Scheme",
+   "f": [
+    "キャパシティ投資制度（CIS）",
+    "キャパシティ投資制度",
+    "CIS"
+   ],
+   "m": "再エネや蓄電池の事業を政府が入札で選び、収入が下限を割ったら補い、上限を超えたら一部を受け取る制度です。会社が安心して投資できるようにします。",
+   "w": "2023年11月に、2030年までに合計32GWを呼びこむ規模へ広げました。「再エネ82%をどう実現するのか」と聞かれたときに、いちばん具体的に示せる政策です。",
+   "o": "",
+   "i": [
+    "i08",
+    "c02"
+   ],
+   "s": [
+    [
+     "ボーエン気候変動・エネルギー相「Delivering more reliable energy for all Australians」（2023年11月23日）",
+     "https://minister.dcceew.gov.au/bowen/media-releases/delivering-more-reliable-energy-all-australians"
+    ],
+    [
+     "Herbert Smith Freehills「Expanded renewable energy Capacity Investment Scheme」（2023年12月）",
+     "https://www.hsfkramer.com/es/notes/energy/2023-12/expanded-renewable-energy-capacity-investment-scheme-cis"
+    ]
+   ]
+  },
+  {
+   "id": "rewiring",
+   "c": 1,
+   "n": "リワイヤリング・ザ・ネーション",
+   "en": "Rewiring the Nation",
+   "f": [
+    "Rewiring the Nation",
+    "リワイヤリング・ザ・ネーション"
+   ],
+   "m": "再エネの電気を都市へ運ぶ送電線を増やすため、国が低い金利でお金を貸したり、出資したりする政策です。「国の配線をやり直す」という意味の名前です。",
+   "w": "政府は合わせて200億豪ドルの枠を約束しました。補助金ではなく、返してもらう前提のお金です。再エネを増やすには送電線も必要だ、と話すときの実例になります。",
+   "o": "",
+   "i": [
+    "i09",
+    "i01"
+   ],
+   "s": [
+    [
+     "豪議会図書館「Budget Review October 2022–23: Energy」（2022年10月）",
+     "https://www.aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/Research/Budget_Review/October_2022-23/Energy"
+    ]
+   ]
+  },
+  {
+   "id": "cefc",
+   "c": 1,
+   "n": "CEFC",
+   "en": "Clean Energy Finance Corporation",
+   "f": [
+    "クリーンエネルギー金融公社（CEFC）",
+    "クリーンエネルギー金融公社",
+    "CEFC"
+   ],
+   "m": "クリーンエネルギー金融公社の略です。再エネや省エネなどの事業に、国のお金を貸したり出資したりする政府の投資機関で、2012年に作られました。",
+   "w": "送電網を広げる政策「リワイヤリング・ザ・ネーション」のお金を出す役目です。国のお金を呼び水にして民間の投資を増やす例として、資金の議論で使えます。",
+   "o": "",
+   "i": [
+    "i09",
+    "c20"
+   ],
+   "s": [
+    [
+     "豪財務行政省「Clean Energy Finance Corporation」",
+     "https://finance.gov.au/government/specialist-investment-vehicles/clean-energy-finance-corporation"
+    ],
+    [
+     "豪議会図書館「Budget Review October 2022–23: Energy」（2022年10月）",
+     "https://www.aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/Research/Budget_Review/October_2022-23/Energy"
+    ]
+   ]
+  },
+  {
+   "id": "arena",
+   "c": 1,
+   "n": "ARENA",
+   "en": "Australian Renewable Energy Agency",
+   "f": [
+    "オーストラリア再生可能エネルギー庁（ARENA）",
+    "オーストラリア再生可能エネルギー庁",
+    "再生可能エネルギー庁",
+    "ARENA"
+   ],
+   "m": "オーストラリア再生可能エネルギー庁の略です。再エネの新しい技術の研究や実験、広く売り出す前の事業にお金を出して支える政府の機関です。",
+   "w": "グリーン水素や大型蓄電池の事業を支えています。貸し付けや出資が中心のCEFCに対し、まだ採算の合わない技術を育てる役目だと覚えると区別しやすくなります。",
+   "o": "",
+   "i": [
+    "i16",
+    "i14"
+   ],
+   "s": [
+    [
+     "豪財務行政省「Australian Renewable Energy Agency」",
+     "https://www.finance.gov.au/government/specialist-investment-vehicles/australian-renewable-energy-agency"
+    ],
+    [
+     "ARENA「$2 billion for scaling up green hydrogen production in Australia」（2023年5月）",
+     "https://arena.gov.au/news/2-billion-for-scaling-up-green-hydrogen-production-in-australia"
+    ]
+   ]
+  },
+  {
+   "id": "nem",
+   "c": 2,
+   "n": "国家電力市場（NEM）",
+   "en": "National Electricity Market",
+   "f": [
+    "国家電力市場（NEM）",
+    "国家電力市場",
+    "全国電力市場",
+    "NEM"
+   ],
+   "m": "オーストラリアの東部と南部の5つの地域を送電線でつなぎ、発電した電気を5分ごとに売り買いする市場です。",
+   "w": "名前は「国家」ですが、西オーストラリア州と北部準州はつながっていません。電力の排出が減るかどうかは、ほぼこの市場で再エネが増えるかにかかっています。",
+   "o": "※アウトオブアジェンダ⑤",
+   "i": [
+    "i12",
+    "i14",
+    "i08"
+   ],
+   "s": [
+    [
+     "AEMO「About the National Electricity Market (NEM)」",
+     "https://aemo.com.au/Electricity/National-Electricity-Market-NEM"
+    ]
+   ]
+  },
+  {
+   "id": "aemo",
+   "c": 2,
+   "n": "AEMO",
+   "en": "Australian Energy Market Operator",
+   "f": [
+    "エネルギー市場運営機関",
+    "AEMO"
+   ],
+   "m": "オーストラリアエネルギー市場運営機関の略です。電気とガスの市場を動かし、停電が起きないように発電と需要を合わせる組織です。",
+   "w": "どこに送電線が必要かを示す長期計画も作ります。政府の送電網の政策はこの計画をもとにしているので、再エネの見通しを話すときの根拠として名前が出ます。",
+   "o": "",
+   "i": [
+    "i12",
+    "i09",
+    "i39"
+   ],
+   "s": [
+    [
+     "AEMO「About the National Electricity Market (NEM)」",
+     "https://aemo.com.au/Electricity/National-Electricity-Market-NEM"
+    ],
+    [
+     "AEMO「AEMO releases 30-year electricity market roadmap」（2022年6月）",
+     "https://aemo.com.au/en/newsroom/media-release/aemo-releases-30-year-electricity-market-roadmap"
+    ]
+   ]
+  },
+  {
+   "id": "stepchange",
+   "c": 2,
+   "n": "ステップ・チェンジ",
+   "en": "Step Change scenario",
+   "f": [
+    "Step Change",
+    "ステップ・チェンジ"
+   ],
+   "m": "電力市場を動かすAEMOが、2022年の長期計画で「いちばん起こりそうだ」とした将来の見通しです。石炭火力が早くなくなり、再エネが急に増える姿をえがきます。",
+   "w": "2030年までに今の石炭火力の60%がなくなると見込みます。政府が決めた目標ではなく、専門機関の見通しだと分けて話すと、正確に伝わります。",
+   "o": "",
+   "i": [
+    "i09"
+   ],
+   "s": [
+    [
+     "AEMO「AEMO releases 30-year electricity market roadmap」（2022年6月）",
+     "https://aemo.com.au/en/newsroom/media-release/aemo-releases-30-year-electricity-market-roadmap"
+    ]
+   ]
+  },
+  {
+   "id": "rez",
+   "c": 2,
+   "n": "再エネ区域（REZ）",
+   "en": "Renewable Energy Zone",
+   "f": [
+    "再生可能エネルギー区域",
+    "再エネ区域（REZ）",
+    "再エネ区域",
+    "REZ"
+   ],
+   "m": "日当たりや風に恵まれた地域を選び、太陽光や風力の発電所、蓄電池、送電線をまとめて整える場所です。",
+   "w": "ばらばらに建てるより、電気を都市へ運びやすくなります。ニューサウスウェールズ州やビクトリア州で整備が進み、農地を通る送電線への反対という課題もあります。",
+   "o": "",
+   "i": [
+    "i09",
+    "i08"
+   ],
+   "s": [
+    [
+     "NSW州 EnergyCo「Renewable Energy Zones」",
+     "https://www.energyco.nsw.gov.au/index.php/renewable-energy-zones"
+    ],
+    [
+     "Transgrid「What are Renewable Energy Zones (REZs)」",
+     "https://www.transgrid.com.au/energy-transition/what-are-renewable-energy-zones-rezs-and-why-are-they-important-for-our-sustainable-future/"
+    ]
+   ]
+  },
+  {
+   "id": "pumped",
+   "c": 2,
+   "n": "揚水発電",
+   "en": "pumped hydro",
+   "f": [
+    "揚水発電",
+    "揚水"
+   ],
+   "m": "電気が余るときに水を高い所の池へくみ上げ、足りないときに低い池へ落として発電する方法です。水を使った大きな電池のようなものです。",
+   "w": "太陽光や風力は天気で量が変わるため、電気をためる方法が必要です。オーストラリアは「スノーウィー2.0」という大きな計画を進めています。",
+   "o": "",
+   "i": [
+    "i13",
+    "i08",
+    "i12"
+   ],
+   "s": [
+    [
+     "ARENA「What is pumped hydro and how does it work?」",
+     "https://arena.gov.au/blog/what-is-pumped-hydro-and-how-does-it-work/"
+    ]
+   ]
+  },
+  {
+   "id": "snowy",
+   "c": 2,
+   "n": "スノーウィー2.0",
+   "en": "Snowy 2.0",
+   "f": [
+    "スノーウィー2.0",
+    "Snowy 2.0"
+   ],
+   "m": "ニューサウスウェールズ州の山にある2つのダム湖を、約27kmのトンネルでつなぐ揚水発電の工事です。電気が余ると水を上げ、足りないと落として発電します。",
+   "w": "くもりや無風が何日も続くときの備えになります。一方で、費用は120億豪ドルにふくらみ、完成も遅れています。脱炭素には時間とお金がかかる例として使えます。",
+   "o": "",
+   "i": [
+    "i13",
+    "i09"
+   ],
+   "s": [
+    [
+     "豪会計検査院（ANAO）「Snowy 2.0 Governance of Early Implementation」（2022年）",
+     "https://www.anao.gov.au/work/performance-audit/snowy-20-governance-early-implementation"
+    ],
+    [
+     "Snowy Hydro「Securing the future of critical energy transformation – resets」（2023年8月）",
+     "https://www.snowyhydro.com.au/news/securing-the-future-of-critical-energy-transformation-resets/"
+    ]
+   ]
+  },
+  {
+   "id": "duck",
+   "c": 2,
+   "n": "ダックカーブ",
+   "en": "duck curve",
+   "f": [
+    "ダックカーブ"
+   ],
+   "m": "昼は太陽光のおかげで送電網の電気の必要量が大きく減り、日が沈む夕方に急に増える様子を表すグラフです。形がアヒルに似ているので、この名前です。",
+   "w": "屋根の太陽光がとても多いオーストラリアでは、この形がはっきり表れます。昼に余った電気を夕方へ回す蓄電池や揚水発電が必要だ、と説明するときに使えます。",
+   "o": "※アウトオブアジェンダ⑤",
+   "i": [
+    "i12"
+   ],
+   "s": [
+    [
+     "米エネルギー情報局（EIA）「duck curve」の解説",
+     "https://www.eia.gov/todayinenergy/detail.php?id=56880"
+    ],
+    [
+     "AER「State of the energy market 2023: National Electricity Market」（2023年）",
+     "https://www.aer.gov.au/system/files/2025-07/SOTEM%202023%20-%203%20-%20National%20Electricity%20Market.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "vpp",
+   "c": 2,
+   "n": "仮想発電所（VPP）",
+   "en": "virtual power plant",
+   "f": [
+    "仮想発電所（VPP）",
+    "仮想発電所",
+    "VPP"
+   ],
+   "m": "たくさんの家庭や会社にある太陽光パネルや蓄電池を通信でつなぎ、まとめて1つの発電所のように動かす仕組みです。",
+   "w": "大きな発電所を建てなくても、夕方などに足りない電気を補えます。オーストラリアの国と州の入札でも、蓄電池と並んで選ばれました。",
+   "o": "",
+   "i": [
+    "i08"
+   ],
+   "s": [
+    [
+     "ARENA「What are virtual power plants and why do they matter?」",
+     "https://arena.gov.au/blog/what-are-virtual-power-plants-and-why-do-they-matter"
+    ]
+   ]
+  },
+  {
+   "id": "freq",
+   "c": 2,
+   "n": "周波数調整",
+   "en": "frequency control",
+   "f": [
+    "周波数調整",
+    "周波数"
+   ],
+   "m": "電気の波の速さ（オーストラリアでは1秒に約50回）を一定に保つため、発電する量と使う量を細かく合わせることです。大きくずれると停電につながります。",
+   "w": "石炭火力が減ると、この役目を引きつぐものが必要になります。オーストラリアでは大型蓄電池がすでに大きな役割を果たしていて、再エネの不安に答える材料になります。",
+   "o": "※アウトオブアジェンダ⑤",
+   "i": [
+    "i14"
+   ],
+   "s": [
+    [
+     "AEMO「Guide to Ancillary Services in the National Electricity Market」（2023年10月）",
+     "https://www.aemo.com.au/-/media/files/electricity/nem/security_and_reliability/ancillary_services/guide-to-ancillary-services-in-the-national-electricity-market.pdf"
+    ],
+    [
+     "AEMO「Quarterly Energy Dynamics Q3 2023」（2023年）",
+     "https://aemo.com.au/-/media/files/major-publications/qed/2023/qed-q3-2023-report.pdf?la=en"
+    ]
+   ]
+  },
+  {
+   "id": "mw",
+   "c": 2,
+   "n": "MWとMWh",
+   "en": "megawatt / megawatt hour",
+   "f": [
+    "MWh",
+    "GWh",
+    "TWh",
+    "MW",
+    "GW"
+   ],
+   "m": "MW（メガワット）は一度に出せる電気の強さ、MWh（メガワット時）は発電したりためたりする電気の量です。1,000MWが1GW（ギガワット）です。",
+   "w": "蓄電池は、蛇口の太さがMW、水そうの大きさがMWhだと考えると分かります。オーストラリアの「32GW」などの数字を読むとき、強さか量かを取りちがえないようにします。",
+   "o": "",
+   "i": [
+    "i14",
+    "i08",
+    "i12"
+   ],
+   "s": [
+    [
+     "米エネルギー情報局（EIA）「Energy storage for electricity generation」",
+     "https://eia.gov/energyexplained/electricity/energy-storage-for-electricity-generation.php"
+    ]
+   ]
+  },
+  {
+   "id": "wholesale",
+   "c": 2,
+   "n": "卸電力価格",
+   "en": "wholesale electricity price",
+   "f": [
+    "卸売電力価格",
+    "電力の卸価格",
+    "卸電力価格",
+    "卸売価格",
+    "卸価格"
+   ],
+   "m": "発電会社が作った電気を、電気を家庭に売る会社が仕入れるときの市場の価格です。オーストラリアの東部では5分ごとに決まります。",
+   "w": "この価格の上がり下がりは、おくれて家庭の電気料金に表れます。2023年7月に料金が大きく上がったおもな原因は、国の規制機関によれば、この価格の上昇でした。",
+   "o": "※アウトオブアジェンダ⑤",
+   "i": [
+    "i39",
+    "i12",
+    "i08"
+   ],
+   "s": [
+    [
+     "AER「State of the energy market 2023: National Electricity Market」（2023年）",
+     "https://www.aer.gov.au/system/files/2025-07/SOTEM%202023%20-%203%20-%20National%20Electricity%20Market.pdf"
+    ],
+    [
+     "AER「AER releases final determination for 2023–24 default market offer」（2023年5月25日）",
+     "https://www.aer.gov.au/news/articles/news-releases/aer-releases-final-determination-2023-24-default-market-offer"
+    ]
+   ]
+  },
+  {
+   "id": "dmo",
+   "c": 2,
+   "n": "デフォルト市場料金（DMO）",
+   "en": "Default Market Offer",
+   "f": [
+    "デフォルト市場料金（DMO）",
+    "デフォルト市場料金",
+    "標準料金（DMO）",
+    "DMO"
+   ],
+   "m": "電気の標準プランの料金が高くなりすぎないように、国の規制機関が毎年決める上限の価格です。ニューサウスウェールズ州など3つの地域で使われます。",
+   "w": "2023年7月には、家庭向けが約20〜25%上がりました。生活費が苦しいなかで脱炭素への支持をどう保つか、という国内の難しさを示す数字です。",
+   "o": "※アウトオブアジェンダ⑤",
+   "i": [
+    "i39"
+   ],
+   "s": [
+    [
+     "AER「AER releases final determination for 2023–24 default market offer」（2023年5月25日）",
+     "https://www.aer.gov.au/news/articles/news-releases/aer-releases-final-determination-2023-24-default-market-offer"
+    ]
+   ]
+  },
+  {
+   "id": "smr",
+   "c": 2,
+   "n": "小型モジュール炉（SMR）",
+   "en": "small modular reactor",
+   "f": [
+    "小型モジュール炉（SMR）",
+    "小型モジュール炉",
+    "SMR"
+   ],
+   "m": "部品を工場で作って現地で組み立てる、小さな原子炉です。1基で出せる電気は、ふつう30万キロワット（300MW）までとされます。",
+   "w": "野党の連合は国内の原発の禁止を解く方針で、担当の議員がこの炉を推していました。労働党政権の方針ではないので、オーストラリアの立場として話さないようにします。",
+   "o": "",
+   "i": [
+    "i02"
+   ],
+   "s": [
+    [
+     "国際原子力機関（IAEA）「What are Small Modular Reactors (SMRs)?」",
+     "https://iaea.org/node/101623"
+    ],
+    [
+     "World Nuclear Association「Small Modular Reactors」",
+     "https://world-nuclear.org/information-library/nuclear-power-reactors/small-modular-reactors/small-modular-reactors"
+    ]
+   ]
+  },
+  {
+   "id": "thermal",
+   "c": 3,
+   "n": "一般炭",
+   "en": "Thermal coal",
+   "f": [
+    "発電用の石炭",
+    "発電用石炭",
+    "一般炭"
+   ],
+   "m": "火力発電所で燃やして電気を作るための石炭です。鉄を作るのに使う原料炭とは区別します。",
+   "w": "太陽光や風力という代わりがあるので、石炭の中でも先に減らすよう求められます。日本が2021年度に輸入した一般炭の7割余りはオーストラリア産で、日豪の両方に関わります。",
+   "o": "",
+   "i": [
+    "i25",
+    "i22",
+    "i36"
+   ],
+   "s": [
+    [
+     "豪地球科学機構 Australia's Energy Commodity Resources 2023: Coal（2023年）",
+     "https://ga.gov.au/digital-publication/aecr2023/coal"
+    ],
+    [
+     "資源エネルギー庁 エネルギー白書2023 第2部第1章第3節（2023年）",
+     "https://www.enecho.meti.go.jp/about/whitepaper/2023/html/2-1-3.html"
+    ]
+   ]
+  },
+  {
+   "id": "coking",
+   "c": 3,
+   "n": "原料炭",
+   "en": "Metallurgical coal / Coking coal",
+   "f": [
+    "製鉄用の石炭",
+    "製鉄用石炭",
+    "原料炭"
+   ],
+   "m": "製鉄に使う石炭です。蒸し焼きにしてコークスという燃料兼材料にし、高炉で鉄鉱石から鉄を取り出すのに使います。",
+   "w": "発電用の石炭より代わりの技術が少なく、減らすのが難しい石炭です。オーストラリアは世界最大の輸出国で、いちばんの買い手はインドです。",
+   "o": "",
+   "i": [
+    "i25",
+    "i06"
+   ],
+   "s": [
+    [
+     "豪地球科学機構 Australian Energy Facts: Coal",
+     "https://www.ga.gov.au/education/minerals-energy/australian-energy-facts/coal"
+    ],
+    [
+     "豪地球科学機構 Australia's Energy Commodity Resources 2023: Coal（2023年）",
+     "https://ga.gov.au/digital-publication/aecr2023/coal"
+    ]
+   ]
+  },
+  {
+   "id": "lignite",
+   "c": 3,
+   "n": "褐炭",
+   "en": "Brown coal / Lignite",
+   "f": [
+    "褐炭"
+   ],
+   "m": "水分が多く、燃やして得られる熱が少ない、質の低い石炭です。オーストラリアではほとんどがビクトリア州にあります。",
+   "w": "ビクトリア州のラトローブ・バレーでは褐炭の火力発電所の閉鎖が決まり、働く人の「公正な移行」が課題です。褐炭から水素を作って日本へ運ぶ実証にも使われました。",
+   "o": "",
+   "i": [
+    "i36",
+    "i22",
+    "c14"
+   ],
+   "s": [
+    [
+     "豪地球科学機構 Australian Energy Facts: Coal",
+     "https://www.ga.gov.au/education/minerals-energy/australian-energy-facts/coal"
+    ],
+    [
+     "豪地球科学機構 Australia's Energy Commodity Resources 2023: Coal（2023年）",
+     "https://ga.gov.au/digital-publication/aecr2023/coal"
+    ]
+   ]
+  },
+  {
+   "id": "lng",
+   "c": 3,
+   "n": "LNG",
+   "en": "Liquefied Natural Gas",
+   "f": [
+    "液化天然ガス（LNG）",
+    "液化天然ガス",
+    "LNG"
+   ],
+   "m": "液化天然ガスのことです。天然ガスをマイナス162℃まで冷やして液体にし、体積を約600分の1に縮めて船で運べるようにしたものです。",
+   "w": "オーストラリアは世界有数のLNG輸出国で、日本は最大級の買い手です。化石燃料からの移行を訴えながらガスを売り続けることが、会議で矛盾として問われやすい点です。",
+   "o": "",
+   "i": [
+    "i22",
+    "i25",
+    "i03"
+   ],
+   "s": [
+    [
+     "豪地球科学機構 Australia's Energy Commodity Resources 2023: Gas（2023年）",
+     "https://www.ga.gov.au/digital-publication/aecr2023/gas"
+    ],
+    [
+     "資源エネルギー庁 エネルギー白書2023 第2部第1章第3節（2023年）",
+     "https://www.enecho.meti.go.jp/about/whitepaper/2023/html/2-1-3.html"
+    ]
+   ]
+  },
+  {
+   "id": "ccs",
+   "c": 3,
+   "n": "CCS/CCUS",
+   "en": "Carbon Capture and Storage / Carbon Capture, Utilisation and Storage",
+   "f": [
+    "二酸化炭素回収・貯留",
+    "CCS／CCUS",
+    "CCS・CCUS",
+    "CCS/CCUS",
+    "炭素回収・貯留",
+    "CCUS",
+    "CCS"
+   ],
+   "m": "工場や発電所などから出るCO2を集めて、地下深くに閉じこめる技術がCCSです。集めたCO2を材料などに使うことも含めるとCCUSと呼びます。",
+   "w": "オーストラリアはセメントなど削減が難しい産業で使う立場で、ボーエン大臣は「役に立つ控えだが万能薬ではない」と説明しました。化石燃料を使い続ける口実になるという批判もあります。",
+   "o": "※アウトオブアジェンダ⑤（CO2の回収率など細かい議論に入るとき）",
+   "i": [
+    "i32",
+    "c03",
+    "c14"
+   ],
+   "s": [
+    [
+     "国際エネルギー機関（IEA） About CCUS",
+     "https://www.iea.org/reports/about-ccus"
+    ],
+    [
+     "豪クリーンエネルギー規制機関 Carbon capture and storage method",
+     "https://cer.gov.au/schemes/australian-carbon-credit-unit-scheme/accu-scheme-methods/carbon-capture-and-storage-method"
+    ]
+   ]
+  },
+  {
+   "id": "unabated",
+   "c": 3,
+   "n": "排出削減対策のない（unabated）",
+   "en": "Unabated",
+   "f": [
+    "排出削減対策が講じられていない",
+    "排出削減対策の講じられていない",
+    "排出削減対策のない",
+    "unabated",
+    "対策のない"
+   ],
+   "m": "CO2を集めて埋めるなど、排出を大きく減らす手当てをしないまま化石燃料を使うことです。どこからが「対策あり」かは、国際的に決まっていません。",
+   "w": "オーストラリアはCOP28で「対策のない化石燃料の段階的廃止」を求めました。この一語があると対策をした化石燃料は残せると読めるため、輸出国の抜け道だと批判されます。",
+   "o": "※アウトオブアジェンダ⑤（細かい定義の議論に入るとき）",
+   "i": [
+    "i32",
+    "c01",
+    "c03"
+   ],
+   "s": [
+    [
+     "Carbon Brief Q&A: Why defining the 'phaseout' of 'unabated' fossil fuels is so important at COP28（2023年12月）",
+     "https://www.carbonbrief.org/qa-why-defining-the-phaseout-of-unabated-fossil-fuels-is-so-important-at-cop28"
+    ]
+   ]
+  },
+  {
+   "id": "greenh2",
+   "c": 3,
+   "n": "グリーン水素",
+   "en": "Green hydrogen / Renewable hydrogen",
+   "f": [
+    "グリーン水素",
+    "再生可能水素",
+    "再エネ水素"
+   ],
+   "m": "太陽光や風力など再エネの電気で水を分解して作る水素です。作るときにも使うときにも、CO2をほとんど出しません。",
+   "w": "オーストラリアが石炭やLNGの次の輸出品にしようとしている燃料です。2023年に20億豪ドルの支援策を決めましたが、値段が高く、建設まで決まった事業はわずかです。",
+   "o": "",
+   "i": [
+    "i16",
+    "i22"
+   ],
+   "s": [
+    [
+     "豪再生可能エネルギー庁（ARENA） $2 billion for scaling up green hydrogen production（2023年）",
+     "https://arena.gov.au/news/2-billion-for-scaling-up-green-hydrogen-production-in-australia"
+    ],
+    [
+     "豪地球科学機構 Australia's Energy Commodity Resources 2024: Hydrogen",
+     "https://www.ga.gov.au/aecr2024/hydrogen"
+    ]
+   ]
+  },
+  {
+   "id": "ammonia",
+   "c": 3,
+   "n": "アンモニア混焼",
+   "en": "Ammonia co-firing",
+   "f": [
+    "アンモニアの混焼",
+    "アンモニア混焼",
+    "混焼"
+   ],
+   "m": "石炭火力発電所で、石炭にアンモニアを混ぜて燃やすことです。アンモニアは燃やしてもCO2を出さないので、混ぜた分だけ発電所の排出が減ります。",
+   "w": "日本が石炭火力を活かす方法として進め、オーストラリアはアンモニアの供給国として期待されています。環境NGOは「石炭火力の延命」と批判しており、作るときのCO2も問題です。",
+   "o": "",
+   "i": [
+    "c14",
+    "i22"
+   ],
+   "s": [
+    [
+     "資源エネルギー庁 エネルギー白書2021 燃料アンモニアの導入拡大に向けた取組（2021年）",
+     "https://www.enecho.meti.go.jp/about/whitepaper/2021/html/3-8-4.html"
+    ]
+   ]
+  },
+  {
+   "id": "hesc",
+   "c": 3,
+   "n": "HESC",
+   "en": "Hydrogen Energy Supply Chain",
+   "f": [
+    "水素エネルギー・サプライチェーン",
+    "HESC"
+   ],
+   "m": "ビクトリア州の褐炭（質の低い石炭）から水素を作り、冷やして液体にして船で神戸まで運んだ、日本とオーストラリアの実証事業です。",
+   "w": "2022年2月に船が神戸に着き、日豪の水素協力の象徴になりました。ただ褐炭から作るとCO2が多く出るため、本格的に始めるにはCO2を地下に埋めるCCSが前提です。",
+   "o": "",
+   "i": [
+    "i22"
+   ],
+   "s": [
+    [
+     "CSIRO HyResource: Hydrogen Energy Supply Chain Pilot Project",
+     "https://research.csiro.au/hyresource/hydrogen-energy-supply-chain-pilot-project"
+    ]
+   ]
+  },
+  {
+   "id": "greeniron",
+   "c": 3,
+   "n": "グリーン鉄",
+   "en": "Green iron / Green steel",
+   "f": [
+    "グリーンアイアン",
+    "グリーンスチール",
+    "グリーン鉄"
+   ],
+   "m": "石炭の代わりに、再エネの電気で作った水素などを使って鉄鉱石から取り出す鉄です。石炭のときに出るCO2の代わりに、水が出ます。",
+   "w": "オーストラリアは世界最大の鉄鉱石の産出国です。鉱石のまま売るのでなく国内で鉄に加工して売れば、輸出先の排出も減らせるという提案に使えます。",
+   "o": "",
+   "i": [
+    "c20",
+    "i16",
+    "c18"
+   ],
+   "s": [
+    [
+     "CSIRO Hydrogen for iron making",
+     "https://www.csiro.au/en/research/environmental-impacts/fuels/hydrogen/hydrogen-for-iron-making"
+    ],
+    [
+     "CSIRO Net zero steel（2022年5月）",
+     "https://www.csiro.au/en/news/all/articles/2022/may/net-zero-steel"
+    ]
+   ]
+  },
+  {
+   "id": "critmin",
+   "c": 3,
+   "n": "重要鉱物",
+   "en": "Critical minerals",
+   "f": [
+    "重要鉱物"
+   ],
+   "m": "電池や風力発電機などの技術や国の安全に欠かせないのに、産地や加工が一部の国にかたより、供給が途切れやすい鉱物です。リチウムなどがあります。",
+   "w": "オーストラリアは世界最大のリチウム生産国で、再エネに必要な材料を世界に届ける国だと訴えられます。一方、掘ったあとの加工は中国に頼っているのが弱点です。",
+   "o": "",
+   "i": [
+    "i17",
+    "c15",
+    "i23"
+   ],
+   "s": [
+    [
+     "豪産業・科学・資源省 Critical Minerals Strategy 2023–2030（2023年6月）",
+     "https://www.industry.gov.au/sites/default/files/2023-06/critical-minerals-strategy-2023-2030.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "rareearth",
+   "c": 3,
+   "n": "レアアース",
+   "en": "Rare earth elements",
+   "f": [
+    "レアアース",
+    "希土類"
+   ],
+   "m": "ネオジムなど、性質のよく似た17種類の金属元素をまとめた呼び名です。希土類ともいい、小さくても強い磁石を作るのに使います。",
+   "w": "風力発電機や電気自動車のモーターの磁石に欠かせません。オーストラリアは産出国の一つで、中国に集中する精製を国内でも行えるよう、政府が工場の建設にお金を貸しています。",
+   "o": "",
+   "i": [
+    "i17",
+    "c15",
+    "i23"
+   ],
+   "s": [
+    [
+     "豪地球科学機構 Rare Earth Elements",
+     "https://www.ga.gov.au/scientific-topics/minerals/mineral-resources-and-advice/australian-resource-reviews/rare-earth-elements"
+    ],
+    [
+     "豪産業・科学・資源省 Critical Minerals Strategy 2023–2030（2023年6月）",
+     "https://www.industry.gov.au/sites/default/files/2023-06/critical-minerals-strategy-2023-2030.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "fid",
+   "c": 3,
+   "n": "最終投資決定（FID）",
+   "en": "Final Investment Decision",
+   "f": [
+    "最終投資決定（FID）",
+    "最終投資決定",
+    "FID"
+   ],
+   "m": "会社が「この事業にお金を出して建設する」と正式に決めることです。調査や許可、資金の準備が整った段階で行います。",
+   "w": "計画の発表だけでは実現するか分からないため、本気度を見る目印になります。オーストラリアの出力10MW以上の再エネ水素で、2022年末までにここまで進んだ事業は1件だけでした。",
+   "o": "",
+   "i": [
+    "i16"
+   ],
+   "s": [
+    [
+     "豪産業・科学・資源省 Resources and Energy Major Projects 2023（2023年12月）",
+     "https://www.industry.gov.au/sites/default/files/2023-12/resources-and-energy-major-projects-2023.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "royalty",
+   "c": 3,
+   "n": "ロイヤルティ",
+   "en": "Royalty",
+   "f": [
+    "ロイヤルティ",
+    "ロイヤリティ"
+   ],
+   "m": "石炭や鉄鉱石などを掘る会社が、資源の持ち主である州などに払う料金です。社会全体の財産である資源の「代金」にあたります。",
+   "w": "州の大きな収入になっています。クイーンズランド州は2022年、石炭が高く売れたときほど料率が上がる仕組みを、業界の反対を押し切って強めました。",
+   "o": "",
+   "i": [
+    "i37",
+    "i04"
+   ],
+   "s": [
+    [
+     "西オーストラリア州鉱山担当省 Royalties",
+     "https://www.dmp.wa.gov.au/Royalties-16296.aspx"
+    ],
+    [
+     "クイーンズランド州政府 New progressive royalties for record Queensland coal prices（2022年6月）",
+     "https://statements.qld.gov.au/statements/95467"
+    ]
+   ]
+  },
+  {
+   "id": "rspt",
+   "c": 3,
+   "n": "資源超過利潤税（RSPT）",
+   "en": "Resource Super Profits Tax",
+   "f": [
+    "資源超過利潤税（RSPT）",
+    "資源超過利潤税",
+    "RSPT"
+   ],
+   "m": "鉱山会社などが資源でふつうより大きくもうけた分に、40%の税をかけようとした2010年の案です。実施されないまま、別の税に置きかえられました。",
+   "w": "業界が大規模な反対広告を出し、当時のラッド首相が交代したあと、対象をしぼった税に縮みました。オーストラリアで資源業界に負担を求める難しさを示す例です。",
+   "o": "",
+   "i": [
+    "i37"
+   ],
+   "s": [
+    [
+     "豪上院燃料・エネルギー特別委員会 第2次中間報告 第2章（2010年）",
+     "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Former_Committees/fuelenergy/second_interim/c02"
+    ]
+   ]
+  },
+  {
+   "id": "accu",
+   "c": 4,
+   "n": "ACCU",
+   "en": "Australian Carbon Credit Unit",
+   "f": [
+    "オーストラリア炭素クレジット単位（ACCU）",
+    "オーストラリア炭素クレジット",
+    "ACCU"
+   ],
+   "m": "オーストラリア炭素クレジット単位の略です。温室効果ガスをCO2で1トン分減らすか吸収した事業に、国の制度で1単位が発行され、売り買いできます。",
+   "w": "排出の多い工場や鉱山は、国の決めた上限を超えた分をACCUで埋め合わせられます。質が低いと国の削減が見かけだけになるため、信頼性が争われています。",
+   "o": "",
+   "i": [
+    "i50",
+    "c16",
+    "i01"
+   ],
+   "s": [
+    [
+     "豪クリーンエネルギー規制機関 About the ACCU Scheme",
+     "https://cer.gov.au/ERF/About-the-Emissions-Reduction-Fund"
+    ]
+   ]
+  },
+  {
+   "id": "offset",
+   "c": 4,
+   "n": "オフセット",
+   "en": "Offset",
+   "f": [
+    "カーボン・オフセット",
+    "カーボンオフセット",
+    "オフセット"
+   ],
+   "m": "自分が出した排出を、ほかの場所で減らしたり吸収したりした分（クレジット）を買って埋め合わせることです。自分の排出そのものは減りません。",
+   "w": "オーストラリアの大きな工場や鉱山への規制では、使う量に上限がなく、多く使うと理由の説明を求められるだけです。「自分で減らす努力が弱まる」と批判される点です。",
+   "o": "",
+   "i": [
+    "c16",
+    "i50",
+    "c20"
+   ],
+   "s": [
+    [
+     "豪気候変動庁 Review of International Offsets（2022年8月）",
+     "https://www.climatechangeauthority.gov.au/sites/default/files/Review%20of%20International%20Offsets%20-%20Report%20-%20August%202022.pdf"
+    ],
+    [
+     "豪クリーンエネルギー規制機関 About the ACCU Scheme",
+     "https://cer.gov.au/ERF/About-the-Emissions-Reduction-Fund"
+    ]
+   ]
+  },
+  {
+   "id": "additional",
+   "c": 4,
+   "n": "追加性",
+   "en": "Additionality",
+   "f": [
+    "追加性"
+   ],
+   "m": "そのお金や制度がなければ起きなかった削減だ、と言えることです。放っておいても起きた削減では、クレジットを出しても排出は減りません。",
+   "w": "炭素クレジットが本物かを見る一番の条件です。オーストラリアでは、雨で自然に増えた木を成果に数えていると研究者が批判し、独立パネルは制度は基本的に健全だと答えました。",
+   "o": "※アウトオブアジェンダ⑤（クレジットの計算方法など細かい議論に入るとき）",
+   "i": [
+    "i50"
+   ],
+   "s": [
+    [
+     "豪気候変動庁 Review of International Offsets（2022年8月）",
+     "https://www.climatechangeauthority.gov.au/sites/default/files/Review%20of%20International%20Offsets%20-%20Report%20-%20August%202022.pdf"
+    ],
+    [
+     "独立パネル（チャブほか） Independent Review of ACCUs: Final Report（2022年12月、2023年1月公表）",
+     "https://oia.pmc.gov.au/sites/default/files/posts/2025/02/Independent%20Review%20of%20Australian%20Carbon%20Credit%20Units%20-%20Final%20Report.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "hir",
+   "c": 4,
+   "n": "人為的な再生（HIR）",
+   "en": "Human-Induced Regeneration",
+   "f": [
+    "人為的な再生（HIR）",
+    "人為的再生（HIR）",
+    "人為的な再生",
+    "人為的再生",
+    "HIR"
+   ],
+   "m": "家畜の放牧をおさえるなどして、もとからその土地にある種や根から森を育て直す事業です。オーストラリアの炭素クレジットの対象になりました。",
+   "w": "評価が分かれます。ANUなどの研究者は、発行されたクレジットの9割以上は本当の削減でないおそれが高いと見積もりました。独立パネルは同意せず、方法は健全だとしています。",
+   "o": "※アウトオブアジェンダ⑤（クレジットの計算方法など細かい議論に入るとき）",
+   "i": [
+    "i50",
+    "c16"
+   ],
+   "s": [
+    [
+     "豪クリーンエネルギー規制機関 Human-induced regeneration method（受付終了）",
+     "https://cer.gov.au/schemes/australian-carbon-credit-unit-scheme/accu-scheme-methods/closed-methods/human-induced-regeneration-permanent-even-aged-native-forest-closed"
+    ],
+    [
+     "ANU・UNSW研究チーム Analysis of the Report of the Independent Review of ACCUs（2023年2月）",
+     "https://law.anu.edu.au/files/2023-10/analysis_of_the_report_of_the_independent_review_of_australian_carbon_credit_units_final_150223.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "chubb",
+   "c": 4,
+   "n": "チャブ・レビュー",
+   "en": "Chubb Review (Independent Review of ACCUs)",
+   "f": [
+    "Chubb Review",
+    "チャブ・レビュー",
+    "チャブレビュー"
+   ],
+   "m": "オーストラリアの炭素クレジット制度を点検した、独立パネルの報告です。元首席科学者のチャブ教授が率い、2023年1月に公表されました。",
+   "w": "制度は「基本的に健全」としつつ16の改善を勧告し、政府は原則すべて受け入れました。問題を告発した研究者たちは、この結論は不十分だと反論しています。",
+   "o": "※アウトオブアジェンダ⑤（クレジットの計算方法など細かい議論に入るとき）",
+   "i": [
+    "i50",
+    "c16"
+   ],
+   "s": [
+    [
+     "独立パネル（チャブほか） Independent Review of ACCUs: Final Report（2022年12月、2023年1月公表）",
+     "https://oia.pmc.gov.au/sites/default/files/posts/2025/02/Independent%20Review%20of%20Australian%20Carbon%20Credit%20Units%20-%20Final%20Report.pdf"
+    ],
+    [
+     "ボーエン大臣 Government welcomes Independent Review of ACCUs（2023年1月）",
+     "https://minister.dcceew.gov.au/bowen/media-releases/government-welcomes-independent-review-accus"
+    ]
+   ]
+  },
+  {
+   "id": "greenwash",
+   "c": 4,
+   "n": "グリーンウォッシュ",
+   "en": "Greenwashing",
+   "f": [
+    "グリーンウォッシング",
+    "グリーンウォッシュ"
+   ],
+   "m": "商品や会社、政策を、実際より環境に良いように見せかけることです。うそだけでなく、大げさな言い方や、誤解をまねく言い方も問題になります。",
+   "w": "オーストラリアの金融の監督機関は2023年2月、年金基金の会社を相手に、これを理由とする初めての裁判を起こしました。再エネを増やしながら化石燃料を広げる国への批判にも使われます。",
+   "o": "",
+   "i": [
+    "i19",
+    "c02"
+   ],
+   "s": [
+    [
+     "豪証券投資委員会（ASIC） How to avoid greenwashing（INFO 271、2022年6月）",
+     "https://asic.gov.au/regulatory-resources/financial-services/how-to-avoid-greenwashing-when-offering-or-promoting-sustainability-related-products/"
+    ],
+    [
+     "ASIC 23-043MR ASIC launches first Court proceedings alleging greenwashing（2023年2月）",
+     "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2023-releases/23-043mr-asic-launches-first-court-proceedings-alleging-greenwashing/"
+    ]
+   ]
+  },
+  {
+   "id": "lulucf",
+   "c": 4,
+   "n": "土地利用部門（LULUCF）",
+   "en": "Land Use, Land-Use Change and Forestry",
+   "f": [
+    "土地利用・土地利用変化・林業（LULUCF）",
+    "土地利用部門（LULUCF）",
+    "土地利用・土地利用変化・林業",
+    "土地利用（森林など）",
+    "土地利用変化と林業",
+    "土地利用変化",
+    "土地利用部門",
+    "LULUCF"
+   ],
+   "m": "土地の使い方の変化や森林による、CO2などの排出と吸収をまとめて数える部門です。木を切れば排出、森が育てば吸収になります。",
+   "w": "オーストラリアは43%削減の目標を、この部門も含めて計算しています。これまでの減少の大部分も土地によるものなので、「化石燃料は減っていない」という批判への備えが必要です。",
+   "o": "",
+   "i": [
+    "c16",
+    "i48",
+    "i29"
+   ],
+   "s": [
+    [
+     "UNFCCC Land Use, Land-Use Change and Forestry (LULUCF)",
+     "https://www.unfccc.int/topics/land-use/workstreams/land-use--land-use-change-and-forestry-lulucf"
+    ]
+   ]
+  },
+  {
+   "id": "soilc",
+   "c": 4,
+   "n": "土壌炭素",
+   "en": "Soil carbon",
+   "f": [
+    "土壌炭素"
+   ],
+   "m": "土の中にたまっている炭素です。植物が空気から取りこんだCO2の炭素が、枯れた葉や根を通して土に入り、農法しだいで増やせます。",
+   "w": "モリソン前政権が優先技術の一つに選び、2023年11月には中国との協力分野にもなりました。ただ、場所ごとの差が大きく、増えた量を正しく測るのが難しい対策です。",
+   "o": "",
+   "i": [
+    "i30",
+    "i21"
+   ],
+   "s": [
+    [
+     "CSIRO So, what is soil carbon, and why is it so important?（2020年7月）",
+     "https://www.csiro.au/en/news/All/Articles/2020/July/soil-carbon-farming"
+    ]
+   ]
+  },
+  {
+   "id": "enteric",
+   "c": 4,
+   "n": "腸内発酵",
+   "en": "Enteric fermentation",
+   "f": [
+    "腸内発酵"
+   ],
+   "m": "牛や羊が、胃の中の微生物の力で草を消化する働きです。このとき強い温室効果をもつメタンができ、おもにげっぷとして外に出ます。",
+   "w": "牛や羊の多いオーストラリアでは、国の排出の約11%がこのメタンです。頭数を減らさずにどう減らすかが、農業の対策の中心になっています。",
+   "o": "",
+   "i": [
+    "i47"
+   ],
+   "s": [
+    [
+     "CSIRO FutureFeed",
+     "https://www.csiro.au/en/research/animals/livestock/futurefeed"
+    ]
+   ]
+  },
+  {
+   "id": "asparagopsis",
+   "c": 4,
+   "n": "カギケノリ",
+   "en": "Asparagopsis",
+   "f": [
+    "アスパラゴプシス",
+    "カギケノリ"
+   ],
+   "m": "牛のえさに少し混ぜると、げっぷのメタンを大きく減らせる赤い海藻です。海藻にふくまれる成分が、メタンを作る働きをおさえます。",
+   "w": "オーストラリアの研究機関CSIROなどが開発し、80%以上減らせたとしています。税や頭数の制限でなく技術で減らす例になりますが、農場に近い試験では効果が小さいこともありました。",
+   "o": "",
+   "i": [
+    "i47"
+   ],
+   "s": [
+    [
+     "CSIRO Asparagopsis now commercially available to beef producers（2022年6月）",
+     "https://www.csiro.au/en/news/All/News/2022/June/Asparagopsis-now-commercially-available-to-beef-producers"
+    ],
+    [
+     "CSIRO FutureFeed",
+     "https://www.csiro.au/en/research/animals/livestock/futurefeed"
+    ]
+   ]
+  },
+  {
+   "id": "bluec",
+   "c": 4,
+   "n": "ブルーカーボン",
+   "en": "Blue carbon",
+   "f": [
+    "ブルーカーボン"
+   ],
+   "m": "マングローブ、塩性湿地、海草など、海辺の植物が空気から取りこみ、おもに足元の泥の中にためる炭素のことです。",
+   "w": "オーストラリアは世界のこうした自然の約12%を持つとされ、島国などとの協力の話題にしやすい分野です。ただ、増やせる吸収量は国の排出に比べて小さく、削減の代わりにはなりません。",
+   "o": "",
+   "i": [
+    "i49",
+    "c14"
+   ],
+   "s": [
+    [
+     "プリバーセク環境・水相 Big blue carbon boost to restore mangroves, seagrasses and tidal marshes（2022年）",
+     "https://minister.dcceew.gov.au/plibersek/media-releases/big-blue-carbon-boost-restore-mangroves-seagrasses-and-tidal-marshes"
+    ],
+    [
+     "Serranoほか Nature Communications 10（2019年）",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6773740"
+    ]
+   ]
+  },
+  {
+   "id": "scope",
+   "c": 5,
+   "n": "スコープ1・2・3",
+   "en": "Scope 1, 2, 3 emissions",
+   "f": [
+    "スコープ1・2・3",
+    "スコープ1〜3",
+    "スコープ1・2",
+    "Scope 3",
+    "スコープ1",
+    "スコープ2",
+    "スコープ3"
+   ],
+   "m": "会社の排出を3つに分ける考え方です。1は自社が直接出す分、2は買った電気などを作るときに出る分、3は原料の生産や売った製品の使用などで出る残りすべてです。",
+   "w": "オーストラリアが輸出した石炭やガスが海外で燃える分は、国の排出には数えませんが、売った会社のスコープ3に入ります。輸出への責任を問われたときの鍵になります。",
+   "o": "",
+   "i": [
+    "i19",
+    "i07",
+    "c13"
+   ],
+   "s": [
+    [
+     "豪財務省「Climate-related financial disclosure – Consultation paper」（2023年6月）",
+     "https://tspace.gov.au/sites/default/files/2023-06/c2023-402245.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "scenario",
+   "c": 5,
+   "n": "シナリオ分析",
+   "en": "scenario analysis",
+   "f": [
+    "シナリオ分析"
+   ],
+   "m": "「気温上昇が1.5℃に収まる世界」や「もっと暑くなる世界」など、いくつかの将来を仮に考えて、会社や銀行への影響を調べる方法です。予想を当てるものではありません。",
+   "w": "オーストラリア政府は、会社に2つ以上の将来で調べて公表させる案を示しました。パリ協定の考え方が、会社の経営にも入っていく例として使えます。",
+   "o": "※アウトオブアジェンダ⑤",
+   "i": [
+    "i19",
+    "i38"
+   ],
+   "s": [
+    [
+     "金融安定理事会（FSB）TCFD「Guidance on Scenario Analysis for Non-Financial Companies」（2020年10月）",
+     "https://www.fsb.org/wp-content/uploads/P291020-3.pdf"
+    ],
+    [
+     "豪財務省「Climate-related financial disclosure – Consultation paper」（2023年6月）",
+     "https://tspace.gov.au/sites/default/files/2023-06/c2023-402245.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "issb",
+   "c": 5,
+   "n": "ISSB",
+   "en": "International Sustainability Standards Board",
+   "f": [
+    "国際サステナビリティ基準審議会",
+    "ISSB"
+   ],
+   "m": "国際サステナビリティ基準審議会の略です。会社が気候などの危険や機会を投資家に知らせるときの、世界共通のルールを作る組織です。",
+   "w": "2023年6月に最初の基準を出し、オーストラリアも国内の制度の土台にしています。どの国の会社も同じ物差しで比べられれば、お金の流れを脱炭素へ変えやすくなります。",
+   "o": "※アウトオブアジェンダ⑤",
+   "i": [
+    "i19"
+   ],
+   "s": [
+    [
+     "IFRS財団「ISSB issues inaugural global sustainability disclosure standards」（2023年6月26日）",
+     "https://www.ifrs.org/news-and-events/news/2023/06/issb-issues-ifrs-s1-ifrs-s2.html"
+    ],
+    [
+     "豪財務省「Climate-related financial disclosure – Consultation paper」（2023年6月）",
+     "https://tspace.gov.au/sites/default/files/2023-06/c2023-402245.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "esg",
+   "c": 5,
+   "n": "ESG",
+   "en": "Environmental, Social and Governance",
+   "f": [
+    "ESG"
+   ],
+   "m": "環境、社会、企業統治（会社の運営のしかた）の英語の頭文字です。もうけだけでなく、環境や働く人を大切にする会社かどうかを見る考え方です。",
+   "w": "オーストラリアの重要鉱物戦略は、この面で世界の手本になることを目標にしています。先住民の権利がおよぶ土地での開発も多いので、実際に守れているかが問われます。",
+   "o": "",
+   "i": [
+    "i17"
+   ],
+   "s": [
+    [
+     "豪証券投資委員会 Moneysmart「Environmental, social and governance (ESG) investing」",
+     "https://moneysmart.gov.au/how-to-invest/environmental-social-governance-esg-investing"
+    ],
+    [
+     "豪産業・科学・資源省「Critical Minerals Strategy 2023–2030」（2023年6月）",
+     "https://www.industry.gov.au/sites/default/files/2023-06/critical-minerals-strategy-2023-2030.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "super",
+   "c": 5,
+   "n": "スーパーアニュエーション",
+   "en": "superannuation",
+   "f": [
+    "スーパーアニュエーション",
+    "退職年金基金",
+    "退職年金"
+   ],
+   "m": "働く人の給料に応じて雇い主がお金を積み立て、退職後の生活費にするオーストラリアの年金制度です。略して「スーパー」と呼ばれます。",
+   "w": "資産は3.5兆豪ドルを超え、世界でも大きな投資家です。このお金が石炭や再エネのどちらへ向かうかで、脱炭素の速さが変わるので、民間資金の話で使えます。",
+   "o": "",
+   "i": [
+    "i38"
+   ],
+   "s": [
+    [
+     "豪国税庁（ATO）「What is superannuation?」",
+     "https://www.ato.gov.au/other-languages/information-in-other-languages/super/your-superannuation-basics"
+    ],
+    [
+     "APRA「APRA releases superannuation statistics for September 2023」（2023年11月21日）",
+     "https://www.apra.gov.au/news-and-publications/apra-releases-superannuation-statistics-for-september-2023"
+    ]
+   ]
+  },
+  {
+   "id": "efa",
+   "c": 5,
+   "n": "輸出金融公社（EFA）",
+   "en": "Export Finance Australia",
+   "f": [
+    "オーストラリア輸出金融公社",
+    "輸出金融公社（EFA）",
+    "輸出金融公社",
+    "EFA"
+   ],
+   "m": "オーストラリアの会社の輸出や海外での事業を、国がお金を貸したり保証したりして助ける機関です。",
+   "w": "COP28でオーストラリアは、海外の化石燃料事業への新しい公的支援をやめる国際的な約束に加わりました。この機関の融資が変わるかどうかが、実行のかぎです。",
+   "o": "",
+   "i": [
+    "c05",
+    "i17",
+    "i23"
+   ],
+   "s": [
+    [
+     "Export Finance Australia「About us」",
+     "https://exportfinance.gov.au/our-organisation/about-us/"
+    ],
+    [
+     "豪外相・ボーエン大臣ほか「Australia joins Clean Energy Transition Partnership」（2023年12月）",
+     "https://minister.dcceew.gov.au/bowen/media-releases/joint-media-release-australia-joins-clean-energy-transition-partnership"
+    ]
+   ]
+  },
+  {
+   "id": "ira",
+   "c": 5,
+   "n": "インフレ抑制法（IRA）",
+   "en": "Inflation Reduction Act",
+   "f": [
+    "インフレ抑制法（IRA）",
+    "インフレ抑制法",
+    "IRA"
+   ],
+   "m": "2022年8月にできたアメリカの法律です。名前は物価対策ですが、再エネや電気自動車、電池などに大きな減税をして、国内での生産と投資を増やします。",
+   "w": "オーストラリアは投資がアメリカへ流れることを心配しました。一方で、アメリカと自由貿易協定を結んでいるため、電池用の鉱物を売る国としては有利です。",
+   "o": "",
+   "i": [
+    "i23",
+    "i16",
+    "i17"
+   ],
+   "s": [
+    [
+     "世界資源研究所（WRI）「A Brief Summary of the Climate and Energy Provisions of the Inflation Reduction Act of 2022」",
+     "https://www.wri.org/update/brief-summary-climate-and-energy-provisions-inflation-reduction-act-2022"
+    ],
+    [
+     "米連邦官報「Section 30D New Clean Vehicle Credit（規則案）」（2023年4月17日）",
+     "https://www.govinfo.gov/content/pkg/FR-2023-04-17/html/2023-06822.htm"
+    ]
+   ]
+  },
+  {
+   "id": "justtrans",
+   "c": 5,
+   "n": "公正な移行",
+   "en": "just transition",
+   "f": [
+    "公正な移行"
+   ],
+   "m": "脱炭素で仕事や収入を失う人や地域を、再就職や職業訓練などで支えながら、だれも取り残さずに産業を変えていく考え方です。",
+   "w": "オーストラリアは、炭鉱や石炭火力で働く人を支えるネットゼロ経済庁を国内の例として示せます。途上国は先進国の資金や技術の支援と結びつけて求めています。",
+   "o": "",
+   "i": [
+    "i36",
+    "i18",
+    "c11"
+   ],
+   "s": [
+    [
+     "国際労働機関（ILO）「Achieving a just transition towards environmentally sustainable economies and societies for all」（2023年、トルコ労働省サイト掲載）",
+     "https://www.csgb.gov.tr/media/92452/ilo-achieving-a-just-transition-towards.pdf"
+    ],
+    [
+     "国連開発計画（UNDP）「What is just transition? And why is it important?」",
+     "https://climatepromise.undp.org/news-and-stories/what-just-transition-and-why-it-important"
+    ]
+   ]
+  },
+  {
+   "id": "pif",
+   "c": 6,
+   "n": "太平洋諸島フォーラム（PIF）",
+   "en": "Pacific Islands Forum",
+   "f": [
+    "太平洋諸島フォーラム（PIF）",
+    "太平洋諸島フォーラム",
+    "PIF"
+   ],
+   "m": "太平洋の18の国と地域が集まり、地域の課題を首脳どうしで話し合う組織です。1971年に始まり、オーストラリアとニュージーランドも加盟しています。",
+   "w": "オーストラリアが島国と同じテーブルにつく、いちばん大切な地域の場です。2023年11月の首脳会議が掲げた「石炭・石油・ガスからの移行」は、COP28の合意の言葉のもとになったとボーエン大臣が説明しています。",
+   "o": "",
+   "i": [
+    "i20",
+    "c01",
+    "c07"
+   ],
+   "s": [
+    [
+     "国連政治・平和構築局 PIFの紹介",
+     "https://dppa.un.org/en/pacific-island-forum"
+    ],
+    [
+     "太平洋諸島フォーラム 第52回首脳会議コミュニケ（2023年11月）",
+     "https://pacificsecurity.net/wp-content/uploads/2023/11/52nd-PIF-Communique-9-November-2023-1.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "boe",
+   "c": 6,
+   "n": "ボエ宣言",
+   "en": "Boe Declaration on Regional Security",
+   "f": [
+    "ボエ宣言"
+   ],
+   "m": "2018年に太平洋諸島フォーラムの首脳がまとめた、地域の安全についての宣言です。気候変動を、太平洋の人々にとって「唯一最大の脅威」と位置づけました。",
+   "w": "オーストラリアも加わった宣言なので、島国は気候対策の強化を求めるときの根拠にします。会議では「気候変動は安全保障の問題でもある」と説明するときに使えます。",
+   "o": "",
+   "i": [
+    "i20",
+    "i24"
+   ],
+   "s": [
+    [
+     "ボエ宣言の本文（2018年）",
+     "https://lpr.adb.org/sites/default/files/resource/1041/boe-declaration-on-regional-security.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "kainaki",
+   "c": 6,
+   "n": "カイナキⅡ宣言",
+   "en": "Kainaki II Declaration",
+   "f": [
+    "カイナキII宣言",
+    "カイナキⅡ宣言",
+    "カイナキ2宣言",
+    "カイナキ"
+   ],
+   "m": "2019年にツバルで開かれた太平洋諸島フォーラムの首脳宣言です。気候変動の危機に対し、世界に緊急の行動を求めました。",
+   "w": "当時のモリソン政権は、石炭などの表現をめぐって島国と激しく対立しました。今のアルバニージー政権が島国との信頼を取り戻そうとしている理由が分かる出来事です。",
+   "o": "※アウトオブアジェンダ③（当時の政権が1.5℃の表現に難色を示した話は、深入りしない）",
+   "i": [
+    "i30"
+   ],
+   "s": [
+    [
+     "カイナキⅡ宣言の本文（2019年）",
+     "https://forumsec.org/sites/default/files/2024-03/2019%20Kainaki%20II%20Declaration%20for%20Urgent%20Climate%20Change%20Action%20Now.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "bluepacific",
+   "c": 6,
+   "n": "ブルー・パシフィック",
+   "en": "Blue Pacific Continent",
+   "f": [
+    "ブルー・パシフィック",
+    "ブルーパシフィック",
+    "青い太平洋"
+   ],
+   "m": "太平洋の島々と海をばらばらの小さな国ではなく、一つの大きな「青い大陸」とみなす考え方です。2022年7月に、2050年までの地域の長期戦略の名前になりました。",
+   "w": "オーストラリアも太平洋諸島フォーラムの一員として、この戦略を承認しています。「太平洋の家族の一員」という立場を示すときの土台になる言葉です。",
+   "o": "",
+   "i": [
+    "i20"
+   ],
+   "s": [
+    [
+     "RNZ 新しい地域戦略の記事（2022年7月）",
+     "https://www.rnz.co.nz/news/pacific/470953/pacific-islands-forum-launches-new-regional-blueprint"
+    ],
+    [
+     "PIF事務局 2050年戦略の紹介",
+     "https://forumsec.org/2050"
+    ]
+   ]
+  },
+  {
+   "id": "falepili",
+   "c": 6,
+   "n": "ファレピリ連合条約",
+   "en": "Falepili Union",
+   "f": [
+    "ファレピリ連合条約",
+    "ファレピリ連合",
+    "ファレピリ条約",
+    "ファレピリ"
+   ],
+   "m": "オーストラリアとツバルが2023年11月9日に署名した条約です。移住の道、海面が上がってもツバルが国として続くことの承認、災害や安全保障での協力を定めています。",
+   "w": "気候変動に直面するツバルの人を、年280人まで受け入れる約束です。ただし、ツバルが他国と安全保障の取り決めを結ぶには豪州の合意が必要で、ツバルの元首相は主権を損なうと批判しました（参考・2024年：8月に発効）。",
+   "o": "",
+   "i": [
+    "i27",
+    "c09",
+    "i20"
+   ],
+   "s": [
+    [
+     "豪外務貿易省 条約の本文",
+     "https://www.dfat.gov.au/countries/tuvalu/treaty-text-falepili-union"
+    ],
+    [
+     "豪議会 条約委員会の報告 第3章",
+     "https://aph.gov.au/Parliamentary_Business/Committees/Joint/Treaties/AmendmentstoCITESAppen/Report/Chapter_3_-_Australia-Tuvalu_Falepili_Union"
+    ]
+   ]
+  },
+  {
+   "id": "pev",
+   "c": 6,
+   "n": "太平洋エンゲージメント・ビザ（PEV）",
+   "en": "Pacific Engagement Visa",
+   "f": [
+    "太平洋エンゲージメント・ビザ（PEV）",
+    "太平洋エンゲージメント・ビザ",
+    "太平洋エンゲージメントビザ",
+    "PEV"
+   ],
+   "m": "太平洋の国々と東ティモールの人が、オーストラリアに永住できるビザです。抽選で選ばれた人が、仕事の内定などの条件を満たすと移住できます。",
+   "w": "年3,000人までの枠で、2023年10月に法律が議会を通り、受付は2024年の予定とされました。地域との結びつきを強める制度で、気候の被害を受けた人のための制度ではない点に注意します。",
+   "o": "",
+   "i": [
+    "i27"
+   ],
+   "s": [
+    [
+     "豪移民担当相 発表（2023年10月）",
+     "https://minister.homeaffairs.gov.au/AndrewGiles/Pages/deepening-connections-through-pacific-engagement-visa.aspx"
+    ],
+    [
+     "Devpolicy 法律成立の解説（2023年10月）",
+     "https://devpolicy.org/pacific-engagement-visa-legislation-finally-through-20231019/"
+    ]
+   ]
+  },
+  {
+   "id": "palm",
+   "c": 6,
+   "n": "PALM",
+   "en": "Pacific Australia Labour Mobility scheme",
+   "f": [
+    "PALM"
+   ],
+   "m": "太平洋・オーストラリア労働移動制度の略です。太平洋の9か国と東ティモールの人が、期限つきで農業や食肉加工などの仕事につけます。",
+   "w": "2023年8月末で約3万7,600人が働いていました。ふるさとへの送金が島国の家計を支える一方、働き盛りの人が国からいなくなるという心配もあります。",
+   "o": "",
+   "i": [
+    "i27"
+   ],
+   "s": [
+    [
+     "PALM制度 拡大と改善の資料（2023年8月）",
+     "https://www.palmscheme.gov.au/sites/default/files/2023-10/Expanding%20and%20improving%20PALM%20scheme%20August%202023.pdf"
+    ],
+    [
+     "PALM制度 公式サイト",
+     "https://www.palmscheme.gov.au/"
+    ]
+   ]
+  },
+  {
+   "id": "prf",
+   "c": 6,
+   "n": "太平洋強靭化ファシリティ（PRF）",
+   "en": "Pacific Resilience Facility",
+   "f": [
+    "太平洋強靭化ファシリティ（PRF）",
+    "太平洋強靭化ファシリティ",
+    "太平洋強靱化ファシリティ",
+    "PRF"
+   ],
+   "m": "太平洋の国々が自分たちで持ち、運営する基金です。村や島の防災や、気候の被害に備える事業に、返さなくてよいお金を配る計画です。",
+   "w": "オーストラリアはCOP28で、最初の大口として1億豪ドルを約束しました。太平洋に確実に届く支援として示せますが、「輸出国がお金で済ませようとしている」という批判にも備えが必要です。",
+   "o": "",
+   "i": [
+    "c07",
+    "c06",
+    "i20"
+   ],
+   "s": [
+    [
+     "PIF 基金の設立宣言（2023年11月）",
+     "https://www.forumsec.org/sites/default/files/2024-02/Declaration%20on%20the%20Establishment%20of%20the%20Pacific%20Resilience%20Facility.pdf"
+    ],
+    [
+     "ボーエン大臣 COP28記者会見（2023年12月）",
+     "https://minister.dcceew.gov.au/bowen/transcripts/press-conference-cop28-dubai"
+    ]
+   ]
+  },
+  {
+   "id": "oda",
+   "c": 6,
+   "n": "ODA",
+   "en": "Official Development Assistance",
+   "f": [
+    "政府開発援助（ODA）",
+    "政府開発援助",
+    "ODA"
+   ],
+   "m": "政府開発援助のことです。先進国などの政府が、途上国の経済の発展やくらしの向上のために出す公的な援助を指します。",
+   "w": "オーストラリアは気候資金のほとんどをODAの中から出していて、2023-24年度は援助の約4割が太平洋向けです。「気候資金は援助の二重計算だ」というNGOの批判への答えを用意しておきましょう。",
+   "o": "",
+   "i": [
+    "i26",
+    "c05"
+   ],
+   "s": [
+    [
+     "豪外務貿易省 ODA予算概要 2023-24年度（2023年5月）",
+     "https://www.dfat.gov.au/about-us/corporate/portfolio-budget-statements/australias-official-development-assistance-budget-summary-2023-24"
+    ],
+    [
+     "OECD ODAの説明",
+     "https://www.oecd.org/en/topics/official-development-assistance-oda.html?wcmmode=disabled"
+    ]
+   ]
+  },
+  {
+   "id": "aukus",
+   "c": 6,
+   "n": "AUKUS",
+   "en": "Australia, United Kingdom, United States",
+   "f": [
+    "AUKUS",
+    "オーカス"
+   ],
+   "m": "オーストラリア、英国、米国の3か国による安全保障の枠組みです。2021年9月に発表され、豪州が原子力潜水艦を持つのを米英が助けます。",
+   "w": "気候の取り決めではありませんが、島国は「最大の脅威は気候変動だ」と言い続けています。オーストラリアが信頼を得るには、軍事だけでなく気候でも行動を示す必要があります。",
+   "o": "",
+   "i": [
+    "i24",
+    "i21"
+   ],
+   "s": [
+    [
+     "豪首相府 AUKUS首脳共同声明（2023年3月）",
+     "https://www.pm.gov.au/media/joint-leaders-statement-aukus"
+    ]
+   ]
+  },
+  {
+   "id": "quad",
+   "c": 6,
+   "n": "クアッド",
+   "en": "Quad",
+   "f": [
+    "クアッド",
+    "Quad"
+   ],
+   "m": "オーストラリア、日本、米国、インドの4か国が、インド太平洋の安定などのために協力する枠組みです。日米豪印とも呼ばれます。",
+   "w": "2023年5月の首脳会合で、クリーンエネルギーの供給網についての原則をまとめました。オーストラリアは、太陽光パネルや電池の作り手を増やす調査や研究に資金を出すと発表しました。",
+   "o": "",
+   "i": [
+    "i23"
+   ],
+   "s": [
+    [
+     "豪外務貿易省 クアッドの説明",
+     "https://www.dfat.gov.au/international-relations/regional-architecture/quad"
+    ],
+    [
+     "ボーエン大臣 供給網への支援の発表（2023年）",
+     "https://minister.dcceew.gov.au/bowen/media-releases/50-million-boost-clean-energy-supply-chains-indo-pacific"
+    ]
+   ]
+  },
+  {
+   "id": "dsr",
+   "c": 6,
+   "n": "防衛戦略見直し（DSR）",
+   "en": "Defence Strategic Review",
+   "f": [
+    "防衛戦略見直し（DSR）",
+    "防衛戦略見直し",
+    "DSR"
+   ],
+   "m": "オーストラリアの軍の備えが今の情勢に合っているかを点検した報告書です。2023年4月に公開されました。",
+   "w": "「気候変動は今や国家安全保障の問題である」と書き、災害が増えると政府の対応が追いつかなくなるおそれを示しました。島国のボエ宣言と考え方が近づいた例として使えます。",
+   "o": "",
+   "i": [
+    "i24"
+   ],
+   "s": [
+    [
+     "豪国防省 防衛戦略見直し 公開版（2023年）",
+     "https://www.wa.gov.au/system/files/2023-11/defence_strategic_review.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "azec",
+   "c": 6,
+   "n": "AZEC",
+   "en": "Asia Zero Emission Community",
+   "f": [
+    "アジア・ゼロエミッション共同体（AZEC）",
+    "アジア・ゼロエミッション共同体",
+    "AZEC"
+   ],
+   "m": "アジア・ゼロエミッション共同体の略です。日本の呼びかけで始まり、アジアの国々が経済成長とエネルギーの安定を保ちながら、排出を減らすために協力します。",
+   "w": "オーストラリアも2023年3月に東京で開かれた閣僚会合に参加しました。国ごとに「多様な道筋」を認める考え方なので、日本と組むときの共通の土台になります。",
+   "o": "",
+   "i": [
+    "i22",
+    "c14"
+   ],
+   "s": [
+    [
+     "経済産業省 AZEC閣僚会合の発表（2023年3月）",
+     "https://www.meti.go.jp/english/press/2023/0306_002.html"
+    ]
+   ]
+  },
+  {
+   "id": "dumping",
+   "c": 6,
+   "n": "相殺関税とダンピング",
+   "en": "dumping / countervailing duty",
+   "f": [
+    "アンチダンピング関税",
+    "反ダンピング関税",
+    "ダンピング",
+    "相殺関税"
+   ],
+   "m": "ダンピングは、自分の国で売る値段より安く輸出することです。相殺関税は、輸出国の補助金で安くなった分を打ち消すために、輸入する国が上乗せする税です。",
+   "w": "中国はこの2つを理由に、2020年にオーストラリアの大麦へ合わせて80.5%の関税をかけ、2023年8月にやめました。貿易の対立と関係改善を説明するときに出てくる言葉です。",
+   "o": "",
+   "i": [
+    "i21"
+   ],
+   "s": [
+    [
+     "WTO ダンピングと相殺措置の説明",
+     "https://www.wto.org/english/thewto_E/whatis_e/tif_e/agrm8_e.htm"
+    ],
+    [
+     "ウォン外相ほか 大麦の紛争解決の発表（2023年8月）",
+     "https://www.foreignminister.gov.au/minister/penny-wong/media-release/resolution-barley-dispute-china"
+    ]
+   ]
+  },
+  {
+   "id": "icj",
+   "c": 6,
+   "n": "ICJの勧告的意見",
+   "en": "advisory opinion of the International Court of Justice",
+   "f": [
+    "ICJの勧告的意見",
+    "国際司法裁判所",
+    "勧告的意見",
+    "ICJ"
+   ],
+   "m": "国連の裁判所である国際司法裁判所（ICJ）が、国連の機関などに求められて示す法的な見解です。判決のような拘束力はありませんが、重みがあります。",
+   "w": "2023年3月、バヌアツが主導し、各国の気候変動への義務について意見を求める国連総会決議77/276が採択されました。オーストラリアも共同提案国になり、島国に歩み寄った例として使えます。",
+   "o": "",
+   "i": [
+    "i20",
+    "i41"
+   ],
+   "s": [
+    [
+     "国際司法裁判所 勧告的意見の説明",
+     "https://www.icj-cij.org/advisory-jurisdiction"
+    ],
+    [
+     "国連総会 決議案A/77/L.58（2023年3月）",
+     "https://digitallibrary.un.org/record/4005227/files/A_77_L.58-EN.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "cosponsor",
+   "c": 6,
+   "n": "共同提案国",
+   "en": "co-sponsor",
+   "f": [
+    "共同提案国"
+   ],
+   "m": "決議案に名前を連ね、一緒に提出する国のことです。投票で賛成するより一歩進んだ、強い支持を示します。",
+   "w": "オーストラリアは2023年3月、気候変動についてICJの意見を求める国連総会決議で共同提案国になりました。模擬国連でも、島国の案に早くから名前を連ねると歩み寄りが伝わります。",
+   "o": "",
+   "i": [
+    "i20"
+   ],
+   "s": [
+    [
+     "国連 決議ができるまでの説明",
+     "https://www.un.org/en/node/44619"
+    ],
+    [
+     "国連総会 決議案A/77/L.58（2023年3月）",
+     "https://digitallibrary.un.org/record/4005227/files/A_77_L.58-EN.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "fftreaty",
+   "c": 6,
+   "n": "化石燃料不拡散条約",
+   "en": "Fossil Fuel Non-Proliferation Treaty",
+   "f": [
+    "化石燃料不拡散条約"
+   ],
+   "m": "石炭・石油・ガスの新しい開発を止め、公平に減らしていくために、結ぼうと呼びかけられている条約の案です。まだ条約としては存在しません。",
+   "w": "バヌアツやツバルなど太平洋の6か国が2023年3月に支持を呼びかけましたが、オーストラリアは加わっていません。石炭とガスの輸出国として、島国から問われやすい点です。",
+   "o": "",
+   "i": [
+    "i20",
+    "c18"
+   ],
+   "s": [
+    [
+     "PINA ポートビラ・コールの全文（2023年3月）",
+     "https://pina.com.fj/2023/03/17/port-vila-call-for-a-just-transition-to-a-fossil-fuel-free-pacific/"
+    ]
+   ]
+  },
+  {
+   "id": "umbrella",
+   "c": 7,
+   "n": "アンブレラ・グループ",
+   "en": "Umbrella Group",
+   "f": [
+    "アンブレラ・グループ",
+    "アンブレラグループ"
+   ],
+   "m": "EUに入っていない先進国などが、ゆるやかに集まる気候交渉のグループです。日本、米国、カナダ、英国など11か国がいます。",
+   "w": "COP28ではオーストラリアが議長を務め、ボーエン大臣がグループを代表して発言しました。まず味方を固める相手ですが、化石燃料への考え方は国によって違います。",
+   "o": "",
+   "i": [
+    "c13",
+    "i35",
+    "c01"
+   ],
+   "s": [
+    [
+     "UNFCCC 交渉グループの説明",
+     "https://unfccc.int/process-and-meetings/parties-non-party-stakeholders/parties/party-groupings"
+    ],
+    [
+     "ボーエン大臣 アンブレラ・グループ閉会声明（2023年12月）",
+     "https://minister.dcceew.gov.au/bowen/speeches/cop28-umbrella-group-closing-statement"
+    ]
+   ]
+  },
+  {
+   "id": "aosis",
+   "c": 7,
+   "n": "AOSIS",
+   "en": "Alliance of Small Island States",
+   "f": [
+    "小島嶼国連合（AOSIS）",
+    "小島嶼国連合",
+    "AOSIS"
+   ],
+   "m": "小島嶼国連合の略で、海面上昇などの被害を受けやすい39の小さな島国や低地の国がつくる交渉グループです。",
+   "w": "ツバルやサモアなど太平洋の国も入り、1.5℃を「生存の問題」と訴えます。オーストラリアにとっては支えたい相手ですが、石炭やガスの輸出には厳しい目を向けられます。",
+   "o": "",
+   "i": [
+    "i35",
+    "c01",
+    "i33"
+   ],
+   "s": [
+    [
+     "UNFCCC 交渉グループの説明",
+     "https://unfccc.int/process-and-meetings/parties-non-party-stakeholders/parties/party-groupings"
+    ],
+    [
+     "AOSIS COP28閉会時の声明（2023年12月）",
+     "https://www.aosis.org/cop28-closing-plenary-aosis-statement-on-gst-decision/"
+    ]
+   ]
+  },
+  {
+   "id": "hac",
+   "c": 7,
+   "n": "野心連合（HAC）",
+   "en": "High Ambition Coalition",
+   "f": [
+    "高い野心連合（HAC）",
+    "高野心連合（HAC）",
+    "野心連合（HAC）",
+    "高い野心連合",
+    "高野心連合",
+    "野心連合",
+    "HAC"
+   ],
+   "m": "高い目標の気候対策を求める国が、先進国と途上国の枠をこえて集まるグループです。マーシャル諸島が中心になって2015年に生まれました。",
+   "w": "2023年9月に化石燃料の廃止を求めた声明には20か国が加わりましたが、オーストラリアの名前はありません。「なぜ入らないのか」と聞かれたときの答えを用意しておきましょう。",
+   "o": "",
+   "i": [
+    "i35",
+    "i32"
+   ],
+   "s": [
+    [
+     "高い野心連合 公式サイト",
+     "https://highambitioncoalition.org/"
+    ],
+    [
+     "IISD 20か国の声明の記事（2023年9月）",
+     "https://sdg.iisd.org/news/20-countries-call-for-global-phase-out-of-fossil-fuels/"
+    ]
+   ]
+  },
+  {
+   "id": "weog",
+   "c": 7,
+   "n": "WEOG",
+   "en": "Western European and Others Group",
+   "f": [
+    "西欧その他グループ",
+    "西欧その他",
+    "WEOG"
+   ],
+   "m": "西欧その他グループの略で、国連の5つの地域グループの一つです。西ヨーロッパの国々のほか、オーストラリア、カナダ、米国なども入ります。",
+   "w": "COPの議長は地域グループの持ち回りで、2026年のCOP31はこのグループの番です。オーストラリアは太平洋の国々との共同開催に立候補していますが、COP28の時点では決まっていません。",
+   "o": "",
+   "i": [
+    "c11"
+   ],
+   "s": [
+    [
+     "UNFCCC 交渉グループの説明",
+     "https://unfccc.int/process-and-meetings/parties-non-party-stakeholders/parties/party-groupings"
+    ],
+    [
+     "UNFCCC 今後の会合の決定案（2023年12月）",
+     "https://unfccc.int/sites/default/files/resource/cp2023_L04_adv.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "g77",
+   "c": 7,
+   "n": "G77",
+   "en": "Group of 77 and China",
+   "f": [
+    "G77＋中国",
+    "G77+中国",
+    "G77"
+   ],
+   "m": "130をこえる途上国が集まる、国連でいちばん大きな途上国のグループです。中国とともに発言するときは「G77＋中国」と呼ばれます。",
+   "w": "資金の話では「先進国にはお金を出す義務がある」と主張します。先進国側のオーストラリアとは対立しやすいので、支え手を広げる案や技術協力を入口に話し合います。",
+   "o": "",
+   "i": [
+    "i35"
+   ],
+   "s": [
+    [
+     "G77 公式サイトの紹介",
+     "https://www.g77.org/doc/"
+    ],
+    [
+     "UNFCCC 交渉グループの説明",
+     "https://unfccc.int/process-and-meetings/parties-non-party-stakeholders/parties/party-groupings"
+    ]
+   ]
+  },
+  {
+   "id": "ndc",
+   "c": 7,
+   "n": "NDC",
+   "en": "Nationally Determined Contribution",
+   "f": [
+    "国が決定する貢献（NDC）",
+    "国が決定する貢献",
+    "NDC"
+   ],
+   "m": "国が決定する貢献の略です。パリ協定のもとで、各国が自分で決めて国連に出す温室効果ガスの削減目標と行動計画で、5年ごとに出します。",
+   "w": "オーストラリアは2022年に、2030年の目標を2005年比43%減に引き上げました。COP28の点検の結果は次のNDCに生かされるので、どこまで強めるかが問われます。",
+   "o": "",
+   "i": [
+    "i29",
+    "i33",
+    "i30"
+   ],
+   "s": [
+    [
+     "UNFCCC NDCのまとめ報告の発表（2023年11月）",
+     "https://unfccc.int/node/633181"
+    ],
+    [
+     "豪首相府 目標引き上げの発表（2022年6月）",
+     "https://www.pm.gov.au/media/stronger-action-climate-change"
+    ]
+   ]
+  },
+  {
+   "id": "gst",
+   "c": 7,
+   "n": "GST",
+   "en": "Global Stocktake",
+   "f": [
+    "グローバル・ストックテイク（GST）",
+    "グローバル・ストックテイク",
+    "GST"
+   ],
+   "m": "グローバル・ストックテイクの略です。パリ協定の目標に向けた世界全体の進み具合を、5年ごとに点検する仕組みです。",
+   "w": "1回目の結論が出たのがCOP28で、「化石燃料からの移行」もこの決定に入りました。国ごとの採点ではないので、オーストラリアだけを責める材料ではなく、全体の行動を強める根拠として使います。",
+   "o": "",
+   "i": [
+    "i33",
+    "c01"
+   ],
+   "s": [
+    [
+     "UNFCCC 第1回グローバル・ストックテイク",
+     "https://unfccc.int/topics/global-stocktake/about-the-global-stocktake/the-first-global-stocktake"
+    ],
+    [
+     "LSE グローバル・ストックテイクの解説",
+     "https://www.lse.ac.uk/granthaminstitute/explainers/what-is-the-global-stocktake/"
+    ]
+   ]
+  },
+  {
+   "id": "cma",
+   "c": 7,
+   "n": "CMA",
+   "en": "Conference of the Parties serving as the meeting of the Parties to the Paris Agreement",
+   "f": [
+    "CMA5",
+    "CMA"
+   ],
+   "m": "パリ協定に入っている国が集まって、協定の進め方を決める会議です。毎年COPと同じ時期に開かれ、COP28のときは5回目なのでCMA5といいます。",
+   "w": "「化石燃料からの移行」や世界適応目標の枠組みは、正式にはCOPではなくCMA5の決定です。オーストラリアの立場を裏づける文書を引用するときに、文書名を正しく言えます。",
+   "o": "",
+   "i": [
+    "i33",
+    "c01",
+    "c10"
+   ],
+   "s": [
+    [
+     "UNFCCC CMAの説明",
+     "https://unfccc.int/fr/node/64794?id=9486"
+    ],
+    [
+     "UNFCCC 第1回グローバル・ストックテイク決定案（2023年12月）",
+     "https://unfccc.int/sites/default/files/resource/cma2023_L17_adv.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "kyoto",
+   "c": 7,
+   "n": "京都議定書",
+   "en": "Kyoto Protocol",
+   "f": [
+    "京都議定書"
+   ],
+   "m": "1997年に京都で採択された、先進国に温室効果ガス排出の上限を数字で課した初めての条約です。2005年に発効しました。",
+   "w": "多くの先進国が削減を約束するなか、オーストラリアは1990年比で8%の増加を認められました。「甘い目標だった」と過去を指摘されやすいので、いきさつを知っておきましょう。",
+   "o": "",
+   "i": [
+    "i28",
+    "i30",
+    "i29"
+   ],
+   "s": [
+    [
+     "UNFCCC 京都議定書の説明",
+     "https://unfccc.int/kyoto_protocol"
+    ],
+    [
+     "京都議定書の条文（1997年）",
+     "https://unfccc.int/resource/docs/convkp/kpeng.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "ausclause",
+   "c": 7,
+   "n": "オーストラリア条項",
+   "en": "Australia clause",
+   "f": [
+    "オーストラリア条項"
+   ],
+   "m": "京都議定書3条7項の通称です。森林や土地の利用が1990年に排出源だった国は、その分を比べるもとになる年の排出量に足してよい、という決まりです。",
+   "w": "オーストラリアは森を切りひらいた分を足せたので、その後に開墾が減るだけで目標を達成しやすくなりました。今の「森林の吸収に頼っている」という批判ともつながる話です。",
+   "o": "",
+   "i": [
+    "i28"
+   ],
+   "s": [
+    [
+     "豪議会図書館 ドーハ改正の解説（2016年）",
+     "https://www.aph.gov.au/About_Parliament/Parliamentary_Departments/Parliamentary_Library/pubs/rp/rp1617/Quick_Guides/QG-DohaAmendment"
+    ],
+    [
+     "京都議定書の条文（1997年）",
+     "https://unfccc.int/resource/docs/convkp/kpeng.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "cp1",
+   "c": 7,
+   "n": "第1約束期間",
+   "en": "first commitment period",
+   "f": [
+    "第1約束期間",
+    "第一約束期間",
+    "第2約束期間",
+    "第二約束期間"
+   ],
+   "m": "京都議定書で、先進国が最初の目標を守る期間として決めた2008〜2012年のことです。その次の第2約束期間は2013〜2020年です。",
+   "w": "オーストラリアは第1約束期間の目標を達成し、排出してよい枠が余りました。この余りを2030年目標にも使おうとしたことが、のちに国際的な批判を受けました。",
+   "o": "",
+   "i": [
+    "i28"
+   ],
+   "s": [
+    [
+     "UNFCCC 京都議定書の説明",
+     "https://unfccc.int/kyoto_protocol"
+    ],
+    [
+     "豪議会図書館 ドーハ改正の解説（2016年）",
+     "https://www.aph.gov.au/About_Parliament/Parliamentary_Departments/Parliamentary_Library/pubs/rp/rp1617/Quick_Guides/QG-DohaAmendment"
+    ]
+   ]
+  },
+  {
+   "id": "carryover",
+   "c": 7,
+   "n": "繰越し",
+   "en": "carryover",
+   "f": [
+    "繰り越しクレジット",
+    "繰越しクレジット",
+    "繰り越し",
+    "繰越し",
+    "繰越"
+   ],
+   "m": "京都議定書の目標より多く減らして余った分を、次の目標の達成分として数えることです。帳簿の上の余りなので、新しく排出を減らしたことにはなりません。",
+   "w": "モリソン政権は2030年目標に使う方針をとり、批判を浴びたあと2020年に使わないと表明しました。アルバニージー政権は2023年に余りをすべて取り消したので、政策の変化を示す具体例になります。",
+   "o": "",
+   "i": [
+    "i30",
+    "i29",
+    "i28"
+   ],
+   "s": [
+    [
+     "ボーエン大臣ほか 余剰の取り消しの発表（2023年9月）",
+     "https://minister.dcceew.gov.au/bowen/media-releases/joint-media-release-australia-delivers-key-paris-agreement-commitment"
+    ],
+    [
+     "豪議会図書館 ドーハ改正の解説（2016年）",
+     "https://www.aph.gov.au/About_Parliament/Parliamentary_Departments/Parliamentary_Library/pubs/rp/rp1617/Quick_Guides/QG-DohaAmendment"
+    ]
+   ]
+  },
+  {
+   "id": "sanjose",
+   "c": 7,
+   "n": "サンホセ原則",
+   "en": "San José Principles",
+   "f": [
+    "サンホセ原則"
+   ],
+   "m": "国と国の間で排出の削減分を売り買いするときに、抜け穴をつくらないための原則です。2019年のCOP25で、コスタリカなど有志の国が発表しました。",
+   "w": "京都議定書の時代に余った枠を使わないことなどを求めています。余りを使いたかった当時のモリソン政権は加わらず、交渉で孤立した例としてレポートに出てきます。",
+   "o": "※アウトオブアジェンダ⑤（市場ルールの細部は準備用の知識）",
+   "i": [
+    "i30"
+   ],
+   "s": [
+    [
+     "コロンビア環境省 サンホセ原則の発表と参加国（2019年12月）",
+     "https://www.minambiente.gov.co/?p=45090"
+    ],
+    [
+     "Climate Home News COP25の記事（2019年12月）",
+     "https://climatechangenews.com/2019/12/14/australia-brazil-carbon-credits-will-put-1-5c-reach-ten-countries-say/"
+    ]
+   ]
+  },
+  {
+   "id": "glasgow",
+   "c": 7,
+   "n": "グラスゴー気候合意",
+   "en": "Glasgow Climate Pact",
+   "f": [
+    "グラスゴー気候合意",
+    "グラスゴー合意"
+   ],
+   "m": "2021年に英国のグラスゴーで開かれたCOP26の合意です。排出を減らす対策のない石炭火力を、段階的に減らす努力を各国に求めました。",
+   "w": "COPの決定で石炭火力の削減がはっきり書かれたのは、これが初めてです。COP28の「化石燃料からの移行」は石油とガスにも広げた点が新しい、と比べて説明できます。",
+   "o": "",
+   "i": [
+    "i31",
+    "i32",
+    "i33"
+   ],
+   "s": [
+    [
+     "COP26決定 グラスゴー気候合意（2021年）",
+     "https://www.energy.gov/sites/default/files/2023-07/Attachment%20Q%20-%20Glasgow%20Climate%20Pact.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "methanepledge",
+   "c": 7,
+   "n": "グローバル・メタン・プレッジ",
+   "en": "Global Methane Pledge",
+   "f": [
+    "グローバル・メタン・プレッジ",
+    "グローバルメタンプレッジ",
+    "メタン・プレッジ",
+    "メタンの誓約",
+    "メタン誓約"
+   ],
+   "m": "世界のメタンの排出を、2030年までに2020年より少なくとも30%減らそうという約束です。参加は自由で、守る義務のある条約ではありません。",
+   "w": "オーストラリアはCOP26では加わらず、政権交代後の2022年10月に参加しました。ただし「家畜に税をかけない」と約束しているので、牛のメタンをどう減らすかが問われます。",
+   "o": "",
+   "i": [
+    "i31",
+    "i47"
+   ],
+   "s": [
+    [
+     "ボーエン大臣 メタン誓約への参加の発表（2022年10月）",
+     "https://minister.dcceew.gov.au/bowen/media-releases/australia-joins-global-methane-pledge"
+    ],
+    [
+     "IEA グローバル・メタン・プレッジ",
+     "https://www.iea.org/policies/14257-global-methane-pledge"
+    ]
+   ]
+  },
+  {
+   "id": "cetp",
+   "c": 7,
+   "n": "CETP",
+   "en": "Clean Energy Transition Partnership",
+   "f": [
+    "クリーンエネルギー移行パートナーシップ（CETP）",
+    "クリーンエネルギー移行パートナーシップ",
+    "CETP"
+   ],
+   "m": "クリーンエネルギー移行パートナーシップの略です。海外の化石燃料事業を国のお金で新しく助けるのをやめ、クリーンエネルギーに回すと約束した国や機関の集まりです。",
+   "w": "オーストラリアはCOP28の期間中、2023年12月5日に加わりました。「言葉だけでなくお金の流れも変えた」と示せますが、国内の新しい開発は対象に入りません。",
+   "o": "",
+   "i": [
+    "c05",
+    "i31"
+   ],
+   "s": [
+    [
+     "ウォン外相ほか CETP参加の発表（2023年12月）",
+     "https://minister.dcceew.gov.au/bowen/media-releases/joint-media-release-australia-joins-clean-energy-transition-partnership"
+    ]
+   ]
+  },
+  {
+   "id": "champ",
+   "c": 7,
+   "n": "CHAMP",
+   "en": "Coalition for High Ambition Multilevel Partnerships",
+   "f": [
+    "CHAMP"
+   ],
+   "m": "高い野心のための多層的パートナーシップ連合の略です。国が州や都市と一緒に、気候の計画づくりや実行を進めるという約束です。",
+   "w": "COP28で始まり、オーストラリア政府も参加を約束しました。州が先に進めてきた対策を次の国の目標（NDC）に生かす方法として、提案に使えます。法的な義務はありません。",
+   "o": "",
+   "i": [
+    "c18"
+   ],
+   "s": [
+    [
+     "CHAMP 誓約の本文（2023年12月）",
+     "https://www.globalcovenantofmayors.org/wp-content/uploads/2023/12/COP28_CHAMP_Pledge_FINAL.pdf"
+    ],
+    [
+     "CHAMP 参加国の一覧がある資料（2024年5月時点）",
+     "https://cities-and-regions.org/wp-content/uploads/champ-info-pack-endorsers.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "gcf",
+   "c": 7,
+   "n": "緑の気候基金（GCF）",
+   "en": "Green Climate Fund",
+   "f": [
+    "緑の気候基金（GCF）",
+    "緑の気候基金",
+    "GCF"
+   ],
+   "m": "途上国が排出を減らしたり、気候の被害に備えたりするのを助ける、気候専門では世界最大の基金です。",
+   "w": "オーストラリアはモリソン政権のときに拠出をやめましたが、COP28で5,000万豪ドルを出して戻ると発表しました。信頼回復の合図になる一方、「額が控えめだ」という批判もあります。",
+   "o": "",
+   "i": [
+    "c06",
+    "i26",
+    "c17"
+   ],
+   "s": [
+    [
+     "緑の気候基金 COP28での発表（2023年12月）",
+     "https://www.greenclimate.fund/about/news-and-updates/cop28-green-climate-fund-reaches-record-funding-level"
+    ],
+    [
+     "ボーエン大臣 COP28記者会見（2023年12月）",
+     "https://minister.dcceew.gov.au/bowen/transcripts/press-conference-cop28-dubai"
+    ]
+   ]
+  },
+  {
+   "id": "gga",
+   "c": 7,
+   "n": "世界適応目標（GGA）",
+   "en": "Global Goal on Adaptation",
+   "f": [
+    "世界適応目標（GGA）",
+    "世界全体の適応目標",
+    "世界適応目標",
+    "GGA"
+   ],
+   "m": "洪水や干ばつなど、気候の被害に備える力を世界全体で高めるための共通の目標です。パリ協定で置かれ、COP28で具体的な枠組みが決まりました。",
+   "w": "オーストラリアのマカリスター副大臣が、チリの環境相と一緒に話し合いのまとめ役を務めました。「交渉を進める側に回った」という実績として使えます。",
+   "o": "",
+   "i": [
+    "c10",
+    "i34",
+    "c13"
+   ],
+   "s": [
+    [
+     "UNFCCC 世界適応目標の決定案（2023年12月）",
+     "https://unfccc.int/sites/default/files/resource/cma2023_L18E.pdf"
+    ],
+    [
+     "ボーエン大臣 COP28閉幕時の記者会見（2023年12月）",
+     "https://minister.dcceew.gov.au/bowen/transcripts/press-conference-cop28-dubai-1"
+    ]
+   ]
+  },
+  {
+   "id": "ncqg",
+   "c": 7,
+   "n": "NCQG",
+   "en": "New Collective Quantified Goal on climate finance",
+   "f": [
+    "新しい気候資金目標（NCQG）",
+    "新規合同数値目標（NCQG）",
+    "NCQG"
+   ],
+   "m": "途上国の気候対策を支える資金について、2025年より前に決めることになっている新しい目標です。年1,000億米ドルを下限として話し合います。",
+   "w": "COP28の時点ではまだ交渉中です。オーストラリアが議長のアンブレラ・グループは、公的なお金だけでなく民間などの幅広い資金も使うよう求めました。",
+   "o": "",
+   "i": [
+    "c13"
+   ],
+   "s": [
+    [
+     "UNFCCC NCQGの作業の報告（2023年11月）",
+     "https://unfccc.int/sites/default/files/resource/cma2023_11.pdf"
+    ],
+    [
+     "ボーエン大臣 アンブレラ・グループ閉会声明（2023年12月）",
+     "https://minister.dcceew.gov.au/bowen/speeches/cop28-umbrella-group-closing-statement"
+    ]
+   ]
+  },
+  {
+   "id": "ldfund",
+   "c": 7,
+   "n": "ロス＆ダメージ基金",
+   "en": "Loss and Damage Fund",
+   "f": [
+    "損失と損害に対応する基金",
+    "ロス＆ダメージ基金",
+    "損失と損害の基金",
+    "損失・損害基金",
+    "L&D基金"
+   ],
+   "m": "備えても防ぎきれない気候の被害を受けた途上国を支えるための基金です。COP27で設立に合意し、COP28の初日に運用の仕組みが決まりました。",
+   "w": "オーストラリアは運用の開始を歓迎し、小さな島国などに必ず一定の割合が届く仕組みを求めました。ただしCOP28では基金への拠出を約束せず、NGOなどから批判されました。",
+   "o": "※アウトオブアジェンダ①②（設立の是非と具体的な金額は議論しない）",
+   "i": [
+    "c08",
+    "i35",
+    "c07"
+   ],
+   "s": [
+    [
+     "IISD COP28のまとめ（2023年12月）",
+     "https://enb.iisd.org/united-arab-emirates-climate-change-conference-cop28-summary"
+    ],
+    [
+     "ボーエン大臣 COP28記者会見（2023年12月）",
+     "https://minister.dcceew.gov.au/bowen/transcripts/press-conference-cop28-dubai"
+    ]
+   ]
+  },
+  {
+   "id": "cbdr",
+   "c": 7,
+   "n": "共通だが差異ある責任（CBDR）",
+   "en": "Common But Differentiated Responsibilities",
+   "f": [
+    "共通だが差異ある責任（CBDR）",
+    "共通だが差異のある責任",
+    "共通だが差異ある責任",
+    "CBDR"
+   ],
+   "m": "気候変動への責任はすべての国にあるが、重さは国によって違うという原則です。多く排出してきた先進国が先頭に立つべきだとされます。",
+   "w": "途上国が資金や適応の話で必ず持ち出す言葉です。オーストラリアは先進国として責任を認めたうえで、「1992年から各国の力は変わった」と支え手を広げるよう求める立場です。",
+   "o": "",
+   "i": [
+    "c10"
+   ],
+   "s": [
+    [
+     "国連気候変動枠組条約の条文 3条（1992年）",
+     "https://unfccc.int/files/essential_background/background_publications_htmlpdf/application/pdf/conveng.pdf"
+    ],
+    [
+     "IISD COP28のまとめ（2023年12月）",
+     "https://enb.iisd.org/united-arab-emirates-climate-change-conference-cop28-summary"
+    ]
+   ]
+  },
+  {
+   "id": "phase",
+   "c": 7,
+   "n": "段階的削減と段階的廃止",
+   "en": "phase-down / phase-out",
+   "f": [
+    "phase-down",
+    "phase down",
+    "phase-out",
+    "phase out",
+    "段階的な廃止",
+    "段階的な削減",
+    "段階的削減",
+    "段階的廃止"
+   ],
+   "m": "段階的削減は、使う量を少しずつ減らすことで、ゼロにするとは約束しません。段階的廃止は、最後にゼロにすることで、より強い言葉です。",
+   "w": "オーストラリアはCOP28で「対策のない化石燃料の段階的廃止」を支持しましたが、決定に入ったのは「化石燃料からの移行」でした。文案ではこの3つの言葉を使い分けます。",
+   "o": "",
+   "i": [
+    "c01",
+    "i32",
+    "i31"
+   ],
+   "s": [
+    [
+     "Carbon Brief COP28の主な結果（2023年12月）",
+     "https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/"
+    ],
+    [
+     "UNFCCC 第1回グローバル・ストックテイク決定案（2023年12月）",
+     "https://unfccc.int/sites/default/files/resource/cma2023_L17_adv.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "transaway",
+   "c": 7,
+   "n": "化石燃料からの移行",
+   "en": "transitioning away from fossil fuels",
+   "f": [
+    "化石燃料からの移行",
+    "化石燃料から移行"
+   ],
+   "m": "COP28の決定に入った言葉で、エネルギーで石炭・石油・ガスに頼るのをやめる方向へ、公正で秩序ある形で進むことです。「段階的廃止」とは書かれていません。",
+   "w": "ボーエン大臣によると、この言い回しは太平洋諸島フォーラムの首脳会議から来たもので、オーストラリアが議場に出しました。橋渡し役をアピールできますが、自国の輸出も問われます。",
+   "o": "",
+   "i": [
+    "c01",
+    "c13",
+    "i33"
+   ],
+   "s": [
+    [
+     "UNFCCC 第1回グローバル・ストックテイク決定案（2023年12月）",
+     "https://unfccc.int/sites/default/files/resource/cma2023_L17_adv.pdf"
+    ],
+    [
+     "ボーエン大臣 COP28閉幕時の記者会見（2023年12月）",
+     "https://minister.dcceew.gov.au/bowen/transcripts/press-conference-cop28-dubai-1"
+    ]
+   ]
+  },
+  {
+   "id": "transfuel",
+   "c": 7,
+   "n": "移行燃料",
+   "en": "transitional fuels",
+   "f": [
+    "移行期の燃料",
+    "移行燃料"
+   ],
+   "m": "クリーンなエネルギーに切りかわるまでの間に使う燃料のことです。COP28の決定に出てきますが、何を指すかは書かれていません。",
+   "w": "天然ガスを指すと受け取られることが多く、ガスを輸出するオーストラリアに都合がよいと見られがちです。使うなら「いつまで、何のために」をはっきりさせましょう。",
+   "o": "",
+   "i": [
+    "c01"
+   ],
+   "s": [
+    [
+     "UNFCCC 第1回グローバル・ストックテイク決定案（2023年12月）",
+     "https://unfccc.int/sites/default/files/resource/cma2023_L17_adv.pdf"
+    ],
+    [
+     "Carbon Brief COP28の主な結果（2023年12月）",
+     "https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/"
+    ]
+   ]
+  },
+  {
+   "id": "overshoot",
+   "c": 7,
+   "n": "オーバーシュート",
+   "en": "overshoot",
+   "f": [
+    "オーバーシュート"
+   ],
+   "m": "世界の気温上昇が1.5℃などの水準を一時的に超え、その後に下がることです。下げるには、排出するより多くのCO2を大気から取り除く必要があります。",
+   "w": "超える幅と期間を小さくするには、CO2やメタンを早く減らすことが大切です。オーストラリアは、排出の削減と、超えている間の被害への備えの両方を語れます。",
+   "o": "※アウトオブアジェンダ③（1.5℃目標そのものの是非は議論しない）",
+   "i": [
+    "i33",
+    "c10",
+    "i47"
+   ],
+   "s": [
+    [
+     "IPCC 1.5℃特別報告書 用語集（2018年）",
+     "https://www.ipcc.ch/site/assets/uploads/2018/11/sr15_glossary.pdf"
+    ],
+    [
+     "UNFCCC 第1回グローバル・ストックテイク決定案（2023年12月）",
+     "https://unfccc.int/sites/default/files/resource/cma2023_L17_adv.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "fossilday",
+   "c": 7,
+   "n": "化石賞",
+   "en": "Fossil of the Day",
+   "f": [
+    "本日の化石賞",
+    "化石賞"
+   ],
+   "m": "環境NGOの国際ネットワークである気候行動ネットワーク（CAN）が、交渉の前進をじゃましたと考える国に贈る皮肉の賞です。国連の公式な評価ではありません。",
+   "w": "オーストラリアは2023年12月8日に、1位ではなく次点で名前を挙げられました。化石燃料への補助や太平洋への支援の少なさが理由で、市民団体の見方を知る手がかりになります。",
+   "o": "",
+   "i": [
+    "c17"
+   ],
+   "s": [
+    [
+     "気候行動ネットワーク 本日の化石賞（2023年12月8日）",
+     "https://climatenetwork.org/resource/there-is-no-climate-justice-without-human-rights-fossil-of-the-day-is-awarded-to-israel/"
+    ]
+   ]
+  },
+  {
+   "id": "cat",
+   "c": 7,
+   "n": "気候行動トラッカー（CAT）",
+   "en": "Climate Action Tracker",
+   "f": [
+    "気候行動トラッカー（CAT）",
+    "気候行動トラッカー",
+    "CAT"
+   ],
+   "m": "各国の削減目標と政策がパリ協定の目標に合っているかを調べ、評価する民間の研究プロジェクトです。2つの研究機関が共同で行い、国連の評価ではありません。",
+   "w": "2023年12月の評価では、オーストラリアは全体で「不十分」でした。一方、2030年の43%目標は国内の削減の道筋としては「ほぼ十分」でした。引用するときは「民間のCATの評価では」と付けましょう。",
+   "o": "",
+   "i": [
+    "i29",
+    "c16"
+   ],
+   "s": [
+    [
+     "気候行動トラッカー 団体の説明",
+     "https://climateactiontracker.org/about/"
+    ],
+    [
+     "気候行動トラッカー オーストラリアの評価（2023年12月）",
+     "https://climateactiontracker.org/countries/australia/2023-12-11/"
+    ]
+   ]
+  },
+  {
+   "id": "lanina",
+   "c": 8,
+   "n": "ラニーニャ現象",
+   "en": "La Niña",
+   "f": [
+    "ラニーニャ現象",
+    "ラニーニャ"
+   ],
+   "m": "太平洋の中央から東側の海面水温がふだんより低くなり、西側に暖かい水が集まる自然の現象です。世界の天気に影響します。",
+   "w": "オーストラリア東部では雨が増えやすく、2022年の大洪水の引き金の一つになりました。自然の変動に温暖化が重なって大雨が強まる、と分けて説明すると正確です。",
+   "o": "",
+   "i": [
+    "i42",
+    "i45"
+   ],
+   "s": [
+    [
+     "豪気象局 El Niño and La Niña",
+     "https://www.bom.gov.au/resources/learn-and-explore/climate-knowledge-centre/climate-drivers/el-nino-and-la-nina"
+    ]
+   ]
+  },
+  {
+   "id": "mhw",
+   "c": 8,
+   "n": "海洋熱波",
+   "en": "Marine heatwave",
+   "f": [
+    "海洋熱波"
+   ],
+   "m": "海の水温が、その場所の過去の記録と比べて非常に高い状態が、5日以上続くことです。「海の熱波」にあたります。",
+   "w": "西オーストラリア沖では2011年に広い海藻の森が消え、サンゴの白化も起こします。すでに国内で被害が出ている例として、気温上昇をおさえる必要を訴える根拠になります。",
+   "o": "",
+   "i": [
+    "i45",
+    "i43",
+    "i49"
+   ],
+   "s": [
+    [
+     "CSIRO・豪気象局 State of the Climate 2022（2022年11月）",
+     "https://www.csiro.au/-/media/OnA/Files/SOTC22/22-00220_OA_REPORT_StateoftheClimate2022_TEXT_221115.html"
+    ]
+   ]
+  },
+  {
+   "id": "bleach",
+   "c": 8,
+   "n": "サンゴの白化",
+   "en": "Coral bleaching",
+   "f": [
+    "サンゴの白化",
+    "サンゴ白化",
+    "大規模白化",
+    "白化現象",
+    "白化"
+   ],
+   "m": "水温が高すぎるなどのストレスで、サンゴが体内にすむ小さな藻を失い、白く見えることです。元に戻ることもありますが、長引くと死にます。",
+   "w": "世界遺産グレートバリアリーフでは、2016年から2022年までに大規模な白化が4回起きました。オーストラリア自身が温暖化の被害国でもあると示せる例です。",
+   "o": "",
+   "i": [
+    "i45",
+    "i43"
+   ],
+   "s": [
+    [
+     "グレートバリアリーフ海洋公園局 Coral bleaching",
+     "https://www.gbrmpa.gov.au/learn/reef-health/coral-bleaching"
+    ],
+    [
+     "CSIRO・豪気象局 State of the Climate 2022（2022年11月）",
+     "https://www.csiro.au/-/media/OnA/Files/SOTC22/22-00220_OA_REPORT_StateoftheClimate2022_TEXT_221115.html"
+    ]
+   ]
+  },
+  {
+   "id": "biodiv",
+   "c": 8,
+   "n": "生物多様性",
+   "en": "Biodiversity",
+   "f": [
+    "生物多様性"
+   ],
+   "m": "いろいろな生き物がいて、互いに関わり合っていることです。種の数だけでなく、同じ種の中の個性や、森や海など環境の多様さも含みます。",
+   "w": "オーストラリアでは、気温の上昇や火災、土地の開墾で多くの種が減っています。「1.5℃を守ることは自国の自然を守ること」という主張の土台になります。",
+   "o": "",
+   "i": [
+    "i44",
+    "c14"
+   ],
+   "s": [
+    [
+     "生物多様性条約 第2条（用語）",
+     "https://www.cbd.int/convention/articles?a=cbd-02"
+    ]
+   ]
+  },
+  {
+   "id": "endanger",
+   "c": 8,
+   "n": "絶滅危惧種",
+   "en": "Threatened species",
+   "f": [
+    "絶滅危惧種",
+    "絶滅危惧"
+   ],
+   "m": "数がとても減るなどして、野生から消えてしまう危険が高いと評価された生き物の種です。危険の高さによって段階に分けられます。",
+   "w": "オーストラリアの法律のリストには、2021年6月の時点で動物だけで533種が載っています。開発がこうした種に大きく影響するおそれがあると、国の審査が必要になります。",
+   "o": "",
+   "i": [
+    "i44",
+    "i07",
+    "i04"
+   ],
+   "s": [
+    [
+     "豪政府 State of the Environment 2021: Flora and fauna（2022年7月公表）",
+     "https://soe.dcceew.gov.au/biodiversity/environment/flora-and-fauna"
+    ]
+   ]
+  },
+  {
+   "id": "mdb",
+   "c": 8,
+   "n": "マーレー・ダーリング流域計画",
+   "en": "Murray–Darling Basin Plan",
+   "f": [
+    "マーレー・ダーリング流域計画",
+    "マレー・ダーリング流域計画",
+    "マーレー・ダーリング流域",
+    "マレー・ダーリング流域",
+    "流域計画"
+   ],
+   "m": "オーストラリア南東部の大きな川の流域で、農業などに使う水の量に上限を決め、川や湿地に水を戻すための2012年の国の計画です。",
+   "w": "この流域には全国の灌漑農地の約70%が集まります。乾燥化が進むなかで水をどう分け合うかという、オーストラリアの適応策の代表例であり、州どうしの対立の場でもあります。",
+   "o": "",
+   "i": [
+    "i46"
+   ],
+   "s": [
+    [
+     "豪連邦議会図書館 Bills Digest: Water Amendment (Restoring Our Rivers) Bill 2023（2023年）",
+     "https://aph.gov.au/Parliamentary_Business/Bills_Legislation/bd/bd2324a/24bd18"
+    ],
+    [
+     "豪気候変動・エネルギー・環境・水資源省 Restoring Our Rivers Act",
+     "https://www.dcceew.gov.au/water/policy/restoring-our-rivers-bill"
+    ]
+   ]
+  },
+  {
+   "id": "buyback",
+   "c": 8,
+   "n": "水利権の買い戻し",
+   "en": "Water buyback",
+   "f": [
+    "水利権の買い戻し",
+    "水の買い戻し",
+    "買い戻し",
+    "水利権"
+   ],
+   "m": "川の水を使う権利（水利権）を、売ってもよいという農家などから政府が買い取り、その分の水を川や湿地に戻すことです。",
+   "w": "マーレー・ダーリング川流域で、議会の委員会は確実な方法と評価しましたが、農村の仕事が減るという反対もあります。2023年12月の法改正で、買い取る量の上限がなくなりました。",
+   "o": "",
+   "i": [
+    "i46"
+   ],
+   "s": [
+    [
+     "豪上院委員会 Water Amendment Bill 2023 審査報告 第3章 Buybacks（2023年）",
+     "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/MDBAWaterBill2023/Report/Chapter_3_-_Buybacks"
+    ],
+    [
+     "豪気候変動・エネルギー・環境・水資源省 Restoring Our Rivers Act",
+     "https://www.dcceew.gov.au/water/policy/restoring-our-rivers-bill"
+    ]
+   ]
+  },
+  {
+   "id": "sdl",
+   "c": 8,
+   "n": "取水上限（SDL）",
+   "en": "Sustainable Diversion Limit",
+   "f": [
+    "取水上限（SDL）",
+    "持続可能な取水上限",
+    "取水の上限",
+    "取水上限",
+    "SDL"
+   ],
+   "m": "川や地下から、農業や町のために1年にくみ上げてよい水の量の上限です。川の自然をこわさない範囲になるよう、長い期間の平均で決めます。",
+   "w": "マーレー・ダーリング流域計画の中心となる決まりです。「持続可能な取水上限」ともいい、雨が減っていくなかでこの上限が十分かどうかが議論になっています。",
+   "o": "",
+   "i": [
+    "i46"
+   ],
+   "s": [
+    [
+     "豪連邦議会図書館 Bills Digest: Water Amendment (Restoring Our Rivers) Bill 2023（2023年）",
+     "https://aph.gov.au/Parliamentary_Business/Bills_Legislation/bd/bd2324a/24bd18"
+    ]
+   ]
+  },
+  {
+   "id": "saltmarsh",
+   "c": 8,
+   "n": "塩性湿地",
+   "en": "Saltmarsh / Tidal marsh",
+   "f": [
+    "塩性湿地"
+   ],
+   "m": "満潮のときに海水につかる海岸や河口に、塩に強い草や低い木が生える湿地です。魚や水鳥のすみかになり、泥の中に炭素をためます。",
+   "w": "ブルーカーボンをためる自然の一つです。オーストラリアでは植民地化のあと約半分が失われたと推定され、堤防を外して海水を戻す事業が炭素クレジットの対象になりました。",
+   "o": "",
+   "i": [
+    "i49"
+   ],
+   "s": [
+    [
+     "豪OzCoasts Changes in saltmarsh area",
+     "https://ozcoasts.org.au/indicators/changes_saltmarsh_area/"
+    ],
+    [
+     "Serranoほか Nature Communications 10（2019年）",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6773740"
+    ]
+   ]
+  },
+  {
+   "id": "litig",
+   "c": 8,
+   "n": "気候訴訟",
+   "en": "Climate litigation",
+   "f": [
+    "気候訴訟"
+   ],
+   "m": "気候変動への対策が足りないことや、化石燃料の事業を認めたことなどを、裁判で問うことです。相手は国のことも会社のこともあります。",
+   "w": "オーストラリアは件数が世界でも多い国で、若者や先住民が政治に声を届ける手段にしてきました。政府の責任を問われたときに、国内の実例として出てきます。",
+   "o": "",
+   "i": [
+    "i41"
+   ],
+   "s": [
+    [
+     "国連環境計画（UNEP） Climate litigation more than doubles in five years（2023年7月）",
+     "https://unep.org/news-and-stories/press-release/climate-litigation-more-doubles-five-years-now-key-tool-delivering"
+    ]
+   ]
+  },
+  {
+   "id": "duty",
+   "c": 8,
+   "n": "注意義務",
+   "en": "Duty of care",
+   "f": [
+    "注意義務"
+   ],
+   "m": "ほかの人にけがなどの害を与えないよう、きちんと気をつけなければならないという法律上の義務です。破ると責任を問われることがあります。",
+   "w": "若者たちが、炭鉱を認める環境相には子どもを温暖化の害から守る義務があると訴えました。2021年に一度認められましたが、2022年に上級の裁判で覆されました。",
+   "o": "※アウトオブアジェンダ⑤（裁判の法律論に入るとき）",
+   "i": [
+    "i41"
+   ],
+   "s": [
+    [
+     "豪連邦裁判所 Minister for the Environment v Sharma [2022] FCAFC 35 判決要旨（2022年3月）",
+     "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/full/2022/2022fcafc0035/summary/2022fcafc0035-summary"
+    ]
+   ]
+  },
+  {
+   "id": "hrc",
+   "c": 8,
+   "n": "自由権規約委員会",
+   "en": "Human Rights Committee",
+   "f": [
+    "自由権規約委員会",
+    "国連の人権委員会",
+    "国連人権委員会"
+   ],
+   "m": "市民の自由や権利を守る国際条約「自由権規約」を、国々が守っているか調べる国連の委員会です。独立した専門家18人でできています。",
+   "w": "2022年9月、オーストラリアが温暖化の害からトレス海峡諸島の人々を十分に守らず、文化を楽しむ権利などを侵害したと判断しました。対策の遅れを突かれるときの根拠になります。",
+   "o": "",
+   "i": [
+    "i41",
+    "c19",
+    "i05"
+   ],
+   "s": [
+    [
+     "国連人権高等弁務官事務所 Australia violated Torres Strait Islanders' rights（2022年9月）",
+     "https://www.ohchr.org/en/press-releases/2022/09/australia-violated-torres-strait-islanders-rights-enjoy-culture-and-family"
+    ]
+   ]
+  }
+ ],
+ "block": [
+  "自然保護連合",
+  "連合体",
+  "パートナーシップ連合",
+  "Under2連合",
+  "ガスの卸価格",
+  "絶滅危惧種コミッショナー",
+  "国際連合",
+  "欧州連合",
+  "アフリカ連合",
+  "労働組合連合",
+  "組合連合",
+  "連合王国",
+  "連合会",
+  "連合軍",
+  "国連合",
+  "環境変動",
+  "海洋生物多様性条約",
+  "生物多様性条約",
+  "国連生物多様性",
+  "国際司法裁判所規程",
+  "買い戻し条件",
+  "土地利用計画",
+  "周波数帯",
+  "オフセット印刷"
+ ],
+ "over": {
+  "i07": {
+   "offset": "envoffset"
+  }
+ },
+ "old": {
+  "w-1": "umbrella",
+  "w-2": "thermal",
+  "w-3": "ira",
+  "w-4": "uluru",
+  "w-5": "ausclause",
+  "w-6": "overshoot",
+  "w-7": "offset",
+  "w-8": "kainaki",
+  "w-9": "mhw",
+  "w-10": "gascode",
+  "w-11": "vpp",
+  "w-12": "lignite",
+  "w-13": "icj",
+  "w-14": "cat",
+  "w-15": "litig",
+  "w-16": "trigger",
+  "w-17": "ccact",
+  "w-18": "cosponsor",
+  "w-19": "glasgow",
+  "w-20": "carryover",
+  "w-21": "greenwash",
+  "w-22": "cetp",
+  "w-23": "greenh2",
+  "w-24": "greeniron",
+  "w-25": "methanepledge",
+  "w-26": "coking",
+  "w-27": "justtrans",
+  "w-28": "natcab",
+  "w-29": "rez",
+  "w-30": "bleach",
+  "w-31": "sanjose",
+  "w-32": "scenario",
+  "w-33": "critmin",
+  "w-34": "scope",
+  "w-35": "stepchange",
+  "w-36": "snowy",
+  "w-37": "super",
+  "w-38": "gga",
+  "w-39": "safeguard",
+  "w-40": "nativetitle",
+  "w-41": "cp1",
+  "w-42": "unabated",
+  "w-43": "pev",
+  "w-44": "prf",
+  "w-45": "duck",
+  "w-46": "phase",
+  "w-47": "phase",
+  "w-48": "chubb",
+  "w-49": "additional",
+  "w-50": "teal",
+  "w-51": "lulucf",
+  "w-52": "doublemaj",
+  "w-53": "falepili",
+  "w-54": "bluec",
+  "w-55": "dsr",
+  "w-56": "boe",
+  "w-57": "pumped",
+  "w-58": "lanina",
+  "w-59": "rewiring",
+  "w-60": "coalition",
+  "w-61": "royalty",
+  "a-1": "accu",
+  "a-3": "aemo",
+  "a-5": "aosis",
+  "a-7": "arena",
+  "a-8": "aukus",
+  "a-10": "cca",
+  "a-11": "ccs",
+  "a-12": "cefc",
+  "a-14": "cis",
+  "a-19": "epbc",
+  "a-21": "gcf",
+  "a-22": "gst",
+  "a-26": "lng",
+  "a-27": "ndc",
+  "a-28": "nem",
+  "a-29": "oda",
+  "a-30": "pif"
+ }
+}

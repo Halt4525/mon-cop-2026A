@@ -1,0 +1,47 @@
+/* 難しい言葉の印と、タップで開くキーワード欄（オーストラリア深掘りのページだけ） */
+.kw{cursor:pointer;text-decoration:underline dotted var(--un);text-decoration-thickness:2px;text-underline-offset:4px;border-radius:3px;-webkit-tap-highlight-color:transparent}
+.kw:hover,.kw[aria-expanded=true]{background:var(--sky);color:var(--un-dk)}
+.kw:focus-visible{outline:3px solid var(--un-dk);outline-offset:2px}
+.kw-sample{text-decoration:underline dotted var(--un);text-decoration-thickness:2px;text-underline-offset:4px}
+.kwp{position:fixed;z-index:40;width:400px;max-width:calc(100vw - 24px);display:flex;flex-direction:column;background:var(--bg);color:var(--ink);border:2px solid var(--un-dk);border-radius:14px;box-shadow:0 10px 30px rgba(20,50,74,.22);overflow:hidden}
+.kwp[hidden]{display:none}
+.kwp-h{flex:none;display:flex;align-items:flex-start;justify-content:space-between;gap:10px;background:var(--sky);padding:10px 8px 10px 16px}
+.kwp-h h2{margin:0;border:0;padding:0;font-size:19px;line-height:1.4;color:var(--ink)}
+.kwp-h h2:focus{outline:0}
+.kwp-c{display:block;font-size:12px;font-weight:700;color:var(--un-dk)}
+.kwp-e{font-size:13px;font-weight:400;color:var(--muted);overflow-wrap:anywhere}
+.kwp-x{flex:none;width:44px;height:44px;border:0;border-radius:10px;background:transparent;color:var(--un-dk);font-size:20px;line-height:1;cursor:pointer}
+.kwp-x:hover{background:var(--bg)}
+.kwp-b{overflow-y:auto;overscroll-behavior:contain;padding:10px 16px 14px;font-size:15.5px;line-height:1.8}
+.kwp-b p{margin:0 0 8px;line-height:1.8}
+.kwp-b h3{margin:12px 0 2px;font-size:13px;color:var(--un-dk)}
+.kwp-b ul{margin:0;padding-left:1.2em;font-size:14.5px}
+.kwp-b li{margin:2px 0;line-height:1.6}
+.kwp-b .kwp-s{font-size:13px;overflow-wrap:anywhere}
+.kwp-b .kwp-o{border-left:4px solid #f0b46a;padding-left:10px;font-size:14px}
+.kwp-back{margin:0 0 8px;font-size:13.5px}
+.kwp-l{margin:12px 0 0!important;font-weight:700}
+@media(max-width:600px){
+  .kwp{left:0;right:0;bottom:0;width:auto;max-width:none;max-height:55vh;max-height:55dvh;border-width:2px 0 0;border-radius:16px 16px 0 0;box-shadow:0 -8px 28px rgba(20,50,74,.25)}
+  .kwp-b{padding-bottom:calc(16px + env(safe-area-inset-bottom))}
+}
+/* 用語タブ */
+.kwl[hidden],.kwd[hidden]{display:none}
+.kwd{border:1px solid var(--line);border-radius:12px;margin:8px 0;max-width:860px;background:var(--bg);scroll-margin-top:calc(var(--head-h) + 14px)}
+.kwd summary{cursor:pointer;padding:10px 14px;min-height:44px;list-style:none;display:flex;gap:12px;justify-content:space-between;align-items:center}
+.kwd summary::-webkit-details-marker{display:none}
+.kwd summary::after{content:"＋";flex:none;color:var(--un-dk);font-weight:800}
+.kwd[open] summary::after{content:"−"}
+.kwd summary:hover{background:var(--bg2);border-radius:12px}
+.kwd b{color:var(--un-dk);font-size:17px}
+.kwd-1{display:block;font-size:14.5px;line-height:1.65}
+.kwd[open] .kwd-1{display:none}
+.kwd.focus{outline:3px solid var(--un)}
+.kwd .kwp-b{padding-top:0}
+/* 章のねらい（一覧ではたたんでおく） */
+.aus-chd{max-width:860px;margin:6px 0 12px;border:1px solid var(--line);border-radius:12px;padding:0 14px}
+.aus-chd summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;color:var(--un-dk)}
+@media print{
+  .kw{text-decoration:none}
+  .kwp{display:none!important}
+}

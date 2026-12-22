@@ -2,7 +2,7 @@
    中身は data/aus_*.json（レポートの原稿から自動で作ったもの）。一覧だけ先に読み、項目の本文は開いたときに読む。 */
 MUN.boot("australia", function () {
   var M = MUN, esc = M.esc, main = document.getElementById("main");
-  var TABS = [["main", "本冊 50項目"], ["cop28", "COP28での動き 20項目"], ["cards", "会議カード"], ["words", "用語と略語"], ["movies", "動画"], ["guide", "読み方"]];
+  var TABS = [["main", "本冊 50項目"], ["cop28", "COP28での動き 20項目"], ["cards", "会議カード"], ["words", "用語 128語"], ["movies", "動画"], ["guide", "読み方"]];
   var SHORT = {
     "本冊": [["まず読む", ["i35"], "全体像をつかむ"], ["論点① 1.5℃目標", ["i01", "i06", "i08", "i12", "i29", "i32", "i33"], ""], ["論点② ロス＆ダメージ", ["i20", "i26", "i27", "i42"], ""]],
     "別冊": [["まず読む4つ", ["c01", "c04", "c08", "c13"], ""]]
@@ -11,7 +11,10 @@ MUN.boot("australia", function () {
   var ORDER = ["num", "aim", "back", "pre", "deep", "other", "eval"];
   var state = { "本冊": { q: "", pick: "" }, "別冊": { q: "", pick: "" } };
 
-  return Promise.all([M.loadJSON("aus_index"), M.loadJSON("videos")]).then(function (r) {
+  var W = window.AUSW;
+  /* 言葉の説明が読めなくても、ページそのものは開けるようにする */
+  var words = W ? M.loadJSON("aus_terms").then(function (d) { W.init(d); return true; }).catch(function () { return false; }) : Promise.resolve(false);
+  return Promise.all([M.loadJSON("aus_index"), M.loadJSON("videos"), words]).then(function (r) {
     var idx = r[0], vids = r[1]["深掘り"] || [];
     var all = [], byId = {}, chap = {};
     ["本冊", "別冊"].forEach(function (b) {
@@ -20,7 +23,10 @@ MUN.boot("australia", function () {
         c.items.forEach(function (x) { byId[x.id] = { x: x, c: c, book: b, n: all.length }; all.push(x.id); });
       });
     });
-    function videoOf(cid) { return vids.filter(function (v) { return (v["章"] || []).indexOf(cid) >= 0; })[0]; }
+    function mark(root, item) { if (W && r[2]) W.mark(root, item); }
+    if (W) W.item = function (i) { var m = byId[i]; return m && { no: m.x.no, t: m.x.t, book: m.book }; };
+    function videosOf(cid) { return vids.filter(function (v) { return (v["章"] || []).indexOf(cid) >= 0; }); }
+    function videoWith(id) { return vids.filter(function (v) { return v["項目"] && v["項目"][id]; })[0]; }
     function sec(t) { var p = String(t).split(":"); return p.length === 2 ? (+p[0]) * 60 + (+p[1]) : 0; }
 
     function head(tab) {
@@ -44,10 +50,10 @@ MUN.boot("australia", function () {
         });
         if (!its.length) return "";
         n += its.length;
-        var v = videoOf(c.id);
+        var vs = videosOf(c.id);
         return '<section id="' + c.id + '" class="aus-ch"><h2><span class="aus-cn">' + esc(c.cn) + "</span> " + esc(c.t) + "</h2>" +
-          (!ws.length && !pick ? '<div class="aus-chintro">' + c.intro + "</div>" : "") +
-          (v && !ws.length && !pick ? '<p><a class="btn" href="#v-' + esc(v.id) + '">この' + (book === "本冊" ? "章" : "部") + "の動画を見る（" + esc(v["長さ"]) + "）</a></p>" : "") +
+          (!ws.length && !pick && c.intro ? '<details class="aus-chd"><summary>この' + (book === "本冊" ? "章" : "部") + 'のねらい</summary><div class="aus-chintro">' + c.intro + "</div></details>" : "") +
+          (vs.length && !ws.length && !pick ? "<p>" + vs.map(function (v, i) { return '<a class="btn" href="#v-' + esc(v.id) + '">この' + (book === "本冊" ? "章" : "部") + "の動画を見る（" + (vs.length > 1 ? ["前半", "後半"][i] + "・" : "") + esc(v["長さ"]) + "）</a>"; }).join(" ") + "</p>" : "") +
           '<div class="aus-list">' + its.map(card).join("") + "</div></section>";
       }).join("");
       return '<p class="muted small" role="status">' + (ws.length || pick ? n + "項目が見つかりました。" : "") + "</p>" +
@@ -67,17 +73,17 @@ MUN.boot("australia", function () {
       h += '<div id="auslist">' + listHTML(book) + "</div>";
       main.innerHTML = h;
       var q = document.getElementById("ausq"), box = document.getElementById("auslist");
-      q.addEventListener("input", function () { st.q = q.value; box.innerHTML = listHTML(book); });
+      q.addEventListener("input", function () { st.q = q.value; box.innerHTML = listHTML(book); mark(box); });
       main.querySelectorAll("[data-pick]").forEach(function (b) {
         b.addEventListener("click", function () {
           st.pick = st.pick === b.getAttribute("data-pick") ? "" : b.getAttribute("data-pick");
           main.querySelectorAll("[data-pick]").forEach(function (z) { z.setAttribute("aria-pressed", String(z.getAttribute("data-pick") === st.pick)); });
-          box.innerHTML = listHTML(book);
+          box.innerHTML = listHTML(book); mark(box);
         });
       });
       main.querySelectorAll("[data-to]").forEach(function (b) {
         b.addEventListener("click", function () {
-          if (st.q || st.pick) { st.q = ""; st.pick = ""; q.value = ""; main.querySelectorAll("[data-pick]").forEach(function (z) { z.setAttribute("aria-pressed", "false"); }); box.innerHTML = listHTML(book); }
+          if (st.q || st.pick) { st.q = ""; st.pick = ""; q.value = ""; main.querySelectorAll("[data-pick]").forEach(function (z) { z.setAttribute("aria-pressed", "false"); }); box.innerHTML = listHTML(book); mark(box); }
           var el = document.getElementById(b.getAttribute("data-to")); if (el) el.scrollIntoView();
         });
       });
@@ -88,7 +94,7 @@ MUN.boot("australia", function () {
       return M.loadJSON("aus_" + c.id).then(function (d) {
         var x = d.items.filter(function (y) { return y.id === id; })[0];
         var secs = ORDER.reduce(function (a, k) { return a.concat(x.s.filter(function (s) { return s.k === k; })); }, []);
-        var v = videoOf(c.id), at = v && v["項目"] && v["項目"][id];
+        var v = videoWith(id), at = v && v["項目"][id];
         var tab = m.book === "本冊" ? "main" : "cop28";
         var h = '<p class="aus-crumb"><a href="#' + tab + '">' + (m.book === "本冊" ? "本冊 50項目" : "COP28での動き 20項目") + '</a> ／ <a href="#' + c.id + '">' + esc(c.cn + " " + c.t) + "</a></p>";
         h += '<section id="' + id + '" class="aus-item"><h1 class="aus-h"><span class="aus-no">' + esc(x.no) + "</span><span>" + esc(x.t) + "</span></h1>";
@@ -149,7 +155,8 @@ MUN.boot("australia", function () {
         if (tab === "cards") h += '<section id="cards"><p class="note-claim">「譲れる線」「譲れない線」と「◎○△×」は、公表された発言をもとにこのレポートで整理したもので、オーストラリア政府の公式な立場ではありません。</p>' + p.cards.h + "<h2>" + esc(p.hayami.t) + "</h2>" + p.hayami.h + "</section>";
         if (tab === "guide") h += '<section id="guide">' + p.front.concat(p.front2).map(function (x) { return "<h2>" + esc(x.t) + "</h2>" + x.h.replace(/<(\/?)h2>/g, "<$1h3>"); }).join("") + "</section>";
         if (tab === "summary") h += '<section id="summary"><h2>' + esc(p.summary2[0].t) + "</h2>" + p.summary2[0].h + '<p><a class="btn" href="#cop28">20項目の一覧へ</a></p></section>';
-        if (tab === "words") {
+        if (tab === "words" && r[2]) h += W.listHTML(p.abbr);
+        else if (tab === "words") {
           h += '<section id="words"><p><input class="gq" id="wq" type="search" placeholder="用語・略語をさがす" aria-label="用語と略語をさがす"></p><h2>用語集</h2><div class="gloss">' + p.words.map(function (w, i) {
             return '<div class="box aus-w" id="w-' + (i + 1) + '"><b>' + w[0] + "</b><p>" + w[1] + '</p><span class="meta">本冊 ' + w[2] + "</span></div>";
           }).join("") + '</div><h2>略語一覧</h2><div class="gloss">' + p.abbr.map(function (a, i) {
@@ -159,6 +166,7 @@ MUN.boot("australia", function () {
         main.innerHTML = h;
         var s = main.querySelector("section");
         if (tab !== "words") subToc(s);
+        if (tab === "words" && r[2]) { W.wireList(main); return; }
         var wq = document.getElementById("wq");
         if (wq) wq.addEventListener("input", function () {
           var ws = wq.value.toLowerCase().split(/[\s　]+/).filter(Boolean);
@@ -185,14 +193,15 @@ MUN.boot("australia", function () {
       else if (chap[id]) { listPage(chap[id].book, chap[id].book === "本冊" ? "main" : "cop28"); target = id; }
       else if (id === "cop28") listPage("別冊", "cop28");
       else if (id === "cards" || id === "words" || id === "guide" || id === "summary") p = pages(id);
-      else if (/^[wa]-\d+$/.test(id)) { p = pages("words"); target = id; }
+      else if (/^([wa]-\d+|t-[a-z0-9]+)$/.test(id)) { p = pages("words"); target = W ? W.target(id) : id; }
       else if (id === "movies") movies();
       else if (/^v-/.test(id)) { movies(); target = id; }
       else listPage("本冊", "main");
       return p.then(function () {
+        mark(main, byId[id] ? id : "");
         M.enhance();
         var el = target && document.getElementById(target);
-        if (el) { el.scrollIntoView(); if (/^[wa]-/.test(target)) el.classList.add("focus"); }
+        if (el) { if (/^t-/.test(target)) el.open = true; el.scrollIntoView(); if (/^[wat]-/.test(target)) el.classList.add("focus"); }
         else if (!first) window.scrollTo(0, 0);
       });
     }
