@@ -18,7 +18,7 @@ MUN.boot("index", function (d) {
       ooa.map(function (r) { return "<li>" + M.md(r[1]) + "</li>"; }).join("") + "</ol>" +
       '<p class="meta">サイトの中でこれに当たりそうな所には <a class="ooa" href="basics.html#ooa">※アウトオブアジェンダ</a> の印があります。<a href="basics.html#guide">ガイドの論点と言い換えの例を見る</a></p></section>';
 
-    h += '<a class="box aus-entry" href="australia.html"><h4>オーストラリア深掘り</h4><span class="meta">担当国オーストラリアの本冊50項目と、COP28での動き20項目。会議でどう使うか、図と数字、出典つき</span></a>';
+    h += '<a class="box aus-entry" href="australia.html"><h4>オーストラリア深掘り</h4><span class="meta">担当国オーストラリアの本冊50項目と、COP28での動き20項目、2分スピーチと成果文書の案。会議でどう使うか、図と数字、出典つき</span></a>';
     h += '<div class="two">' +
       '<a class="box" href="additional.html"><h4>COP28で決まったことと科学</h4><span class="meta">2023年12月時点の結果と数字</span></a>' +
       '<a class="box" href="conflicts.html"><h4>対立軸と派閥</h4><span class="meta">誰と組み、誰とぶつかるか</span></a></div>';

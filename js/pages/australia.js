@@ -8,6 +8,8 @@ MUN.boot("australia", function () {
     "別冊": [["まず読む4つ", ["c01", "c04", "c08", "c13"], ""]]
   };
   /* 画面での節の名前と順番（要点と会議での使い方を先に出す） */
+  /* 会議カードの中の4つの切り替え。speech・draft・nego の中身は data/aus_speech.json */
+  var SUB = [["cards", "交渉カード"], ["speech", "2分スピーチ"], ["draft", "成果文書の案"], ["nego", "国ごとの対応表"]];
   var ORDER = ["num", "aim", "back", "pre", "deep", "other", "eval"];
   var state = { "本冊": { q: "", pick: "" }, "別冊": { q: "", pick: "" } };
 
@@ -149,10 +151,34 @@ MUN.boot("australia", function () {
       });
       root.insertBefore(nav, root.firstChild);
     }
+    function subNav(id) {
+      return '<nav class="aus-sub no-print" aria-label="会議カードの中の切り替え">' + SUB.map(function (s) {
+        return '<a href="#' + s[0] + '"' + (s[0] === id ? ' aria-current="page"' : "") + ">" + s[1] + "</a>";
+      }).join("") + "</nav>";
+    }
+    /* スピーチ・成果文書の案・国ごとの対応表 */
+    function speechPage(id) {
+      return M.loadJSON("aus_speech").then(function (d) {
+        var x = d[id];
+        main.innerHTML = head("cards") + subNav(id) + '<h2 class="aus-dt">' + esc(x.t) + "</h2>" + x.lead +
+          (x.claim ? '<p class="aus-claim">' + esc(x.claim) + "</p>" : "") +
+          '<section id="' + id + '" class="aus-sp">' + x.h + "</section>";
+        document.title = x.t + "｜オーストラリア深掘り";
+        subToc(main.querySelector("section"));
+        main.querySelectorAll("[data-negall]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            var on = b.getAttribute("data-open") !== "1", e = b.parentNode.nextElementSibling;
+            for (; e && e.classList.contains("aus-neg"); e = e.nextElementSibling) e.firstChild.open = on;
+            b.setAttribute("data-open", on ? "1" : "0");
+            b.textContent = on ? "この論点の項目をすべて閉じる" : "この論点の項目をすべて開く";
+          });
+        });
+      });
+    }
     function pages(tab) {
       return M.loadJSON("aus_pages").then(function (p) {
         var h = head(tab === "summary" ? "cop28" : tab);
-        if (tab === "cards") h += '<section id="cards"><p class="note-claim">「譲れる線」「譲れない線」と「◎○△×」は、公表された発言をもとにこのレポートで整理したもので、オーストラリア政府の公式な立場ではありません。</p>' + p.cards.h + "<h2>" + esc(p.hayami.t) + "</h2>" + p.hayami.h + "</section>";
+        if (tab === "cards") h += subNav("cards") + '<section id="cards"><p class="note-claim">「譲れる線」「譲れない線」と「◎○△×」は、公表された発言をもとにこのレポートで整理したもので、オーストラリア政府の公式な立場ではありません。</p>' + p.cards.h + "<h2>" + esc(p.hayami.t) + "</h2>" + p.hayami.h + "</section>";
         if (tab === "guide") h += '<section id="guide">' + p.front.concat(p.front2).map(function (x) { return "<h2>" + esc(x.t) + "</h2>" + x.h.replace(/<(\/?)h2>/g, "<$1h3>"); }).join("") + "</section>";
         if (tab === "summary") h += '<section id="summary"><h2>' + esc(p.summary2[0].t) + "</h2>" + p.summary2[0].h + '<p><a class="btn" href="#cop28">20項目の一覧へ</a></p></section>';
         if (tab === "words" && r[2]) h += W.listHTML(p.abbr);
@@ -186,6 +212,14 @@ MUN.boot("australia", function () {
       main.innerHTML = h;
     }
 
+    function show(target) {
+      var el = document.getElementById(target);
+      if (/^t-/.test(target)) el.open = true;
+      if (/^n-/.test(target)) el.firstChild.open = true;
+      main.querySelectorAll(".focus").forEach(function (z) { z.classList.remove("focus"); });
+      el.scrollIntoView();
+      if (/^[watkn]-/.test(target)) el.classList.add("focus");
+    }
     function route(first) {
       var id = decodeURIComponent(location.hash.slice(1)), p = Promise.resolve(), target = null;
       document.title = "オーストラリア深掘り｜模擬国連COP総括Webサイト";
@@ -193,6 +227,14 @@ MUN.boot("australia", function () {
       else if (chap[id]) { listPage(chap[id].book, chap[id].book === "本冊" ? "main" : "cop28"); target = id; }
       else if (id === "cop28") listPage("別冊", "cop28");
       else if (id === "cards" || id === "words" || id === "guide" || id === "summary") p = pages(id);
+      else if (id === "speech" || id === "draft" || id === "nego") p = speechPage(id);
+      else if (/^[kn]-\d+$/.test(id)) {
+        var doc = id.charAt(0) === "k" ? "draft" : "nego";
+        target = id;
+        /* 同じページの中の移動では、開いた項目をそのままにする */
+        if (!first && document.getElementById(doc) && document.getElementById(id)) { show(target); return p; }
+        p = speechPage(doc);
+      }
       else if (/^([wa]-\d+|t-[a-z0-9]+)$/.test(id)) { p = pages("words"); target = W ? W.target(id) : id; }
       else if (id === "movies") movies();
       else if (/^v-/.test(id)) { movies(); target = id; }
@@ -200,8 +242,7 @@ MUN.boot("australia", function () {
       return p.then(function () {
         mark(main, byId[id] ? id : "");
         M.enhance();
-        var el = target && document.getElementById(target);
-        if (el) { if (/^t-/.test(target)) el.open = true; el.scrollIntoView(); if (/^[wat]-/.test(target)) el.classList.add("focus"); }
+        if (target && document.getElementById(target)) show(target);
         else if (!first) window.scrollTo(0, 0);
       });
     }

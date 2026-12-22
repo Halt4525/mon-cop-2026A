@@ -45,3 +45,45 @@
   .kw{text-decoration:none}
   .kwp{display:none!important}
 }
+
+/* 会議カードの中の切り替えと、スピーチ・成果文書の案・国ごとの対応表 */
+.aus-sub{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.aus-sub a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:6px 18px;border:1px solid var(--un);border-radius:999px;background:var(--bg);color:var(--un-dk);font-weight:700;text-decoration:none}
+.aus-sub a:hover{background:var(--bg2)}
+.aus-sub a[aria-current=page]{background:var(--un-dk);border-color:var(--un-dk);color:#fff}
+.aus-dt{font-size:clamp(21px,3.2vw,27px)}
+.aus-claim{border:2px solid var(--un);border-radius:12px;background:var(--bg2);padding:10px 16px;font-weight:700}
+.aus-sp{max-width:960px}
+.aus-sp .aus-chintro{max-width:none}
+.aus-sp td.num{text-align:start}
+.aus-say{border:1px solid var(--line);border-left:6px solid var(--un);border-radius:12px;background:var(--bg);padding:10px 22px;font-size:18px;line-height:2.05;max-width:760px}
+.aus-read td:nth-child(2){font-size:16.5px;line-height:2.05}
+.aus-read td:first-child,.aus-read td:last-child{white-space:nowrap}
+.aus-art{border:1px solid var(--line);border-radius:12px;padding:6px 22px;max-width:820px}
+.aus-art ol{padding-left:2em;margin:8px 0}
+.aus-art ol>li{margin:0 0 14px;padding-left:4px;line-height:1.95;scroll-margin-top:calc(var(--head-h) + 14px)}
+.aus-art ol>li::marker{font-weight:800;color:var(--un-dk)}
+.aus-art li>p{margin:0}
+.aus-art li ul{list-style:none;margin:6px 0 0;padding:0}
+.aus-art li ul li{margin:4px 0;padding-left:2em;text-indent:-2em}
+.aus-art li.focus{outline:3px solid var(--un);outline-offset:4px;border-radius:6px}
+.aus-neg{border:1px solid var(--line);border-radius:12px;margin:10px 0;background:var(--bg);scroll-margin-top:calc(var(--head-h) + 14px)}
+.aus-neg.focus{outline:3px solid var(--un)}
+.aus-neg summary{cursor:pointer;display:flex;align-items:center;gap:12px;min-height:52px;padding:8px 16px;font-weight:800;font-size:17px;color:var(--un-dk);list-style:none}
+.aus-neg summary::-webkit-details-marker{display:none}
+.aus-neg summary::after{content:"＋";margin-left:auto;font-size:18px;line-height:1}
+.aus-neg details[open]>summary::after{content:"−"}
+.aus-neg summary:hover{background:var(--bg2);border-radius:12px}
+.aus-neg small{font-weight:400;color:var(--muted);font-size:14px}
+.aus-neg .aus-chintro{padding:0 16px 10px}
+@media(max-width:600px){
+  .aus-sub{display:grid;grid-template-columns:repeat(2,1fr)}
+  .aus-sub a{padding:6px 8px;font-size:15px}
+  .aus-say{padding:6px 14px;font-size:17px}
+  .aus-art{padding:4px 12px}
+  .aus-art ol{padding-left:1.7em}
+  .aus-read td:last-child{white-space:normal}
+  .aus-neg summary{padding:8px 12px;font-size:16px}
+  .aus-neg small{display:block}
+  .aus-neg .aus-chintro{padding:0 12px 8px}
+}

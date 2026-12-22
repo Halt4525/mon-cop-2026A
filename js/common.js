@@ -11,7 +11,7 @@
     { href: "data.html", name: "データ比較", key: "data", words: "ランキング 累積排出 年間排出 一人あたり 削減 除去 方法" },
     { href: "conflicts.html", name: "対立軸と派閥", key: "conflicts", words: "2軸 交渉グループ 交渉の派閥 主戦場 落としどころ" },
     { href: "country.html", name: "13か国", key: "country", words: "国別 基本情報 立場 準備シート" },
-    { href: "australia.html", name: "オーストラリア深掘り", key: "australia", words: "担当国 豪州 本冊 50項目 別冊 COP28での動き 20項目 交渉カード 会議カード 用語 略語" },
+    { href: "australia.html", name: "オーストラリア深掘り", key: "australia", words: "担当国 豪州 本冊 50項目 別冊 COP28での動き 20項目 交渉カード 会議カード スピーチ 成果文書 対応表 用語 略語" },
     { href: "videos.html", name: "動画", key: "videos", words: "動画 入門編 解説" },
     { href: "glossary.html", name: "キーワード", key: "glossary", words: "用語 キーワード" },
     { href: "sources.html", name: "出典", key: "sources", words: "出典 参考文献" }
@@ -422,6 +422,11 @@
           add("COP28での動きの総括", "オーストラリア深掘り", "australia.html#summary", strip(p.summary2[0].h), 1);
           if (q.value.trim()) run();
         }).catch(function () {});
+        loadJSON("aus_speech").then(function (d) {
+          [["speech", "2分スピーチ"], ["draft", "成果文書の案"], ["nego", "国ごとの対応表"]].forEach(function (x) { add(x[1], "オーストラリア深掘り・会議カード", "australia.html#" + x[0], strip(x[0] === "nego" ? d.nego.h.split('<section id="n-')[0] : d[x[0]].h), 1); });
+          d.nego.h.split('<section id="n-').slice(1).forEach(function (h, i) { add("対応表" + (i + 1) + "：" + d.nego.items[i].t, "オーストラリア深掘り・会議カード", "australia.html#n-" + (i + 1), strip(h.replace(/^[^>]*>/, "").split("<h2>")[0]), 1); });
+          if (q.value.trim()) run();
+        }).catch(function () {});
       }).catch(function () {});
     }
     function terms() { return q.value.trim().toLowerCase().split(/[\s　]+/).filter(Boolean); }
@@ -511,6 +516,8 @@
       if (el.closest("[hidden]") || el.closest(".intoc")) continue;
       var t = el.textContent.toLowerCase();
       if (f.w.every(function (w) { return t.indexOf(w) >= 0; })) {
+        var dt = el.closest("details");
+        if (dt) dt.open = true;
         el.classList.add("found");
         el.scrollIntoView({ block: "center" });
         setTimeout(function () { el.classList.remove("found"); }, 3000);

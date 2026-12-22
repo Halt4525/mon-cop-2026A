@@ -5,7 +5,7 @@ import json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "..", "data")
 NAMES = ["site", "countries", "videos", "rankings", "glossary", "sources", "prep", "terms20",
-         "aus_index", "aus_ch1", "aus_ch2", "aus_ch3", "aus_ch4", "aus_ch5", "aus_ch6", "aus_p1", "aus_p2", "aus_p3", "aus_p4", "aus_pages", "aus_terms"]
+         "aus_index", "aus_ch1", "aus_ch2", "aus_ch3", "aus_ch4", "aus_ch5", "aus_ch6", "aus_p1", "aus_p2", "aus_p3", "aus_p4", "aus_pages", "aus_terms", "aus_speech"]
 ng = 0
 for n in NAMES:
     src = os.path.join(DATA, n + ".json")

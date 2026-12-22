@@ -20,4 +20,7 @@
   .box,.tw,figure.slot{break-inside:avoid;border-color:#bbb}
   a{color:#000;text-decoration:none}
   .two{grid-template-columns:1fr 1fr}
+  /* 対応表：印刷では閉じた項目も中身を出す */
+  .aus-neg details::details-content{content-visibility:visible!important;block-size:auto!important}
+  .aus-neg summary::after{content:none!important}
 }
