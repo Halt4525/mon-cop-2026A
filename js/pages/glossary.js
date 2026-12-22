@@ -3,7 +3,7 @@ MUN.boot("glossary", function (d) {
   var M = MUN, g = d.glossary || [];
   var kinds = [];
   g.forEach(function (x) { if (x["種類"] && kinds.indexOf(x["種類"]) < 0) kinds.push(x["種類"]); });
-  var h = '<h1 class="ptitle">キーワード</h1><p>全体の動画で使った' + g.length + "語です。会議中にさっと確かめるときに使えます。</p>" +
+  var h = '<h1 class="ptitle">キーワード</h1><p>会議ガイドとこのサイトで使うキーワード' + g.length + "語です。会議中にさっと確かめるときに使えます。</p>" +
     '<div class="filters" id="gf"><div class="row"><span class="lbl">種類</span>' +
     kinds.map(function (k) { return '<button type="button" data-v="' + M.esc(k) + '" aria-pressed="false">' + M.esc(k) + "</button>"; }).join("") +
     '<button type="button" id="greset">すべて</button></div><div class="row"><span class="lbl">絞り込み</span><input type="search" id="gq" class="gq" placeholder="例：オーバーシュート" aria-label="キーワードを絞り込む"></div></div><div class="gloss" id="gl">' +

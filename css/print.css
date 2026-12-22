@@ -1,4 +1,4 @@
-/* 印刷用：国別ページは「交渉での立場」タブだけを1〜2枚にまとめる */
+/* 印刷用：国別ページは「いま開いているタブ」だけを印刷する（準備シートも印刷できる。D-27） */
 @media print{
   @page{size:A4;margin:12mm}
   body{font-size:10.5pt;line-height:1.5;background:#fff;color:#000}
@@ -9,8 +9,12 @@
   h3{font-size:11pt;margin:8pt 0 3pt;color:#000}
   .c-head .flag{font-size:28pt}
   .c-head h1{font-size:20pt}
-  body.country .tabpanel{display:none!important}
-  body.country .tabpanel[data-tab=stance]{display:block!important}
+  body.country .tabpanel[hidden]{display:none!important}
+  body.country .tabpanel:not([hidden]){display:block!important}
+  .pagetop,.cstrip,.meeting,.intoc,ul.deep-toc,.quickjump,.skip,.tw-hint,.loader{display:none!important}
+  .tw{overflow:visible}
+  .tw table{min-width:0!important}
+  .tw.scrollx td:first-child,.tw.scrollx th:first-child{position:static!important;box-shadow:none!important}
   .claim{background:none;border-left:2pt solid #666;padding:3pt 8pt}
   .ph{background:none;border:none;padding:0;color:#555}
   .box,.tw,figure.slot{break-inside:avoid;border-color:#bbb}

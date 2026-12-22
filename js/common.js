@@ -4,40 +4,43 @@
   "use strict";
 
   var PAGES = [
-    { href: "index.html", name: "トップ", key: "index", words: "早見表 13か国 4分類 入門動画 COP31" },
-    { href: "basics.html", name: "議題の基礎", key: "basics", words: "配布資料 オーバーシュート 1.5℃ CO2除去 気象 科学 COP31 最新" },
+    { href: "index.html", name: "トップ", key: "index", words: "早見表 13か国 国の性格 4分類 入門動画" },
+    { href: "index.html#meeting", name: "会議で使う", key: "meeting", words: "会議中 早見表 スピーチ原稿メモ 交渉での立場 担当国 一番強いカード" },
+    { href: "basics.html", name: "議題の基礎", key: "basics", words: "配布資料 オーバーシュート 1.5℃ CO2除去 気象 科学" },
+    { href: "additional.html", name: "COP28と科学", key: "additional", words: "COP28の結果と科学 2023年時点 COP28 ドバイ UAEコンセンサス グローバル・ストックテイク GST 損失と損害基金 世界の適応目標 科学の数字 追加情報" },
     { href: "data.html", name: "データ比較", key: "data", words: "ランキング 累積排出 年間排出 一人あたり 削減 除去 方法" },
-    { href: "conflicts.html", name: "対立軸と派閥", key: "conflicts", words: "2軸 交渉グループ 派閥 主戦場 落としどころ" },
-    { href: "country.html", name: "13か国", key: "country", words: "国別 基本情報 立場" },
+    { href: "conflicts.html", name: "対立軸と派閥", key: "conflicts", words: "2軸 交渉グループ 交渉の派閥 主戦場 落としどころ" },
+    { href: "country.html", name: "13か国", key: "country", words: "国別 基本情報 立場 準備シート" },
     { href: "videos.html", name: "動画", key: "videos", words: "動画 入門編 解説" },
     { href: "glossary.html", name: "キーワード", key: "glossary", words: "用語 キーワード" },
     { href: "sources.html", name: "出典", key: "sources", words: "出典 参考文献" }
   ];
 
   /* データの読み込み
-     ・サーバー（GitHub Pages など）では data/*.json を読みます。
-     ・HTMLをダブルクリックで開いたとき（file://）は、ブラウザがJSONの読み込みを止めるので、
-       同じ中身の data/*.js（window.MUN_DATA）を使います。data/*.js は make_data_js で作り直します。 */
+     ・どのページも data/*.js（window.MUN_DATA）だけを使います（.json は読みません。二重に読まないため）。
+       ダブルクリックで開いたとき（file://）も、GitHub Pages でも同じ方法で動きます。
+     ・各HTMLには、そのページで使う data/*.js だけを <script> で書いてあります。
+       足りないもの（例：検索で使う prep）は、必要になったときにここで後から読み込みます。
+     ・data/*.json を直したら、必ず make_data_js（tools/make_data_js.py）で data/*.js を作り直してください。 */
+  /* 情報の時点（HALTさんの決定：議論はCOP28までの情報で行う） */
+  var ASOF = "2023年12月13日（COP28閉幕日）";
   var cache = {};
   var LOCAL = location.protocol === "file:";
-  function fromJS(name) {
-    var d = window.MUN_DATA && window.MUN_DATA[name];
-    if (d === undefined) throw new Error("data/" + name + ".js が見つかりません。make_data_js を実行してください。");
-    return d;
-  }
   function loadJSON(name) {
     if (!cache[name]) {
-      if (LOCAL) {
-        cache[name] = new Promise(function (ok) { ok(fromJS(name)); });
-      } else {
-        cache[name] = fetch("data/" + name + ".json", { cache: "no-cache" }).then(function (r) {
-          if (!r.ok) throw new Error(name + ".json を読み込めませんでした（" + r.status + "）");
-          return r.json();
-        }).catch(function (err) {
-          if (window.MUN_DATA && window.MUN_DATA[name] !== undefined) return window.MUN_DATA[name];
-          throw err;
-        });
-      }
+      cache[name] = new Promise(function (ok, ng) {
+        var D = window.MUN_DATA;
+        if (D && D[name] !== undefined) { ok(D[name]); return; }
+        var sc = document.createElement("script");
+        sc.src = "data/" + name + ".js";
+        sc.onload = function () {
+          var d = window.MUN_DATA && window.MUN_DATA[name];
+          if (d === undefined) ng(new Error("data/" + name + ".js の中身が読めませんでした。make_data_js を実行してください。"));
+          else ok(d);
+        };
+        sc.onerror = function () { ng(new Error("data/" + name + ".js が見つかりません。make_data_js を実行してください。")); };
+        document.head.appendChild(sc);
+      });
     }
     return cache[name];
   }
@@ -64,6 +67,12 @@
     h = h.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
     h = h.replace(/\{\{([^{}]*)\}\}/g, '<span class="ph" title="まだ書いていない所">$1</span>');
     h = h.replace(/^【追加情報】/, '<span class="badge b-add">追加情報</span> ');
+    /* 準備シートの【COP28】（COP28の結果。2023年12月13日まで）も、ほかのページと同じ印にそろえる。
+       議論はCOP28までの情報で行うので、COP29以降の印（【COP31】など）は置き換えない（残っていたらデータを直す） */
+    h = h.replace(/【COP28】/g, '<span class="badge b-add">COP28の結果</span> ');
+    /* 会議ガイドのアウトオブアジェンダ（議論の対象にしない話題）に当たりそうな所の印。
+       データには「※アウトオブアジェンダ②」のように書く。押すと議題の基礎の一覧へ */
+    h = h.replace(/※アウトオブアジェンダ([①②③④⑤](?:[・、][①②③④⑤])*)/g, '<a class="ooa" href="basics.html#ooa" title="会議では議論の対象にしない話題（会議ガイド）">※アウトオブアジェンダ$1</a>');
     return h;
   }
   function plain(s) { return String(s || "").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\*\*/g, ""); }
@@ -108,22 +117,31 @@
     if (!b) return;
     var tbl = b.closest("table"), col = +b.getAttribute("data-col");
     var dir = b.getAttribute("data-dir") === "asc" ? "desc" : "asc";
-    tbl.querySelectorAll("button.sort").forEach(function (x) { x.removeAttribute("data-dir"); });
+    tbl.querySelectorAll("button.sort").forEach(function (x) { x.removeAttribute("data-dir"); x.parentNode.removeAttribute("aria-sort"); });
     b.setAttribute("data-dir", dir);
+    b.parentNode.setAttribute("aria-sort", dir === "asc" ? "ascending" : "descending");
     var body = tbl.tBodies[0], rows = Array.prototype.slice.call(body.rows);
+    function txt(r) { return r.cells[col] ? r.cells[col].textContent.trim() : ""; }
     function num(r) {
-      var s = (r.cells[col] ? r.cells[col].textContent : "").replace(/,/g, "");
-      var m = s.match(/-?\d+(\.\d+)?/);
-      return m ? parseFloat(m[0]) : null;
+      var m = txt(r).replace(/,/g, "").match(/^[^\d\-]{0,3}(-?\d+(\.\d+)?)/);
+      return m ? parseFloat(m[1]) : null;
     }
-    rows.sort(function (a, b2) {
+    /* 「世界全体」などの合計の行は並べ替えず、いちばん下に置く */
+    function total(r) { return /^(世界全体|世界|合計|世界平均)/.test(r.cells[0] ? r.cells[0].textContent.trim() : ""); }
+    var fixed = rows.filter(total), moving = rows.filter(function (r) { return !total(r); });
+    var numeric = moving.filter(function (r) { return num(r) !== null; }).length >= moving.length / 2;
+    moving.sort(function (a, b2) {
+      if (!numeric) {
+        var c = txt(a).localeCompare(txt(b2), "ja");
+        return dir === "asc" ? c : -c;
+      }
       var x = num(a), y = num(b2);
       if (x === null && y === null) return 0;
       if (x === null) return 1;
       if (y === null) return -1;
       return dir === "asc" ? x - y : y - x;
     });
-    rows.forEach(function (r) { body.appendChild(r); });
+    moving.concat(fixed).forEach(function (r) { body.appendChild(r); });
   }
 
   /* 本文のブロック：文字列＝段落、{"箇条書き"}、{"番号"}、{"表"}、{"見出し"}、{"小見出し"}、{"図"}、{"追加情報"} */
@@ -137,7 +155,7 @@
       if (b["箇条書き"]) return "<ul>" + b["箇条書き"].map(function (x) { return "<li>" + md(x) + "</li>"; }).join("") + "</ul>";
       if (b["番号"]) return "<ol>" + b["番号"].map(function (x) { return "<li>" + md(x) + "</li>"; }).join("") + "</ol>";
       if (b["表"]) return table(b["表"], { sort: !!b["並べ替え"] });
-      if (b["見出し"]) return "<h3>" + md(b["見出し"]) + "</h3>";
+      if (b["見出し"]) return "<h3" + (b.id ? ' id="' + esc(b.id) + '"' : "") + ">" + md(b["見出し"]) + "</h3>";
       if (b["小見出し"]) return "<h4>" + md(b["小見出し"]) + "</h4>";
       if (b["図"]) return '<figure class="slot"><img src="' + esc(b["図"]) + '" alt="' + esc(plain(b["説明"] || "図")) + '" loading="lazy"><figcaption>' + md(b["説明"]) + "</figcaption></figure>";
       if (b["追加情報"]) return addInfo(b["追加情報"], b["題"]);
@@ -152,10 +170,10 @@
       secs.map(function (s) { return '<li><a href="#' + esc(s.id) + '">' + md(s["見出し"]) + "</a></li>"; }).join("") + "</ol></nav>";
   }
 
-  /* ガイドの後に調べた情報。出典と年を必ず添える */
+  /* ガイドに加えて調べた情報（2023年12月13日＝COP28閉幕日までに出たもの）。出典と年を必ず添える */
   function addInfo(items, title) {
     if (!items || !items.length) return "";
-    return '<div class="addinfo"><div class="addinfo-h"><span class="badge b-add">追加情報</span> ' + esc(title || "ガイドの後に調べたこと") + "</div><ul>" +
+    return '<div class="addinfo"><div class="addinfo-h"><span class="badge b-add">追加情報</span> ' + esc(title || "ガイドに加えて調べたこと（2023年12月まで）") + "</div><ul>" +
       items.map(function (x) {
         var u = safeURL(x["URL"]);
         var src = u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(x["出典名"]) + "</a>" : esc(x["出典名"] || "出典未記入");
@@ -195,8 +213,9 @@
     var uid = "v" + (++vid);
     var ext = extEmbed(v["外部URL"]), file = localOK(v["動画ファイル"]), poster = localOK(v["サムネイル"]);
     var label = esc(v["タイトル"] || "動画");
-    var bg = poster ? ' style="background-image:url(\'' + esc(poster) + '\')"' : "";
-    var cover = '<button type="button" class="vcover" data-play="' + uid + '" aria-label="' + label + 'を再生"' + bg + '><span class="vplay" aria-hidden="true"></span><span class="vlen">▶ 再生' + (v["長さ"] ? "（" + esc(v["長さ"]) + "）" : "") + "</span></button>";
+    /* サムネイルは <img loading="lazy">（画面に近づいてから読み込む） */
+    var bg = poster ? '<img class="vposter" src="' + esc(poster) + '" alt="" loading="lazy" decoding="async">' : "";
+    var cover = '<button type="button" class="vcover" data-play="' + uid + '" aria-label="' + label + 'を再生">' + bg + '<span class="vplay" aria-hidden="true"></span><span class="vlen">▶ 再生' + (v["長さ"] ? "（" + esc(v["長さ"]) + "）" : "") + "</span></button>";
     if (ext) return '<div class="player" id="' + uid + '" data-embed="' + esc(ext) + '" data-title="' + label + '">' + cover + "</div>";
     if (file) return '<div class="player" id="' + uid + '"><video src="' + esc(file) + '"' + (poster ? ' poster="' + esc(poster) + '"' : "") +
       ' controls preload="none" playsinline></video>' + cover + "</div>";
@@ -218,12 +237,19 @@
     var p = v.play();
     if (p && p.catch) p.catch(function () {});
   }
+  /* 音の表示。videos.json の "音声" に「字幕＋ナレーション」「無音」などの文字があればそれを出す。
+     なければ従来どおり "字幕のみ" が false でないとき「字幕のみ（音声なし）」 */
+  function audioBadge(v) {
+    var a = v["音声"] || v["音声の表示"];
+    if (typeof a === "string" && !isEmpty(a)) return '<span class="badge b-approx">' + esc(a) + "</span>";
+    return v["字幕のみ"] !== false ? '<span class="badge b-approx">字幕のみ（音声なし）</span>' : "";
+  }
   function videoBlock(v, opt) {
     opt = opt || {};
     if (!v) return '<p class="empty">動画のデータがありません。</p>';
     var h = '<div class="video">' + (opt.noTitle ? "" : "<h3>" + md(v["タイトル"]) + "</h3>") + player(v);
     h += '<div class="vmeta"><span>長さ：' + esc(v["長さ"] || "（未記入）") + "</span><span>情報の時点：" + esc(v["情報の時点"] || "（未記入）") + "</span>" +
-      (v["字幕のみ"] !== false ? '<span class="badge b-approx">字幕のみ（音声なし）</span>' : "") + "</div>";
+      audioBadge(v) + "</div>";
     var rest = "";
     if (v["動画の流れ"] && v["動画の流れ"].length) rest += "<h4>動画の流れ</h4><ol class=\"flow\">" + v["動画の流れ"].map(function (s) { return "<li>" + md(s) + "</li>"; }).join("") + "</ol>";
     if (!isEmpty(v["確かめる数字"])) rest += "<h4>動画で使った数字</h4><p class=\"small\">" + md(v["確かめる数字"]) + "</p>";
@@ -234,113 +260,481 @@
 
   /* ヘッダー・ナビ・フッター */
   function shell(active, site) {
+    var skip = document.createElement("a");
+    skip.className = "skip";
+    skip.href = "#main";
+    skip.textContent = "本文へ移動";
     var head = document.createElement("header");
     head.className = "site-head";
     head.innerHTML = '<div class="wrap"><a class="brand" href="index.html"><span class="dot" aria-hidden="true"></span>' + esc(site["サイト名"]) + "</a>" +
       '<div class="search no-print" role="search"><label class="search-box" for="q"><svg class="search-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>' +
-      '<span class="search-lbl">検索</span><input type="search" id="q" placeholder="国名・キーワード" aria-label="サイト内を検索（国名・キーワード）" autocomplete="off" enterkeyhint="search"></label>' +
-      '<div class="search-res" id="qres" role="listbox" aria-label="検索結果"></div></div></div>';
+      '<span class="search-lbl">検索</span><input type="search" id="q" placeholder="国名・キーワード・本文" aria-label="サイト内を検索（国名・キーワード・本文）" aria-describedby="qstat" aria-controls="qres" autocomplete="off" enterkeyhint="search"></label>' +
+      '<div class="search-res" id="qres" aria-label="検索結果"></div><span class="vh" id="qstat" aria-live="polite"></span></div></div>';
     var nav = document.createElement("nav");
     nav.className = "main";
     nav.setAttribute("aria-label", "ページ");
     nav.innerHTML = '<div class="wrap">' + PAGES.map(function (p) {
-      return '<a href="' + p.href + '"' + (p.key === active ? ' class="on" aria-current="page"' : "") + ">" + p.name + "</a>";
+      return '<a href="' + p.href + '"' + (p.key === active ? ' class="on" aria-current="page"' : "") + (p.key === "meeting" ? ' class="meet"' : "") + ">" + p.name + "</a>";
     }).join("") + "</div>";
     document.body.insertBefore(nav, document.body.firstChild);
     document.body.insertBefore(head, nav);
+    document.body.insertBefore(skip, head);
+    /* スマホでナビを横にスクロールするとき、今いるページを見える位置に寄せる */
+    var on = nav.querySelector("a.on"), box = nav.querySelector(".wrap");
+    if (on && box && box.scrollWidth > box.clientWidth) box.scrollLeft = Math.max(0, on.offsetLeft - (box.clientWidth - on.offsetWidth) / 2);
     var foot = document.createElement("footer");
     foot.className = "site-foot";
-    foot.innerHTML = '<div class="wrap">' + esc(site["サイト名"]) + "　／　議題：" + esc(site["議題"]) + "<br>情報の時点：" + esc(site["情報の時点"]) +
-      (LOCAL ? '<p class="meta">パソコン上で開いています（data/*.js から表示）。JSONを書き換えたら make_data_js を実行してください。</p>' : "") +
-      "<p>各国の立場は「その国の主張」として紹介しています。特定の政治家や政党を評価するものではありません。数値には年と出典を添えています。ガイドの後に調べたことには「追加情報」の印を付けています。</p></div>";
+    foot.innerHTML = '<div class="wrap">' + esc(site["サイト名"]) + "　／　議題：" + esc(site["議題"]) + "<br>情報の時点：" + ASOF +
+      "<p>議論はCOP28（2023年12月13日閉幕）までの情報で行います。2024〜2026年のできごとや数字は、議論の土台にせず「（参考・年：…）」のように（）で閉じて示しています。" +
+      "各国の立場は「その国の主張」として紹介しています。特定の政治家や政党を評価するものではありません。数値には年と出典を添えています。ガイドに加えて調べたことには「追加情報」の印を付けています。</p></div>";
     document.body.appendChild(foot);
   }
 
+  /* 検索：国名・キーワード・ページ名・見出しに加えて、本文（議題の基礎・対立軸・COP28の結果と科学・各国のページ・準備シート・データ）も探す。
+     空白で区切った複数の語は「すべて含む」で探す。 */
+  function textOf(b, out) {
+    if (b == null) return out;
+    if (typeof b === "string") { out.push(plain(b)); return out; }
+    if (Array.isArray(b)) { b.forEach(function (x) { textOf(x, out); }); return out; }
+    if (typeof b === "object") {
+      ["箇条書き", "番号"].forEach(function (k) { if (b[k]) textOf(b[k], out); });
+      if (b["表"]) {
+        var t = b["表"];
+        if (t["表題"]) out.push(plain(t["表題"]));
+        (t["行"] || []).forEach(function (r) { out.push(r.map(plain).join(" ／ ")); });
+      }
+      if (b["文"]) out.push(plain(b["文"]));
+      if (b["説明"] && typeof b["説明"] === "string") out.push(plain(b["説明"]));
+    }
+    return out;
+  }
   function initSearch(site, countries, glossary) {
-    var q = document.getElementById("q"), res = document.getElementById("qres");
+    var q = document.getElementById("q"), res = document.getElementById("qres"), stat = document.getElementById("qstat");
     if (!q) return;
-    var idx = [];
+    var idx = [], extraLoaded = false;
+    /* kind: 0=国・ページ・用語（名前で当たる）、1=見出し、2=本文 */
+    function add(label, sub, href, text, kind) { idx.push({ label: label, sub: sub, href: href, text: text, low: text.toLowerCase(), kind: kind }); }
     countries.forEach(function (c) {
-      idx.push({ label: c["国旗"] + " " + c["国名"], sub: "13か国 ・ " + c["4分類"], href: "country.html#" + c.id,
-        text: [c["国名"], c["正式名"], c.id, c["4分類"], c["ひとこと"]].join(" ") });
+      add(c["国旗"] + " " + c["国名"], "13か国 ・ " + c["4分類"], "country.html#" + c.id, [c["国名"], c["正式名"], c.id, c["4分類"], plain(c["ひとこと"])].join(" "), 0);
     });
     (glossary || []).forEach(function (g, i) {
-      idx.push({ label: g["用語"], sub: "キーワード", href: "glossary.html#term-" + (i + 1), text: g["用語"] + " " + g["意味"] });
+      add(g["用語"], "キーワード", "glossary.html#term-" + (i + 1), g["用語"] + " " + plain(g["意味"]), 0);
     });
-    PAGES.forEach(function (p) { idx.push({ label: p.name, sub: "ページ", href: p.href, text: p.name + " " + p.words }); });
+    PAGES.forEach(function (p) { add(p.name, "ページ", p.href, p.name + " " + p.words, 0); });
+    function body(label, sub, href, blocksArr) {
+      textOf(blocksArr, []).forEach(function (t) { if (t && t.trim()) add(label, sub, href, t, 2); });
+    }
     function secs(list, page, pname) {
       (list || []).forEach(function (s) {
-        idx.push({ label: plain(s["見出し"]), sub: pname, href: page + "#" + s.id, text: plain(s["見出し"]) });
+        add(plain(s["見出し"]), pname, page + "#" + s.id, plain(s["見出し"]), 1);
         (s["内容"] || []).forEach(function (b) {
-          if (b && b["見出し"]) idx.push({ label: plain(b["見出し"]), sub: pname, href: page + "#" + s.id, text: plain(b["見出し"]) });
+          if (b && (b["見出し"] || b["小見出し"])) add(plain(b["見出し"] || b["小見出し"]), pname, page + "#" + s.id, plain(b["見出し"] || b["小見出し"]), 1);
         });
+        body(plain(s["見出し"]), pname, page + "#" + s.id, s["内容"]);
       });
     }
     secs(site["議題の基礎"], "basics.html", "議題の基礎");
     secs(site["対立軸と派閥"], "conflicts.html", "対立軸と派閥");
+    [["COP28", "cop28"], ["最新の科学", "latest"]].forEach(function (k) {
+      var x = site[k[0]];
+      if (!x) return;
+      add(plain(x["見出し"]), "COP28の結果と科学", "additional.html#" + k[1], plain(x["見出し"]), 1);
+      body(plain(x["見出し"]), "COP28の結果と科学", "additional.html#" + k[1], [x["説明"] || ""].concat(x["内容"] || [], x["追加情報"] || []));
+    });
+    body("トップ（結論）", "トップ", "index.html", (site["トップ"] || {})["リード"]);
+    countries.forEach(function (c) {
+      var nm = c["国旗"] + " " + c["国名"];
+      body(nm + "：交渉での立場", "13か国", "country.html#" + c.id, c["交渉での立場"]);
+      if (c["科学の武器"]) body(nm + "：科学の武器", "13か国", "country.html#" + c.id, c["科学の武器"]["内容"]);
+      body(nm + "：追加情報", "13か国", "country.html#" + c.id, c["追加情報"] || []);
+      var bi = c["基本情報"] || {};
+      (bi["基本データ"] || []).forEach(function (r) { add(nm + "：基本データ", "13か国", "country.html#" + c.id + "-info", plain(r["項目"]) + " " + plain(r["値"]), 2); });
+      (bi["セクション"] || []).forEach(function (s) { body(nm + "：" + plain(s["見出し"]), "13か国・基本情報", "country.html#" + c.id + "-info", s["内容"]); });
+      if (c["深掘り"]) (c["深掘り"]["セクション"] || []).forEach(function (s) {
+        add(nm + "：" + plain(s["見出し"]), "13か国・深掘り", "country.html#" + c.id + "-deep", plain(s["見出し"]), 1);
+        body(nm + "：" + plain(s["見出し"]), "13か国・深掘り", "country.html#" + c.id + "-deep", s["内容"]);
+      });
+    });
+    /* 準備シートとデータ比較は、検索欄を使い始めたときに読み込む（ふだんのページを軽くするため） */
+    function loadExtra() {
+      if (extraLoaded) return;
+      extraLoaded = true;
+      loadJSON("prep").then(function (p) {
+        var byId = {};
+        countries.forEach(function (c) { byId[c.id] = c; });
+        Object.keys(p["国別"] || {}).forEach(function (id) {
+          var c = byId[id];
+          if (!c) return;
+          var nm = c["国旗"] + " " + c["国名"] + "：準備シート", cur = nm;
+          (p["国別"][id] || []).forEach(function (b) {
+            if (b && (b["見出し"] || b["小見出し"])) {
+              cur = c["国旗"] + " " + c["国名"] + "：" + plain(b["見出し"] || b["小見出し"]);
+              add(cur, "13か国・準備シート", "country.html#" + id + "-prep", cur, 1);
+            } else body(cur, "13か国・準備シート", "country.html#" + id + "-prep", b);
+          });
+        });
+        if (q.value.trim()) run();
+      }).catch(function () {});
+      loadJSON("rankings").then(function (r) {
+        (r["セクション"] || []).forEach(function (s) {
+          add(plain(s["見出し"]), "データ比較", "data.html#" + s.id, plain(s["見出し"]), 1);
+          body(plain(s["見出し"]), "データ比較", "data.html#" + s.id, s["内容"]);
+        });
+        if (q.value.trim()) run();
+      }).catch(function () {});
+    }
+    function terms() { return q.value.trim().toLowerCase().split(/[\s　]+/).filter(Boolean); }
+    function snippet(t, ws) {
+      var low = t.toLowerCase(), i = low.indexOf(ws[0]);
+      var a = Math.max(0, i - 24), s = (a > 0 ? "…" : "") + t.slice(a, a + 80) + (a + 80 < t.length ? "…" : "");
+      var h = esc(s);
+      ws.forEach(function (w) {
+        var ew = esc(w).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        h = h.replace(new RegExp(ew, "gi"), function (m) { return "<mark>" + m + "</mark>"; });
+      });
+      return h;
+    }
+    var last = [];
     function run() {
-      var v = q.value.trim().toLowerCase();
-      if (!v) { res.classList.remove("on"); res.innerHTML = ""; return; }
-      var hits = idx.filter(function (x) { return x.text.toLowerCase().indexOf(v) >= 0; }).slice(0, 12);
-      res.innerHTML = hits.length ? hits.map(function (x) {
-        return '<a href="' + esc(x.href) + '" role="option">' + esc(x.label) + "<small>" + esc(x.sub) + "</small></a>";
-      }).join("") : '<a aria-disabled="true">見つかりませんでした<small>別のことばで試してください</small></a>';
+      var ws = terms();
+      if (!ws.length) { res.classList.remove("on"); res.innerHTML = ""; stat.textContent = ""; q.setAttribute("aria-expanded", "false"); return; }
+      var hits = idx.filter(function (x) { return ws.every(function (w) { return x.low.indexOf(w) >= 0 || x.label.toLowerCase().indexOf(w) >= 0; }); });
+      hits.sort(function (a, b) { return a.kind - b.kind; });
+      /* 同じ行き先・同じ見出しの本文は1件にまとめる */
+      var seen = {}, out = [];
+      hits.forEach(function (x) {
+        var k = x.href + "|" + x.label + "|" + (x.kind === 2 ? "b" : "h");
+        if (seen[k]) return;
+        seen[k] = 1;
+        out.push(x);
+      });
+      var total = out.length;
+      out = out.slice(0, 20);
+      last = out;
+      res.innerHTML = out.length ? out.map(function (x, i) {
+        return '<a href="' + esc(x.href) + '" data-i="' + i + '">' + esc(x.label) + "<small>" + esc(x.sub) + "</small>" +
+          (x.kind === 2 ? '<span class="snip">' + snippet(x.text, ws) + "</span>" : "") + "</a>";
+      }).join("") + (total > out.length ? '<p class="more">ほかに' + (total - out.length) + "件。語を足すとしぼり込めます（空白で区切る）。</p>" : "")
+        : '<p class="none">見つかりませんでした<small>別のことばで試してください（空白で区切ると「すべて含む」で探します）</small></p>';
+      stat.textContent = total ? total + "件見つかりました。下矢印キーで結果に移れます。" : "見つかりませんでした。";
       res.classList.add("on");
+      q.setAttribute("aria-expanded", "true");
+    }
+    function go(a, e) {
+      var x = last[+a.getAttribute("data-i")];
+      var ws = terms();
+      if (!x) return;
+      try { sessionStorage.setItem("mun_find", JSON.stringify({ w: x.kind === 2 ? ws : [], t: Date.now() })); } catch (err) {}
+      var href = x.href, page = href.split("#")[0], here = location.pathname.split("/").pop() || "index.html";
+      if (page === here) {
+        if (e) e.preventDefault();
+        res.classList.remove("on");
+        var hash = href.indexOf("#") >= 0 ? href.slice(href.indexOf("#")) : "";
+        if (hash && hash !== location.hash) location.hash = hash;
+        setTimeout(findTerm, 150);
+      }
     }
     q.addEventListener("input", run);
-    q.addEventListener("focus", run);
+    q.addEventListener("focus", function () { loadExtra(); run(); });
     q.addEventListener("keydown", function (e) {
       if (e.key === "Escape") { q.value = ""; run(); }
-      if (e.key === "Enter") { var a = res.querySelector("a[href]"); if (a) location.href = a.getAttribute("href"); }
+      if (e.key === "ArrowDown") { var f = res.querySelector("a[href]"); if (f) { e.preventDefault(); f.focus(); } }
+      if (e.key === "Enter") { var a = res.querySelector("a[href]"); if (a) { e.preventDefault(); go(a, null); if (res.classList.contains("on")) location.href = a.getAttribute("href"); } }
     });
+    res.addEventListener("keydown", function (e) {
+      var list = Array.prototype.slice.call(res.querySelectorAll("a[href]")), i = list.indexOf(document.activeElement);
+      if (e.key === "ArrowDown" && i < list.length - 1) { e.preventDefault(); list[i + 1].focus(); }
+      if (e.key === "ArrowUp") { e.preventDefault(); if (i > 0) list[i - 1].focus(); else q.focus(); }
+      if (e.key === "Escape") { q.focus(); res.classList.remove("on"); }
+    });
+    res.addEventListener("click", function (e) { var a = e.target.closest("a[href]"); if (a) go(a, e); });
     document.addEventListener("click", function (e) { if (!e.target.closest(".search")) res.classList.remove("on"); });
   }
 
+  /* 検索の結果から来たとき：探した語がある所までスクロールして、少しの間色を付ける */
+  function findTerm() {
+    var f;
+    try { f = JSON.parse(sessionStorage.getItem("mun_find") || "null"); sessionStorage.removeItem("mun_find"); } catch (err) { return; }
+    if (!f || !f.w || !f.w.length || Date.now() - f.t > 15000) return;
+    var main = document.getElementById("main");
+    if (!main) return;
+    var scope = main;
+    var id = decodeURIComponent(location.hash.slice(1));
+    var sec = id && document.getElementById(id);
+    if (sec && main.contains(sec) && sec.tagName === "SECTION") scope = sec;
+    var els = scope.querySelectorAll("p, li, td, th, h2, h3, h4, dd, figcaption");
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+      if (el.closest("[hidden]") || el.closest(".intoc")) continue;
+      var t = el.textContent.toLowerCase();
+      if (f.w.every(function (w) { return t.indexOf(w) >= 0; })) {
+        el.classList.add("found");
+        el.scrollIntoView({ block: "center" });
+        setTimeout(function () { el.classList.remove("found"); }, 3000);
+        return;
+      }
+    }
+  }
+
+  /* 4分類の色：site.json の「色」で上書きできるが、白い文字との差が 4.5:1 に届かない色は使わない（読みにくくなるため） */
+  function lum(hex) {
+    hex = hex.replace("#", "");
+    if (hex.length === 3) hex = hex.replace(/./g, "$&$&");
+    var c = [0, 2, 4].map(function (i) {
+      var v = parseInt(hex.substr(i, 2), 16) / 255;
+      return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+    });
+    return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+  }
   function applyCatColors(site) {
     var map = { "先進国": "--c-developed", "新興排出国": "--c-emerging", "化石燃料生産国": "--c-fossil", "脆弱国": "--c-vulnerable" };
     (site["4分類"] || []).forEach(function (k) {
-      if (map[k["名前"]] && /^#[0-9a-f]{3,8}$/i.test(k["色"] || "")) document.documentElement.style.setProperty(map[k["名前"]], k["色"]);
+      var col = k["色"] || "";
+      if (map[k["名前"]] && /^#([0-9a-f]{3}|[0-9a-f]{6})$/i.test(col) && 1.05 / (lum(col) + 0.05) >= 4.5) document.documentElement.style.setProperty(map[k["名前"]], col);
     });
+  }
+
+  /* 13か国の切り替え帯（トップの最初の画面と、国のページの上） */
+  function countryStrip(countries, active) {
+    var cur = active === "country" ? decodeURIComponent(location.hash.slice(1)).replace(/-(stance|info|prep|deep|video|sources)$/, "") : "";
+    return '<nav class="cstrip" aria-label="13か国へ移動"><div class="cstrip-in">' + countries.map(function (c) {
+      return '<a class="' + catClass(c["4分類"]) + '" href="country.html#' + esc(c.id) + '" data-cid="' + esc(c.id) + '"' + (c.id === cur ? ' aria-current="page"' : "") +
+        '><span class="fl" aria-hidden="true">' + esc(c["国旗"]) + "</span>" + esc(c["国名"]) + "</a>";
+    }).join("") + "</div></nav>";
+  }
+  function markStrip() {
+    var cur = decodeURIComponent(location.hash.slice(1)).replace(/-(stance|info|prep|deep|video|sources)$/, "");
+    document.querySelectorAll(".cstrip a").forEach(function (a) {
+      if (a.getAttribute("data-cid") === cur) {
+        a.setAttribute("aria-current", "page");
+        var box = a.parentNode;
+        if (box.scrollWidth > box.clientWidth) box.scrollLeft = Math.max(0, a.offsetLeft - (box.clientWidth - a.offsetWidth) / 2);
+      } else a.removeAttribute("aria-current");
+    });
+  }
+  /* 会議で使う入口（トップ）：担当国を選ぶと「交渉での立場」「スピーチ原稿メモ」「準備シート」に1回で飛べる。選んだ国はこの端末に覚える */
+  function meetingBox(countries) {
+    var my = "";
+    try { my = localStorage.getItem("mun_my_country") || ""; } catch (err) {}
+    return '<section class="meeting" id="meeting" aria-labelledby="meeting-h"><h2 id="meeting-h">会議で使う</h2>' +
+      '<div class="meet-row"><label for="mycountry" class="meet-lbl">担当国</label><select id="mycountry"><option value="">選んでください</option>' +
+      countries.map(function (c) { return '<option value="' + esc(c.id) + '"' + (c.id === my ? " selected" : "") + ">" + esc(c["国旗"] + " " + c["国名"]) + "</option>"; }).join("") +
+      '</select></div><div class="meet-btns" id="meetbtns"></div>' +
+      '<p class="meet-links"><a class="btn" href="index.html#quick">13か国の早見表</a><a class="btn" href="glossary.html">キーワード</a><a class="btn" href="conflicts.html">対立軸と派閥</a></p></section>';
+  }
+  function meetingButtons() {
+    var sel = document.getElementById("mycountry"), box = document.getElementById("meetbtns");
+    if (!sel || !box) return;
+    var id = sel.value;
+    try { if (id) localStorage.setItem("mun_my_country", id); } catch (err) {}
+    box.innerHTML = id ? '<a class="btn primary" href="country.html#' + esc(id) + '">交渉での立場</a>' +
+      '<a class="btn primary" href="country.html?to=speech#' + esc(id) + '-prep">スピーチ原稿メモ</a>' +
+      '<a class="btn" href="country.html#' + esc(id) + '-prep">準備シート</a>' : '<span class="meta">担当国を選ぶと、交渉での立場とスピーチ原稿メモへのボタンが出ます。</span>';
+  }
+
+  /* 描画のあとの仕上げ（各ページのJSが中身を書きかえるたびに呼ぶ）
+     ・表：スマホで右の列が隠れないように、並べ替えのない表は縦に積む（.stack）。並べ替えの表は1列目を固定して横スクロール。
+     ・数字だけのセルは右寄せ。
+     ・国のページ：各タブの頭に「このタブの目次」、準備シートの「スピーチ原稿メモ」へのボタン。 */
+  var NUMRE = /^[\s約]*[-−+]?[\d,]+(\.\d+)?\s*(%|％|倍|t|トン|億t|万t)?\s*$/;
+  function enhanceTables(root) {
+    root.querySelectorAll("table").forEach(function (t) {
+      if (t.getAttribute("data-enh")) return;
+      t.setAttribute("data-enh", "1");
+      var heads = t.tHead ? Array.prototype.map.call(t.tHead.rows[0].cells, function (c) { return c.textContent.replace(/[⇅▲▼]/g, "").trim(); }) : [];
+      Array.prototype.forEach.call(t.tBodies, function (tb) {
+        Array.prototype.forEach.call(tb.rows, function (r) {
+          Array.prototype.forEach.call(r.cells, function (c, i) {
+            if (!c.hasAttribute("data-l") && heads[i]) c.setAttribute("data-l", heads[i]);
+            if (NUMRE.test(c.textContent)) c.classList.add("num");
+          });
+        });
+      });
+      var w = t.closest(".tw");
+      if (t.classList.contains("sortable")) {
+        if (w) w.classList.add("scrollx");
+        /* 1列目が国名・方法の名前のときは、横にスクロールしても1列目を固定して見せる */
+        if (/^(国|国名|方法|項目|手段|名前)/.test(heads[0] || "")) t.classList.add("stick1");
+      }
+      else if (heads.length >= 2 && !t.classList.contains("nostack")) t.classList.add("stack");
+    });
+    hintScroll(root);
+  }
+  function hintScroll(root) {
+    root.querySelectorAll(".tw.scrollx").forEach(function (w) {
+      var over = w.scrollWidth > w.clientWidth + 4, hint = w.previousElementSibling;
+      var has = hint && hint.classList.contains("tw-hint");
+      if (over && !has) { var p = document.createElement("p"); p.className = "tw-hint"; p.setAttribute("aria-hidden", "true"); p.textContent = "表は横にスクロールできます →"; w.parentNode.insertBefore(p, w); }
+      if (!over && has) hint.parentNode.removeChild(hint);
+    });
+  }
+  var hcount = 0;
+  function jumpTo(el) {
+    if (!el) return;
+    el.scrollIntoView({ block: "start" });
+    if (!el.hasAttribute("tabindex")) el.setAttribute("tabindex", "-1");
+    el.focus({ preventScroll: true });
+  }
+  function enhanceCountry(main) {
+    main.querySelectorAll(".tabpanel").forEach(function (pn) {
+      if (pn.getAttribute("data-enh")) return;
+      pn.setAttribute("data-enh", "1");
+      var hs = Array.prototype.filter.call(pn.querySelectorAll("h2, h3, h4"), function (h) { return !h.closest(".video") && !h.closest(".addinfo"); });
+      hs.forEach(function (h) { if (!h.id) h.id = "h" + (++hcount); });
+      /* 深掘りの見出し一覧（ul.deep-toc）を押せるようにする */
+      pn.querySelectorAll("ul.deep-toc li").forEach(function (li) {
+        var txt = li.textContent.trim(), tgt = null;
+        hs.forEach(function (h) { if (!tgt && h.textContent.trim() === txt) tgt = h; });
+        if (tgt) li.innerHTML = '<button type="button" class="jump" data-jump="' + tgt.id + '">' + esc(txt) + "</button>";
+      });
+      var hasDeepToc = !!pn.querySelector("ul.deep-toc");
+      var major = hs.filter(function (h) { return h.tagName !== "H4" || /^[0-9０-９]/.test(h.textContent.trim()); });
+      if (major.length < 3) major = hs;
+      if (!hasDeepToc && major.length >= 3) {
+        var nav = document.createElement("nav");
+        nav.className = "intoc";
+        nav.setAttribute("aria-label", "このタブの目次");
+        nav.innerHTML = "<b>このタブの目次</b>" + major.map(function (h) {
+          var sp = /スピーチ原稿/.test(h.textContent);
+          return '<button type="button" class="jump' + (sp ? " speech" : "") + '" data-jump="' + h.id + '">' + esc(h.textContent.trim()) + "</button>";
+        }).join("");
+        pn.insertBefore(nav, pn.firstChild);
+      }
+      /* どのタブにも「このタブを印刷する」（交渉での立場のタブには country.js が付けている） */
+      if (!pn.querySelector("#printbtn, [data-print]")) {
+        var pp = document.createElement("p");
+        pp.className = "no-print";
+        pp.innerHTML = '<button type="button" class="btn" data-print="1">このタブを印刷する</button>';
+        pn.appendChild(pp);
+      }
+    });
+    /* 国の見出しの下に「スピーチ原稿メモへ」 */
+    var tabs = main.querySelector(".tabs");
+    if (tabs && !main.querySelector(".quickjump") && main.querySelector("#t-prep")) {
+      var qj = document.createElement("p");
+      qj.className = "quickjump no-print";
+      qj.innerHTML = '<button type="button" class="btn primary" data-speech="1">スピーチ原稿メモへ</button><button type="button" class="btn" data-goto="stance">交渉での立場</button>';
+      tabs.parentNode.insertBefore(qj, tabs);
+    }
+  }
+  function speechTarget() {
+    var pn = document.getElementById("p-prep");
+    if (!pn) return null;
+    var hs = pn.querySelectorAll("h2, h3, h4"), t = null;
+    Array.prototype.forEach.call(hs, function (h) { if (!t && /スピーチ原稿/.test(h.textContent)) t = h; });
+    return t;
+  }
+  function openTab(key) {
+    var b = document.getElementById("t-" + key);
+    if (b && b.getAttribute("aria-selected") !== "true") b.click();
+  }
+  function enhanceClicks(e) {
+    if (e.target.closest("[data-print]")) { try { window.print(); } catch (err) {} return; }
+    var j = e.target.closest("[data-jump]");
+    if (j) { e.preventDefault(); jumpTo(document.getElementById(j.getAttribute("data-jump"))); return; }
+    var sp = e.target.closest("[data-speech]");
+    if (sp) { openTab("prep"); setTimeout(function () { jumpTo(speechTarget()); }, 30); return; }
+    var g = e.target.closest("[data-goto]");
+    if (g) { openTab(g.getAttribute("data-goto")); setTimeout(function () { jumpTo(document.querySelector(".tabs")); }, 30); return; }
+    var cs = e.target.closest(".cstrip a[data-cid]");
+    if (cs && document.body.classList.contains("country")) {
+      /* 国を切り替えても、開いているタブはそのまま */
+      var m = decodeURIComponent(location.hash.slice(1)).match(/-(info|prep|deep|video|sources)$/);
+      if (m) { e.preventDefault(); location.hash = cs.getAttribute("data-cid") + "-" + m[1]; }
+    }
+  }
+  /* タブは左右の矢印キーでも切り替えられるようにする */
+  function tabKeys(e) {
+    var t = e.target.closest && e.target.closest("[role=tab]");
+    if (!t || (e.key !== "ArrowRight" && e.key !== "ArrowLeft")) return;
+    var list = Array.prototype.slice.call(t.parentNode.querySelectorAll("[role=tab]")), i = list.indexOf(t);
+    var n = list[(i + (e.key === "ArrowRight" ? 1 : -1) + list.length) % list.length];
+    e.preventDefault();
+    n.click();
+    n.focus();
+  }
+  var speechDone = false;
+  function enhance(active) {
+    var main = document.getElementById("main");
+    if (!main) return;
+    enhanceTables(main);
+    if (active === "country") {
+      enhanceCountry(main);
+      markStrip();
+      if (!speechDone && /[?&]to=speech/.test(location.search) && document.getElementById("p-prep")) {
+        speechDone = true;
+        setTimeout(function () {
+          jumpTo(speechTarget());
+          if (history.replaceState) history.replaceState(null, "", location.pathname + location.hash);
+        }, 60);
+      }
+    }
   }
 
   function fail(err) {
     var m = document.getElementById("main") || document.body;
     m.innerHTML = '<div class="box"><b>データを読み込めませんでした。</b><p>' + esc(err.message || err) +
-      "</p><p class=\"meta\">パソコンで開いている場合は、mun_site フォルダの make_data_js.bat（Mac は tools/make_data_js.py）を実行してから、もう一度開いてください。</p></div>";
+      "</p><p class=\"meta\">data フォルダの .json を直したときは、mun_site フォルダの make_data_js.bat（Mac は tools/make_data_js.py）を実行して data/*.js を作り直してから、もう一度開いてください。</p></div>";
   }
 
   /* ページの準備：共通データを読んでから、各ページの描画を呼ぶ */
   function boot(active, render) {
     Promise.all([loadJSON("site"), loadJSON("countries"), loadJSON("glossary")]).then(function (r) {
       var site = r[0], countries = r[1], glossary = r[2];
+      /* 情報の時点はCOP28閉幕日（2023年12月13日）に固定（HALTさんの決定）。データ側がまだ古い日付のときも、画面には古い日付を出さない */
+      if (!/2023年12月13日/.test(site["情報の時点"] || "")) site["情報の時点"] = ASOF;
       setCountries(countries);
       applyCatColors(site);
       shell(active, site);
+      var pt = document.getElementById("pagetop");
+      if (pt) {
+        pt.innerHTML = (active === "index" ? '<div class="wrap">' + meetingBox(countries) + "</div>" : "") +
+          '<div class="wrap">' + countryStrip(countries, active) + "</div>";
+        var sel = document.getElementById("mycountry");
+        if (sel) { sel.addEventListener("change", meetingButtons); meetingButtons(); }
+      }
       initSearch(site, countries, glossary);
       document.addEventListener("click", playHandler);
       document.addEventListener("click", sortHandler);
+      document.addEventListener("click", enhanceClicks);
+      document.addEventListener("keydown", tabKeys);
+      var main = document.getElementById("main");
+      if (main && window.MutationObserver) {
+        var pend = false;
+        new MutationObserver(function () {
+          if (pend) return;
+          pend = true;
+          (window.requestAnimationFrame || setTimeout)(function () { pend = false; enhance(active); });
+        }).observe(main, { childList: true, subtree: true });
+      }
+      window.addEventListener("resize", function () { var m = document.getElementById("main"); if (m) hintScroll(m); });
+      if (active === "country") window.addEventListener("hashchange", function () { setTimeout(findTerm, 120); });
       return render({ site: site, countries: countries, glossary: glossary });
     }).then(function () {
+      enhance(active);
       hideLoader();
       var id = decodeURIComponent(location.hash.slice(1));
       if (id && active !== "country") { var el = document.getElementById(id); if (el) el.scrollIntoView(); }
+      setTimeout(findTerm, 120);
     }).catch(function (err) { hideLoader(); fail(err); });
   }
 
-  /* ローディング画面：読み込みが終わったら消す（短すぎると一瞬だけ光るので、最低0.9秒は見せる） */
+  /* ローディング画面：1日の最初の1回だけ見せる（判定はHTMLの<head>の小さなスクリプト）。
+     見せるときは一瞬で消えないよう最低0.8秒、2回目以降と「動きを減らす」設定のときはすぐ消す。 */
   var T0 = Date.now();
   function hideLoader() {
     var el = document.getElementById("loader");
     if (!el) return;
+    var quick = /\bno-loader\b/.test(document.documentElement.className);
     setTimeout(function () {
       el.classList.add("done");
-      setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 600);
-    }, Math.max(0, 900 - (Date.now() - T0)));
+      setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, quick ? 0 : 350);
+    }, quick ? 0 : Math.max(0, 800 - (Date.now() - T0)));
   }
 
   window.MUN = {
     boot: boot, loadJSON: loadJSON, esc: esc, md: md, plain: plain, isEmpty: isEmpty, safeURL: safeURL,
     table: table, blocks: blocks, section: section, toc: toc, addInfo: addInfo, sourceList: sourceList,
-    countryLink: countryLink, catClass: catClass, videoBlock: videoBlock
+    countryLink: countryLink, catClass: catClass, videoBlock: videoBlock, ASOF: ASOF, enhance: function () { enhance(document.body.className.split(" ")[0]); }
   };
 })();

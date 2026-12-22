@@ -10,9 +10,16 @@ MUN.boot("index", function (d) {
 
     var h = "<h2>結論</h2>" + M.blocks(top["リード"] || []);
 
+    var g = site["会議ガイド"], ooa = [];
+    (g && g["内容"] || []).forEach(function (b) { if (b && b["表"] && b["表"]["列"][0] === "番号") ooa = b["表"]["行"]; });
+    if (g) h += '<section class="guidebox" id="guide"><span class="lbl">最優先</span><h2>会議ガイドの決まり</h2>' +
+      "<p>議場は<strong>COP28（2023年11月30日〜12月12日、ドバイ）</strong>。論点は<strong>①「1.5℃目標」の達成に向けた手段</strong>と<strong>②ロス＆ダメージ基金</strong>。議論は2023年まで（COP28まで）の情勢・政策で行い、2024〜2026年のデータは（）で閉じて参考にとどめます。</p>" +
+      "<p><strong>アウトオブアジェンダ（議論の対象にしない話題）</strong></p><ol>" +
+      ooa.map(function (r) { return "<li>" + M.md(r[1]) + "</li>"; }).join("") + "</ol>" +
+      '<p class="meta">サイトの中でこれに当たりそうな所には <a class="ooa" href="basics.html#ooa">※アウトオブアジェンダ</a> の印があります。<a href="basics.html#guide">ガイドの論点と言い換えの例を見る</a></p></section>';
+
     h += '<div class="two">' +
-      '<a class="box" href="basics.html#cop31"><span class="badge b-add">追加情報</span><h4>COP31で起きたこと</h4><span class="meta">ガイドの後（2026年11月9日〜12月）のできごと</span></a>' +
-      '<a class="box" href="basics.html#latest"><span class="badge b-add">追加情報</span><h4>最新の科学の数字</h4><span class="meta">2026年9〜12月に出た報告書</span></a>' +
+      '<a class="box" href="additional.html"><h4>COP28で決まったことと科学</h4><span class="meta">2023年12月時点の結果と数字</span></a>' +
       '<a class="box" href="conflicts.html"><h4>対立軸と派閥</h4><span class="meta">誰と組み、誰とぶつかるか</span></a></div>';
 
     h += "<h2>まずは全体の動画から</h2>" + M.videoBlock(videos["全体の動画"], { collapse: true }) + '<p><a href="videos.html">13か国の動画一覧へ</a></p>';

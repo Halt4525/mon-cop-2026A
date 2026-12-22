@@ -23,7 +23,7 @@ MUN.boot("country", function (d) {
       var h = '<p class="note-claim">このタブは「' + M.esc(c["国名"]) + "の主張」をまとめたものです。</p>" + M.blocks(c["交渉での立場"]);
       var w = c["科学の武器"];
       if (w) h += "<h3>科学の武器：" + M.md(w["見出し"]) + "</h3>" + M.blocks(w["内容"]);
-      h += M.addInfo(c["追加情報"], "COP31とその後（ガイドの後に調べたこと）");
+      h += M.addInfo(c["追加情報"], "COP28での動きと、その後の参考情報");
       h += '<p class="no-print"><button type="button" class="btn" id="printbtn">このタブを印刷する</button> <span class="meta" id="printmsg"></span></p>';
       return h;
     }
@@ -85,7 +85,7 @@ MUN.boot("country", function (d) {
       h += '<dl class="facts"><div><dt>1.5℃・化石燃料フェーズアウト</dt><dd>' + (M.md(q["1.5℃・化石燃料フェーズアウトへの姿勢"]) || none("")) + "</dd></div>" +
         "<div><dt>一番強いカード</dt><dd>" + (M.md(q["一番強いカード"]) || none("")) + "</dd></div>" +
         "<div><dt>担当の難しさ（目安）</dt><dd>" + (M.md(q["担当の難しさ"]) || none("")) + "</dd></div></dl>";
-      h += '<p class="page-asof">情報の時点：' + M.esc(c["情報の時点"]) + "（「追加情報」の印はその後に調べたこと）</p>";
+      h += '<p class="page-asof">情報の時点：' + M.esc(c["情報の時点"]) + "（「追加情報」の印はガイドに加えて調べたこと）</p>";
       var tabs = TABS.filter(function (tb) { return !tb.only || c[tb.only]; });
       if (!tabs.some(function (tb) { return tb.key === p.tab; })) p.tab = "stance";
       h += '<div class="tabs" role="tablist">' + tabs.map(function (tb) {
