@@ -384,3 +384,26 @@ a.ooa:hover,a.ooa:focus{text-decoration:underline}
 .guidebox h2{margin-top:0}
 .guidebox ol{margin:.4em 0 .6em 1.4em;padding:0}
 .guidebox .lbl{display:inline-block;background:var(--un-dk);color:#fff;font-weight:800;font-size:12.5px;border-radius:999px;padding:1px 10px;margin-bottom:6px}
+
+/* 専門用語20（キーワードのページ） */
+.t20-jump{display:flex;flex-wrap:wrap;gap:8px}
+.t20{margin-top:34px;padding-top:8px;border-top:2px solid var(--line)}
+.t20 h2{font-size:22px;margin:10px 0 6px}
+.t20-ooa{background:#fff8ec;border:1px solid #f1d7ad;border-radius:12px;padding:10px 14px;font-size:15px}
+.t20-nav{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.t20-nav a{display:inline-block;padding:6px 12px;border:1px solid var(--un);border-radius:999px;text-decoration:none;font-weight:700;font-size:14px;background:var(--bg2)}
+.t20-g h3{font-size:19px;margin:26px 0 4px;color:var(--un-dk)}
+.t20-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px}
+.t20-card{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--bg);box-shadow:0 2px 8px rgba(10,60,100,.05);scroll-margin-top:calc(var(--head-h) + 14px)}
+.t20-card header h4{margin:0;font-size:20px;color:var(--un-dk)}
+.t20-full{margin:2px 0 8px;font-size:13px;color:var(--muted)}
+.t20-tag{display:inline-block;vertical-align:middle;font-size:11px;font-weight:700;color:var(--warn);background:#fff3df;border:1px solid #f1d7ad;border-radius:999px;padding:1px 8px}
+.t20-one{margin:0 0 8px;font-weight:700;font-size:16px;background:var(--sky);border-radius:10px;padding:8px 12px}
+.t20-lbl{display:block;font-size:11px;font-weight:700;color:var(--un-dk);letter-spacing:.05em}
+.t20-fig{margin:6px 0 8px;background:var(--bg2);border:1px solid var(--line2);border-radius:10px;padding:6px}
+.t20-fig svg{display:block;width:100%;height:auto;font-family:inherit}
+.t20-card dl{margin:0}
+.t20-card dt{font-size:12px;font-weight:700;color:var(--un-dk);margin-top:8px}
+.t20-card dd{margin:2px 0 0;font-size:15px;line-height:1.75}
+.t20-src{margin:10px 0 0;font-size:12px;color:var(--muted)}
+.t20-card:target{outline:3px solid var(--un)}

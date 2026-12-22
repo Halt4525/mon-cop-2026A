@@ -382,6 +382,15 @@
         });
         if (q.value.trim()) run();
       }).catch(function () {});
+      loadJSON("terms20").then(function (t) {
+        (t["グループ"] || []).forEach(function (g) {
+          (g["用語"] || []).forEach(function (x) {
+            add(x["用語"] + "（専門用語20）", "キーワード", "glossary.html#t20-" + x.id, x["用語"] + " " + x["正式"] + " " + x["一言"], 0);
+            body(x["用語"] + "（専門用語20）", "キーワード", "glossary.html#t20-" + x.id, [x["仕組み"], x["重要"]]);
+          });
+        });
+        if (q.value.trim()) run();
+      }).catch(function () {});
     }
     function terms() { return q.value.trim().toLowerCase().split(/[\s　]+/).filter(Boolean); }
     function snippet(t, ws) {
