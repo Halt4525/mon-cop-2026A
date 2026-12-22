@@ -625,7 +625,11 @@ window.MUN_DATA["countries"] = [
         "名前": "（参考）Harvard EELP：パリ協定の離脱",
         "URL": "https://eelp.law.harvard.edu/tracker/paris-climate-agreement"
       }
-    ]
+    ],
+    "やさしく": {
+      "レベル1": "世界で2番目にCO2を多く出す、お金持ちの大国です。石油もたくさんとれます。「中国など、たくさん出す国もみんなで減らそう」と求めます。",
+      "レベル2": "2021年にパリ協定に戻り、2030年に2005年比50〜52%減の目標を出しました（米国のNDC、2021年4月）。COP28では「排出削減対策のない化石燃料」の段階的廃止を支持しましたが、自国は世界最大の産油国です（2022年、米エネルギー情報局のデータ）。交渉では、中国などにも削減と資金の負担を求めます。"
+    }
   },
   {
     "id": "japan",
@@ -1227,7 +1231,11 @@ window.MUN_DATA["countries"] = [
         "名前": "政府広報：ひまわり",
         "URL": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201701/201701_08_en.html"
       }
-    ]
+    ],
+    "やさしく": {
+      "レベル1": "1.5℃の目標には賛成の国です。でも、電気の多くを石炭やガスを燃やしてつくっています。「国ごとにやり方はいろいろでいい」と求めます。",
+      "レベル2": "2030年度に2013年度比46%減、2050年に実質ゼロ（出す量と吸収する量を差し引きゼロ）が目標です（環境白書・令和5年版）。2023年はG7の議長国として化石燃料の段階的廃止の加速に賛成しましたが、石炭火力をやめる期限は示していません。二国間クレジット（JCM：途上国での削減を自国の成果に数える仕組み）を強みにします。"
+    }
   },
   {
     "id": "germany",
@@ -1261,7 +1269,7 @@ window.MUN_DATA["countries"] = [
       {
         "箇条書き": [
           "強く切るカード：**「全排出国の削減努力」**。特に中国と湾岸産油国に、削減と資金拠出の両方を求める。",
-          "化石燃料の段階的廃止と、再エネ容量3倍（11TW）・省エネ改善率2倍を2030年までの世界目標にするよう要求（[EU理事会：COP28に向けた結論（2023年10月16日）](https://data.consilium.europa.eu/doc/document/ST-14285-2023-INIT/en/pdf)）。",
+          "排出削減対策のない（unabated）化石燃料の世界的な段階的廃止と、再エネ容量3倍（11TW）・省エネ改善率2倍を2030年までの世界目標にするよう要求（[EU理事会：COP28に向けた結論（2023年10月16日）](https://data.consilium.europa.eu/doc/document/ST-14285-2023-INIT/en/pdf)）。",
           "ロス＆ダメージ基金には拠出するが、出し手を広げるべきと主張。EUは「拠出できる立場にある、あらゆる地域のすべてのパートナー」に支援を求めている（[EU理事会：COP28に向けた結論（2023年10月16日）](https://data.consilium.europa.eu/doc/document/ST-14285-2023-INIT/en/pdf)）。"
         ]
       },
@@ -2409,6 +2417,10 @@ window.MUN_DATA["countries"] = [
           ]
         }
       ]
+    },
+    "やさしく": {
+      "レベル1": "環境の取り組みで世界を引っぱろうとする国です。ヨーロッパの国々（EU）とまとまって動きます。「化石燃料は世界中で、少しずつなくそう」と求めます。",
+      "レベル2": "国内の目標は、1990年比で2030年に65%減、2045年に実質ゼロです（気候保護法、2021年改正）。2022年の排出は1990年比40.4%減まで来ました（ドイツ環境庁、2023年3月）。COP28ではEUとして「対策のない化石燃料」の世界的な段階的廃止を求め、中国など排出の多い国にも削減と資金の負担を求めます。"
     }
   },
   {
@@ -2778,7 +2790,7 @@ window.MUN_DATA["countries"] = [
                 ]
               }
             },
-            "参考：配布資料のとおり、京都議定書では1990年比108%まで排出を増やしてよいという、先進国で例外的に甘い目標を得ていました。",
+            "参考：配布資料の表のとおり、京都議定書では1990年比108%まで排出を増やしてよいという甘い目標を得ていました。削減でなく増加を認められた先進国は、ほかにアイスランド（110%）とノルウェー（101%）だけです（[UNFCCC：The Kyoto Protocol（附属書Bの表）](https://unfccc.int/process/the-kyoto-protocol)）。",
             {
               "見出し": "主要なエネルギー構成（発電）"
             },
@@ -2994,7 +3006,11 @@ window.MUN_DATA["countries"] = [
         "名前": "[VOA](https://voanews.com/a/east-asia-pacific_scientists-climate-change-increased-risk-australian-wildfires-3/6185299.html)、[Insurance News](https://www.insurancenews.com.au/local/climate-change-worsens-bushfire-risk-by-30)、[Carbon News](https://www.carbonnews.co.nz/news/35526/australias-2035-climate-targets-on-path-to-net-zero-judged-by-the-experts)、[Commonwealth Roundtable](https://commonwealthroundtable.co.uk/?p=92906)、[350.org](https://350.org/press-release/australia-fails-the-pacific-and-the-world-with-weak-climate-target/?r=US&c=NA)",
         "URL": ""
       }
-    ]
+    ],
+    "やさしく": {
+      "レベル1": "太陽や風でつくる電気を増やそうとしている国です。でも、石炭やガスを外国にたくさん売っています。先進国のグループのまとめ役で、太平洋の島国の声も伝えます。",
+      "レベル2": "目標は2030年に2005年比43%減、発電の再エネを82%にすることです。2022年の再エネは32%でした（気候変動庁、2023年11月）。COP28ではアンブレラ・グループ（EU以外の先進国）の議長として化石燃料の段階的廃止を求めましたが、自国は石炭やLNG（液化天然ガス）の大輸出国です。"
+    }
   },
   {
     "id": "china",
@@ -3584,7 +3600,11 @@ window.MUN_DATA["countries"] = [
         "名前": "（参考）Malay Mail：大気汚染対策の成果",
         "URL": "https://www.malaymail.com/news/world/2026/02/17/chinas-war-on-pollution-shows-progress-yet-smog-hotspots-remain/209469"
       }
-    ]
+    ],
+    "やさしく": {
+      "レベル1": "世界で一番CO2を出している国です。太陽光パネルや電気自動車をつくる量も世界一です。「昔からたくさん出してきた先進国が、先に減らすべきだ」と求めます。",
+      "レベル2": "2022年の排出は156.8億トンで、世界の29.2%です（EDGAR 2023）。CO2の排出のピークを2030年より前に、実質ゼロを2060年より前にするのが目標です（2021年のNDC）。条約の上では「途上国」で、COP28では再エネ3倍には賛成しつつ、化石燃料の段階的廃止は「現実的でない」と慎重でした。"
+    }
   },
   {
     "id": "india",
@@ -4163,7 +4183,11 @@ window.MUN_DATA["countries"] = [
         "名前": "Carbon Brief：累積排出",
         "URL": "https://carbonbrief.org/analysis-which-countries-are-historically-responsible-for-climate-change"
       }
-    ]
+    ],
+    "やさしく": {
+      "レベル1": "人口が世界一の国ですが、一人あたりのCO2はまだ少ないです。「先にたくさん出した国が、先に減らして」と求めます。ケーキの大半を食べた人が、残りも同じように分けようと言うのは不公平、という考えです。",
+      "レベル2": "一人あたりの排出は約2.8トンで、世界平均6.76トンの半分以下です（2022年、EDGAR 2023をもとにした概算）。実質ゼロの目標は2070年です（2021年のCOP26で表明）。1.5℃までに出せるCO2の残り（炭素予算）を公平に分けるべきだとして、石炭の急速な段階的削減に反対し、先進国が先に実質ゼロを、と求めます。"
+    }
   },
   {
     "id": "brazil",
@@ -4186,7 +4210,7 @@ window.MUN_DATA["countries"] = [
       {
         "箇条書き": [
           "アマゾンの森林は世界最大級の炭素の貯蔵庫。森林保護で国際的な資金を呼び込みたい。",
-          "同時に石油の開発を進めている。2023年12月、国営石油会社ペトロブラスの投資計画は31%増とされ、政府はOPECプラスに「オブザーバー」として加わる計画を示した（[ヒューマン・ライツ・ウォッチ（2023年12月14日）](https://www.hrw.org/news/2023/12/14/missing-piece-brazils-climate-pledges)）。（参考・2024年：世界4位の産油国を目指し、アマゾン河口沖の油田開発に批判、[Mongabay](https://news.mongabay.com/2024/11/brazil-calls-for-ambition-at-cop-but-struggles-over-its-own-climate-policy/)）",
+          "同時に石油の開発を進めている。2023年12月、国営石油会社ペトロブラスの投資計画は31%増とされ、政府はOPECプラスに「オブザーバー」として加わる計画を示した（[ヒューマン・ライツ・ウォッチ（2023年12月14日）](https://www.hrw.org/news/2023/12/14/missing-piece-brazils-climate-pledges)）。OPECプラスの協力憲章に2024年1月から加わるという発表は、COP28初日の2023年11月30日で、減産には加わらない見込みと報じられた（[S&P Global（2023年11月30日）](https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/113023-brazil-to-join-opec-in-2024-not-expected-to-adjust-oil-output-delegates)）。（参考・2024年：世界4位の産油国を目指し、アマゾン河口沖の油田開発に批判、[Mongabay](https://news.mongabay.com/2024/11/brazil-calls-for-ambition-at-cop-but-struggles-over-its-own-climate-policy/)）",
           "農業大国でもあり、森林と農地の両立が国内の課題。"
         ]
       },
@@ -4593,7 +4617,7 @@ window.MUN_DATA["countries"] = [
                 "**COP30の議長国（2025年、ベレン）**：COP28で「1.5℃への道筋（ロードマップ）」を掲げ、化石燃料への依存を減らすと表明した（[Carbon Brief：COP28の主な成果（2023年12月13日）](https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/)）。（参考・2026年：COP30で化石燃料からの移行ロードマップを主導したが最終文書に入らず、2026年11月に国連の枠外で公表、[Euronews](https://www.euronews.com/2026/11/04/the-transition-is-inevitable-brazil-releases-first-global-roadmap-for-phasing-out-fossil-f)）",
                 "**熱帯林を守る国への世界的な基金**：COP28で、森林を守り続ける国にお金を払う基金の構想を打ち出した（[ヒューマン・ライツ・ウォッチ（2023年12月14日）](https://www.hrw.org/news/2023/12/14/missing-piece-brazils-climate-pledges)）。（参考・2025年：熱帯林保全基金（TFFF）としてCOP30で発足し、初日に最大55億ドルの拠出が表明された、[Plans for the Planet](https://plansfortheplanet.substack.com/p/tfff-exceeds-expectations-with-55)）",
                 "**BASIC・BRICS**：中国・インド・南アフリカとともにBASICグループとして、先進国の歴史的責任と資金を求める（[BASIC閣僚共同声明（2023年9月20日、中国生態環境部の掲載）](https://www.mee.gov.cn/ywdt/hjywnews/202310/t20231018_1043472.shtml)）。",
-                "**OPECプラスへの接近**：2023年12月、OPECプラスにオブザーバーとして加わる計画を示し、COP28の場で批判された（[ヒューマン・ライツ・ウォッチ（2023年12月14日）](https://www.hrw.org/news/2023/12/14/missing-piece-brazils-climate-pledges)）。"
+                "**OPECプラスへの接近**：COP28初日の2023年11月30日、OPECプラスの協力憲章に2024年1月から加わると発表し（減産には加わらない見込みと報道、[S&P Global](https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/113023-brazil-to-join-opec-in-2024-not-expected-to-adjust-oil-output-delegates)）、政府は「オブザーバー」のような参加と説明したが、COP28の場で批判された（[ヒューマン・ライツ・ウォッチ（2023年12月14日）](https://www.hrw.org/news/2023/12/14/missing-piece-brazils-climate-pledges)）。"
               ]
             }
           ]
@@ -4646,7 +4670,7 @@ window.MUN_DATA["countries"] = [
                 ],
                 "行": [
                   [
-                    "2022年の発電の92%超が再エネで、エネルギー部門はすでに世界トップクラス",
+                    "2022年の発電の再エネは国の電力網（SIN）で92%超、国全体で87.9%（EPE）で、エネルギー部門はすでに世界トップクラス",
                     "石油の開発を進め、OPECプラスへの接近を批判された"
                   ],
                   [
@@ -4764,7 +4788,11 @@ window.MUN_DATA["countries"] = [
         "名前": "Carbon Brief：累積排出",
         "URL": "https://carbonbrief.org/analysis-which-countries-are-historically-responsible-for-climate-change"
       }
-    ]
+    ],
+    "やさしく": {
+      "レベル1": "アマゾンの大きな森がある国です。森を守ることは、CO2を減らすことにつながります。でも、石油をとる量は増やしています。「森を守るお金を、豊かな国も出して」と求めます。",
+      "レベル2": "2023年のアマゾンの森林破壊は9001km²で、前年より22.3%減りました（Agência Brasil、2023年11月10日）。目標は2030年に2005年比53%減と、森林破壊ゼロです（2023年に引き上げ）。2025年のCOP30の議長国で、COP28では「化石燃料への依存を減らす」ことに賛成しつつ、先進国が先に動くよう求めました。"
+    }
   },
   {
     "id": "indonesia",
@@ -5394,7 +5422,11 @@ window.MUN_DATA["countries"] = [
         "名前": "（参考・2024年以降）IEEFA：大統領の脱炭素宣言",
         "URL": "https://ieefa.org/resources/prabowos-ambitious-decarbonization-goal-requires-visionary-project-implementation"
       }
-    ]
+    ],
+    "やさしく": {
+      "レベル1": "たくさんの島からなる国で、海の水位の上昇や大雨の被害を受けやすい国です。一方で、石炭を世界にたくさん売っています。「石炭をやめるのを早めるなら、お金の助けがほしい」と求めます。",
+      "レベル2": "2022年の発電の67%が石炭でした（Climate Action Tracker、2023年12月）。石炭火力は2050年までにやめる方針で、早めるには資金が条件です。2022年11月に先進国グループと「公正なエネルギー移行パートナーシップ（JETP）」で合意し、石炭から再エネへの切りかえに支援を受けます。"
+    }
   },
   {
     "id": "saudi",
@@ -6029,7 +6061,11 @@ window.MUN_DATA["countries"] = [
         "名前": "（参考・2024年以降）Investment Monitor：サウジの交渉姿勢",
         "URL": "https://www.investmentmonitor.ai/?p=119698"
       }
-    ]
+    ],
+    "やさしく": {
+      "レベル1": "石油を売って、国のお金の多くを得ている国です。「石油を使うのをやめよう」という文には反対します。「燃料ではなく、出たCO2を減らせばいい」と言います。会議は全員の賛成で決めるので、1か国の反対でも重いのです。",
+      "レベル2": "2022年は政府収入の約68%が石油からでした（Argaam、Climate Action Tracker）。実質ゼロの目標は2060年です（2021年10月に表明）。COP28では化石燃料を名指しする文言に反対し、「燃料でなく排出を減らせ」（CO2を回収する技術などで排出を減らす）と主張しました。成果文書はコンセンサス（反対がない形の合意）で採択するため、強い交渉力を持ちます。"
+    }
   },
   {
     "id": "nigeria",
@@ -6053,7 +6089,7 @@ window.MUN_DATA["countries"] = [
         "箇条書き": [
           "2023年7〜9月期には、原油が輸出の82.5%を占めた（[Nairametrics/ナイジェリア統計局 2023年12月](https://nairametrics.com/2023/12/06/crude-oil-exports-made-up-82-50-of-nigerias-foreign-trade-in-q3-2023-nbs/)）。化石燃料は国の生命線。（参考・2025年の報道：石油・ガスは政府収入の3分の2、外貨収入の90%（[Argus](https://www.argusmedia.com/en/news-and-insights/latest-market-news/2734465-nigeria-releases-2035-sector-wide-climate-target)）。）",
           "約9000万人（人口のほぼ半分）が電気を使えない。エネルギー移行計画は天然ガスを移行燃料にし、2060年の実質ゼロには総額1.9兆ドル、通常より4100億ドル多い支出が必要と試算した（[Reuters/Engineering News](https://www.engineeringnews.co.za/article/nigeria-seeking-extra-410bn-for-energy-transition-plan-including-gas-2022-08-25)）。",
-          "一方で洪水、北部の砂漠化（資料第3章のサヘル地域に接する）、海岸侵食など、気候変動の被害は深刻。2022年の洪水では少なくとも612人が死亡し、約150万人が家を追われた（[World Weather Attribution 2022年11月](https://www.worldweatherattribution.org/climate-change-exacerbated-heavy-rainfall-leading-to-large-scale-flooding-in-highly-vulnerable-communities-in-west-africa)）。"
+          "一方で洪水、北部の砂漠化（資料第3章のサヘル地域に接する）、海岸侵食など、気候変動の被害は深刻。2022年の洪水では少なくとも612人が死亡し、約150万人が家を追われた（[World Weather Attribution 2022年11月](https://www.worldweatherattribution.org/climate-change-exacerbated-heavy-rainfall-leading-to-large-scale-flooding-in-highly-vulnerable-communities-in-west-africa)。2022年11月時点の数字）。国家緊急事態管理庁（NEMA）の2023年1月のまとめでは、死者662人、避難した人約243万人になった（[Channels TV（2023年1月24日）](https://www.channelstv.com/2023/01/24/flooding-662-killed-2-4m-displaced-in-2022-says-nema/amp/)）。"
         ]
       },
       {
@@ -6062,7 +6098,7 @@ window.MUN_DATA["countries"] = [
       {
         "箇条書き": [
           "**論点①「1.5℃目標」の達成手段（火力発電の範囲・廃絶）**：石油・ガスの廃止には慎重で、ガスは移行燃料として使い続ける立場（[Reuters/Engineering News](https://www.engineeringnews.co.za/article/nigeria-seeking-extra-410bn-for-energy-transition-plan-including-gas-2022-08-25)）。ティヌブ大統領はCOP28で「ガスの燃やし捨てをなくしてメタンを減らす」と約束しつつ、「エネルギーの組み合わせ（energy mix）を重視する」と述べた（[ThisDay 2023年12月3日](https://www.thisdaylive.com/2023/12/03/at-cop28-summit-tinubu-commits-nigeria-to-ending-gas-flaring/)）。廃止の対象を化石燃料全体に広げることには賛成していない（サイトの分析）。",
-          "**論点①（再エネ・資金・削減目標）**：削減目標の大部分（20%→47%）は国際支援が条件（[CAT 2023年7月](https://climateactiontracker.org/countries/nigeria/2023-07-13/targets/)）。アフリカ・グループは移行には資金が「不可欠」と主張した（[Carbon Brief](https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/)）。ティヌブ大統領は先進国に年1000億ドルの気候資金の約束を守るよう求めた（[ThisDay 2023年12月13日](https://thisdaylive.com/index.php/2023/12/13/cop28-honour-100bn-climate-financing-commitment-tinubu-tells-developed-nations)）。",
+          "**論点①（再エネ・資金・削減目標）**：削減目標のうち、自力の20%減を超える分（47%のうち27ポイント）は国際支援が条件（[CAT 2023年7月](https://climateactiontracker.org/countries/nigeria/2023-07-13/targets/)）。アフリカ・グループは移行には資金が「不可欠」と主張した（[Carbon Brief](https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/)）。ティヌブ大統領は先進国に年1000億ドルの気候資金の約束を守るよう求めた（[ThisDay 2023年12月13日](https://thisdaylive.com/index.php/2023/12/13/cop28-honour-100bn-climate-financing-commitment-tinubu-tells-developed-nations)）。",
           "**論点②ロス＆ダメージ基金（支援対象）**：ティヌブ大統領は「ロス＆ダメージ基金を実際に使えるものにする」ことを提案し、アフリカは気候変動の「最前線の被害者」だと訴えた（[ThisDay 2023年12月13日](https://thisdaylive.com/index.php/2023/12/13/cop28-honour-100bn-climate-financing-commitment-tinubu-tells-developed-nations)）。洪水の被害国として、支援対象をすべての途上国に広げる途上国側の主張（[ハインリッヒ・ベル財団](https://www.boell.de/en/2023/11/19/what-know-about-transitional-committees-final-meeting)）に立つのが利益になる（サイトの分析）。",
           "**論点②ロス＆ダメージ基金（拠出源）**：歴史的責任のある先進国が出すべきという途上国の立場（[ハインリッヒ・ベル財団](https://www.boell.de/en/2023/11/19/what-know-about-transitional-committees-final-meeting)）。ナイジェリアは産油国だが、一人あたり排出が少なく、「出す側」には入らないと主張できる（サイトの分析）。"
         ]
@@ -6294,7 +6330,7 @@ window.MUN_DATA["countries"] = [
         },
         {
           "項目": "最近の極端現象",
-          "値": "2022年の洪水で少なくとも612人が死亡、約150万人が家を追われた。温暖化でチャド湖流域の雨季の雨は約80倍起きやすくなったと分析された。（参考・2024年9月：大雨でダムが決壊し、北東部マイドゥグリで約100万人が被災）",
+          "値": "2022年の洪水で少なくとも612人が死亡、約150万人が家を追われた（2022年11月時点。NEMAの2023年1月のまとめでは死者662人、避難した人約243万人）。温暖化でチャド湖流域の雨季の雨は約80倍起きやすくなったと分析された。（参考・2024年9月：大雨でダムが決壊し、北東部マイドゥグリで約100万人が被災）",
           "年": "2022年",
           "出典": [
             {
@@ -6304,6 +6340,10 @@ window.MUN_DATA["countries"] = [
             {
               "名前": "Al Jazeera",
               "URL": "https://www.aljazeera.com/news/2024/9/11/nigeria-floods-affect-one-million-people-after-dam-collapse"
+            },
+            {
+              "名前": "Channels TV：NEMAのまとめ（2023年1月24日）",
+              "URL": "https://www.channelstv.com/2023/01/24/flooding-662-killed-2-4m-displaced-in-2022-says-nema/amp/"
             }
           ],
           "概算": false,
@@ -6364,7 +6404,7 @@ window.MUN_DATA["countries"] = [
                   ],
                   [
                     "洪水",
-                    "2022年に少なくとも612人が死亡、約150万人が家を追われた（[World Weather Attribution](https://www.worldweatherattribution.org/climate-change-exacerbated-heavy-rainfall-leading-to-large-scale-flooding-in-highly-vulnerable-communities-in-west-africa)）。（参考・2024年も年初から9月までに229人が死亡（[Al Jazeera](https://www.aljazeera.com/news/2024/9/11/nigeria-floods-affect-one-million-people-after-dam-collapse)））",
+                    "2022年に少なくとも612人が死亡、約150万人が家を追われた（[World Weather Attribution](https://www.worldweatherattribution.org/climate-change-exacerbated-heavy-rainfall-leading-to-large-scale-flooding-in-highly-vulnerable-communities-in-west-africa)、2022年11月時点）。NEMAの2023年1月のまとめでは死者662人、避難した人約243万人（[Channels TV](https://www.channelstv.com/2023/01/24/flooding-662-killed-2-4m-displaced-in-2022-says-nema/amp/)）。（参考・2024年も年初から9月までに229人が死亡（[Al Jazeera](https://www.aljazeera.com/news/2024/9/11/nigeria-floods-affect-one-million-people-after-dam-collapse)））",
                     "豪雨の強まり、ダムの管理不足、川沿いへの人口集中"
                   ],
                   [
@@ -6485,7 +6525,7 @@ window.MUN_DATA["countries"] = [
             },
             {
               "箇条書き": [
-                "**気候変動法（2021年）**：2060年の実質ゼロを目指し、大統領が議長を務める「国家気候変動評議会」を設けた。アフリカでは先駆的な気候の法律。",
+                "**気候変動法（2021年）**：2050〜2070年の間に実質ゼロを達成する目標を置き（第1条f、[FAOLEX：Climate Change Act 2021](https://faolex.fao.org/docs/pdf/NIG208055.pdf)。2060年はブハリ大統領がCOP26で表明した年と、2022年のエネルギー移行計画の年）、大統領が議長を務める「国家気候変動評議会」を設けた。アフリカでは先駆的な気候の法律。",
                 "**エネルギー移行計画（2022年）**：電気の普及と脱炭素を両立させる計画。ガスを「移行燃料」として使いながら、太陽光を大幅に増やす。",
                 "**燃料補助金の廃止（2023年5月）**：ティヌブ大統領が就任直後にガソリンの補助金を廃止。燃料価格と物価が急上昇した。化石燃料補助金の廃止は気候対策としても評価される。（参考・2026年の報道：政府の支出を年4〜6兆ナイラ減らしたとされる（[Nairametrics](https://nairametrics.com/2026/05/28/tinubunomics3-tinubus-economic-reforms-deliver-stronger-revenues-rising-debt-persistent-hardship/)）。）",
                 "**圧縮天然ガス（CNG）車への転換**：ガソリン車を、国内でとれる安いガスで走る車に替える政策を進めている。",
@@ -6562,7 +6602,7 @@ window.MUN_DATA["countries"] = [
                   ],
                   [
                     "太陽光の条件がよく、若い人口が多い",
-                    "削減目標の大部分が国際支援だのみで、借金の返済負担も重い"
+                    "削減目標の半分あまり（47%のうち27ポイント）が国際支援だのみで、借金の返済負担も重い"
                   ]
                 ]
               }
@@ -6671,7 +6711,11 @@ window.MUN_DATA["countries"] = [
         "名前": "（参考・2024年以降）Carbon Brief：累積排出（2026年）",
         "URL": "https://www.carbonbrief.org/analysis-worlds-biggest-historic-polluter-the-us-is-pulling-out-of-un-climate-treaty/"
       }
-    ]
+    ],
+    "やさしく": {
+      "レベル1": "アフリカで一番石油をとる国です。でも、電気を使えない人が国の半分近くいます。「まずガスを使って、みんなに電気を届けたい」と求めます。",
+      "レベル2": "電気を使えない人は約9000万人で、人口のほぼ半分です（2022年の報道、ロイター）。2023年7〜9月期の輸出の82.5%が原油でした（ナイジェリア統計局）。ガスを移行燃料（再エネに移るまでのつなぎ）として使い続けたいとし、公正な移行とエネルギー貧困の解消を訴えます。2022年には大洪水の被害も受けました（World Weather Attribution）。"
+    }
   },
   {
     "id": "tuvalu",
@@ -7247,7 +7291,11 @@ window.MUN_DATA["countries"] = [
         "名前": "[Wikipedia：ツバルの再生可能エネルギー](https://en.wikipedia.org/wiki/Renewable_energy_in_Tuvalu)、[Wikipedia：ツバルの経済](https://en.wikipedia.org/wiki/Economy_of_Tuvalu)",
         "URL": ""
       }
-    ]
+    ],
+    "やさしく": {
+      "レベル1": "太平洋の小さな島の国です。一番高い所でも、海から約2mしかありません。海の水位が上がると、国がしずんでしまいます。「1.5℃は生き残るための線だ」と求めます。",
+      "レベル2": "国土は約26km²で、最も高い地点でも海抜約2mです（ツバル首相のCOP28演説）。1.5℃に抑えても、海面は今後2000年で2〜3m上がりうるとされます（ICCI：IPCC統合報告書の要約）。化石燃料の世界的な段階的廃止を強く支持し、ロス＆ダメージ基金の支援を必要とする当事者です。"
+    }
   },
   {
     "id": "pakistan",
@@ -7888,7 +7936,11 @@ window.MUN_DATA["countries"] = [
         "名前": "（参考・2024年以降）PIDE：気候脆弱性",
         "URL": "https://pide.org.pk/?p=83308"
       }
-    ]
+    ],
+    "やさしく": {
+      "レベル1": "2022年の大洪水で、国土の3分の1が水につかった国です。CO2はあまり出していないのに、被害は大きいのです。「被害を受けた国を助けるしくみ」を強く求めます。",
+      "レベル2": "2022年の大洪水では1730人以上が亡くなり、3300万人が被災しました（UNDPなど）。世界の排出の約1%なのに、最も気候変動に弱い国の1つです。2022年にはG77（途上国のグループ）の議長国として、COP27でロス＆ダメージ基金の創設を実現させました（Arab News）。"
+    }
   },
   {
     "id": "kenya",
@@ -7911,7 +7963,7 @@ window.MUN_DATA["countries"] = [
       {
         "箇条書き": [
           "2022年の排出は約1.18億トンで、世界の約0.2%（[EDGAR 2023年版](https://edgar.jrc.ec.europa.eu/report_2023)）。それでも干ばつや洪水の被害は大きい。",
-          "2022年後半の発電の87.42%が再エネ（エネルギー・石油規制庁）。大統領が言った「93%」は誤りと検証された（[Africa Check/Polity 2023年9月](https://polity.org.za/article/acs23-verifying-kenyan-president-william-rutos-claims-at-africas-first-climate-summit-2023-09-21)）。大統領は再エネの設備を約3GWから2050年に100GWに増やす構想を示した（[ケニア大統領演説 COP28](https://www.unfccc.int/sites/default/files/resource/KENYA_cop28cmp18cma5_HLS_ENG.pdf)）。（参考・2026年の評価：電力は地熱43%、水力28%、風力14%（[CGS](https://country-ambition.cgs.umd.edu/sites/default/files/2026-08/UMD-CGS%202035%20NDC%20Assessment%20Kenya.pdf)）。地熱でCO2を直接回収する「グレート・カーボン・バレー」構想もある（[MIT Technology Review](https://www.technologyreview.com/2025/12/22/1130153/geothermal-energy-carbon-capture-kenya-climate-solution/amp/)）。）",
+          "2022年後半に国内で発電した電気の87.42%が再エネ（エネルギー・石油規制庁）。大統領が言った「93%」は誤りと検証された（[Africa Check/Polity 2023年9月](https://polity.org.za/article/acs23-verifying-kenyan-president-william-rutos-claims-at-africas-first-climate-summit-2023-09-21)）。大統領は再エネの設備を約3GWから2050年に100GWに増やす構想を示した（[ケニア大統領演説 COP28](https://www.unfccc.int/sites/default/files/resource/KENYA_cop28cmp18cma5_HLS_ENG.pdf)）。（参考・2026年の評価：電力は地熱43%、水力28%、風力14%（[CGS](https://country-ambition.cgs.umd.edu/sites/default/files/2026-08/UMD-CGS%202035%20NDC%20Assessment%20Kenya.pdf)）。地熱でCO2を直接回収する「グレート・カーボン・バレー」構想もある（[MIT Technology Review](https://www.technologyreview.com/2025/12/22/1130153/geothermal-energy-carbon-capture-kenya-climate-solution/amp/)）。）",
           "2023年はアフリカ気候変動首脳委員会（CAHOSCC）の調整役を務め（[ケニア大統領府 2023年2月](https://president.go.ke/wp-content/uploads/OPENING-STATEMENT-BY-H.E.-HON.-WILLIAM-RUTO-PHD-PRESIDENT-OF-THE-REPUBLIC-OF-KENYA-AND-COORDINATOR-OF-THE-COMMITTEE-OF-AFRICAN-HEADS-OF-STATE-AND-GOVERNMENT-ON-CLIMATE-CHANGE-.pdf)）、9月にはナイロビで初のアフリカ気候サミットを開いた。アフリカの代弁者として発言力がある。（参考・炭素クレジットを「次の主要な輸出品」と呼んだ（[Sifted](https://sifted.eu/articles/european-climate-tech-kenya)）。）",
           "債務が重く、国際金融の仕組みそのものを変えたい。"
         ]
@@ -8105,7 +8157,7 @@ window.MUN_DATA["countries"] = [
         },
         {
           "項目": "発電の再エネ比率",
-          "値": "87.42%（2022年後半、エネルギー・石油規制庁）。設備では73.5%。（参考・2026年の評価：地熱43%、水力28%、風力14%）",
+          "値": "87.42%（2022年後半、国内で発電した電気。輸入した電気は含まない。エネルギー・石油規制庁）。設備では73.5%。（参考・2026年の評価：地熱43%、水力28%、風力14%）",
           "年": "2022年",
           "出典": [
             {
@@ -8122,16 +8174,20 @@ window.MUN_DATA["countries"] = [
         },
         {
           "項目": "CATの評価",
-          "値": "（参考・2026年：「ほぼ十分」、13か国の中で最も高い評価）。2023年時点の評価はこの作業では未確認",
-          "年": "（参考）2026年",
+          "値": "「ほぼ十分」（2023年12月時点で最新の2022年5月の評価）。2023年7月に「ほぼ十分」となったナイジェリアと並び、13か国のうちCATが評価している国の中で最も高い評価。（参考・2026年3月の評価も「ほぼ十分」）",
+          "年": "2022年",
           "出典": [
             {
               "名前": "CAT",
-              "URL": "https://climateactiontracker.org/countries/kenya/"
+              "URL": "https://climateactiontracker.org/countries/kenya/2022-05-10/"
+            },
+            {
+              "名前": "CAT（ナイジェリア、2023年7月）",
+              "URL": "https://climateactiontracker.org/countries/nigeria/2023-07-13/targets/"
             }
           ],
           "概算": false,
-          "要確認": true
+          "要確認": false
         },
         {
           "項目": "主な気候リスク",
@@ -8143,7 +8199,7 @@ window.MUN_DATA["countries"] = [
         },
         {
           "項目": "最近の極端現象",
-          "値": "2020〜23年に雨季が5回連続で失敗した40年ぶりの干ばつ。温暖化で少なくとも100倍起きやすくなっていた。2023年11月には一転して大雨で120人が死亡。（参考・2024年3〜6月の大雨で約315人が死亡、約29万人が避難）",
+          "値": "2020年10〜12月から2022年10〜12月まで雨季が5回連続で失敗し（干ばつは2023年初めまで続いた）、40年ぶりの干ばつになった。温暖化で少なくとも100倍起きやすくなっていた。2023年11月には一転して大雨で120人が死亡。（参考・2024年3〜6月の大雨で約315人が死亡、約29万人が避難）",
           "年": "2023年",
           "出典": [
             {
@@ -8510,6 +8566,10 @@ window.MUN_DATA["countries"] = [
         "名前": "（参考・2024年以降）Sifted：炭素クレジットとケニア",
         "URL": "https://sifted.eu/articles/european-climate-tech-kenya"
       }
-    ]
+    ],
+    "やさしく": {
+      "レベル1": "電気の9割近くを、地熱や水の力などでつくる国です。空気からCO2を取り出す工場の場所にもなろうとしています。「アフリカで環境の仕事を増やすお金がほしい」と求めます。",
+      "レベル2": "2022年後半の発電の87.42%が再エネでした（ケニアのエネルギー・石油規制庁）。2023年9月にナイロビで初のアフリカ気候サミットを開き、世界的な炭素税など国際金融の改革を呼びかけました（PBS、2023年9月6日）。化石燃料への依存を大きく減らすことに賛成ですが、資金の支援が条件です。"
+    }
   }
 ];

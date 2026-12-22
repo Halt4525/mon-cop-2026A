@@ -11,6 +11,7 @@
     { href: "data.html", name: "データ比較", key: "data", words: "ランキング 累積排出 年間排出 一人あたり 削減 除去 方法" },
     { href: "conflicts.html", name: "対立軸と派閥", key: "conflicts", words: "2軸 交渉グループ 交渉の派閥 主戦場 落としどころ" },
     { href: "country.html", name: "13か国", key: "country", words: "国別 基本情報 立場 準備シート" },
+    { href: "level45.html", name: "専門の深掘り", key: "level45", words: "難易度4 難易度5 レベル4 レベル5 専門 深掘り 根拠 反論 返し 一言 武器" },
     { href: "australia.html", name: "オーストラリア深掘り", key: "australia", words: "担当国 豪州 本冊 50項目 別冊 COP28での動き 20項目 交渉カード 会議カード スピーチ 成果文書 対応表 用語 略語" },
     { href: "videos.html", name: "動画", key: "videos", words: "動画 入門編 解説" },
     { href: "glossary.html", name: "キーワード", key: "glossary", words: "用語 キーワード" },

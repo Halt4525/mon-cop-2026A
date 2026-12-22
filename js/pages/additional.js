@@ -25,5 +25,14 @@ MUN.boot("additional", function (d) {
     '会議ガイドの決まりとアウトオブアジェンダは<a href="basics.html#guide">議題の基礎</a>の先頭にあります。</p>' + M.toc(secs);
   h += part("cop28", s["COP28"], "（参考）2026年のCOP31で起きたこと");
   h += part("latest", s["最新の科学"], "（参考）2024〜2026年に出た数字");
-  document.getElementById("main").innerHTML = h;
+  var main = document.getElementById("main");
+  main.innerHTML = h;
+  /* 12/23 D：図解。図8-5（タイムライン）を COP28 の節の頭、図8-11（炭素予算）を科学の節の頭に */
+  var G = window.MUNDIAG;
+  if (G) {
+    var h1 = main.querySelector("#cop28 > h2"), h2 = main.querySelector("#latest > h2");
+    if (h1) h1.insertAdjacentHTML("afterend", G.copTimeline(s));
+    if (h2) h2.insertAdjacentHTML("afterend", G.budgetGauge(s));
+    G.init(main);
+  }
 });

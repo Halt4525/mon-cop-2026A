@@ -22,6 +22,10 @@
     ".dg .dg-hold{background:#fff8ea;border:1px dashed #e5b75a;border-radius:10px;padding:8px 12px;font-size:13.5px;margin:10px 0 0;line-height:1.6}",
     ".dg details.dg-read{margin-top:10px;font-size:14.5px}",
     ".dg details.dg-read>summary{cursor:pointer;color:var(--un-dk,#0b6fa4);font-weight:700;min-height:40px;display:flex;align-items:center}",
+    ".dg details>summary{list-style:none}",
+    ".dg details>summary::-webkit-details-marker{display:none}",
+    ".dg details>summary::before{content:'▶';font-size:.75em;margin-right:6px;flex:none}",
+    ".dg details[open]>summary::before{content:'▼'}",
     ".dg details.dg-read ol,.dg details.dg-read ul{margin:6px 0;padding-left:1.4em}",
     ".dg a{color:inherit}",
     /* 箱と矢印（フローチャート） */
@@ -55,6 +59,7 @@
     ".dg-road li{position:relative;text-align:center;padding:0 4px}",
     ".dg-road .stn{position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:var(--bg,#fff);border:4px solid var(--un,#009edb);font-weight:800;color:var(--un-dk,#0b6fa4);text-decoration:none;font-size:15px}",
     ".dg-road li.extra .stn{border-color:#1d9a8a;color:#13685d}",
+    ".dg-road li.guide .stn{border-color:#e0a526;color:#6b4a00;background:#fff3d6}",
     ".dg-road .ttl{display:block;font-size:14px;line-height:1.45;margin-top:6px;font-weight:700}",
     ".dg-road .fig{display:block;font-size:13px;color:var(--muted,#5a7287);margin-top:2px}",
     ".dg-road .sub{margin:14px 0 0;padding:10px 12px;background:var(--bg2,#f1f8fd);border-radius:10px;font-size:14px}",
@@ -78,6 +83,7 @@
     ".dg-os .lab{position:absolute;transform:translate(-50%,-50%);font-size:13.5px;font-weight:800;color:var(--un-dk,#0b6fa4);background:var(--bg,#fff);border:2px solid var(--un,#009edb);border-radius:999px;padding:1px 9px;white-space:nowrap;line-height:1.5}",
     ".dg-os .lab.red{color:#a5281b;border-color:#d9776b}",
     ".dg-os .ax{position:absolute;font-size:13px;color:var(--muted,#5a7287);white-space:nowrap}",
+    ".dg-os .ax2{max-width:760px;margin:2px auto 0;text-align:right;font-size:13px;color:var(--muted,#5a7287)}",
     ".dg-os .key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13.5px;margin:6px 0 0}",
     ".dg-os .key i{display:inline-block;width:22px;height:0;border-top:3px solid var(--un,#009edb);vertical-align:middle;margin-right:5px}",
     ".dg-os .key i.r{height:12px;border:0;background:#f3c9c3}",
@@ -90,7 +96,7 @@
     ".dg-anim .dg-os .area{opacity:0;transition:opacity .4s ease-out .8s}",
     ".dg-anim.dg-in .dg-os path.draw{stroke-dashoffset:0}",
     ".dg-anim.dg-in .dg-os .area{opacity:1}",
-    "@media(max-width:600px){.dg-os .lab.hm{display:none}.dg-os .lab{font-size:13px;padding:0 7px}}",
+    "@media(max-width:600px){.dg-os .lab.hm,.dg-os .ax .hm{display:none}.dg-os .lab{font-size:13px;padding:0 7px}}",
     /* 図8-5 タイムライン */
     ".dg-tl ol.tl{list-style:none;margin:6px 0 0;padding:0 0 0 22px;position:relative}",
     ".dg-tl ol.tl:before{content:'';position:absolute;left:7px;top:6px;bottom:6px;width:4px;border-radius:2px;background:var(--sky,#dcf0fb)}",
@@ -99,12 +105,16 @@
     ".dg-tl li.now{border:2px solid #d0574a;background:#fff4f2}",
     ".dg-tl li.now:before{border-color:#d0574a;background:#d0574a}",
     ".dg-tl li.future{border-style:dashed}",
+    ".dg-tl li small{font-size:13px}",
     ".dg-tl li .when{display:block;font-weight:800;color:var(--un-dk,#0b6fa4);font-size:14px}",
     ".dg-tl li.now .when{color:#a5281b}",
     ".dg-tl .band{margin:8px 0 2px}",
+    ".dg-tl details.dg-refs{margin:4px 0 0;font-size:14.5px}",
+    ".dg-tl details.dg-refs>summary{cursor:pointer;color:var(--muted,#5a7287);font-weight:700;min-height:40px;display:flex;align-items:center}",
+    ".dg-tl details.dg-refs li{color:var(--muted,#5a7287)}",
     ".dg-tl .band .bar{display:flex;height:26px;border-radius:6px;overflow:hidden;font-size:13px;font-weight:700;line-height:26px;color:#fff}",
     ".dg-tl .band .bar span{padding:0 6px;white-space:nowrap;overflow:hidden}",
-    ".dg-tl .band .ticks{display:flex;justify-content:space-between;font-size:13px;color:var(--muted,#5a7287);margin-top:2px}",
+    ".dg-tl .band .ticks{display:flex;gap:0;font-size:13px;color:var(--muted,#5a7287);margin-top:2px}",
     /* 図8-6 判定フロー */
     ".dg-cat .rows{display:flex;flex-direction:column;gap:0}",
     ".dg-cat .rowq{display:grid;grid-template-columns:minmax(0,5fr) auto minmax(0,7fr);gap:8px;align-items:center}",
@@ -114,8 +124,9 @@
     ".dg-cat .res ul{margin:2px 0 0;padding-left:1.2em}",
     ".dg-cat .res .chk{color:#7a5410;font-weight:700}",
     ".dg-cat .no{padding:2px 0 2px 24px}",
+    ".dg-cat .ar-d{display:none}",
     ".dg-cat .stepper{display:none}",
-    "@media(max-width:760px){.dg-cat .rowq{grid-template-columns:1fr;gap:4px}.dg-cat .rowq .arrow{transform:rotate(90deg);justify-self:center}.dg-cat.stepmode .rows{display:none}.dg-cat.stepmode .stepper{display:block}}",
+    "@media(max-width:760px){.dg-cat .rowq{grid-template-columns:1fr;gap:4px}.dg-cat .rowq .arrow{justify-self:center}.dg-cat .ar-r{display:none}.dg-cat .ar-d{display:inline}.dg-cat.stepmode .rows{display:none}.dg-cat.stepmode .stepper{display:block}}",
     ".dg-cat .stepper .card{border:2px solid #e0a526;border-radius:12px;padding:10px;background:#fffaf0}",
     ".dg-cat .stepper .card p{margin:0 0 8px;font-weight:800;font-size:15.5px}",
     ".dg-cat .stepper .btns{display:flex;gap:8px}",
@@ -158,14 +169,14 @@
     ".dg-bars .ref span{position:absolute;top:-1.6em;left:4px;font-size:13px;color:#a5281b;font-weight:800;white-space:nowrap}",
     ".dg-bars .plot{position:relative;padding-top:1.6em}",
     ".dg-bars .reflay{position:absolute;top:0;bottom:0;right:0;pointer-events:none}",
-    "@media(max-width:600px){.dg-bars .brow{grid-template-columns:1fr;gap:0;margin-bottom:4px}.dg-bars .brow .nm{text-align:left;font-weight:700}.dg-bars .brow .nm small{display:inline;margin-left:6px}.dg-bars .reflay{left:0!important}}",
+    "@media(max-width:600px){.dg-bars .brow{grid-template-columns:1fr;gap:0;margin-bottom:4px}.dg-bars .brow .nm{text-align:left;font-weight:700}.dg-bars .brow .nm small{display:inline;margin-left:6px}.dg-bars .reflay{left:0!important}.dg-bars .brow .nm{position:relative;z-index:1;background:var(--bg,#fff)}.dg-bars .dg-legend{margin-bottom:12px}}",
     ".dg-anim .dg-bar{transform-origin:left center;transform:scaleX(0);transition:transform .6s ease-out}",
     ".dg-anim.dg-in .dg-bar{transform:scaleX(1)}",
     /* 図8-10 ミニダッシュボード */
     ".dg-dash .grid4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}",
     ".dg-dash .pane{background:var(--bg2,#f1f8fd);border-radius:12px;padding:10px 12px;font-size:14.5px}",
     ".dg-dash .pane h4{margin:0 0 6px;font-size:15px;color:var(--un-dk,#0b6fa4)}",
-    ".dg-dash .mrow{display:grid;grid-template-columns:7.5em 1fr;gap:8px;align-items:center;margin:4px 0}",
+    ".dg-dash .mrow{display:grid;grid-template-columns:9em 1fr;gap:8px;align-items:center;margin:4px 0}",
     ".dg-dash .mrow .t{display:flex;align-items:center;gap:6px}",
     ".dg-dash .mrow .dg-bar{height:16px}",
     ".dg-dash .axis5{position:relative;display:grid;grid-template-columns:repeat(5,1fr);margin:16px 0 4px;font-size:13px;text-align:center}",
@@ -201,7 +212,7 @@
     ".dg-vr .chips>button{cursor:pointer}",
     ".dg-vr .chips>.add{border-style:dashed;color:#13685d;border-color:#1d9a8a}",
     ".dg-vr .chips>.src{border-color:var(--line,#cfe5f3);color:var(--muted,#5a7287)}",
-    ".dg-vr .chips>.sep{border:0;padding:0 1px;min-height:0;color:var(--un,#009edb)}",
+    ".dg-vr .chips>.sep{border:0;padding:0 1px;min-height:0;color:var(--un-dk,#0b6fa4)}",
     /* 古い図（d2〜d4）のスマホ版 */
     "figure.slot .dg-zoom{display:none}",
     "@media(max-width:600px){figure.slot.dg-wide .dg-zoom{display:inline-block;font:inherit;font-size:14px;font-weight:700;min-height:40px;margin:6px 0 0;border:1px solid var(--line,#cfe5f3);border-radius:999px;background:var(--bg2,#f1f8fd);color:var(--un-dk,#0b6fa4);padding:2px 12px}figure.slot.dg-wide.open .dg-scroll{overflow-x:auto}figure.slot.dg-wide.open .dg-scroll img{width:760px;max-width:none}}",
@@ -280,12 +291,15 @@
   }
 
   /* ---------- 図8-2 議題の基礎のロードマップ ---------- */
-  var BASICS_FIG = { b1: "図8-5 年表", b2: "図8-4 気温カーブ", b3: "", b4: "表：戻らない5つの仕組み", b5: "表：7%の関係" };
+  var BASICS_FIG = { guide: "最優先・アウトオブアジェンダ①〜⑤", b1: "年表は「COP28と科学」の図8-5", b2: "図8-4 気温カーブ", b3: "表：2℃から1.5℃へ", b4: "表：戻らない5つの仕組み", b5: "表：7%の関係" };
   function basicsRoadmap(site, opt) {
     opt = opt || {};
     var secs = site["議題の基礎"] || [];
+    /* 12/23 D：ページの先頭にある「会議ガイド」（最優先）も最初の駅にする */
+    var gd = site["会議ガイド"];
+    if (gd) secs = [{ id: "guide", "見出し": gd["見出し"] || "会議ガイド" }].concat(secs);
     var stations = secs.map(function (s, i) {
-      return '<li><a class="stn" href="#' + esc(s.id) + '" aria-label="' + esc(plain(s["見出し"])) + 'へ">' + esc(s.id) + '</a><span><span class="ttl">' + md(s["見出し"]) + "</span>" +
+      return '<li' + (s.id === "guide" ? ' class="guide"' : "") + '><a class="stn" href="#' + esc(s.id) + '" aria-label="' + esc(plain(s["見出し"])) + 'へ">' + esc(s.id === "guide" ? "G" : s.id) + '</a><span><span class="ttl">' + md(s["見出し"]) + "</span>" +
         (BASICS_FIG[s.id] ? '<span class="fig">' + esc(BASICS_FIG[s.id]) + "</span>" : "") + "</span></li>";
     }).join("");
     var cop = site["COP28"] || {}, lat = site["最新の科学"] || {};
@@ -306,19 +320,19 @@
   var LEVELS = [
     { n: 5, name: "さらに専門", who: "条文・数値モデル・論文を読む人", how: "条文の文言、計算式（TCREなど）、モデルの前提と不確かさ、論文の引用", c: "#0b3d63", i: "38%", o: "30%" },
     { n: 4, name: "専門", who: "IPCC報告書・交渉の決定文書を読む人", how: "IPCC・UNFCCCの用語（C1/C2の分類、CMA、6条2項など）。決定文書の段落番号や採択の経緯", c: "#0b5f91", i: "30%", o: "22%" },
-    { n: 3, name: "難しい", who: "ニュースを深く読める高校生、模擬国連の本番", how: "交渉グループ名、NDC、GSTなどを使う。出典名を本文で言う。国どうしの対立を書く", c: "#0a86c4", i: "22%", o: "14%", now: true },
-    { n: 2, name: "普通", who: "高校の教科書レベル（地理総合・公共）", how: "1文40字前後。専門用語は1文に1つまで、必ず言い換え。数字は年付きで2〜3個", c: "#3fa6d8", i: "14%", o: "6%" },
-    { n: 1, name: "簡単", who: "小学校高学年〜中1、初めて聞く人", how: "1文30字以内。専門用語は使わず、身近な例え。数字は1つまで", c: "#7cc3e6", i: "6%", o: "0%" }
+    { n: 3, name: "難しい", who: "ニュースを深く読める高校生、模擬国連の本番", how: "交渉グループ名、NDC、GSTなどを使う。出典名を本文で言う。国どうしの対立を書く", c: "#0a6fa3", i: "22%", o: "14%", now: true },
+    { n: 2, name: "普通", who: "高校の教科書レベル（地理総合・公共）", how: "1文40字前後。専門用語は1文に1つまで、必ず言い換え。数字は年付きで2〜3個", c: "#9fd3ee", ink: "#0b2f4a", i: "14%", o: "6%" },
+    { n: 1, name: "簡単", who: "小学校高学年〜中1、初めて聞く人", how: "1文30字以内。専門用語は使わず、身近な例え。数字は1つまで", c: "#cfe9f7", ink: "#0b2f4a", i: "6%", o: "0%" }
   ];
   function pyramid() {
     var tiers = LEVELS.map(function (l) {
-      return '<button type="button" class="tier" style="background:' + l.c + ";--i:" + l.i + ";--o:" + l.o + '" data-lv="' + l.n + '" aria-pressed="' + (l.now ? "true" : "false") + '">' + l.n + " " + esc(l.name) + (l.now ? '<span class="now">今の本文</span>' : "") + "</button>";
+      return '<button type="button" class="tier" style="background:' + l.c + (l.ink ? ";color:" + l.ink : "") + ";--i:" + l.i + ";--o:" + l.o + '" data-lv="' + l.n + '" aria-pressed="' + (l.now ? "true" : "false") + '">' + l.n + " " + esc(l.name) + (l.now ? '<span class="now">今の本文</span>' : "") + "</button>";
     }).join("");
     var cards = LEVELS.map(function (l) {
-      return '<div class="card3' + (l.now ? " sel" : "") + '" data-lv="' + l.n + '" style="--c:' + l.c + '"><b>レベル' + l.n + "　" + esc(l.name) + (l.now ? '<span class="dg-tag">今の本文</span>' : "") + "</b>読み手：" + esc(l.who) + "<br>書き方：" + esc(l.how) + "</div>";
+      return '<div class="card3' + (l.now ? " sel" : "") + '" data-lv="' + l.n + '" style="--c:' + (l.ink ? "#3fa6d8" : l.c) + '"><b>レベル' + l.n + "　" + esc(l.name) + (l.now ? '<span class="dg-tag">今の本文</span>' : "") + "</b>読み手：" + esc(l.who) + "<br>書き方：" + esc(l.how) + "</div>";
     }).join("");
     var body = '<div class="wrap3"><div><div class="tiers">' + tiers + '</div><p class="side">上ほど専門用語と数字が増え、読む人は少なくなる</p></div><div class="cards">' + cards + "</div></div>" +
-      '<p class="dg-note">層を押すと、その層の説明が出ます（スマホ）。今の本文はレベル3です。レベル1・2から書き足していきます（判断11）。各層の読み手と書き方は改善レポートの表7-3（文章担当の案）のままです。</p>';
+      '<p class="dg-note">層を押すと、その層の説明が出ます（スマホ）。今の本文はレベル3です。ほかのレベルの文章は書き足している途中です（判断11）。各層の読み手と書き方は改善レポートの表7-3（文章担当の案）のままです。</p>';
     var read = "<ol>" + LEVELS.slice().reverse().map(function (l) { return "<li>レベル" + l.n + "「" + esc(l.name) + "」：読み手は" + esc(l.who) + "。" + esc(l.how) + "。" + (l.now ? "（今の本文）" : "") + "</li>"; }).join("") + "</ol>";
     return fig("dg-pyr", "8-3", "説明の5段階（レベルとは？）", "下から上へ難しくなります。", body, read, { id: "dg-levels" });
   }
@@ -342,18 +356,18 @@
       '<circle cx="236" cy="150" r="6" fill="#fff" stroke="#0b6fa4" stroke-width="3"/><circle cx="340" cy="84" r="6" fill="#fff" stroke="#0b6fa4" stroke-width="3"/>' +
       '<circle cx="410" cy="120" r="6" fill="#fff" stroke="#0b6fa4" stroke-width="3"/><circle cx="450" cy="150" r="6" fill="#fff" stroke="#0b6fa4" stroke-width="3"/></svg>';
     function lab(x, y, t, cls) { return '<span class="lab ' + (cls || "") + '" style="left:' + (x / W * 100).toFixed(1) + "%;top:" + (y / H * 100).toFixed(1) + '%">' + t + "</span>"; }
-    var labels = lab(200, 118, "①") + lab(340, 52, "②") + lab(456, 108, "③") + lab(486, 168, "④") +
+    var labels = lab(200, 118, "①") + lab(340, 52, "②") + lab(432, 100, "③") + lab(504, 126, "④") +
       lab(356, 128, "高さ＝規模", "red hm") + lab(300, 186, "幅＝期間", "red hm") +
-      '<span class="ax" style="left:2.5%;top:0">↑ 世界の平均気温の上昇（目盛りなし）</span>' +
-      '<span class="ax" style="right:0;top:100%">時間 →（目盛りなし）</span>' +
-      '<span class="ax" style="left:2.5%;top:' + ((Y15 - 22) / H * 100).toFixed(1) + '%;color:#a5281b;font-weight:800">1.5℃</span>';
-    var body = '<div class="plot">' + svg + labels + "</div>" +
+      '<span class="ax" style="left:2.5%;top:0">↑ <span class="hm">世界の平均</span>気温の上昇<span class="hm">（目盛りなし）</span></span>' +
+      '<span class="ax" style="left:2.5%;top:' + ((Y15 - 3) / H * 100).toFixed(1) + '%;transform:translateY(-100%);color:#a5281b;font-weight:800">1.5℃</span>';
+    /* 12/23 D：図の見た目（.dg-os …）が効くように、中身を .dg-os で包む（figure の class は dg-osfig のため、そのままだと CSS が当たらなかった） */
+    var body = '<div class="dg-os"><div class="plot">' + svg + labels + '</div><p class="ax2">時間 →（目盛りなし）</p>' +
       '<div class="key"><span><i></i>気温（実線）</span><span><i class="r"></i>1.5℃を超えている規模と期間</span><span><i class="l"></i>1.5℃の線</span><span><i class="d"></i>海面・氷床など（気温が下がっても上がり続ける。イメージ）</span></div>' +
       '<ol class="steps"><li><b>超える</b>：世界の平均気温が1.5℃を超える。</li><li><b>ピーク</b>：一番高くなる所。赤い面の「高さ」が超過の規模です。</li>' +
       "<li><b>下げる</b>：排出を減らし、CO2除去でネット・マイナス排出にして気温を下げる。</li><li><b>戻る</b>：1.5℃以下に戻る。赤い面の「幅」が超過の期間です。</li></ol>" +
       '<p class="dg-note"><b>概念図です（数字の目盛りはありません）。</b>赤い面を小さくする（高さを低く、幅を短く）ほど被害は小さくなります。ただし点線のように、海面や氷床など気温が下がっても元に戻らないものがあります（b4「安全なオーバーシュート」は存在しない）。<br>' +
       "数字はサイトの文から：IPCCの非常に低い排出のシナリオでも1.5℃を最大0.1℃ほど超え、正味マイナス排出で2100年に約1.4℃まで下げる道筋です（IPCC統合報告書2023、b2）。" +
-      "（参考・2025〜2026年：UNEP 排出ギャップ報告書2025は最善のシナリオでも超過は約0.3℃とし、2026年版はピークを今世紀半ばに1.7〜1.8℃でおさえ2100年までに1.5℃以下に戻す道筋を示した。）</p>";
+      "（参考・2025〜2026年：UNEP 排出ギャップ報告書2025は最善のシナリオでも超過は約0.3℃とし、2026年版はピークを今世紀半ばに1.7〜1.8℃でおさえ2100年までに1.5℃以下に戻す道筋を示した。）</p></div>";
     var read = "<p>気温の線は左から上がり、①で1.5℃の点線を超え、②でピークになり、③でCO2除去などにより下がり、④で1.5℃以下に戻ります。1.5℃を超えている部分（赤い面）の高さが超過の規模、幅が超過の期間で、これを小さくするほど被害は小さくなります。下の点線は、海面や氷床のように気温が下がっても戻らないもののイメージです。</p>";
     return fig("dg-osfig", "8-4", "オーバーシュートの気温カーブ（概念図）", "1.5℃を一度超え、ピークを越えてから戻す道筋", body, read, { anim: true, id: "dg-overshoot" });
   }
@@ -382,18 +396,28 @@
         }
       }
     });
+    /* 12/23 D：COP28の前の流れ（b3の表「2℃から1.5℃へ」の2009〜2022年）も並べ、会議の時点がどこかを見せる */
+    var b3 = (site["議題の基礎"] || []).filter(function (s) { return s.id === "b3"; })[0] || {};
+    var t3 = findTable(b3["内容"], function (cols) { return cols[0] === "年"; });
+    if (t3) (t3["行"] || []).forEach(function (r) {
+      var k = ymKey(r[0]);
+      if (k >= 200900 && k < 202300 && !/参考/.test(r[0] + r[1])) items.push({ k: k, when: plain(r[0]), what: r[1] || "", rel: "", ref: false, now: false, past: true });
+    });
     items = items.filter(function (x) { return x.k; });
     items.sort(function (a, b) { return a.k - b.k; });
-    var band = '<div class="band" aria-hidden="true"><div class="bar"><span style="flex:12;background:#3aa6dd">11月30日 開幕 → 12月12日 予定の最終日</span><span style="flex:2;background:#d0574a">延長 約23時間</span></div>' +
-      '<div class="ticks"><span>11月30日</span><span>12月12日</span><span>13日 閉会</span></div></div>';
-    var lis = items.map(function (x) {
-      return '<li class="' + (x.now ? "now" : "") + (x.ref ? " future" : "") + '"><span class="when">' + esc(x.when) + (x.now ? "　★ COP28（ドバイ）" : "") + (x.ref ? "　（参考）" : "") + "</span>" +
+    var band = '<div class="band" aria-hidden="true"><div class="bar"><span style="flex:12;background:#0b6fa4">11月30日 開幕 → 12月12日 予定の最終日</span><span style="flex:2;background:#b23b2e">延長 約23時間</span></div>' +
+      '<div class="ticks"><span style="flex:12;display:flex;justify-content:space-between"><span>11月30日</span><span>12月12日</span></span><span style="flex:2;text-align:right">13日 閉会</span></div></div>';
+    function li(x) {
+      var y = String(x.k).slice(0, 4);
+      return '<li class="' + (x.now ? "now" : "") + (x.ref ? " future" : "") + '"><span class="when">' + esc(x.when) + (x.now ? "　★ COP28（ドバイ）" : "") + (x.ref ? "　（参考・" + y + "年）" : "") + "</span>" +
         md(x.what) + (x.rel ? '<br><small class="muted">会議の論点との関係：' + md(x.rel) + "</small>" : "") +
         (x.now ? '<div class="dg-note"><b>会期：</b>11月30日に開幕、予定の最終日は12月12日。交渉が延びて、閉会は12月13日（予定の約23時間後）。GST決定は反対なく採択されました（Carbon Brief、2023年12月）。</div>' + band : "") + "</li>";
-    }).join("");
-    var body = '<ol class="tl">' + lis + "</ol>" +
-      '<p class="dg-note">出来事は議題の基礎 b1 の表「資料が書かれた後のCOP28の結果」と「（参考）2024〜2026年に起きたこと」から並べました（上が古い）。会議はCOP28（2023年12月13日閉幕）までの情報で行い、（参考）は議論の土台にしません。</p>';
-    var read = "<ol>" + items.map(function (x) { return "<li>" + esc(x.when) + "：" + esc(plain(x.what)) + "</li>"; }).join("") + "</ol>";
+    }
+    var main = items.filter(function (x) { return !x.ref; }), refs = items.filter(function (x) { return x.ref; });
+    var body = '<ol class="tl">' + main.map(li).join("") + "</ol>" +
+      (refs.length ? '<details class="dg-refs"><summary>（参考）2024〜2026年に起きたこと（議論の土台にしない）</summary><ol class="tl">' + refs.map(li).join("") + "</ol></details>" : "") +
+      '<p class="dg-note">出来事は議題の基礎 b3 の表「2℃から1.5℃へ」（2009〜2022年）と、b1 の表「資料が書かれた後のCOP28の結果」「（参考）2024〜2026年に起きたこと」から並べました（上が古い）。会議はCOP28（2023年12月13日閉幕）までの情報で行い、（参考）は議論の土台にしません。</p>';
+    var read = "<ol>" + main.map(function (x) { return "<li>" + esc(x.when) + "：" + esc(plain(x.what)) + "</li>"; }).join("") + "</ol>";
     return fig("dg-tl", "8-5", "COPの流れのタイムライン", "会議の時点はCOP28が終わったところ（2023年12月13日）です。", body, read, { id: opt.id || "dg-timeline" });
   }
 
@@ -401,7 +425,7 @@
   var QS = [
     { q: "交渉で「資金を出す側（先進国）」に入る？", cat: "先進国", note: "" },
     { q: "国の収入を石油・ガスに頼る？", cat: "化石燃料生産国", note: "インドネシア（石炭の輸出国）とブラジル（石油は増産）の答えは「HALTさんが確定」。サイトの分類ではどちらも新興排出国。" },
-    { q: "排出はごくわずかなのに、被害を最も受ける？", cat: "脆弱国", note: "パキスタンは年間排出が世界17位（データ比較）なので「ごくわずか」と言えるか、言い方は「HALTさんが確定」。" },
+    { q: "排出はごくわずかなのに、被害を最も受ける？", cat: "脆弱国", note: "パキスタンは2022年の年間排出の世界シェアが約1.0%（データ比較の表）なので「ごくわずか」と言えるか、言い方は「HALTさんが確定」。" },
     { q: null, cat: "新興排出国", note: "" }
   ];
   function catFlow(site, cs) {
@@ -416,10 +440,10 @@
     var rows = "";
     QS.forEach(function (x, i) {
       if (x.q) {
-        rows += '<div class="rowq"><div class="dg-q">Q' + (i + 1) + "　" + esc(x.q) + '</div><span class="arrow"><span class="dg-yes">はい →</span></span>' + resBox(x.cat, x.note) + "</div>" +
+        rows += '<div class="rowq"><div class="dg-q">Q' + (i + 1) + "　" + esc(x.q) + '</div><span class="arrow"><span class="dg-yes">はい <span class="ar-r">→</span><span class="ar-d">↓</span></span></span>' + resBox(x.cat, x.note) + "</div>" +
           '<div class="no"><span class="dg-no">いいえ ↓</span></div>';
       } else {
-        rows += '<div class="rowq"><div class="dg-q" style="background:#f1f8fd;border-color:#9cc9e3;color:#14324a">どれにも当てはまらない</div><span class="arrow"><span class="dg-yes">→</span></span>' + resBox(x.cat, "") + "</div>";
+        rows += '<div class="rowq"><div class="dg-q" style="background:#f1f8fd;border-color:#9cc9e3;color:#14324a">どれにも当てはまらない</div><span class="arrow"><span class="dg-yes"><span class="ar-r">→</span><span class="ar-d">↓</span></span></span>' + resBox(x.cat, "") + "</div>";
       }
     });
     var stepper = '<div class="stepper" aria-live="polite"></div>';
@@ -460,12 +484,14 @@
   // 派閥と国の置き方は、対立軸と派閥 c2 の図d3 のとおり（images/diagrams/d3.svg）。
   var FACTIONS = [
     { name: "野心派連合", sub: "1.5℃堅持・化石燃料から移行", members: ["ドイツ", "ツバル", "ケニア"] },
-    { name: "慎重な先進国", sub: "拠出国の拡大・各国に合った道筋", members: ["日本", "オーストラリア"] },
+    { name: "慎重な先進国", sub: "拠出国の拡大・各国に合った道筋", members: ["日本", "オーストラリア", "アメリカ"] },
     { name: "揺れる国・仲介役", sub: "野心派と途上国をつなぐ", members: ["ブラジル", "インドネシア"] },
     { name: "途上国の公平派", sub: "先進国の歴史的責任（CBDR）", members: ["中国", "インド", "パキスタン"] },
-    { name: "化石燃料守り派", sub: "燃料ではなく排出を減らせ", members: ["サウジアラビア", "ナイジェリア"] },
-    { name: "交渉に不在", sub: "パリ協定を離脱", members: ["アメリカ"] }
+    { name: "化石燃料守り派", sub: "燃料ではなく排出を減らせ", members: ["サウジアラビア", "ナイジェリア"] }
   ];
+  /* 12/23 D：図d3（画像）はアメリカを「離脱・交渉に不在」としているが、これは2025年以降の情勢。
+     会議の時点（2023年12月13日）では米国はパリ協定に復帰しており（2021年2月）、アンブレラ・グループで交渉していた（c1の表、国ページ）。
+     資金では「基金の拠出国を広げる」が一番強いカード（早見表）なので「慎重な先進国」に置く。化石燃料では段階的廃止を支持した（国ページ）。 */
   function factionOf(name) { var f = null; FACTIONS.forEach(function (x) { if (x.members.indexOf(name) >= 0) f = x; }); return f; }
   function matrix(site, cs, opt) {
     opt = opt || {};
@@ -484,10 +510,11 @@
         return "<li>" + chip(c["国名"], cs) + '<span class="to">→</span><b>' + esc(f ? f.name : "（図d3になし）") + "</b></li>";
       }).join("") + "</ul></div>";
     }).join("");
-    var html = '<div class="mtable tw"><table><thead><tr>' + head + "</tr></thead><tbody>" + body + "</tbody></table></div>" +
+    var html = '<div class="mtable tw"><table class="nostack"><thead><tr>' + head + "</tr></thead><tbody>" + body + "</tbody></table></div>" +
       '<div class="mcards">' + cards + "</div>" +
       '<p class="dg-note"><b>読み方</b>：同じ行（同じ国の性格）の国が、別々の派閥に分かれています。<b>国の性格</b>（バッジの色）は変わりませんが、<b>交渉の派閥</b>は論点（主戦場）ごとに組み方が変わります（c4「主戦場によって変わる3つの派閥パターン」）。</p>' +
       (opt.compact ? "" : '<p class="dg-note">派閥を越える「被害国の連携」：ツバル・パキスタン・ケニア・ナイジェリア・インドネシアは、ロス＆ダメージと適応では派閥を越えて組めます（図d3の注記）。トップの結論の4つ（慎重な先進国／野心派の先進国／化石燃料を守る途上国／脆弱国）は、この表の派閥の呼び方の一部です。</p>') +
+      '<p class="dg-note"><b>アメリカの位置</b>：会議の時点（2023年12月）では、米国はパリ協定に復帰していて（2021年2月）、日本・オーストラリアと同じアンブレラ・グループで交渉していました（c1の表）。資金では「基金の拠出国を広げる」を求めるので「慎重な先進国」に置きました。化石燃料では「排出削減対策のない化石燃料の段階的廃止」を支持し、野心派に近い動きもしました（アメリカのページ）。図d3の「離脱・交渉に不在」は2025年以降の情勢です（参考・2026年：パリ協定からの離脱が1月27日に発効）。</p>' +
       '<p class="dg-note">（要確認）ブラジルの位置は図d3では「揺れる国・仲介役」ですが、c3の化石燃料の軸では「移行を名指しで進める」側にも名前があります。判断9でサイトの書き方をそろえてから確定します。</p>';
     var read = "<ul>" + cats.map(function (k) {
       return "<li>" + esc(k) + "：" + (cs || []).filter(function (c) { return c["4分類"] === k; }).map(function (c) { var f = factionOf(c["国名"]); return esc(c["国名"]) + "は" + esc(f ? f.name : "図d3になし"); }).join("、") + "</li>";
@@ -648,15 +675,15 @@
   }
 
   /* ---------- 図8-11 炭素予算のゲージ ---------- */
-  function budget(site) {
-    var items = (site["最新の科学"] || {})["追加情報"] || [];
-    var it = null;
-    items.forEach(function (x) { if (!it && !/^（参考/.test(x["文"] || "") && /1\.7℃/.test(x["文"] || "") && /GtCO2/.test(x["文"] || "")) it = x; });
-    if (!it) return null;
-    var re = /(\d(?:\.\d)?)℃が(\d+)\s*GtCO2（([^）]+)）/g, m, out = [];
-    while ((m = re.exec(it["文"]))) out.push({ t: m[1] + "℃", gt: +m[2], yrs: m[3] });
-    return out.length ? { list: out, src: it } : null;
-  }
+  /* 12/23 D：会議の時点（2023年12月）に出ていた Global Carbon Budget 2023 の値に固定する。
+     （Friedlingstein ほか, Earth System Science Data 15, 5301, 2023年12月：2024年初めから、確率50%。
+      1.5℃ 275 GtCO2＝2023年の排出の約7年分、1.7℃ 625 GtCO2＝約15年分、2℃ 1150 GtCO2＝約28年分）
+     site.json「最新の科学」には2026年版（参考）しかないため、データからは取らない。 */
+  var GCB2023 = {
+    list: [{ t: "1.5℃", gt: 275, yrs: "約7年分" }, { t: "1.7℃", gt: 625, yrs: "約15年分" }, { t: "2℃", gt: 1150, yrs: "約28年分" }],
+    src: { "出典名": "Global Carbon Budget 2023（Friedlingstein ほか、Earth System Science Data）", "年": "2023年12月", "URL": "https://essd.copernicus.org/articles/15/5301/2023/" }
+  };
+  function budget() { return GCB2023; }
   function gaugeSVG(frac, color) {
     var r = 80, cx = 100, cy = 96;
     function pt(f) { var a = Math.PI * (1 - f); return [cx + r * Math.cos(a), cy - r * Math.sin(a)]; }
@@ -676,11 +703,12 @@
     }).join("");
     var u = M && M.safeURL ? M.safeURL(b.src["URL"]) : "";
     var src = u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(b.src["出典名"]) + "</a>" : esc(b.src["出典名"] || "");
-    var body = '<p class="dg-note" style="margin-top:0">いまの排出のペースで、あと何年分？（2027年初めから・確率50%。メーターの長さは残りの量の比）</p><div class="g3">' + gs + "</div>" +
-      '<p class="dg-note">出典：' + src + "（" + esc(b.src["年"] || "") + "）。「最新の科学」の追加情報の数字です。</p>" +
-      '<p class="dg-note"><b>別の系統の値</b>：リーズ大学などの IGCC 2026（2026年6月11日）は、1.5℃までの残りを「2026年初めから約1300億トン（130 GtCO2）、今の排出で約3年」としています（<a href="https://www.leeds.ac.uk/news/article/5977/major-climate-report-shows-earth-is-getting-hotter-faster" target="_blank" rel="noopener">リーズ大学 IGCC 2026</a>、議題の基礎 b5 の表）。計算の方法と基準の年が違うので数字は違いますが、「今のペースで3〜4年」という結論は同じです。</p>';
-    var read = "<ul>" + b.list.map(function (x) { return "<li>" + esc(x.t) + "まで：残り" + x.gt + " GtCO2、" + esc(x.yrs) + "</li>"; }).join("") + "</ul><p>別の系統（IGCC 2026）では、1.5℃までの残りは2026年初めから約1300億トン、約3年分です。</p>";
-    return fig("dg-gauge", "8-11", "残りの炭素予算（カーボンバジェット）", "1.5℃までの残りは、1.7℃・2℃と比べて大きく少ない", body, read, { id: "dg-budget" });
+    var body = '<p class="dg-note" style="margin-top:0">2023年の排出のペースで、あと何年分？（2024年初めから・確率50%。メーターの長さは残りの量の比）</p><div class="g3">' + gs + "</div>" +
+      '<p class="dg-note">出典：' + src + "（" + esc(b.src["年"] || "") + "）。2023年の排出は土地利用を含めて約409億トン（40.9 GtCO2、同じ報告書。下の出典つきのメモ）。</p>" +
+      '<p class="dg-note"><b>別の系統の値</b>：リーズ大学などの「Indicators of Global Climate Change 2022」（2023年6月）は、1.5℃（確率50%）までの残りを「2023年初めから約2500億トン（250 GtCO2）」としています（下の出典つきのメモ、議題の基礎 b5 の表）。基準の年と計算の方法が違うので数字は少し違いますが、「今のペースで約7年」という結論は同じです。</p>' +
+      '<p class="dg-note">（参考・2026年：Global Carbon Budget 2026は、2027年初めからの残りを1.5℃が150 GtCO2（4年弱分）、1.7℃が510 GtCO2、2℃が1035 GtCO2とした。議論の土台にはしない。）</p>';
+    var read = "<ul>" + b.list.map(function (x) { return "<li>" + esc(x.t) + "まで：残り" + x.gt + " GtCO2（" + (x.gt * 10) + "億トン）、" + esc(x.yrs) + "</li>"; }).join("") + "</ul><p>Global Carbon Budget 2023による、2024年初めからの値（確率50%）です。別の系統（Indicators of Global Climate Change 2022）では、1.5℃までの残りは2023年初めから約2500億トンです。</p>";
+    return fig("dg-gauge", "8-11", "残りの炭素予算（カーボンバジェット）", "1.5℃までの残りは、1.7℃・2℃と比べて大きく少ない（2023年12月時点）", body, read, { id: "dg-budget" });
   }
 
   /* ---------- 図8-13 動画の構成ロードマップ ---------- */
@@ -695,8 +723,9 @@
       var sep = i ? '<span class="sep" aria-hidden="true">›</span>' : "";
       return sep + (t != null && uidv ? '<button type="button" data-seek="' + t + '" data-vid="' + esc(uidv) + '">' + label + "</button>" : "<span>" + label + "</span>");
     }).join("");
-    chips += '<span class="sep" aria-hidden="true">›</span><span class="src">出典</span>';
-    return '<div class="dg dg-vr" style="padding:8px 10px;margin:8px 0"><div class="dg-cap" style="font-size:14.5px;margin:0 0 4px">図8-13　この動画の構成' + "" + '</div><div class="chips">' + chips + "</div></div>";
+    var lastName = flow.length ? String(typeof flow[flow.length - 1] === "string" ? flow[flow.length - 1] : flow[flow.length - 1]["名前"] || "") : "";
+    if (!/出典/.test(lastName)) chips += '<span class="sep" aria-hidden="true">›</span><span class="src">出典</span>';
+    return '<div class="dg dg-vr" style="padding:8px 10px;margin:8px 0"><div class="dg-cap" style="font-size:14.5px;margin:0 0 4px">この動画の構成<small>場面を押すと、その時刻から再生します</small></div><div class="chips">' + chips + "</div></div>";
   }
 
   /* ---------- 古い図（d2〜d4）：スマホでは横にスクロールして読めるようにする（D-18） ---------- */
@@ -764,7 +793,11 @@
       var box = document.getElementById(b.getAttribute("data-vid")); if (!box) return;
       var v = box.querySelector("video"); if (!v) return;
       var cover = box.querySelector(".vcover"); if (cover) cover.remove();
-      try { v.currentTime = +b.getAttribute("data-seek"); var p = v.play(); if (p && p.catch) p.catch(function () {}); } catch (err) {}
+      var t = +b.getAttribute("data-seek");
+      function go() { try { v.currentTime = t; } catch (err) {} }
+      /* 12/23 D：preload="none" の動画は、読み込み前に時刻を変えても効かないことがあるので、準備ができてから飛ぶ */
+      if (v.readyState >= 1) go(); else v.addEventListener("loadedmetadata", go, { once: true });
+      try { var p = v.play(); if (p && p.catch) p.catch(function () {}); } catch (err) {}
     });
   }
   function init(root, extra) {

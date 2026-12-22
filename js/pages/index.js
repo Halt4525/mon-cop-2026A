@@ -1,4 +1,28 @@
 /* トップページ */
+/* 12/23 E：レベル1（やさしく読む）・レベル2（ふつう）の切り替え箱。今の本文（レベル3）の上に置く。
+   ボタンを押すとその層が開き、もう一度押すと閉じる（同時に開くのは1つ）。文章は data の「やさしく」欄 */
+function MUN_lvBox(id, l1, l2, note) {
+  var M = MUN;
+  function btn(n, t) { return '<button type="button" class="lvbtn" data-lvn="' + n + '" aria-expanded="false" aria-controls="' + id + "-l" + n + '">' + t + '<span class="lvsub">（レベル' + n + "）</span></button>"; }
+  function pan(n, name, body) { return '<div class="lvpanel lv' + n + '" id="' + id + "-l" + n + '" hidden><p class="lvtag"><span class="lvchip">レベル' + n + "　" + name + "</span></p>" + body + "</div>"; }
+  return '<div class="lvbox" id="' + id + '"><div class="lvhead"><span class="lvlbl">難易度を選んで読む</span>' +
+    btn(1, "やさしく読む") + btn(2, "ふつう") + "</div>" +
+    (note ? '<p class="lvnote">' + M.md(note) + "</p>" : "") + pan(1, "簡単", l1) + pan(2, "普通", l2) + "</div>";
+}
+if (!window.MUN_lvBound) {
+  window.MUN_lvBound = true;
+  document.addEventListener("click", function (e) {
+    var b = e.target && e.target.closest ? e.target.closest(".lvbtn") : null;
+    if (!b) return;
+    var box = b.closest(".lvbox"), open = b.getAttribute("aria-expanded") !== "true";
+    box.querySelectorAll(".lvbtn").forEach(function (x) {
+      var on = open && x === b, p = document.getElementById(x.getAttribute("aria-controls"));
+      x.setAttribute("aria-expanded", on ? "true" : "false");
+      if (p) p.hidden = !on;
+    });
+  });
+}
+
 MUN.boot("index", function (d) {
   var M = MUN, site = d.site, cs = d.countries, top = site["トップ"] || {};
   return M.loadJSON("videos").then(function (videos) {
@@ -8,7 +32,14 @@ MUN.boot("index", function (d) {
       "<h1>" + M.esc(site["サイト名"]) + '</h1><p class="agenda">議題：' + M.esc(site["議題"]) + "</p>" +
       '<div class="desc">' + M.blocks([].concat(site["サイトの説明"] || [])) + "</div></div>";
 
-    var h = "<h2>結論</h2>" + M.blocks(top["リード"] || []);
+    var h = "";
+    /* 12/23 E：結論の上に、レベル1・2の文章（site.json の トップ.やさしく） */
+    var ys = top["やさしく"];
+    if (ys) h += MUN_lvBox("lv-top", M.blocks(ys["レベル1"]), M.blocks(ys["レベル2"]), ys["説明"]);
+    h += "<h2>結論</h2>" + M.blocks(top["リード"] || []);
+    /* 12/23 D：図解（js/pages/diagrams.js）。図8-7は結論の下に小さく、図8-1はガイドの下、図8-6は国の性格の節、図8-8は最後 */
+    var G = window.MUNDIAG;
+    if (G) h += '<details class="dgfold"><summary>国の性格（4分類）と交渉の派閥の対応を図で見る（図8-7）</summary>' + G.matrix(site, cs, { compact: true, id: "dg-matrix-top" }) + "</details>";
 
     var g = site["会議ガイド"], ooa = [];
     (g && g["内容"] || []).forEach(function (b) { if (b && b["表"] && b["表"]["列"][0] === "番号") ooa = b["表"]["行"]; });
@@ -18,6 +49,7 @@ MUN.boot("index", function (d) {
       ooa.map(function (r) { return "<li>" + M.md(r[1]) + "</li>"; }).join("") + "</ol>" +
       '<p class="meta">サイトの中でこれに当たりそうな所には <a class="ooa" href="basics.html#ooa">※アウトオブアジェンダ</a> の印があります。<a href="basics.html#guide">ガイドの論点と言い換えの例を見る</a></p></section>';
 
+    if (G) h += G.siteFlow(d, videos);
     h += '<a class="box aus-entry" href="australia.html"><h4>オーストラリア深掘り</h4><span class="meta">担当国オーストラリアの本冊50項目と、COP28での動き20項目、2分スピーチと成果文書の案。会議でどう使うか、図と数字、出典つき</span></a>';
     h += '<div class="two">' +
       '<a class="box" href="additional.html"><h4>COP28で決まったことと科学</h4><span class="meta">2023年12月時点の結果と数字</span></a>' +
@@ -29,6 +61,16 @@ MUN.boot("index", function (d) {
     h += '<div class="filters" id="filters"><div class="row"><span class="lbl">4分類</span>' +
       cats.map(function (k) { return '<button type="button" class="' + M.catClass(k["名前"]) + '" data-v="' + M.esc(k["名前"]) + '" aria-pressed="false">' + M.esc(k["名前"]) + "</button>"; }).join("") +
       '<button type="button" id="freset">すべて表示</button> <span class="meta" id="fcount" aria-live="polite"></span></div></div>';
+    /* 12/23 E：早見表の上に、13か国のレベル1・2（countries.json の やさしく）。li に data-id を付けて4分類の絞り込みにも従う */
+    if (cs.some(function (c) { return c["やさしく"]; })) {
+      var lvl = function (n) {
+        return '<ul class="lvlist">' + cs.map(function (c) {
+          var y = (c["やさしく"] || {})["レベル" + n];
+          return y ? '<li data-id="' + M.esc(c.id) + '"><b><span aria-hidden="true">' + M.esc(c["国旗"]) + "</span> " + M.countryLink(c.id) + "</b>" + M.md(y) + "</li>" : "";
+        }).join("") + "</ul>";
+      };
+      h += MUN_lvBox("lv-quick", lvl(1), lvl(2), (top["早見表のやさしく"] || {})["説明"]);
+    }
 
     var cols = top["早見表の列"] || ["国", "1.5℃・化石燃料フェーズアウト", "一番強いカード", "担当の難しさ（目安）"];
     var keys = ["1.5℃・化石燃料フェーズアウトへの姿勢", "一番強いカード", "担当の難しさ"];
@@ -42,6 +84,7 @@ MUN.boot("index", function (d) {
     h += '<p class="note-claim">早見表と各国のページは、それぞれ「その国の主張」をまとめたものです。</p>';
 
     h += "<h2>4分類で見る13か国</h2>";
+    if (G) h += '<details class="dgfold"><summary>国の性格（4分類）はどう決まる？ 判定のフローチャート（図8-6）</summary>' + G.catFlow(site, cs) + "</details>";
     cats.forEach(function (k) {
       var members = cs.filter(function (c) { return c["4分類"] === k["名前"]; });
       h += '<section class="catsec" data-cat="' + M.esc(k["名前"]) + '"><h3><span class="chip ' + M.catClass(k["名前"]) + '">' + M.esc(k["名前"]) + "</span></h3>" +
@@ -52,7 +95,9 @@ MUN.boot("index", function (d) {
         }).join("") + "</div></section>";
     });
 
+    if (G) h += '<section id="meetflow"><h2>会議の日の流れ</h2><p>会議のどの段階で、このサイトのどこを開けばよいかの目安です。担当国のボタンはページ上の「会議で使う」にあります。</p>' + G.meetingFlow() + "</section>";
     document.getElementById("main").innerHTML = h;
+    if (G) G.init(document.getElementById("main"));
 
     var sel = [];
     function apply() {
