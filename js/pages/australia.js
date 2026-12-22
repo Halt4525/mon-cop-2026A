@@ -178,7 +178,7 @@ MUN.boot("australia", function () {
     function pages(tab) {
       return M.loadJSON("aus_pages").then(function (p) {
         var h = head(tab === "summary" ? "cop28" : tab);
-        if (tab === "cards") h += subNav("cards") + '<section id="cards"><p class="note-claim">「譲れる線」「譲れない線」と「◎○△×」は、公表された発言をもとにこのレポートで整理したもので、オーストラリア政府の公式な立場ではありません。</p>' + p.cards.h + "<h2>" + esc(p.hayami.t) + "</h2>" + p.hayami.h + "</section>";
+        if (tab === "cards") h += subNav("cards") + videosOf("cards").map(function (v) { return '<p><a class="btn" href="#v-' + esc(v.id) + '">会議カードと用語の動画を見る（' + esc(v["長さ"]) + "）</a></p>"; }).join("") + '<section id="cards"><p class="note-claim">「譲れる線」「譲れない線」と「◎○△×」は、公表された発言をもとにこのレポートで整理したもので、オーストラリア政府の公式な立場ではありません。</p>' + p.cards.h + "<h2>" + esc(p.hayami.t) + "</h2>" + p.hayami.h + "</section>";
         if (tab === "guide") h += '<section id="guide">' + p.front.concat(p.front2).map(function (x) { return "<h2>" + esc(x.t) + "</h2>" + x.h.replace(/<(\/?)h2>/g, "<$1h3>"); }).join("") + "</section>";
         if (tab === "summary") h += '<section id="summary"><h2>' + esc(p.summary2[0].t) + "</h2>" + p.summary2[0].h + '<p><a class="btn" href="#cop28">20項目の一覧へ</a></p></section>';
         if (tab === "words" && r[2]) h += W.listHTML(p.abbr);
