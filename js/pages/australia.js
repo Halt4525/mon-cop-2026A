@@ -64,7 +64,7 @@ MUN.boot("australia", function () {
     function listPage(book, tab) {
       var st = state[book];
       var h = head(tab);
-      if (book === "別冊") h += '<p class="lead">2023年のCOP28で、オーストラリアの政府・州・企業・市民が何を発表し、どう評価されたか。議場がCOP28なので、そのまま発言の根拠に使えます。</p>';
+      if (book === "別冊") h += '<p class="lead">2023年のCOP28で、オーストラリアの政府・州・企業・市民が何を発表し、どう評価されたか。会期中にオーストラリアが自分で発表したこと（誓約への参加や資金の発表など）は、そのまま発言の根拠に使えます。会期末の成果文書（GSTの決定など）や初日のロス＆ダメージ基金の運用開始の決定など、COP28で実際に決まったことは、会議ではまだ決まっていないこととして扱います。</p>';
       h += '<div class="aus-find no-print"><input class="gq" id="ausq" type="search" value="' + esc(st.q) + '" placeholder="題と要点からしぼり込む" aria-label="項目をしぼり込む">' +
         '<div class="filters"><div class="row">' + SHORT[book].map(function (s) {
           return '<button type="button" data-pick="' + esc(s[0]) + '" aria-pressed="' + (st.pick === s[0]) + '">' + esc(s[0]) + "</button>";

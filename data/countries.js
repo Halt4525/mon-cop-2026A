@@ -1251,7 +1251,7 @@ window.MUN_DATA["countries"] = [
       "担当の難しさ": "中"
     },
     "交渉での立場": [
-      "**1. 基本スタンス：1.5℃厳守・化石燃料フェーズアウトに賛成** 実際のCOPではドイツはEUとして交渉します。EUはCOP28に向けて「排出削減対策のない化石燃料の世界的な段階的廃止と、この10年のうちに消費をピークアウトさせること」を求め、2050年よりかなり前にエネルギー部門を化石燃料からほぼ脱却させるべきだとしました（[EU理事会の発表（2023年10月16日）](https://www.eeas.europa.eu/delegations/japan/cop28-council-sets-out-eu-position-un-climate-summit-dubai_en)）。EUの目標は2030年に1990年比で正味55%以上の削減（[EU理事会：COP28に向けた結論（2023年10月16日）](https://data.consilium.europa.eu/doc/document/ST-14285-2023-INIT/en/pdf)）、ドイツ国内は気候保護法で2030年65%減・2045年実質ゼロです。COP28の合意について、ベアボック外相は「化石燃料の時代の終わりを示す」と述べました（[Carbon Brief：COP28の主な成果（2023年12月13日）](https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/)）。（参考・2025年：EUは2035年に1990年比66.25〜72.5%減のNDCを提出し、2040年に90%減を決めた、[Capital Brief](https://www.capitalbrief.com/briefing/eu-nations-weaken-2040-climate-goals-to-cut-90-of-emissions-a3e31b1e-42f9-4a9c-9e7a-a5cffdd5751d/)。COP30では化石燃料ロードマップを求めた80か国超の側に立った）",
+      "**1. 基本スタンス：1.5℃厳守・化石燃料フェーズアウトに賛成** 実際のCOPではドイツはEUとして交渉します。EUはCOP28に向けて「排出削減対策のない化石燃料の世界的な段階的廃止と、この10年のうちに消費をピークアウトさせること」を求め、2050年よりかなり前にエネルギー部門を化石燃料からほぼ脱却させるべきだとしました（[EU理事会の発表（2023年10月16日）](https://www.eeas.europa.eu/delegations/japan/cop28-council-sets-out-eu-position-un-climate-summit-dubai_en)）。EUの目標は2030年に1990年比で正味55%以上の削減（[EU理事会：COP28に向けた結論（2023年10月16日）](https://data.consilium.europa.eu/doc/document/ST-14285-2023-INIT/en/pdf)）、ドイツ国内は気候保護法で2030年65%減・2045年実質ゼロです。※実際のCOP28の結果（会議では決まったこととして使わない）：COP28の合意について、ベアボック外相は「化石燃料の時代の終わりを示す」と述べました（[Carbon Brief：COP28の主な成果（2023年12月13日）](https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/)）。（参考・2025年：EUは2035年に1990年比66.25〜72.5%減のNDCを提出し、2040年に90%減を決めた、[Capital Brief](https://www.capitalbrief.com/briefing/eu-nations-weaken-2040-climate-goals-to-cut-90-of-emissions-a3e31b1e-42f9-4a9c-9e7a-a5cffdd5751d/)。COP30では化石燃料ロードマップを求めた80か国超の側に立った）",
       {
         "小見出し": "2. 国の事情と利害（サイトの分析）"
       },
@@ -1315,7 +1315,7 @@ window.MUN_DATA["countries"] = [
         "確かさ": "報道で確認"
       },
       {
-        "文": "COP28の合意について、ドイツのベアボック外相は「化石燃料の時代の終わりを示す」と述べた。",
+        "文": "※実際のCOP28の結果（会議では決まったこととして使わない）：COP28の合意について、ドイツのベアボック外相は「化石燃料の時代の終わりを示す」と述べた。",
         "年": "2023年12月",
         "出典名": "Carbon Brief：COP28の主な成果",
         "URL": "https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/",
@@ -3678,7 +3678,7 @@ window.MUN_DATA["countries"] = [
     },
     "追加情報": [
       {
-        "文": "COP28の最終盤、インドは石炭火力の「急速な」段階的削減の文言に反対し、化石燃料の部分の書き直しを求めた。最終合意は「排出削減対策のない石炭火力の段階的削減の加速」と「エネルギーシステムにおける化石燃料からの移行」になった。",
+        "文": "COP28の最終盤、インドは石炭火力の「急速な」段階的削減の文言に反対し、化石燃料の部分の書き直しを求めた。※実際のCOP28の結果（会議では決まったこととして使わない）：最終合意は「排出削減対策のない石炭火力の段階的削減の加速」と「エネルギーシステムにおける化石燃料からの移行」になった。",
         "年": "2023年12月",
         "出典名": "Down To Earth（2023年12月12日）",
         "URL": "https://www.downtoearth.org.in/amp/story/climate-change/india-opposed-rapid-coal-phaseout-part-in-gst-text-demanded-entire-operative-part-on-fossil-fuel-be-modified-93350",
@@ -6763,7 +6763,7 @@ window.MUN_DATA["countries"] = [
       "担当の難しさ": "低（入門向け）"
     },
     "交渉での立場": [
-      "**1. 基本スタンス：1.5℃厳守・化石燃料フェーズアウトに大賛成** 小島嶼国連合（AOSIS）の一員です。AOSISはCOP28を前に「1.5℃の範囲にとどまる」ことを最優先とし、大排出国が化石燃料の段階的廃止を率先するよう求めました（[AOSIS議長声明 2023年11月27日](https://www.aosis.org/aosis-chair-statement-on-sids-priorities-at-cop28/)）。ナタノ首相はCOP28の首脳演説で、化石燃料の世界的な段階的廃止を支持すると述べました（[ツバル首相演説 COP28](https://unfccc.int/sites/default/files/resource/TUVALU_cop28cmp18cma5_HLS_ENG.pdf)）。COP28の最終文書について、AOSISは「必要な軌道修正はまだ確保されていない」と批判しました（[AOSIS閉会声明 2023年12月13日](https://www.aosis.org/cop28-closing-plenary-aosis-statement-on-gst-decision/)）。（参考・2026年9月：AOSISは、超過が近いことを理由に1.5℃をあきらめるのは許されず、1.5℃は約束であり法的な義務だと声明を出した（[CNC3](https://www.cnc3.co.tt/aosis-rejects-calls-to-abandon-1-5c-goal-amid-overshoot-warning/)）。）",
+      "**1. 基本スタンス：1.5℃厳守・化石燃料フェーズアウトに大賛成** 小島嶼国連合（AOSIS）の一員です。AOSISはCOP28を前に「1.5℃の範囲にとどまる」ことを最優先とし、大排出国が化石燃料の段階的廃止を率先するよう求めました（[AOSIS議長声明 2023年11月27日](https://www.aosis.org/aosis-chair-statement-on-sids-priorities-at-cop28/)）。ナタノ首相はCOP28の首脳演説で、化石燃料の世界的な段階的廃止を支持すると述べました（[ツバル首相演説 COP28](https://unfccc.int/sites/default/files/resource/TUVALU_cop28cmp18cma5_HLS_ENG.pdf)）。※実際のCOP28の結果（会議では決まったこととして使わない）：COP28の最終文書について、AOSISは「必要な軌道修正はまだ確保されていない」と批判しました（[AOSIS閉会声明 2023年12月13日](https://www.aosis.org/cop28-closing-plenary-aosis-statement-on-gst-decision/)）。（参考・2026年9月：AOSISは、超過が近いことを理由に1.5℃をあきらめるのは許されず、1.5℃は約束であり法的な義務だと声明を出した（[CNC3](https://www.cnc3.co.tt/aosis-rejects-calls-to-abandon-1-5c-goal-amid-overshoot-warning/)）。）",
       {
         "小見出し": "2. 国の事情と利害（サイトの分析）"
       },
@@ -6780,9 +6780,9 @@ window.MUN_DATA["countries"] = [
       },
       {
         "箇条書き": [
-          "**論点①「1.5℃目標」の達成手段（火力発電の範囲・廃絶）**：石炭だけでなく石油・ガスを含む化石燃料全体の世界的な段階的廃止を支持（[ツバル首相演説 COP28](https://unfccc.int/sites/default/files/resource/TUVALU_cop28cmp18cma5_HLS_ENG.pdf)）。AOSISは大排出国が化石燃料の段階的廃止を率先すべきだとした（[AOSIS](https://www.aosis.org/aosis-chair-statement-on-sids-priorities-at-cop28/)）。最終文書の「移行燃料」などの抜け道を、AOSISは「抜け道の羅列」と批判した（[AOSIS閉会声明](https://www.aosis.org/cop28-closing-plenary-aosis-statement-on-gst-decision/)）。",
+          "**論点①「1.5℃目標」の達成手段（火力発電の範囲・廃絶）**：石炭だけでなく石油・ガスを含む化石燃料全体の世界的な段階的廃止を支持（[ツバル首相演説 COP28](https://unfccc.int/sites/default/files/resource/TUVALU_cop28cmp18cma5_HLS_ENG.pdf)）。AOSISは大排出国が化石燃料の段階的廃止を率先すべきだとした（[AOSIS](https://www.aosis.org/aosis-chair-statement-on-sids-priorities-at-cop28/)）。AOSISは「移行燃料」などの抜け道を成果文書に入れることに反対する（※実際のCOP28の結果では最終文書に入り、AOSISは閉会声明で「抜け道の羅列」と批判した。会議では決まったこととして使わない）（[AOSIS閉会声明](https://www.aosis.org/cop28-closing-plenary-aosis-statement-on-gst-decision/)）。",
           "**論点①（再エネ・資金・削減目標）**：自らも2022年の更新NDCで、2030年までに電力部門の排出をほぼゼロ（100%削減）、エネルギー部門を2010年比60%減にするとした。2050年の脱炭素は資金の支援が条件（[ツバルの更新NDC](https://unfccc.int/sites/default/files/NDC/2023-02/Tuvalus%20Updated%20NDC%20for%20UNFCCC%20Submission.pdf)）。大排出国の削減目標の引き上げを求める立場。",
-          "**論点②ロス＆ダメージ基金（支援対象）**：会議ガイドが例に挙げるように、海面上昇に直面する島しょ国は、基金の支援を最も必要とする「特に脆弱な国」の代表。基金の設計では、先進国が島しょ国と後発途上国を主な対象とし、最終的に「特に脆弱な国」を対象として、島しょ国と後発途上国には最低配分の枠を設けることで決着した（[ハインリッヒ・ベル財団 2023年11月19日](https://www.boell.de/en/2023/11/19/what-know-about-transitional-committees-final-meeting)）。ツバルにとっては、対象を広げすぎず、島しょ国に確実に届く形が利益になる（サイトの分析）。",
+          "**論点②ロス＆ダメージ基金（支援対象）**：会議ガイドが例に挙げるように、海面上昇に直面する島しょ国は、基金の支援を最も必要とする「特に脆弱な国」の代表。基金の設計を話し合う移行委員会では、先進国が島しょ国と後発途上国を主な対象とし、最後は「特に脆弱な国」を対象として、島しょ国と後発途上国には最低配分の枠を設ける勧告でまとまった（2023年11月。正式に決めるのはCOP28。※実際のCOP28では初日に採択された。会議では決まったこととして使わない）（[ハインリッヒ・ベル財団 2023年11月19日](https://www.boell.de/en/2023/11/19/what-know-about-transitional-committees-final-meeting)）。ツバルにとっては、対象を広げすぎず、島しょ国に確実に届く形が利益になる（サイトの分析）。",
           "**論点②ロス＆ダメージ基金（拠出源）**：AOSISは基金に十分な資金を入れるよう求めた（[AOSIS](https://www.aosis.org/aosis-chair-statement-on-sids-priorities-at-cop28/)）。※アウトオブアジェンダ②（AOSISは「最初の4年で少なくとも1000億ドル」という金額を示したが、会議では金額を出さず「被害に見合う規模の資金を」と言う）。歴史的責任のある先進国が中心になり、排出の多い新興国にも貢献を求めるのがツバルの利益になる（サイトの分析）。"
         ]
       },
@@ -6831,7 +6831,7 @@ window.MUN_DATA["countries"] = [
         "確かさ": "原典で確認"
       },
       {
-        "文": "AOSISはCOP28の閉会にあたり、最終文書には「必要な軌道修正がまだ確保されていない」と述べ、決定の採択時に自分たちが議場にいなかったことにも抗議した。",
+        "文": "※実際のCOP28の結果（会議では決まったこととして使わない）：AOSISはCOP28の閉会にあたり、最終文書には「必要な軌道修正がまだ確保されていない」と述べ、決定の採択時に自分たちが議場にいなかったことにも抗議した。",
         "年": "2023年12月",
         "出典名": "AOSIS",
         "URL": "https://www.aosis.org/cop28-closing-plenary-aosis-statement-on-gst-decision/",

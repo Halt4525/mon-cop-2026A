@@ -412,14 +412,14 @@
       var y = String(x.k).slice(0, 4);
       return '<li class="' + (x.now ? "now" : "") + (x.ref ? " future" : "") + '"><span class="when">' + esc(x.when) + (x.now ? "　★ COP28（ドバイ）" : "") + (x.ref ? "　（参考・" + y + "年）" : "") + "</span>" +
         md(x.what) + (x.rel ? '<br><small class="muted">会議の論点との関係：' + md(x.rel) + "</small>" : "") +
-        (x.now ? '<div class="dg-note"><b>会期：</b>11月30日に開幕、予定の最終日は12月12日。交渉が延びて、閉会は12月13日（予定の約23時間後）。GST決定は反対なく採択されました（Carbon Brief、2023年12月）。</div>' + band : "") + "</li>";
+        (x.now ? '<div class="dg-note"><b>会期：</b>11月30日に開幕、予定の最終日は12月12日。交渉が延びて、閉会は12月13日（予定の約23時間後）。※実際のCOP28の結果：GST決定は反対なく採択されました（Carbon Brief、2023年12月。会議では決まったこととして使わない）。</div>' + band : "") + "</li>";
     }
     var main = items.filter(function (x) { return !x.ref; }), refs = items.filter(function (x) { return x.ref; });
     var body = '<ol class="tl">' + main.map(li).join("") + "</ol>" +
       (refs.length ? '<details class="dg-refs"><summary>（参考）2024〜2026年に起きたこと（議論の土台にしない）</summary><ol class="tl">' + refs.map(li).join("") + "</ol></details>" : "") +
       '<p class="dg-note">出来事は議題の基礎 b3 の表「2℃から1.5℃へ」（2009〜2022年）と、b1 の表「資料が書かれた後のCOP28の結果」「（参考）2024〜2026年に起きたこと」から並べました（上が古い）。会議はCOP28（2023年12月13日閉幕）までの情報で行い、（参考）は議論の土台にしません。</p>';
     var read = "<ol>" + main.map(function (x) { return "<li>" + esc(x.when) + "：" + esc(plain(x.what)) + "</li>"; }).join("") + "</ol>";
-    return fig("dg-tl", "8-5", "COPの流れのタイムライン", "会議の時点はCOP28が終わったところ（2023年12月13日）です。", body, read, { id: opt.id || "dg-timeline" });
+    return fig("dg-tl", "8-5", "COPの流れのタイムライン", "会議の設定はCOP28の会期中（2023年11月30日〜12月12日予定）で、成果文書はまだ採択されていません。11月30日と12月13日の行は実際のCOP28の結果です（会議では決まったこととして使わない）。", body, read, { id: opt.id || "dg-timeline" });
   }
 
   /* ---------- 図8-6 国の性格（4分類）を判定するフローチャート ---------- */
