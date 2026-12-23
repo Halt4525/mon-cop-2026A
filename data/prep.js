@@ -22,7 +22,7 @@ window.MUN_DATA["prep"] = {
         "箇条書き": [
           "バイデン政権はパリ協定に2021年2月19日に復帰した（2020年11月に前政権の離脱が発効していた）（[Harvard EELP](https://eelp.law.harvard.edu/tracker/paris-climate-agreement)）。1.5℃目標を支持し、「すべての主要排出国（特に中国）が削減を強めるべき」という立場。",
           "**【COP28】**化石燃料からの移行、再エネ3倍・省エネ2倍を含むGST決定に、コンセンサスの一員として加わった（[COP28決定 1/CMA.5](https://unfccc.int/documents/637073)）。",
-          "（参考・2025〜2027年：トランプ政権が2025年に再離脱を通告し、2026年1月27日に発効（[Harvard EELP](https://eelp.law.harvard.edu/tracker/paris-climate-agreement)）。UNFCCCからの脱退も通告し、2027年2月27日発効予定（[E&E News](https://www.eenews.net/articles/clock-starts-ticking-for-us-withdrawal-from-climate-treaty/)）。COP31には公式代表団を送らなかった（[Carbon Brief](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)）。）"
+          "（参考・2025〜2027年：トランプ政権が2025年に再離脱を通告し、2026年1月27日に発効（[Harvard EELP](https://eelp.law.harvard.edu/tracker/paris-climate-agreement)）。UNFCCCからの脱退も通告し、2027年2月27日発効予定（[E&E News](https://www.eenews.net/articles/clock-starts-ticking-for-us-withdrawal-from-climate-treaty/)）。）"
         ]
       },
       {
@@ -441,7 +441,7 @@ window.MUN_DATA["prep"] = {
           "途上国向けの気候資金：2025年までに予算から年60億ユーロに増やす目標。2022年は予算から約64億ユーロで、目標を3年早く超えた（[ドイツ連邦経済・気候保護省 2023年9月29日](https://www.bundeswirtschaftsministerium.de/Redaktion/EN/Pressemitteilungen/2023/09/20230929-germany-exceeds-climate-finance-target-for-developing-countries-and-emerging-economies.html)）。",
           "南アフリカ・インドネシア・ベトナムの「公正なエネルギー移行パートナーシップ（JETP）」に参加（2021〜2022年、[ドイツ連邦経済協力開発省 2022年12月14日](https://www.bmz.de/en/news/archive-press-releases/just-energy-transition-partnership-jetp-with-vietnam-135514)）。",
           "「力のある新興国にも、もっと貢献してほしい」という立場。",
-          "（参考・2025〜2026年：2025年の国際気候資金は約110億ユーロ（[ドイツ環境省（COP31）](https://www.bundesumweltministerium.de/RE11989-1)）。熱帯林保全基金（TFFF）に10億ユーロを表明（2025年）。COP31でEUのフクストラ委員は年3000億ドルの資金目標（NCQG、2024年決定）を見直す意味は「ない」と述べた（[ENB（COP31）](https://enb.iisd.org/sites/default/files/2026-11/enb12912e.pdf)）。）"
+          "（参考・2025〜2026年：2025年の国際気候資金は約110億ユーロ（[ドイツ環境省（COP31）](https://www.bundesumweltministerium.de/RE11989-1)）。熱帯林保全基金（TFFF）に10億ユーロを表明（2025年）。COP31でEUのフクストラ委員は、年3000億ドルの資金目標（NCQG、2024年決定）について、合意をやり直す意味は「ない」と述べた（[Carbon Brief（COP31）](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)）。）"
         ]
       },
       {
@@ -452,7 +452,7 @@ window.MUN_DATA["prep"] = {
           "ロシアのウクライナ侵攻（2022年）でロシア産ガスが止まり、エネルギー価格が高騰。自動車・化学産業が苦境にある。",
           "2023年11月15日、憲法裁判所が気候・転換基金への600億ユーロの振り替えを違憲と判断し、気候対策の予算が大きく揺れている（[ドイツ連邦憲法裁判所 2023年11月15日・ドイツ語](https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2023/bvg23-101.html)）。",
           "ショルツ政権（社会民主党・緑の党・自由民主党の連立）の中でも、補助金や暖房の規制をめぐって対立がある（2023年）。",
-          "（参考・2024〜2026年：家庭向け電気代は平均41.2セント/kWh（2024年）。2025年にメルツ首相の政権となり、EUの2040年目標で最大5%を海外クレジットで賄う仕組みを後押し（[Yahoo/dpa](https://www.yahoo.com/news/chancellor-merz-backs-eu-carbon-120231228.html)）。5000億ユーロのインフラ特別基金をつくり毎年100億ユーロを気候・転換基金へ（Clean Energy Wire）。）"
+          "（参考・2024〜2026年：家庭向け電気代は平均41.2セント/kWh（2024年）。2025年にメルツ首相の政権となり、EUの2040年目標で、2036年から削減分の最大3%を海外クレジットで賄う欧州委員会の案（2025年7月）を歓迎（[Yahoo/dpa](https://www.yahoo.com/news/chancellor-merz-backs-eu-carbon-120231228.html)）。5000億ユーロのインフラ特別基金をつくり毎年100億ユーロを気候・転換基金へ（Clean Energy Wire）。）"
         ]
       },
       {
@@ -513,7 +513,7 @@ window.MUN_DATA["prep"] = {
         "箇条書き": [
           "パリ協定を2016年に締結。毎年「ペータースベルク気候対話」を開き、COP前の閣僚対話を主導。",
           "**【COP28】**EUとして「排出削減対策のない化石燃料の世界的な段階的廃止」と再エネ3倍を求めた（[EU理事会の結論 2023年10月](https://data.consilium.europa.eu/doc/document/ST-14285-2023-INIT/en/pdf)）。最終的なGST決定は「化石燃料からの移行」となった（[COP28決定 1/CMA.5](https://unfccc.int/documents/637073)）。気候クラブを発足させ、基金にいち早く拠出した。",
-          "（参考・2025〜2026年：COP30では化石燃料ロードマップを求めた80か国超の側。COP31では約126〜130か国の化石燃料の文言要求を取りまとめたが、合意文書は採択されず、EUは議長案を「化石燃料産業のグリーンウォッシュだ」と批判（[Carbon Brief（COP31）](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)、[ENB（COP31）](https://enb.iisd.org/sites/default/files/2026-11/enb12912e.pdf)）。）"
+          "（参考・2025〜2026年：COP30では化石燃料ロードマップを求めた80か国超の側。COP31ではEU・英国・AOSISなど126か国がまとまり、化石燃料からの移行を含む第1回グローバル・ストックテイクへの言及などを求めて決定案の修正を求めたが、合意文書は採択されず、EUは議長案を、化石燃料に触れもせず「グリーンウォッシュ」になっていると批判（[Carbon Brief（COP31）](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)、[ENB（COP31）](https://enb.iisd.org/sites/default/files/2026-11/enb12912e.pdf)）。）"
         ]
       },
       {
@@ -699,7 +699,7 @@ window.MUN_DATA["prep"] = {
         "箇条書き": [
           "パリ協定を2016年に締結。京都議定書では1990年比108%まで排出を増やしてよいという、甘い目標を得ていた。先進国で増加を認められたのは、ほかにアイスランドとノルウェーだけだった（[UNFCCCの京都議定書のページ](https://unfccc.int/process/the-kyoto-protocol)）。",
           "2022年の政権交代後は、太平洋の代弁者として振る舞い、COP31の招致を進めている（[COP28での国別演説](https://minister.dcceew.gov.au/bowen/speeches/national-statement-cop28)）。",
-          "（参考・2026年：COP31の合意文書案は2026年11月22日に32か国以上の反対で採択されず、ボーエン氏は「非常に残念」「埋められない一線があった」と述べた（[Carbon Brief（COP31）](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)）。）"
+          "（参考・2026年：COP31の合意文書案は2026年11月22日に32か国以上の反対で採択されず、国連気候変動枠組条約のスティール事務局長は「深い失望」を示した（[Carbon Brief（COP31）](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)）。）"
         ]
       },
       {
@@ -881,7 +881,7 @@ window.MUN_DATA["prep"] = {
           "2016年にパリ協定を締結。2021年に海外での新規石炭火力の建設をやめると表明。",
           "COP26（2021年）では米国と「グラスゴー共同宣言」を出し、2020年代の協力で一致した。",
           "**【COP28】**再エネを増やして石炭・石油・ガスに置き換える方向は受け入れ（[S&P Global](https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/121123-cop28-china-supports-substituting-fossil-fuels-with-renewables-criticizes-trade-protectionism)）、GST決定に加わった（[COP28決定 1/CMA.5](https://unfccc.int/documents/637073)）。一方、有志国の「再エネ3倍」誓約には署名していない（[Climate Home News](https://climatechangenews.com/?p=49702)）。",
-          "（参考・2025〜2026年：COP30の化石燃料ロードマップには積極的に支持も妨害もしない姿勢と報じられた（[Carbon Brief](https://www.carbonbrief.org/revealed-leak-casts-doubt-on-cop30s-informal-list-of-fossil-fuel-roadmap-opponents/)）。COP31では拠出国の範囲を広げる議論に反対（[ENB（COP31）](https://enb.iisd.org/sites/default/files/2026-11/enb12912e.pdf)）。）"
+          "（参考・2025〜2026年：COP30の化石燃料ロードマップには積極的に支持も妨害もしない姿勢と報じられた（[Carbon Brief](https://www.carbonbrief.org/revealed-leak-casts-doubt-on-cop30s-informal-list-of-fossil-fuel-roadmap-opponents/)）。）"
         ]
       },
       {
@@ -992,7 +992,7 @@ window.MUN_DATA["prep"] = {
           "NDCの実施には先進国からの資金と技術移転が必要。先進国の「年1000億ドル」の約束が守られていないことを強く批判（2023年）。",
           "「排出しすぎ」の先進国は、2050年までインドに1人あたり年1446ドルを補償すべきだと計算した研究もある（2023年6月、[EastMojo](https://eastmojo.com/national/2023/06/07/rich-over-emitting-nations-owe-india-usd-1446-per-capita-until-2050-new-study-says/)）。",
           "拠出国を途上国に広げる議論には反対（同志途上国グループ）。",
-          "（参考・2026年：COP31でも先進国の資金義務と貿易措置への反対を訴えた（[インド政府演説（COP31）](https://unfccc.int/sites/default/files/resource/INDIA_cop31cmp21cma8_HLS_ENG.pdf)、[ENB（COP31）](https://enb.iisd.org/sites/default/files/2026-11/enb12912e.pdf)）。）"
+          "（参考・2026年：COP31でも先進国の資金義務と貿易措置への反対を訴えた（[インド政府演説（COP31）](https://unfccc.int/sites/default/files/resource/INDIA_cop31cmp21cma8_HLS_ENG.pdf)）。）"
         ]
       },
       {
@@ -1066,7 +1066,7 @@ window.MUN_DATA["prep"] = {
           "2016年にパリ協定を締結。COP26（2021年）では石炭の「段階的廃止」を「段階的削減」に弱める修正を提案し、合意された（グラスゴー気候合意、1/CP.26）。",
           "2023年9月、G20議長国としてニューデリー首脳宣言をまとめ、世界の再エネ設備を3倍にする努力を追い求めることで一致した（[ニューデリー首脳宣言](https://www.mofa.go.jp/files/100550684.pdf)）。",
           "**【COP28】**GST決定が石炭だけでなく「化石燃料からの移行」となり、インドが求めてきた「すべての化石燃料を対象に」に近い形になった（[COP28決定 1/CMA.5](https://unfccc.int/documents/637073)）。閉幕の会合では決定を支持し、公平性と、先進国が先に動くことを改めて求めた（[インド政府](https://pib.gov.in/PressReleasePage.aspx?PRID=1985851)）。",
-          "（参考・2025〜2026年：COP30では同志途上国グループの議長。化石燃料の文言を拒んだ国として名指しされた（[Dawn](https://www.dawn.com/news/1956786)）。）"
+          "（参考・2025年：COP30では、フランスの閣僚から、化石燃料の段階的廃止の文言を拒んだ国の1つとして名指しされた（[Dawn](https://www.dawn.com/news/1956786)）。）"
         ]
       },
       {
@@ -1189,7 +1189,7 @@ window.MUN_DATA["prep"] = {
           "石油生産を増やしており、アマゾン河口沖の新しい油田開発の是非が国内で議論になっている（2023年）。",
           "農業大国で、家畜（牛のげっぷなど）と森林破壊が排出の大きな部分を占める。森林と農地の両立が課題。",
           "**【COP28】**2025年のCOP30をブラジルのベレン（アマゾン）で開くことが決まった（[ENB COP28まとめ](https://enb.iisd.org/sites/default/files/2023-12/enb12842e.pdf)）。",
-          "（参考・2025年：石油生産は過去最高。ルーラ大統領は「石油の収入で移行の資金をまかなう」と説明（[Mongabay](https://news.mongabay.com/2024/11/brazil-calls-for-ambition-at-cop-but-struggles-over-its-own-climate-policy/)）。）"
+          "（参考・2024年：政府は2029年までに世界4位の産油国になることを目指し、議論を呼んでいるアマゾン川河口沖の探査も含めて開発を広げる計画（[Mongabay（2024年11月）](https://news.mongabay.com/2024/11/brazil-calls-for-ambition-at-cop-but-struggles-over-its-own-climate-policy/)）。）"
         ]
       },
       {
@@ -1502,7 +1502,7 @@ window.MUN_DATA["prep"] = {
           "「排出を減らせ、燃料を狙うな」。化石燃料など特定のエネルギーを名指しする文言に反対する立場（サウジアラビアの主張）。",
           "**【COP28】**アブドルアジズ・エネルギー相は、化石燃料の「段階的削減」を合意文書に入れることを歓迎するかと問われ、「絶対にない」と答えた（2023年12月、[Bloomberg](https://www.bnnbloomberg.ca/saudi-energy-minister-says-won-t-agree-to-fossil-fuel-phase-down-1.2007009)）。石油輸出国機構（OPEC）の事務局長も、排出ではなく化石燃料を狙う文言を拒むよう、加盟国に書簡で求めた（2023年12月6日付、[VOA](https://www.voanews.com/a/opec-urges-members-to-reject-any-cop28-deal-targeting-fossil-fuels/7390447.html)）。",
           "※実際のCOP28の結果（会議では決まったこととして使わない）：最終的なGST決定は「化石燃料の段階的廃止」ではなく「化石燃料からの移行」となり、「移行燃料」や「CO2回収」の役割も書かれた。サウジアラビアも採択に加わった（[COP28決定 1/CMA.5](https://unfccc.int/documents/637073)、[ENB COP28まとめ](https://enb.iisd.org/sites/default/files/2023-12/enb12842e.pdf)）。",
-          "（参考・2026年：COP31でも「あらゆる解決策をテーブルに載せる」と述べ、化石燃料からの移行の文言に反対（[Carbon Brief（COP31）](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)）。）"
+          "（参考・2026年：COP31ではアラブ・グループを代表し、1.5℃を「手の届く範囲に保つ」と公言しながらCCUSを「グリーンウォッシュ」と呼ぶ立場とは折り合えないと述べた（[Carbon Brief（COP31）](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)）。）"
         ]
       },
       {
@@ -1535,7 +1535,7 @@ window.MUN_DATA["prep"] = {
           "CO2回収・利用・貯留（CCUS）を重視し、「排出を減らせる技術はすべて使うべき」と主張する。",
           "**【COP28】**国別演説で、再エネを3倍にする誓約を歓迎しつつ、化石燃料から出るCO2を管理・除去する技術にも同じように投資すべきだと訴えた。CO2の回収・貯留を2035年に年4400万トンへ増やす計画も示した（[サウジアラビアの演説・アラビア語](https://unfccc.int/sites/default/files/resource/SAUDI_ARABIA_cop28cmp18cma5_HLS_AR.pdf)）。",
           "「気温を決めるのは大気に出る正味のCO2の量」という考えを、燃料を名指ししない根拠に使う。",
-          "（参考・2026年：2035年までに年4400万トンの回収・貯留を計画（[OGN](https://ognnews.com/Article/46685/Kingdom_drives_CCUS_growth_to_reach_net-zero_by_2060)）。COP31の文書案にあった「2035年までにCCUSを年5億トン」は削られた（[Carbon Brief（COP31）](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)）。）"
+          "（参考・2026年：2035年までに年4400万トンの回収・貯留を計画（[OGN](https://ognnews.com/Article/46685/Kingdom_drives_CCUS_growth_to_reach_net-zero_by_2060)）。COP31の決定案の選択肢にはCCUSの数値目標があり、126か国が削除を求めた。最終案ではCCUSの書き方が「加速する」から「増やす」に弱められたが、決定案は採択されなかった（[Carbon Brief（COP31）](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)）。）"
         ]
       },
       {
@@ -1618,7 +1618,7 @@ window.MUN_DATA["prep"] = {
         "箇条書き": [
           "2016年にパリ協定を締結。COP26（2021年）では、中国やインドなどとともに、全体決定から1.5℃の記述を外すよう働きかけたと報じられた（[VOA 2021年11月12日](https://www.voanews.com/a/fact-check-despite-rhetoric-saudis-worked-to-weaken-global-climate-pact/6743193.html)）。",
           "**【COP28】**化石燃料を名指しする文言に強く反対した（[Carbon Brief COP28まとめ](https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/)）が、最終的に「化石燃料からの移行」を含むGST決定に加わった（[COP28決定 1/CMA.5](https://unfccc.int/documents/637073)）。",
-          "（参考・2025〜2026年：COP30でもサウジ率いるアラブ・グループの反対で化石燃料ロードマップが最終文書から消えた（[Axios](https://www.axios.com/2025/11/22/fossil-fuels-un-climate-talks)）。COP31でも反対し、合意文書は採択されなかった（[Carbon Brief（COP31）](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)）。）"
+          "（参考・2025〜2026年：COP30でもサウジ率いるアラブ・グループの反対で化石燃料ロードマップが最終文書から消えた（[Axios](https://www.axios.com/2025/11/22/fossil-fuels-un-climate-talks)）。COP31では、削減（緩和）作業計画の決定案にロシアとともに反対し、採択されなかった（[Carbon Brief（COP31）](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)）。）"
         ]
       },
       {
@@ -1707,9 +1707,9 @@ window.MUN_DATA["prep"] = {
       {
         "箇条書き": [
           "2022年の大洪水で662人が死亡、約243万人が避難した（ナイジェリア国家緊急事態管理庁NEMA、[Channels TV](https://www.channelstv.com/2023/01/24/flooding-662-killed-2-4m-displaced-in-2022-says-nema/amp/)、2023年1月）。",
-          "チャド湖は1963年の約2万6000km²から大きく縮小した。ただし取水など人の利用も原因（[Down To Earth](https://www.downtoearth.org.in/amp/story/climate-change/climate-change-conflict-what-is-fuelling-the-lake-chad-crisis-75639)）。北部の干ばつと砂漠化、海面上昇と海岸侵食も深刻。",
+          "チャド湖は1963年の約2万6000km²から大きく縮小した（[Down To Earth](https://www.downtoearth.org.in/amp/story/climate-change/climate-change-conflict-what-is-fuelling-the-lake-chad-crisis-75639)）。ただしダムや灌漑など人の利用も原因の一つ（[国連 Africa Renewal（2012年）](https://africarenewal.un.org/en/magazine/africas-vanishing-lake-chad)）。北部の干ばつと砂漠化、海面上昇と海岸侵食も深刻。",
           "立場：被害を受ける国として、ロス＆ダメージ基金の支援対象をアフリカの国々を含む途上国に広く認めるよう求める（アフリカ・グループ）。",
-          "（参考・2024〜2026年：2024年9月に大雨でダムが決壊しマイドゥグリで約100万人が被災（Al Jazeera）。基金は2026年7月時点で約8.2億ドルの約束のうち約4.9億ドルしか入金されていない（[Carbon Brief（COP31）](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)）※アウトオブアジェンダ②。）"
+          "（参考・2024〜2026年：2024年9月に大雨でダムが決壊しマイドゥグリで約100万人が被災（Al Jazeera）。基金は2026年7月時点で約8.2億ドルの約束のうち約4.9億ドルしか入金されていない（[ENB（COP31）](https://enb.iisd.org/sites/default/files/2026-11/enb12912e.pdf)）※アウトオブアジェンダ②。）"
         ]
       },
       {
@@ -1870,8 +1870,7 @@ window.MUN_DATA["prep"] = {
         "箇条書き": [
           "1.5℃は「生き残れるかどうかの線」。小島嶼国連合（AOSIS）の一員として、すべての化石燃料の段階的廃止を求める。",
           "化石燃料の新規開発を止める「化石燃料不拡散条約」を、バヌアツに続いて2022年11月のCOP27で求めた（[CNBC](https://www.cnbc.com/2022/11/08/cop27-tuvalu-issues-call-for-global-treaty-to-phase-out-fossil-fuels.html)）。2023年3月には太平洋の6か国の閣僚らで「化石燃料のない太平洋への公正な移行を求めるポートビラの呼びかけ（Port Vila Call）」を出した（[太平洋諸島ニュース協会PINA](https://pina.com.fj/2023/03/17/port-vila-call-for-a-just-transition-to-a-fossil-fuel-free-pacific/)）。",
-          "**【COP28】**AOSISは、GST決定の採択の後、島国の代表が会場に戻る前に採択されたと抗議した。決定には「抜け穴が並んでいる」と指摘し、これまでの延長線上の少しの前進にとどまると述べた（2023年12月13日、[AOSISの閉会全体会合での声明](https://www.aosis.org/cop28-closing-plenary-aosis-statement-on-gst-decision/)）。",
-          "（参考・2025〜2026年：AOSISは2026年9月、超過が近くても1.5℃をあきらめることは許されないと声明。COP31でツバルの大臣は、化石燃料の文言に反対するサウジアラビアを念頭に「まるでサウジと交渉しているようだ」と批判（[Carbon Brief（COP31）](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)、[Al Jazeera](https://www.aljazeera.com/news/2025/10/10/we-dont-want-to-disappear-tuvalu-fights-for-climate-action-and-survival)）。）"
+          "**【COP28】**AOSISは、GST決定の採択の後、島国の代表が会場に戻る前に採択されたと抗議した。決定には「抜け穴が並んでいる」と指摘し、これまでの延長線上の少しの前進にとどまると述べた（2023年12月13日、[AOSISの閉会全体会合での声明](https://www.aosis.org/cop28-closing-plenary-aosis-statement-on-gst-decision/)）。"
         ]
       },
       {
@@ -1985,7 +1984,7 @@ window.MUN_DATA["prep"] = {
         "箇条書き": [
           "AOSISの一員として、パリ協定に1.5℃を入れるよう求めてきた。",
           "**【COP28】**化石燃料の段階的廃止を求める側に立ったが、最終文書は「化石燃料からの移行」にとどまった（[COP28決定 1/CMA.5](https://unfccc.int/documents/637073)）。",
-          "（参考・2025〜2026年：国際司法裁判所の勧告的意見（2025年）は、国土が失われても国家の地位は必ずしも失われないことも示した。COP31では化石燃料の文言を支持する約126〜130か国の側に立ったが、包括的な決定文書は採択されなかった（[Carbon Brief（COP31）](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)）。）"
+          "（参考・2025〜2026年：国際司法裁判所の勧告的意見（2025年）は、国土が失われても国家の地位は必ずしも失われないことも示した。COP31では決定案の修正を求めた126か国（AOSISなど）の側に立ったが、包括的な決定文書は採択されなかった（[Carbon Brief（COP31）](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)）。）"
         ]
       },
       {
@@ -2076,7 +2075,7 @@ window.MUN_DATA["prep"] = {
           "この洪水では、特に被害の大きかった南部（シンド州・バルチスタン州）の5日間の雨量が、温暖化で最大50%増えた可能性がある（[WMO](https://wmo.int/media/news/climate-change-likely-increased-intense-rainfall-pakistan-study)）。",
           "1万を超える氷河を抱え、氷河湖の決壊による洪水が繰り返し起きている。",
           "立場：COP27でG77＋中国の議長国として、ロス＆ダメージ基金の設立をまとめた「生みの親」。支援対象の「特に脆弱な国々」を、所得の水準ではなく被害の受けやすさで判断し、パキスタンのような中所得の被災国も含めるべきという立場（会議ガイド4.2）。",
-          "（参考・2025年：モンスーンで少なくとも788人が死亡（NDMA）。基金からはまだ資金を受け取っていない（[Dialogue Earth](https://dialogue.earth/en/climate/qa-climate-finance-should-not-aggravate-pakistans-debt-burden/)）。）"
+          "（参考・2025年：モンスーンで少なくとも788人が死亡（NDMA）。）（参考・2026年の報道：基金からはまだ資金を受け取っていない（[Dialogue Earth](https://dialogue.earth/en/climate/qa-climate-finance-should-not-aggravate-pakistans-debt-burden/)）。）"
         ]
       },
       {
@@ -2166,7 +2165,7 @@ window.MUN_DATA["prep"] = {
       },
       {
         "箇条書き": [
-          "2016年にパリ協定を締結。2022年のCOP27で、G77＋中国の議長国としてロス＆ダメージ基金の創設を実現させた（[Dialogue Earth](https://dialogue.earth/en/climate/qa-climate-finance-should-not-aggravate-pakistans-debt-burden/)）。",
+          "2016年にパリ協定を締結。2022年のCOP27で、G77＋中国の議長国としてロス＆ダメージ基金の創設を実現させた（[Arab News 2022年12月](https://www.arabnews.com/node/2222936/world)）。",
           "**【COP28】**初日に基金の運用化が決まった。支援対象の基準や配分のルールは、これから理事会で決める（[COP28の基金運用化決定](https://unfccc.int/sites/default/files/resource/cp2023_L1_cma2023_L1_adv.pdf)）。"
         ]
       },
@@ -2356,7 +2355,7 @@ window.MUN_DATA["prep"] = {
           "ルト大統領は、アフリカ首脳による気候変動委員会（CAHOSCC）の議長として、アフリカの声をまとめる役を担っている（2023年）。COP28では再エネ3倍とエネルギー効率2倍を呼びかけた（[ケニア政府演説・COP28](https://www.unfccc.int/sites/default/files/resource/KENYA_cop28cmp18cma5_HLS_ENG.pdf)）。実務の交渉をまとめるアフリカ交渉グループ（AGN）の2023年の議長国はザンビア（[Down To Earth](https://www.downtoearth.org.in/news/africa/without-adoption-of-a-robust-gga-cop28-would-fail-african-negotiators-93287)）。",
           "（参考・2024年：2月、ケニアのアリ・モハメド氏がAGNの次の議長に選ばれた（[Citizen Digital](https://citizen.digital/article/kenyas-ali-mohammed-elected-chairperson-of-africa-group-of-negotiators-n337653)）。）",
           "**【COP28】**サンティアゴ・ネットワークの事務局をナイロビに置くことを申し出た。所在地は決まらず、後の話し合いに回された（[ENB COP28まとめ](https://enb.iisd.org/sites/default/files/2023-12/enb12842e.pdf)）。再エネ3倍の有志国の誓約にも加わった（[COP28議長国の参加国一覧](https://www.cop28.com/en/global-renewables-and-energy-efficiency-pledge)）。",
-          "（参考・2025〜2026年：COP30ではアフリカ・グループが化石燃料の扱いでアラブ・グループ寄りだったと報じられた（[Carbon Brief](https://www.carbonbrief.org/revealed-leak-casts-doubt-on-cop30s-informal-list-of-fossil-fuel-roadmap-opponents/)）。COP31でケニアは不満を述べつつ最終文書を受け入れた（[ENB（COP31）](https://enb.iisd.org/sites/default/files/2026-11/enb12912e.pdf)）。）"
+          "（参考・2025〜2026年：COP30ではアフリカ・グループ全体がアラブ・グループと同じ立場だと議長国の代表が述べたと報じられたが、複数のアフリカの国は否定し、ケニアは化石燃料ロードマップの支持国の側に名前があった（[Carbon Brief](https://www.carbonbrief.org/revealed-leak-casts-doubt-on-cop30s-informal-list-of-fossil-fuel-roadmap-opponents/)）。COP31でケニアは不満を述べつつ最終文書を受け入れた（[ENB（COP31）](https://enb.iisd.org/sites/default/files/2026-11/enb12912e.pdf)）。）"
         ]
       },
       {

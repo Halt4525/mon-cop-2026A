@@ -2954,8 +2954,8 @@ window.MUN_DATA["level45"] = {
         {
           "id": "china-03",
           "見出し": "中国が受けている気象・気候の影響：長江の洪水、熱波と水力、エアロゾル",
-          "要点": "2020年7月の長江の雨は平年の約1.8倍。2022年は熱波が6月13日から8月30日まで79日続き（8月15日の時点で、それまで最長の62日を超えていた）、四川の水力発電が約半分になった。2023年7月の熱波は温暖化がなければ約250年に1度だったが、今は約5年に1度（WWA）。",
-          "レベル4": "2020年7月、長江の中・下流域では梅雨前線が停滞し、7月の雨は平年の約1.8倍で1997年以降最も多かった。江西省の南昌では7月に693mm（平年の約500%）が降り、死者・行方不明者は160人を超えた（気象庁「世界の異常気象速報」2020年8月12日）。IPCCは、東アジアの夏のモンスーンの雨は温暖化で増えると評価している（確信度高い）（C1 B.3.3）。\n2022年夏、中国では熱波が8月15日時点で64日続き、それまで最長だった2013年の62日を超えた。熱波は結局、中部と東部で6月13日から8月30日までの79日に及んだ（China Daily／新華社、2023年1月9日、国家気候センターの説明）。水力に頼る四川省では、1日の発電量が約9億kWhから約4.4億kWhへ51.1%落ち込み、電力不足になった（Down To Earth）。WWAは2023年7月の熱波について、中国では温暖化で約1℃気温が高くなり、今の気候では約5年に1度の現象だが、温暖化がなければ約250年に1度だったと評価した。起こりやすさは約50倍（計算値）。",
+          "要点": "2020年7月の長江の雨は過去23年間の平均の約1.8倍。2022年は熱波が6月13日から8月30日まで79日続き（8月15日の時点で、それまで最長の62日を超えていた）、四川の水力発電が約半分になった。2023年7月の熱波は温暖化がなければ約250年に1度だったが、今は約5年に1度（WWA）。",
+          "レベル4": "2020年7月、長江の中・下流域では梅雨前線が停滞し、7月の雨は過去23年間（1997年以降）の平均の約1.8倍で、1997年以降で最も多かった。江西省の南昌では7月に693mm（平年の約500%）が降り、中国全体で6〜7月の大雨による死者・行方不明者は160人を超えた（気象庁「世界の異常気象速報」2020年8月12日）。IPCCは、東アジアの夏のモンスーンの雨は温暖化で増えると評価している（確信度高い）（C1 B.3.3）。\n2022年夏、中国では熱波が8月15日時点で64日続き、それまで最長だった2013年の62日を超えた。熱波は結局、中部と東部で6月13日から8月30日までの79日に及んだ（China Daily／新華社、2023年1月9日、国家気候センターの説明）。水力に頼る四川省では、1日の発電量が約9億kWhから約4.4億kWhへ51.1%落ち込み、電力不足になった（Down To Earth）。WWAは2023年7月の熱波について、中国では温暖化で約1℃気温が高くなり、今の気候では約5年に1度の現象だが、温暖化がなければ約250年に1度だったと評価した。起こりやすさは約50倍（計算値）。",
           "レベル5": "※アウトオブアジェンダ⑤（準備用の知識。会議では結論と根拠だけを短く使う）\n長江流域の梅雨（メイユ）と日本の梅雨は同じ前線である。前線の南側には太平洋高気圧（西太平洋亜熱帯高気圧）があり、その縁を回る南西風が南シナ海やベンガル湾から水蒸気を運ぶ。2020年、日本の気象庁は、太平洋高気圧が平年より南西に張り出したことと、インド洋の高い海面水温を、日本の前線の停滞と大雨の要因に挙げた（気象庁 2020年8月20日）。この配置は長江流域の大雨とも共通する（推論）。\nエアロゾルの「隠れた冷却」：二酸化硫黄などから生まれる微粒子（エアロゾル）は日光をさえぎり、雲を明るくして地上を冷やす。IPCCは、2010〜2019年の昇温1.07℃のうち、温室効果ガスが1.0〜2.0℃温め、エアロゾルなどが0.0〜0.8℃冷やしたと評価した（C1 A.1.3）。大気汚染対策で空気がきれいになるのは健康のために必要だが、隠れていた温暖化が表に出て、近い将来の気温を上げる方向に働きうる（推論：A.1.3から。中国の対策が世界の気温にどれだけ効いたかの数値は確かめていない）。",
           "武器": "暑さと渇水が同時に来ると、冷房で電力の需要が増えるのに、川の水が減って水力の供給が減る。需要と供給が逆向きに動く「複合災害」である（推論）。中国はこれを使い、「温暖化の被害国として削減を進める。ただし、そのやり方は各国が決める」と主張できる。",
           "一言": [
@@ -3763,7 +3763,7 @@ window.MUN_DATA["level45"] = {
               "確かさ": "報道で確認"
             },
             {
-              "名": "Agência Brasil「Brazil secures unanimous support to host COP30 in 2025」（2023年12月）",
+              "名": "Agência Brasil「Brazil to host COP30 in 2025」（2023年12月12日）",
               "年": "2023",
               "URL": "https://agenciabrasil.ebc.com.br/en/internacional/noticia/2023-12/brazil-host-cop30-2025",
               "確かさ": "報道で確認"
@@ -3946,7 +3946,7 @@ window.MUN_DATA["level45"] = {
               "確かさ": "原典で確認"
             },
             {
-              "名": "World Weather Attribution「Climate change made the floods in southern Brazil twice as likely」（参考情報、2024年6月3日）",
+              "名": "World Weather Attribution「Climate change, El Niño and infrastructure failures behind massive floods in southern Brazil」（参考情報、2024年6月3日）",
               "年": "2024",
               "URL": "https://www.worldweatherattribution.org/climate-change-made-the-floods-in-southern-brazil-twice-as-likely/",
               "確かさ": "原典で確認"
@@ -4012,7 +4012,7 @@ window.MUN_DATA["level45"] = {
               "確かさ": "原典で確認"
             },
             {
-              "名": "Agência Brasil「Brazil secures unanimous support to host COP30 in 2025」（2023年12月）",
+              "名": "Agência Brasil「Brazil to host COP30 in 2025」（2023年12月12日）",
               "年": "2023",
               "URL": "https://agenciabrasil.ebc.com.br/en/internacional/noticia/2023-12/brazil-host-cop30-2025",
               "確かさ": "報道で確認"
@@ -4142,7 +4142,7 @@ window.MUN_DATA["level45"] = {
               "確かさ": "原典で確認"
             },
             {
-              "名": "Agência Brasil「Brazil secures unanimous support to host COP30 in 2025」（2023年12月）",
+              "名": "Agência Brasil「Brazil to host COP30 in 2025」（2023年12月12日）",
               "年": "2023",
               "URL": "https://agenciabrasil.ebc.com.br/en/internacional/noticia/2023-12/brazil-host-cop30-2025",
               "確かさ": "報道で確認"
@@ -6002,7 +6002,7 @@ window.MUN_DATA["level45"] = {
               "確かさ": "報道で確認"
             },
             {
-              "名": "Dawn：PM Kakar calls for bridging gap in climate adaptation at COP28（2023年12月2日）",
+              "名": "Dawn：PM Kakar demands urgent execution of $100bn commitments for climate change finance（2023年12月2日）",
               "年": "2023",
               "URL": "https://www.dawn.com/news/1794493/pm-kakar-calls-for-bridging-gap-in-climate-adaptation-at-cop28",
               "確かさ": "報道で確認"
@@ -6198,7 +6198,7 @@ window.MUN_DATA["level45"] = {
               "確かさ": "原典で確認"
             },
             {
-              "名": "Dawn：PM Kakar calls for bridging gap in climate adaptation at COP28（2023年12月2日）",
+              "名": "Dawn：PM Kakar demands urgent execution of $100bn commitments for climate change finance（2023年12月2日）",
               "年": "2023",
               "URL": "https://www.dawn.com/news/1794493/pm-kakar-calls-for-bridging-gap-in-climate-adaptation-at-cop28",
               "確かさ": "報道で確認"
@@ -6722,7 +6722,7 @@ window.MUN_DATA["level45"] = {
               "確かさ": "報道で確認"
             },
             {
-              "名": "Dawn：PM Kakar calls for bridging gap in climate adaptation at COP28（2023年12月2日）",
+              "名": "Dawn：PM Kakar demands urgent execution of $100bn commitments for climate change finance（2023年12月2日）",
               "年": "2023",
               "URL": "https://www.dawn.com/news/1794493/pm-kakar-calls-for-bridging-gap-in-climate-adaptation-at-cop28",
               "確かさ": "報道で確認"

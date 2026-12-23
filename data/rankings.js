@@ -399,7 +399,7 @@ window.MUN_DATA["rankings"] = {
                 "CO2回収・貯留（CCS）",
                 "発電所や工場の排ガスからCO2を回収し地中にためる",
                 "鉄鋼・セメントなど削りにくい産業向け",
-                "大気からは取らないので「除去」ではない（[State of CDR 2023](https://www.stateofcdr.org/)）。費用が高い。※実際のCOP28の結果（会議では決まったこととして使わない）：COP28の決定は「排出削減・除去の技術（CCUSなど）」の加速にふれた（[COP28決定 1/CMA.5](https://unfccc.int/documents/637073)）",
+                "大気からは取らないので「除去」ではない（[State of CDR 第1版（2023年1月）](https://www.stateofcdr.org/asset/SoCDR-1st-Edition-Full-Report.pdf)）。費用が高い。※実際のCOP28の結果（会議では決まったこととして使わない）：COP28の決定は「排出削減・除去の技術（CCUSなど）」の加速にふれた（[COP28決定 1/CMA.5](https://unfccc.int/documents/637073)）",
                 "サウジアラビア、日本、オーストラリア"
               ],
               [
@@ -518,7 +518,7 @@ window.MUN_DATA["rankings"] = {
         {
           "見出し": "除去（大気から取り除く）の方法"
         },
-        "今の除去は年約20億トンで、ほとんどが植林などの従来型です。新しい技術による除去は年約200万トンにすぎません（[State of CDR 2023](https://www.stateofcdr.org/)、2023年1月）。（参考・2024年：第2版でも年約20億トン（[State of CDR 2024](https://www.stateofcdr.org/asset/SoCDR-2nd-Edition-Press-Release.pdf)）。）保存期間の長さが、オーバーシュートを本当に戻せるかを左右します。",
+        "今の除去は年約20億トンで、ほとんどが植林などの従来型です。新しい技術による除去は年約200万トンにすぎません（[State of CDR 第1版](https://www.stateofcdr.org/asset/SoCDR-1st-Edition-Full-Report.pdf)、2023年1月）。（参考・2024年：第2版でも年約20億トン（[State of CDR 2024](https://www.stateofcdr.org/asset/SoCDR-2nd-Edition-Press-Release.pdf)）。）保存期間の長さが、オーバーシュートを本当に戻せるかを左右します。",
         {
           "表": {
             "列": [

@@ -94,7 +94,7 @@ window.MUN_DATA["countries"] = [
         "確かさ": "報道で確認"
       },
       {
-        "文": "（参考・2026年：2026年12月3日、トランプ大統領は許認可手続きを早める「超党派アメリカ手頃さ・雇用法（BAAJA）」に署名した。大きな環境影響評価を2年で終える目標を置く。大統領は「数十年で最も広範な規制改革の一つ」と述べ、民主党のハフマン下院議員は「現代史上最大の環境保護の後退」と述べた。再エネ開発が早まるとみる民主党議員もいる。2027年からは民主党が多数の議会になる。）",
+        "文": "（参考・2026年：2026年12月3日、トランプ大統領は許認可手続きを早める「超党派アメリカ手頃さ・雇用法（BAAJA）」に署名した。大きな環境影響評価を2年で終える目標を置く。大統領は「何世代かで最も広範な規制改革の一つ」と述べ、民主党のハフマン下院議員は「現代史上最大の環境保護の後退」と述べた。再エネ開発が早まるとみる民主党議員もいる。2027年からは民主党が多数の議会になる。）",
         "年": "2026年12月",
         "出典名": "Al Jazeera",
         "URL": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns",
@@ -430,7 +430,7 @@ window.MUN_DATA["countries"] = [
                 "**政権ごとに大きく揺れる**：京都議定書は署名したが2001年に不参加。パリ協定は2017年に離脱表明（2020年11月に離脱）、2021年2月に復帰。他国から「米国の約束は4年しかもたない」と見られる最大の原因で、2024年の大統領選挙の結果が注目されている。（参考・2025年：再び離脱を通告）",
                 "**超党派で合意できる分野もある**：フロン類を減らすキガリ改正は、2022年に上院が超党派で批准した（[Model Diplomat](https://modeldiplomat.com/learn/glossary/kigali-amendment)）。",
                 "（参考・2026年：**2026年の大転換**：気候変動枠組条約やIPCCを含む66の国際機関から脱退を表明し、緑の気候基金からも脱退した（[Climate Home News](https://www.climatechangenews.com/2026/01/08/trump-to-pull-us-out-of-un-climate-convention-and-climate-science-body/)）。）",
-                "**「非国家の米国」**：州・都市・企業が「アメリカ・イズ・オール・イン」などの連合をつくり、連邦の政策が変わっても脱炭素を続けると訴えてきた。（参考・2026年：COP31には民主党議員19人と州知事・市長らの代表団が参加、[ABC News](https://abcnews.com/US/cop31-international-climate-conference-begins-monday/story?id=137885179)）"
+                "**「非国家の米国」**：州・都市・企業が「アメリカ・イズ・オール・イン」などの連合をつくり、連邦の政策が変わっても脱炭素を続けると訴えてきた。（参考・2026年：COP31には連邦議会の議員19人（[Hürriyet Daily News](https://www.hurriyetdailynews.com/us-lawmakers-to-attend-climate-summit-in-southern-turkiye-229047)）と、州知事・市長ら100人超の代表団が参加（[ABC News](https://abcnews.com/US/cop31-international-climate-conference-begins-monday/story?id=137885179)））"
               ]
             }
           ]
@@ -1688,7 +1688,7 @@ window.MUN_DATA["countries"] = [
                 "**ペータースベルク気候対話**：毎年、各国の閣僚を招いてCOPに向けた非公式の対話を開いている。",
                 "**気候クラブ**：2022年のG7議長国として、産業の脱炭素を進める国々の「気候クラブ」を提唱した。",
                 "**途上国の移行支援**：南アフリカやインドネシアなどの「公正なエネルギー移行パートナーシップ（JETP）」に参加し、緑の気候基金にも大口の拠出を続けてきた。 2022年の予算からの気候資金は63.9億ユーロ（[ドイツ経済・気候保護省（2023年9月29日）](https://www.bundeswirtschaftsministerium.de/Redaktion/EN/Pressemitteilungen/2023/09/20230929-germany-exceeds-climate-finance-target-for-developing-countries-and-emerging-economies.html)）。",
-                "**EUの中での役割**：EU最大の経済として、EUの目標を左右する。2023年10月から、輸入品の排出に応じて負担をかける炭素国境調整措置（CBAM）の移行期間が始まり、途上国からは一方的な貿易措置だと批判されている（BASIC4か国の声明は一方的な措置に強く反対、[BASIC閣僚共同声明（2023年9月20日）](https://www.mee.gov.cn/ywdt/hjywnews/202310/t20231018_1043472.shtml)）。（参考・2025年：2040年目標で海外クレジットの利用を押し込んだことは「抜け穴」と批判された、[Yahoo/dpa](https://www.yahoo.com/news/chancellor-merz-backs-eu-carbon-120231228.html)）"
+                "**EUの中での役割**：EU最大の経済として、EUの目標を左右する。2023年10月から、輸入品の排出に応じて負担をかける炭素国境調整措置（CBAM）の移行期間が始まり、途上国からは一方的な貿易措置だと批判されている（BASIC4か国の声明は一方的な措置に強く反対、[BASIC閣僚共同声明（2023年9月20日）](https://www.mee.gov.cn/ywdt/hjywnews/202310/t20231018_1043472.shtml)）。（参考・2025年：メルツ首相は、EUの2040年目標に海外の炭素クレジットを数えられるようにする欧州委員会の案を歓迎した。海外のクレジットは効果が薄いと批判され、環境団体が反発した、[Yahoo/dpa](https://www.yahoo.com/news/chancellor-merz-backs-eu-carbon-120231228.html)）"
               ]
             }
           ]
@@ -2836,7 +2836,7 @@ window.MUN_DATA["countries"] = [
                 "**セーフガード・メカニズム**：大規模な排出施設（約215か所、国の排出の約28%）に排出の上限を設け、2030年まで毎年4.9%ずつ引き下げる。2023年3月30日に改正法が可決された（[S&P Global（2023年3月30日）](https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/033023-australian-parliament-passes-historic-bill-to-reduce-industrial-emissions)）。",
                 "**容量投資制度**：再エネと蓄電池への投資を政府が保証して後押しする。",
                 "**「オーストラリアで作ろう」政策**：グリーン水素や重要鉱物の加工など、脱炭素時代の産業を国内に育てる。",
-                "（参考・2025年：**ガスの国内確保**として、大手ガス会社に輸出の20%を国内向けに確保させる方針を打ち出した、[Carbon News](https://www.carbonnews.co.nz/news/35526/australias-2035-climate-targets-on-path-to-net-zero-judged-by-the-experts)）",
+                "（参考・2026年：**ガスの国内確保**として、2027年7月からガスの輸出企業に量の20%を国内向けに回させる方針を決めた、[S&P Global（2026年5月7日）](https://www.spglobal.com/energy/en/news-research/latest-news/lng/050726-australia-to-reserve-20-of-export-gas-for-domestic-market-from-july-2027)）",
                 "**一方で化石燃料の事業も続く**：石炭・ガスの採掘や輸出の事業の新設・拡張も認めている。（参考・2025年：2022年以降31件の石炭・石油・ガス事業を承認、[Climate Council](https://www.climatecouncil.org.au/?p=170307)）"
               ]
             },
@@ -3324,7 +3324,7 @@ window.MUN_DATA["countries"] = [
             },
             {
               "箇条書き": [
-                "2022年の排出は156.8億トンで世界の約29%（[EDGAR 2023](https://edgar.jrc.ec.europa.eu/report_2023)）。2023年の化石燃料のCO2は前年より約4%増える見込み（Global Carbon Budget 2023、[Global Carbon Project](https://globalcarbonbudget.org/)）。（参考・2025年：159.8億トンで前年比+0.1%、ピークに近づいているとみられる、EDGAR 2026。発電部門の排出は2025年に10年ぶりに減少、[Inside Climate News/CREA](https://insideclimatenews.org/news/12062026/china-coal-power-generation-grows/)）",
+                "2022年の排出は156.8億トンで世界の約29%（[EDGAR 2023](https://edgar.jrc.ec.europa.eu/report_2023)）。2023年の化石燃料のCO2は前年より約4%増える見込み（Global Carbon Budget 2023、[Global Carbon Project](https://globalcarbonbudget.org/fossil-co2-emissions-at-record-high-in-2023/)）。（参考・2025年：159.8億トンで前年比+0.1%、ピークに近づいているとみられる、EDGAR 2026。発電部門の排出は2025年に10年ぶりに減少、[Inside Climate News/CREA](https://insideclimatenews.org/news/12062026/china-coal-power-generation-grows/)）",
                 "主な排出源は、石炭火力発電と、鉄鋼・セメント・化学などの重工業。鉄鋼とセメントは世界の生産の半分以上を中国が占める。"
               ]
             },
@@ -3566,7 +3566,7 @@ window.MUN_DATA["countries"] = [
       },
       {
         "名前": "Global Carbon Budget 2023（Global Carbon Project）",
-        "URL": "https://globalcarbonbudget.org/"
+        "URL": "https://globalcarbonbudget.org/fossil-co2-emissions-at-record-high-in-2023/"
       },
       {
         "名前": "（参考）IMF財政モニター2026年4月（統計付録）",
@@ -3669,7 +3669,7 @@ window.MUN_DATA["countries"] = [
         "※アウトオブアジェンダ⑤（準備用の知識。会議では結論と根拠だけを短く使う）",
         {
           "箇条書き": [
-            "使う科学：Global Carbon Budget 2023によると、今のペースでは約7年で1.5℃を超える可能性が50%に達する（[Global Carbon Budget 2023（2023年12月5日）](https://globalcarbonbudget.org/)）。2022年のインド・パキスタンの熱波は、温暖化で30倍起きやすくなっていた（[WMO](https://wmo.int/media/news/climate-change-likely-increased-intense-rainfall-pakistan-study)）。（参考・2025年：炭素予算は今のペースで3年ほどしか残っていない、[IGCC 2025](https://climate.leeds.ac.uk/news/scientists-find-three-years-left-of-remaining-carbon-budget-for-1-5c/)）",
+            "使う科学：Global Carbon Budget 2023によると、今のペースでは約7年で1.5℃を超える可能性が50%に達する（[Global Carbon Budget 2023（2023年12月4日）](https://globalcarbonbudget.org/fossil-co2-emissions-at-record-high-in-2023/)）。2022年のインド・パキスタンの熱波は、温暖化で30倍起きやすくなっていた（[WMO](https://wmo.int/media/news/climate-change-likely-increased-intense-rainfall-pakistan-study)）。（参考・2025年：炭素予算は今のペースで3年ほどしか残っていない、[IGCC 2025](https://climate.leeds.ac.uk/news/scientists-find-three-years-left-of-remaining-carbon-budget-for-1-5c/)）",
             "発言例：「炭素予算は残り少ない。その大部分を使ってきた国が、宣言より早く実質ゼロに達し、超過分をネット・マイナス排出で回収する責任を負うべきだ」",
             "反論への備え：「インドの排出は増え続けている」と言われる。一人あたりは世界平均の半分以下で、GDPあたりの排出を2005〜2019年に33%減らしたことを示す。"
           ]
@@ -3748,7 +3748,7 @@ window.MUN_DATA["countries"] = [
             },
             {
               "名前": "Global Carbon Budget 2023",
-              "URL": "https://globalcarbonbudget.org/"
+              "URL": "https://globalcarbonbudget.org/fossil-co2-emissions-at-record-high-in-2023/"
             }
           ],
           "概算": false,
@@ -3908,7 +3908,7 @@ window.MUN_DATA["countries"] = [
             },
             {
               "箇条書き": [
-                "2022年の排出は39.4億トンで世界3位（[EDGAR 2023](https://edgar.jrc.ec.europa.eu/report_2023)）。2023年の化石燃料のCO2は前年より約8%増える見込み（[Global Carbon Budget 2023（2023年12月5日）](https://globalcarbonbudget.org/)）。（参考・2025年：45.1億トン、2025年はわずかに減った、EDGAR 2026）",
+                "2022年の排出は39.4億トンで世界3位（[EDGAR 2023](https://edgar.jrc.ec.europa.eu/report_2023)）。2023年の化石燃料のCO2は前年より約8%増える見込み（[Global Carbon Budget 2023（2023年12月4日）](https://globalcarbonbudget.org/fossil-co2-emissions-at-record-high-in-2023/)）。（参考・2025年：45.1億トン、2025年はわずかに減った、EDGAR 2026）",
                 "一人あたりは約2.8トン（概算）で世界平均の半分以下。経済成長と電力需要の増加で、総量は今後も増える見込み。",
                 "主な排出源は石炭火力発電、鉄鋼・セメントなどの産業、運輸、農業（水田と家畜のメタン）。"
               ]
@@ -4133,7 +4133,7 @@ window.MUN_DATA["countries"] = [
       },
       {
         "名前": "Global Carbon Budget 2023（Global Carbon Project）",
-        "URL": "https://globalcarbonbudget.org/"
+        "URL": "https://globalcarbonbudget.org/fossil-co2-emissions-at-record-high-in-2023/"
       },
       {
         "名前": "EastMojo：一人あたり・累積排出の研究（2023年6月7日）",
@@ -5120,7 +5120,7 @@ window.MUN_DATA["countries"] = [
                   ],
                   [
                     "ジャカルタの地盤沈下",
-                    "地下水のくみ上げすぎで沈み続け、北部の沿岸は海面より低い所が多い。（参考・2025年の報道：平均で年3.5cm沈み、この40年で最大4m沈下。市の約4割が海面より低い（[Asia News Network](https://asianews.network/jakarta-sinks-deeper-as-subsidence-worsens-flood-risks)））",
+                    "地下水のくみ上げすぎで沈み続け、北部の沿岸は海面より低い所が多い。（参考・2026年の報道：平均で年3.5cm沈み、北部ではこの40年で最大4m沈下し、北部の約4割が海面より低い（[Asia News Network](https://asianews.network/jakarta-sinks-deeper-as-subsidence-worsens-flood-risks)））",
                     "地下水のくみ上げすぎ、急な都市開発に海面上昇が重なる"
                   ],
                   [
@@ -5243,7 +5243,7 @@ window.MUN_DATA["countries"] = [
                 "**泥炭地の再生**：2015年の大規模な泥炭火災をきっかけに、泥炭地に水を戻す再生事業を進めている。",
                 "**バイオディーゼル**：パーム油を軽油に混ぜる義務を段階的に引き上げている。輸入燃料を減らす狙いもあるが、農園の拡大につながるとの懸念もある。",
                 "**炭素取引**：2023年に炭素取引所を開設し、石炭火力を対象にした排出量取引も始めた。",
-                "**首都移転**：沈むジャカルタから、ボルネオ島の新首都ヌサンタラへの移転を進めている。（参考・2025年の報道：ジャワ島北岸に全長500kmの防潮堤を造る構想もある（[Asia News Network](https://asianews.network/jakarta-sinks-deeper-as-subsidence-worsens-flood-risks)）。）"
+                "**首都移転**：沈むジャカルタから、ボルネオ島の新首都ヌサンタラへの移転を進めている。（参考・2026年の報道：ジャワ島北岸に全長500kmの防潮堤を造る構想もある（[Asia News Network](https://asianews.network/jakarta-sinks-deeper-as-subsidence-worsens-flood-risks)）。）"
               ]
             },
             {
@@ -5289,7 +5289,7 @@ window.MUN_DATA["countries"] = [
                   ],
                   [
                     "災害のコスト",
-                    "洪水・地盤沈下・泥炭火災の損失が毎年発生する。（参考・2025年：スマトラの洪水の復旧に約31億ドル（[Eco-Business](https://www.eco-business.com/opinion/acehs-bitter-lesson-relearned/)）、ジャカルタの洪水の損失は年1.86億ドル以上で2030年に4.21億ドルに増える見込み（[Asia News Network](https://asianews.network/jakarta-sinks-deeper-as-subsidence-worsens-flood-risks)））"
+                    "洪水・地盤沈下・泥炭火災の損失が毎年発生する。（参考・2025年：スマトラの洪水の復旧に約31億ドル（[Eco-Business](https://www.eco-business.com/opinion/acehs-bitter-lesson-relearned/)）、ジャカルタの洪水の損失は年1.86億ドル以上で2030年に4.21億ドルに増える見込み（2026年1月の報道、[Asia News Network](https://asianews.network/jakarta-sinks-deeper-as-subsidence-worsens-flood-risks)））"
                   ]
                 ]
               }
@@ -5501,7 +5501,7 @@ window.MUN_DATA["countries"] = [
       {
         "箇条書き": [
           "面白さ：コンセンサス方式では1か国の反対で文書が通らない。COP28では、サウジが化石燃料の文言に最後まで抵抗する「最大の障害」と報じられた（[Carbon Brief](https://www.carbonbrief.org/saudi-arabia-is-trying-to-block-a-global-deal-to-end-fossil-fuels-negotiators-say)）。「拒否権」を背景に、最後の文言を書き換えさせる駆け引きは模擬国連で最もスリリング。（参考・2025年のCOP30：サウジ率いるアラブ・グループの反対で化石燃料ロードマップが最終文書から消えた（[Axios](https://www.axios.com/2025/11/22/fossil-fuels-un-climate-talks)）。）",
-          "同盟：ナイジェリア（産油国・OPEC）、インド・中国（同志途上国グループ。COP28で「部門別の目標を決める権限はない」と主張（[Carbon Brief](https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/)））。（参考・COP30ではアフリカ・グループもこの問題でアラブ・グループと歩調を合わせたと報じられた（[Carbon Brief](https://www.carbonbrief.org/revealed-leak-casts-doubt-on-cop30s-informal-list-of-fossil-fuel-roadmap-opponents/)）。）",
+          "同盟：ナイジェリア（産油国・OPEC）、インド・中国（同志途上国グループ。COP28で「部門別の目標を決める権限はない」と主張（[Carbon Brief](https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/)））。（参考・2025年のCOP30では、アフリカ・グループ議長国タンザニアの代表が、54か国すべてがこの問題でアラブ・グループと同じ立場だと述べたと報じられた。ただし複数のアフリカの国はこれを否定し、段階的な廃止を支持すると述べた（[Carbon Brief](https://www.carbonbrief.org/revealed-leak-casts-doubt-on-cop30s-informal-list-of-fossil-fuel-roadmap-opponents/)）。）",
           "対立：ツバル、ドイツ、ブラジル、ケニアなど、ほぼすべての野心派。",
           "難しさ：議場の大半を敵に回す。ただ反対するだけだと会議を壊した悪役で終わるので、「CCS支援」「経済多角化への支援」など、代わりに何を得るかを決めておく必要がある。"
         ]
@@ -6154,7 +6154,7 @@ window.MUN_DATA["countries"] = [
         {
           "箇条書き": [
             "使う科学：メタンは寿命が短く強力な温室効果ガスで、2030年までに45%減らせば2040年代の温暖化を約0.3℃抑えられる（[SEI/UNEP](https://www.sei.org/publications/global-methane-assessment/)）。ナイジェリアは世界でガスの燃やし捨てが多い上位9か国の1つ（[世界銀行 2023年3月](https://www.worldbank.org/en/topic/extractiveindustries/publication/2023-global-gas-flaring-tracker-report)）で、ティヌブ大統領はCOP28で燃やし捨てをなくすと約束した（[ThisDay](https://www.thisdaylive.com/2023/12/03/at-cop28-summit-tinubu-commits-nigeria-to-ending-gas-flaring/)）。（参考・2026年の報道：2030年までに日常的な燃やし捨てをやめ、2035年までに石油・ガス産業の漏れを60%減らす目標（[Lovguiden](https://www.lovguiden.dk/en/det-offentlige/de-forenede-nationer/2026-04-26-nigeria-forpligter-sig-til-32-co-reduktion-og-netto-nul-i-2060)）。）",
-            "被害の科学：チャド湖は1963年の約2万6000km²から1500km²未満へ、約9割縮小した（[Down To Earth](https://www.downtoearth.org.in/amp/story/climate-change/climate-change-conflict-what-is-fuelling-the-lake-chad-crisis-75639)）。ただし取水など人間の利用も原因なので、「全部温暖化のせい」とは言わないこと。",
+            "被害の科学：チャド湖は1963年の約2万6000km²から1500km²未満へ、約9割縮小した（[Down To Earth](https://www.downtoearth.org.in/amp/story/climate-change/climate-change-conflict-what-is-fuelling-the-lake-chad-crisis-75639)）。ただしダムや灌漑など人間の利用も原因の一つなので（[国連 Africa Renewal（2012年）](https://africarenewal.un.org/en/magazine/africas-vanishing-lake-chad)）、「全部温暖化のせい」とは言わないこと。",
             "発言例：「ナイジェリアはガスを使い続けるが、漏れと燃やし捨てを止めてピークを下げる。メタン削減の資金と技術を求める」",
             "反論への備え：「ガスも化石燃料だ」と言われる。メタン対策の即効性と、エネルギー不足に苦しむ国の発展の権利で返す。"
           ]
@@ -6901,7 +6901,7 @@ window.MUN_DATA["countries"] = [
         },
         {
           "項目": "財政収支",
-          "値": "（参考・2025年：GDP比+0.6%だが、年によって−8%から+15%まで大きく揺れる）。2023年時点の値はこの作業では未確認",
+          "値": "（参考・2025年：GDP比+0.6%だが、年によって約−15%から+15%まで大きく揺れる（2022〜26年））。2023年時点の値はこの作業では未確認",
           "年": "（参考）2025年",
           "出典": [
             {
@@ -7564,7 +7564,7 @@ window.MUN_DATA["countries"] = [
               "URL": "https://dialogue.earth/en/climate/pakistan-ndc-commits-to-halving-emissions-finance-key/"
             },
             {
-              "名前": "Dialogue Earth（2025年）",
+              "名前": "Dialogue Earth（2026年11月）",
               "URL": "https://dialogue.earth/en/climate/qa-climate-finance-should-not-aggravate-pakistans-debt-burden/"
             }
           ],
@@ -7742,7 +7742,7 @@ window.MUN_DATA["countries"] = [
                 ]
               }
             },
-            "出典：[Dialogue Earth（2021年）](https://dialogue.earth/en/climate/pakistan-ndc-commits-to-halving-emissions-finance-key/)。（）内は[Dialogue Earth（2025年）](https://dialogue.earth/en/climate/qa-climate-finance-should-not-aggravate-pakistans-debt-burden/)。",
+            "出典：[Dialogue Earth（2021年）](https://dialogue.earth/en/climate/pakistan-ndc-commits-to-halving-emissions-finance-key/)。（）内は[Dialogue Earth（2026年11月）](https://dialogue.earth/en/climate/qa-climate-finance-should-not-aggravate-pakistans-debt-burden/)。",
             {
               "見出し": "主要なエネルギー構成（発電、2022年7月〜2023年3月）"
             },
@@ -7801,7 +7801,7 @@ window.MUN_DATA["countries"] = [
             },
             {
               "箇条書き": [
-                "**ロス＆ダメージ基金の生みの親**：2022年のCOP27でG77プラス中国の議長国として、基金の創設を実現させた（[Arab News](https://www.arabnews.com/node/2222936/world)）。COP28で基金が動き出したことを「よいスタート」と評価した（[Dawn](https://www.dawn.com/news/1794746)）。（参考・2025年の報道：基金からはまだ資金を受け取っていない（[Dialogue Earth](https://dialogue.earth/en/climate/qa-climate-finance-should-not-aggravate-pakistans-debt-burden/)）。）",
+                "**ロス＆ダメージ基金の生みの親**：2022年のCOP27でG77プラス中国の議長国として、基金の創設を実現させた（[Arab News](https://www.arabnews.com/node/2222936/world)）。COP28で基金が動き出したことを「よいスタート」と評価した（[Dawn](https://www.dawn.com/news/1794746)）。（参考・2026年の報道：基金からはまだ資金を受け取っていない（[Dialogue Earth](https://dialogue.earth/en/climate/qa-climate-finance-should-not-aggravate-pakistans-debt-burden/)）。）",
                 "**「支援は無償で」**：洪水後の支援の多くが融資だったことから、借金にならない支援を求める（[Al Jazeera](https://www.aljazeera.com/news/2023/1/10/pakistan-pm-says-deeply-moved-by-compassion-of-donors-at-geneva)）。",
                 "**山岳国としての発信**：氷河の保全を国際的な議題にするよう求めている。"
               ]
@@ -8042,7 +8042,7 @@ window.MUN_DATA["countries"] = [
         "箇条書き": [
           "面白さ：被害国でありながら「解決策を出す側」として攻めの提案ができる。オーバーシュート議論では、再エネと（将来の）CO2除去の供給地という独自のカードを持つ。",
           "同盟：ドイツ、ツバル（野心派）、アフリカ・グループの国々。",
-          "対立：サウジアラビア。アフリカ・グループ内では、ガスを使いたいナイジェリアと割れやすい。（参考・2025年のCOP30では、アフリカ・グループは化石燃料の扱いでアラブ・グループ寄りだったと報じられた（[Carbon Brief](https://www.carbonbrief.org/revealed-leak-casts-doubt-on-cop30s-informal-list-of-fossil-fuel-roadmap-opponents/)）。）",
+          "対立：サウジアラビア。アフリカ・グループ内では、ガスを使いたいナイジェリアと割れやすい。（参考・2025年のCOP30では、アフリカ・グループ議長国タンザニアの代表が、54か国すべてが化石燃料の扱いでアラブ・グループと同じ立場だと述べたと報じられたが、複数のアフリカの国はこれを否定した。ケニアは化石燃料ロードマップの支持国の側に名前があった（[Carbon Brief](https://www.carbonbrief.org/revealed-leak-casts-doubt-on-cop30s-informal-list-of-fossil-fuel-roadmap-opponents/)）。）",
           "難しさ：アフリカの結束をどう保つか。（参考・2024年にはケニアがアフリカ交渉グループ（AGN）の議長としてCOP29で交渉を率いた（[The EastAfrican](https://www.theeastafrican.co.ke/tea/science-health/kenya-tanzania-reach-deal-to-lead-africa-climate-negotiations-4651104)）。2027年のCOP32はエチオピアのアディスアベバ開催（[Wikipedia](https://en.wikipedia.org/wiki/2026_United_Nations_Climate_Change_Conference)）。）"
         ]
       }
