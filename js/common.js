@@ -154,7 +154,11 @@
     return arr.map(function (b) {
       if (typeof b === "string") return "<p>" + md(b) + "</p>";
       if (!b || typeof b !== "object") return "";
-      if (b["箇条書き"]) return "<ul>" + b["箇条書き"].map(function (x) { return "<li>" + md(x) + "</li>"; }).join("") + "</ul>";
+      if (b["箇条書き"]) return "<ul>" + b["箇条書き"].reduce(function (h, x) {
+        /* 入れ子の箇条書き（{"箇条書き": [...]} が項目の中にある）は、直前の項目の下に字下げして出す */
+        if (x && typeof x === "object") return /<\/li>$/.test(h) ? h.slice(0, -5) + blocks([x]) + "</li>" : h + "<li>" + blocks([x]) + "</li>";
+        return h + "<li>" + md(x) + "</li>";
+      }, "") + "</ul>";
       if (b["番号"]) return "<ol>" + b["番号"].map(function (x) { return "<li>" + md(x) + "</li>"; }).join("") + "</ol>";
       if (b["表"]) return table(b["表"], { sort: !!b["並べ替え"] });
       if (b["見出し"]) return "<h3" + (b.id ? ' id="' + esc(b.id) + '"' : "") + ">" + md(b["見出し"]) + "</h3>";
@@ -281,6 +285,15 @@
     document.body.insertBefore(nav, document.body.firstChild);
     document.body.insertBefore(head, nav);
     document.body.insertBefore(skip, head);
+    /* 「本文へ移動」で #main にすると、ハッシュで国・タブ・項目を描き分けるページ（国のページ、オーストラリア深掘り）が一覧に戻ってしまう。
+       ハッシュは変えずに、本文（main、tabindex=-1）へフォーカスを移す */
+    skip.addEventListener("click", function (e) {
+      var m = document.getElementById("main");
+      if (!m) return;
+      e.preventDefault();
+      m.focus();
+      m.scrollIntoView();
+    });
     /* スマホでナビを横にスクロールするとき、今いるページを見える位置に寄せる */
     var on = nav.querySelector("a.on"), box = nav.querySelector(".wrap");
     if (on && box && box.scrollWidth > box.clientWidth) box.scrollLeft = Math.max(0, on.offsetLeft - (box.clientWidth - on.offsetWidth) / 2);
@@ -330,11 +343,14 @@
       (list || []).forEach(function (s) {
         add(plain(s["見出し"]), pname, page + "#" + s.id, plain(s["見出し"]), 1);
         (s["内容"] || []).forEach(function (b) {
-          if (b && (b["見出し"] || b["小見出し"])) add(plain(b["見出し"] || b["小見出し"]), pname, page + "#" + s.id, plain(b["見出し"] || b["小見出し"]), 1);
+          if (b && (b["見出し"] || b["小見出し"])) add(plain(b["見出し"] || b["小見出し"]), pname, page + "#" + (b["見出し"] && b.id ? b.id : s.id), plain(b["見出し"] || b["小見出し"]), 1);
         });
         body(plain(s["見出し"]), pname, page + "#" + s.id, s["内容"]);
       });
     }
+    /* 会議ガイド（basics.html#guide）も、basics.js と同じ形にして探す */
+    var gd = site["会議ガイド"];
+    if (gd) secs([{ id: "guide", "見出し": gd["見出し"], "内容": [gd["説明"]].concat(gd["内容"] || []) }], "basics.html", "議題の基礎");
     secs(site["議題の基礎"], "basics.html", "議題の基礎");
     secs(site["対立軸と派閥"], "conflicts.html", "対立軸と派閥");
     [["COP28", "cop28"], ["最新の科学", "latest"]].forEach(function (k) {
@@ -389,6 +405,17 @@
           (g["用語"] || []).forEach(function (x) {
             add(x["用語"] + "（専門用語20）", "キーワード", "glossary.html#t20-" + x.id, x["用語"] + " " + x["正式"] + " " + x["一言"], 0);
             body(x["用語"] + "（専門用語20）", "キーワード", "glossary.html#t20-" + x.id, [x["仕組み"], x["重要"]]);
+          });
+        });
+        if (q.value.trim()) run();
+      }).catch(function () {});
+      /* 専門の深掘り（難易度4〜5）：トピックの見出しと本文（要点・レベル4・レベル5・武器・一言・反論と返し） */
+      loadJSON("level45").then(function (lv) {
+        (lv["部"] || []).forEach(function (bu) {
+          (bu["トピック"] || []).forEach(function (t) {
+            var h = plain(t["見出し"]), u = "level45.html#" + t.id, k = "専門の深掘り・" + (bu["名前"] || "");
+            add(h, k, u, h, 1);
+            body(h, k, u, [t["要点"], t["レベル4"], t["レベル5"], t["武器"]].concat(t["一言"] || [], (t["反論"] || []).map(function (x) { return (x["反論"] || "") + " " + (x["返し"] || ""); })));
           });
         });
         if (q.value.trim()) run();
@@ -510,7 +537,7 @@
     var scope = main;
     var id = decodeURIComponent(location.hash.slice(1));
     var sec = id && document.getElementById(id);
-    if (sec && main.contains(sec) && sec.tagName === "SECTION") scope = sec;
+    if (sec && main.contains(sec) && (sec.tagName === "SECTION" || sec.tagName === "ARTICLE")) scope = sec;
     var els = scope.querySelectorAll("p, li, td, th, h2, h3, h4, dd, figcaption");
     for (var i = 0; i < els.length; i++) {
       var el = els[i];
@@ -641,13 +668,20 @@
       var hasDeepToc = !!pn.querySelector("ul.deep-toc");
       var major = hs.filter(function (h) { return h.tagName !== "H4" || /^[0-9０-９]/.test(h.textContent.trim()); });
       if (major.length < 3) major = hs;
+      /* 「交渉での立場」の「1. 基本スタンス…」は段落の頭の太字（見出しではない）なので、目次が「2.」から始まらないよう頭に加える */
+      var s1 = pn.querySelector(":scope > p > strong:first-child");
+      if (s1 && s1.parentNode.firstChild === s1 && /^1[.．]/.test(s1.textContent.trim()) && major.length && /^2[.．]/.test(major[0].textContent.trim())) {
+        if (!s1.parentNode.id) s1.parentNode.id = "h" + (++hcount);
+        s1.parentNode.setAttribute("data-toc", s1.textContent.trim().split("：")[0]);
+        major.unshift(s1.parentNode);
+      }
       if (!hasDeepToc && major.length >= 3) {
         var nav = document.createElement("nav");
         nav.className = "intoc";
         nav.setAttribute("aria-label", "このタブの目次");
         nav.innerHTML = "<b>このタブの目次</b>" + major.map(function (h) {
           var sp = /スピーチ原稿/.test(h.textContent);
-          return '<button type="button" class="jump' + (sp ? " speech" : "") + '" data-jump="' + h.id + '">' + esc(h.textContent.trim()) + "</button>";
+          return '<button type="button" class="jump' + (sp ? " speech" : "") + '" data-jump="' + h.id + '">' + esc(h.getAttribute("data-toc") || h.textContent.trim()) + "</button>";
         }).join("");
         pn.insertBefore(nav, pn.firstChild);
       }
@@ -697,9 +731,10 @@
   /* タブは左右の矢印キーでも切り替えられるようにする */
   function tabKeys(e) {
     var t = e.target.closest && e.target.closest("[role=tab]");
-    if (!t || (e.key !== "ArrowRight" && e.key !== "ArrowLeft")) return;
+    if (!t || ["ArrowRight", "ArrowLeft", "Home", "End"].indexOf(e.key) < 0) return;
     var list = Array.prototype.slice.call(t.parentNode.querySelectorAll("[role=tab]")), i = list.indexOf(t);
-    var n = list[(i + (e.key === "ArrowRight" ? 1 : -1) + list.length) % list.length];
+    /* Home で最初のタブ、End で最後のタブ（WAI-ARIA のタブの操作） */
+    var n = e.key === "Home" ? list[0] : e.key === "End" ? list[list.length - 1] : list[(i + (e.key === "ArrowRight" ? 1 : -1) + list.length) % list.length];
     e.preventDefault();
     n.click();
     n.focus();

@@ -177,7 +177,8 @@
     ".dg-dash .pane{background:var(--bg2,#f1f8fd);border-radius:12px;padding:10px 12px;font-size:14.5px}",
     ".dg-dash .pane h4{margin:0 0 6px;font-size:15px;color:var(--un-dk,#0b6fa4)}",
     ".dg-dash .mrow{display:grid;grid-template-columns:9em 1fr;gap:8px;align-items:center;margin:4px 0}",
-    ".dg-dash .mrow .t{display:flex;align-items:center;gap:6px}",
+    ".dg-dash .mrow .t{display:flex;align-items:center;gap:6px;min-width:0}",
+    ".dg-dash .mrow .dg-bar+b{flex:none;white-space:nowrap}",
     ".dg-dash .mrow .dg-bar{height:16px}",
     ".dg-dash .axis5{position:relative;display:grid;grid-template-columns:repeat(5,1fr);margin:16px 0 4px;font-size:13px;text-align:center}",
     ".dg-dash .axis5:before{content:'';position:absolute;left:10%;right:10%;top:-7px;height:3px;background:var(--line,#cfe5f3)}",
@@ -332,7 +333,7 @@
       return '<div class="card3' + (l.now ? " sel" : "") + '" data-lv="' + l.n + '" style="--c:' + (l.ink ? "#3fa6d8" : l.c) + '"><b>レベル' + l.n + "　" + esc(l.name) + (l.now ? '<span class="dg-tag">今の本文</span>' : "") + "</b>読み手：" + esc(l.who) + "<br>書き方：" + esc(l.how) + "</div>";
     }).join("");
     var body = '<div class="wrap3"><div><div class="tiers">' + tiers + '</div><p class="side">上ほど専門用語と数字が増え、読む人は少なくなる</p></div><div class="cards">' + cards + "</div></div>" +
-      '<p class="dg-note">層を押すと、その層の説明が出ます（スマホ）。今の本文はレベル3です。ほかのレベルの文章は書き足している途中です（判断11）。各層の読み手と書き方は改善レポートの表7-3（文章担当の案）のままです。</p>';
+      '<p class="dg-note">層を押すと、その層の説明が出ます（スマホ）。今の本文はレベル3です。ほかのレベルの文章は書き足している途中です。</p>';
     var read = "<ol>" + LEVELS.slice().reverse().map(function (l) { return "<li>レベル" + l.n + "「" + esc(l.name) + "」：読み手は" + esc(l.who) + "。" + esc(l.how) + "。" + (l.now ? "（今の本文）" : "") + "</li>"; }).join("") + "</ol>";
     return fig("dg-pyr", "8-3", "説明の5段階（レベルとは？）", "下から上へ難しくなります。", body, read, { id: "dg-levels" });
   }
@@ -405,7 +406,7 @@
     });
     items = items.filter(function (x) { return x.k; });
     items.sort(function (a, b) { return a.k - b.k; });
-    var band = '<div class="band" aria-hidden="true"><div class="bar"><span style="flex:12;background:#0b6fa4">11月30日 開幕 → 12月12日 予定の最終日</span><span style="flex:2;background:#b23b2e">延長 約23時間</span></div>' +
+    var band = '<div class="band" aria-hidden="true"><div class="bar"><span style="flex:12;background:#0b6fa4">会期 11/30〜12/12</span><span style="flex:2;background:#b23b2e">延長</span></div>' +
       '<div class="ticks"><span style="flex:12;display:flex;justify-content:space-between"><span>11月30日</span><span>12月12日</span></span><span style="flex:2;text-align:right">13日 閉会</span></div></div>';
     function li(x) {
       var y = String(x.k).slice(0, 4);
@@ -424,8 +425,8 @@
   /* ---------- 図8-6 国の性格（4分類）を判定するフローチャート ---------- */
   var QS = [
     { q: "交渉で「資金を出す側（先進国）」に入る？", cat: "先進国", note: "" },
-    { q: "国の収入を石油・ガスに頼る？", cat: "化石燃料生産国", note: "インドネシア（石炭の輸出国）とブラジル（石油は増産）の答えは「HALTさんが確定」。サイトの分類ではどちらも新興排出国。" },
-    { q: "排出はごくわずかなのに、被害を最も受ける？", cat: "脆弱国", note: "パキスタンは2022年の年間排出の世界シェアが約1.0%（データ比較の表）なので「ごくわずか」と言えるか、言い方は「HALTさんが確定」。" },
+    { q: "国の収入を石油・ガスに頼る？", cat: "化石燃料生産国", note: "インドネシア（石炭の輸出国）とブラジル（石油は増産）は、サイトの分類ではどちらも新興排出国としています。" },
+    { q: "排出はごくわずかなのに、被害を最も受ける？", cat: "脆弱国", note: "パキスタンは2022年の年間排出の世界シェアが約1.0%（データ比較の表）です。サイトの分類では脆弱国としています。" },
     { q: null, cat: "新興排出国", note: "" }
   ];
   function catFlow(site, cs) {
@@ -435,7 +436,7 @@
       return '<div class="res" style="--c:' + catColor(cat) + '"><b>' + esc(cat) + "</b><ul>" + members.map(function (c) {
         var q = c["早見表"] || {};
         return '<li><a href="country.html#' + esc(c.id) + '">' + esc(c["国名"]) + "</a>：" + md(q["1.5℃・化石燃料フェーズアウトへの姿勢"] || "記載なし") + "</li>";
-      }).join("") + "</ul>" + (note ? '<div class="chk">（要確認）' + esc(note) + "</div>" : "") + "</div>";
+      }).join("") + "</ul>" + (note ? '<div class="chk">補足：' + esc(note) + "</div>" : "") + "</div>";
     }
     var rows = "";
     QS.forEach(function (x, i) {
@@ -448,9 +449,9 @@
     });
     var stepper = '<div class="stepper" aria-live="polite"></div>';
     var body = '<button type="button" class="modebtn" aria-pressed="false">質問に1つずつ答える</button><div class="rows">' + rows + "</div>" + stepper +
-      '<div class="dg-hold"><b>（HALTさんが確定）が必要な所</b>：質問の順番（オーストラリアは化石燃料の大輸出国なので、Q1とQ2の順番で答えが変わる）、Q2のインドネシア・ブラジル、Q3のパキスタン。いまは13か国のページのバッジ（国の性格）に合わせて置いています。</div>' +
+      '<div class="dg-hold"><b>この図の注意</b>：質問の順番で答えが変わる国があります（オーストラリアは化石燃料の大輸出国なので、Q1とQ2の順番で答えが変わる）。この図では、13か国のページのバッジ（国の性格）に合わせて置いています。</div>' +
       '<p class="dg-note">国の性格（4分類）は国そのものの性格で、変わりません。論点ごとに組む相手が変わる「交渉の派閥」とは別です（図8-7）。質問の言葉はトップの「国の性格」の説明と、対立軸と派閥 c1（交渉グループ）の文から取りました。右の文は早見表「1.5℃・化石燃料フェーズアウトへの姿勢」（その国の主張）です。</p>';
-    var read = "<p>Q1 交渉で資金を出す側（先進国）に入るなら「先進国」（アメリカ・日本・ドイツ・オーストラリア）。いいえなら Q2 国の収入を石油・ガスに頼るなら「化石燃料生産国」（サウジアラビア・ナイジェリア）。いいえなら Q3 排出はごくわずかなのに被害を最も受けるなら「脆弱国」（ツバル・パキスタン・ケニア）。どれでもなければ「新興排出国」（中国・インド・ブラジル・インドネシア）。質問の順番と一部の答えはHALTさんが確定します。</p>";
+    var read = "<p>Q1 交渉で資金を出す側（先進国）に入るなら「先進国」（アメリカ・日本・ドイツ・オーストラリア）。いいえなら Q2 国の収入を石油・ガスに頼るなら「化石燃料生産国」（サウジアラビア・ナイジェリア）。いいえなら Q3 排出はごくわずかなのに被害を最も受けるなら「脆弱国」（ツバル・パキスタン・ケニア）。どれでもなければ「新興排出国」（中国・インド・ブラジル・インドネシア）。</p>";
     return fig("dg-cat", "8-6", "国の性格（4分類）を判定するフローチャート", "はい／いいえの質問3つで、4つの性格のどれかにたどり着きます。", body, read, { id: "dg-catflow" });
   }
   function initCatFlow(root) {
@@ -514,8 +515,8 @@
       '<div class="mcards">' + cards + "</div>" +
       '<p class="dg-note"><b>読み方</b>：同じ行（同じ国の性格）の国が、別々の派閥に分かれています。<b>国の性格</b>（バッジの色）は変わりませんが、<b>交渉の派閥</b>は論点（主戦場）ごとに組み方が変わります（c4「主戦場によって変わる3つの派閥パターン」）。</p>' +
       (opt.compact ? "" : '<p class="dg-note">派閥を越える「被害国の連携」：ツバル・パキスタン・ケニア・ナイジェリア・インドネシアは、ロス＆ダメージと適応では派閥を越えて組めます（図d3の注記）。トップの結論の4つ（慎重な先進国／野心派の先進国／化石燃料を守る途上国／脆弱国）は、この表の派閥の呼び方の一部です。</p>') +
-      '<p class="dg-note"><b>アメリカの位置</b>：会議の時点（2023年12月）では、米国はパリ協定に復帰していて（2021年2月）、日本・オーストラリアと同じアンブレラ・グループで交渉していました（c1の表）。資金では「基金の拠出国を広げる」を求めるので「慎重な先進国」に置きました。化石燃料では「排出削減対策のない化石燃料の段階的廃止」を支持し、野心派に近い動きもしました（アメリカのページ）。図d3の「離脱・交渉に不在」は2025年以降の情勢です（参考・2026年：パリ協定からの離脱が1月27日に発効）。</p>' +
-      '<p class="dg-note">（要確認）ブラジルの位置は図d3では「揺れる国・仲介役」ですが、c3の化石燃料の軸では「移行を名指しで進める」側にも名前があります。判断9でサイトの書き方をそろえてから確定します。</p>';
+      '<p class="dg-note"><b>アメリカの位置</b>：会議の時点（2023年12月）では、米国はパリ協定に復帰していて（2021年2月）、日本・オーストラリアと同じアンブレラ・グループで交渉していました（c1の表）。資金では「基金の拠出国を広げる」を求めるので「慎重な先進国」に置きました。化石燃料では「排出削減対策のない化石燃料の段階的廃止」を支持し、野心派に近い動きもしました（アメリカのページ）。（参考・2025〜2026年：トランプ政権がパリ協定から再び離脱し、2026年1月27日に発効。）</p>' +
+      '<p class="dg-note">ブラジルは図d3では「揺れる国・仲介役」に置いていますが、c3の化石燃料の軸では「移行を名指しで進める」側にも名前があります。</p>';
     var read = "<ul>" + cats.map(function (k) {
       return "<li>" + esc(k) + "：" + (cs || []).filter(function (c) { return c["4分類"] === k; }).map(function (c) { var f = factionOf(c["国名"]); return esc(c["国名"]) + "は" + esc(f ? f.name : "図d3になし"); }).join("、") + "</li>";
     }).join("") + "</ul>";
@@ -618,15 +619,15 @@
     var p = rowOf(pc), p1 = "";
     if (pc) {
       var mx = Math.max(p && p.v || 0, pc.ref || 0) * 1.15 || 1;
-      p1 = '<div class="mrow"><span>' + esc(c["国名"]) + '</span><span class="t">' + (p && p.v != null ? '<i class="dg-bar" style="--c:' + col + ";width:" + (p.v / mx * 100).toFixed(1) + '%"></i><b>' + esc(p.raw) + "t</b>" : "<b>" + esc(p ? p.raw : "表になし") + "</b>") + "</span></div>" +
-        (pc.ref ? '<div class="mrow"><span>世界平均</span><span class="t"><i class="dg-bar" style="--c:#9aa9b5;width:' + (pc.ref / mx * 100).toFixed(1) + '%"></i><b>' + pc.ref + "t</b></span></div>" : "") +
+      p1 = '<div class="mrow"><span>' + esc(c["国名"]) + '</span><span class="t">' + (p && p.v != null ? '<i class="dg-bar" style="--c:' + col + ";width:calc((100% - 3.8em) * " + Math.min(1, p.v / mx).toFixed(3) + ')"></i><b>' + esc(p.raw) + "t</b>" : "<b>" + esc(p ? p.raw : "表になし") + "</b>") + "</span></div>" +
+        (pc.ref ? '<div class="mrow"><span>世界平均</span><span class="t"><i class="dg-bar" style="--c:#9aa9b5;width:calc((100% - 3.8em) * ' + Math.min(1, pc.ref / mx).toFixed(3) + ')"></i><b>' + pc.ref + "t</b></span></div>" : "") +
         (p && p.share ? '<p class="muted2">世界平均との比較：' + esc(p.share) + "（データ比較の一人あたりの表、2022年）</p>" : "");
     }
     // ② 累積と年間の割合
     var a = rowOf(cum), y = rowOf(yr), smax = 30;
     function shareRow(label, x, missing) {
       var v = x ? num(x.share) : null;
-      return '<div class="mrow"><span>' + label + '</span><span class="t">' + (v != null ? '<i class="dg-bar" style="--c:' + col + ";width:" + Math.max(1, v / smax * 100).toFixed(1) + '%"></i><b>' + esc(x.share) + "</b>" : '<b class="muted2">' + esc(x ? x.share || x.raw : missing) + "</b>") + "</span></div>";
+      return '<div class="mrow"><span>' + label + '</span><span class="t">' + (v != null ? '<i class="dg-bar" style="--c:' + col + ";width:calc((100% - 3.8em) * " + Math.min(1, Math.max(0.01, v / smax)).toFixed(3) + ')"></i><b>' + esc(x.share) + "</b>" : '<b class="muted2">' + esc(x ? x.share || x.raw : missing) + "</b>") + "</span></div>";
     }
     var p2 = shareRow("1850年以降の累積", a, "上位10か国に入らない（表にない）") + shareRow("2022年の年間", y, "表にない") +
       '<p class="muted2">世界全体に占める割合（データ比較の累積の表と年間の表。棒の目盛りは0〜30%）</p>';
@@ -636,13 +637,13 @@
     var fixed = lv && typeof lv === "object" && lv["確定"] === true;
     var p3 = '<div class="axis5" aria-hidden="true">' + AXIS5.map(function (t, i) { return "<span" + (lvNum === i + 1 ? ' class="on"' : "") + ">" + t + "</span>"; }).join("") + "</div>" +
       "<p>早見表：「" + md(q["1.5℃・化石燃料フェーズアウトへの姿勢"] || "記載なし") + "」</p>" +
-      (lvNum && fixed ? "" : '<p class="dg-tag wait">' + (lvNum ? "点の位置は案。HALTさんが確定（判断5）" : "点の位置（段階1〜5）はHALTさんが確定（判断5）") + "</p>");
+      (lvNum && fixed ? "" : '<p class="dg-tag wait">' + (lvNum ? "点の位置はサイトの案です。" : "点の位置（段階1〜5）はまだ付けていません。") + "</p>");
     // ④ 同じ交渉グループ
     var gs = groupsOf(site, c, cs);
     var p4 = gs.length ? "<ul style=\"margin:0;padding-left:1.1em\">" + gs.map(function (g) {
       return "<li><b>" + esc(g.g) + "</b>：" + (g.others.length ? g.others.map(function (n) { return chip(n, cs); }).join("") : '<span class="muted2">13か国の中ではこの国だけ</span>') + "</li>";
     }).join("") + "</ul>" : '<p class="muted2">対立軸と派閥 c1 の表に、この国の交渉グループの記載がありません。</p>';
-    p4 += '<p class="muted2">対立軸と派閥 c1 の表から。「組みやすい／対立しやすい」相手の候補は、文に書かれた国だけを出し、HALTさんが確定します（判断6）。</p>';
+    p4 += '<p class="muted2">対立軸と派閥 c1 の表から。「組みやすい／対立しやすい」相手の候補は、表の文に書かれた国だけを出しています。</p>';
     var body = '<div class="grid4"><div class="pane"><h4>① 一人あたりの排出</h4>' + p1 + '</div><div class="pane"><h4>② 累積と年間の割合</h4>' + p2 +
       '</div><div class="pane"><h4>③ 姿勢のものさし</h4>' + p3 + '</div><div class="pane"><h4>④ 同じ交渉グループの国</h4>' + p4 + "</div></div>";
     var read = "<p>" + esc(c["国名"]) + "の一人あたり排出は" + esc(p ? p.raw : "表になし") + (p && p.v != null ? "トン" : "") + (pc && pc.ref ? "（世界平均" + pc.ref + "トン）" : "") +
@@ -669,7 +670,7 @@
     }).join("");
     var body = '<ol class="steps">' + lis + "</ol>" +
       '<p class="loopbar">↺ まとまらなければ、3（非公式討議）に戻って協議する（決議案と修正案の間を行き来する）</p>' +
-      '<div class="dg-hold"><b>模擬国連の一般的な流れです（サイトのデータではありません）。</b>呼び方・順番・投票の方法は、HALTさんの大会のルールに合わせて直します（HALTさんが確定）。会議ガイドでも成果文書はコンセンサスで採択します。実際のCOP28では、GST決定が最終案の数時間後に反対なく採択されました（「COP28と科学」）。</div>';
+      '<div class="dg-hold"><b>模擬国連の一般的な流れです（サイトのデータではありません）。</b>呼び方・順番・投票の方法は、大会のルールに合わせて読みかえてください。会議ガイドでも成果文書はコンセンサスで採択します。実際のCOP28では、GST決定が最終案の数時間後に反対なく採択されました（「COP28と科学」）。</div>';
     var read = "<ol>" + S.map(function (s) { return "<li>" + esc(s.t) + "：" + esc(s.d) + "。サイトで使う所は" + s.use.map(function (u) { return esc(u[1]); }).join("、") + "。</li>"; }).join("") + "</ol><p>まとまらなければ非公式討議に戻ります。</p>";
     return fig("dg-meet", "8-8", "会議での交渉の進み方", "どの段階で、サイトのどこを開けばよいか（各段階の「サイトで使う所」を開く）", body, read, { id: opt.id || "dg-meeting" });
   }

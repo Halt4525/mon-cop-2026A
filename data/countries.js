@@ -388,7 +388,7 @@ window.MUN_DATA["countries"] = [
                   [
                     "原子力",
                     "約19%",
-                    ""
+                    "—"
                   ],
                   [
                     "風力・太陽光",
@@ -398,12 +398,12 @@ window.MUN_DATA["countries"] = [
                   [
                     "水力",
                     "約6%",
-                    ""
+                    "—"
                   ]
                 ]
               }
             },
-            "出典：[EIA（2023年3月）](https://www.eia.gov/todayinenergy/detail.php?id=55960)。2022年は再エネ（約21%）が石炭と原子力を初めて上回った。（参考・2026年：[EIA（2026年1月）](https://www.eia.gov/TODAYinENERGY/detail.php?id=67005)によると2025年の総発電量は約4.26兆kWh）"
+            "出典：[EIA（2023年3月）](https://www.eia.gov/todayinenergy/detail.php?id=55960)。2022年は再エネ（約21%）が初めて石炭を上回った（原子力は2021年に初めて上回っていた）。（参考・2026年：[EIA（2026年1月）](https://www.eia.gov/TODAYinENERGY/detail.php?id=67005)によると2025年の総発電量は約4.26兆kWh）"
           ]
         },
         {
@@ -694,7 +694,7 @@ window.MUN_DATA["countries"] = [
         "※アウトオブアジェンダ⑤（準備用の知識。会議では結論と根拠だけを短く使う）",
         {
           "箇条書き": [
-            "使う科学：気温が1℃上がると空気が含める水蒸気は約7%増える。日本では1時間80mm以上などの強い雨が1980年頃の約1.7倍に増えた。2018年の西日本豪雨は温暖化で発生確率が約3.3倍、2019年の台風19号では気温と海面水温の上昇が総雨量をそれぞれ約11%・約14%押し上げた（[気象庁](https://www.data.jma.go.jp/cpdinfo/kikohendo_kondankai/part6/part6_3.pdf)）。7%を超える上乗せが起きた実例。",
+            "使う科学：気温が1℃上がると空気が含める水蒸気は約7%増える。日本では1時間80mm以上などの強い雨が1980年頃のおおむね2倍（約1.7〜2.1倍）に増えた。2018年の西日本豪雨は温暖化で発生確率が約3.3倍、2019年の台風19号では気温と海面水温の上昇が総雨量をそれぞれ約11%・約14%押し上げた（[気象庁](https://www.data.jma.go.jp/cpdinfo/kikohendo_kondankai/part6/part6_3.pdf)）。7%を超える上乗せが起きた実例。",
             "外交カード：気象衛星ひまわりの観測データを受信する仕組み（HimawariCast）を33の気象機関が使い、太平洋島嶼国にも受信システムを設置した（[気象庁：ひまわりのサービス（2023年5月）](https://www.jma.go.jp/jma/en/Publications/202305_Himawari_Services.pdf)）。",
             "発言例：「日本は豪雨の強まりを毎年経験している。被害を減らすため、ひまわりのデータと予報技術で太平洋の早期警報を支える」",
             "反論への備え：「石炭火力を続けながら？」と言われる。早期警報は削減の代わりではなく「被害を減らす協力」と位置づけ、削減の議論とは分けて話す。"
@@ -924,7 +924,7 @@ window.MUN_DATA["countries"] = [
                   ],
                   [
                     "集中豪雨・土砂災害",
-                    "1時間80mm以上などの強い雨は1980年頃の約1.7倍に増えた（[気象庁](https://www.data.jma.go.jp/cpdinfo/kikohendo_kondankai/part6/part6_3.pdf)）",
+                    "1時間80mm以上などの強い雨は1980年頃のおおむね2倍（約1.7〜2.1倍）に増えた（[気象庁](https://www.data.jma.go.jp/cpdinfo/kikohendo_kondankai/part6/part6_3.pdf)）",
                     "水蒸気量の増加（7%の関係）、急な地形、山際への住宅地の広がり"
                   ],
                   [
@@ -1117,7 +1117,7 @@ window.MUN_DATA["countries"] = [
                     "再エネを増やす平地が少なく、送電網も地域ごとに分かれていて弱い"
                   ],
                   [
-                    "GX推進法で、排出量取引（2026年度〜）と炭素賦課金（2028年度〜）の導入を決めた",
+                    "GX推進法（2023年）で炭素賦課金（2028年度〜）と発電事業者への排出枠の有償割り当て（2033年度〜）の導入を決め、排出量取引は2026年度からの本格稼働を計画した（参考・2025年：改正GX推進法で、排出の多い事業者に排出量取引への参加を義務化、2026年4月施行）",
                     "炭素価格の水準が低いと削減効果が出にくい"
                   ],
                   [
@@ -2429,7 +2429,7 @@ window.MUN_DATA["countries"] = [
     "正式名": "オーストラリア",
     "国旗": "🇦🇺",
     "4分類": "先進国",
-    "ひとこと": "化石燃料の段階的廃止を求める先進国グループの議長、でも化石燃料の大輸出国",
+    "ひとこと": "「対策のない化石燃料」の段階的廃止を求める先進国グループの議長、でも化石燃料の大輸出国",
     "情報の時点": "2023年12月13日（COP28閉幕日）。（）内は2024〜2026年の参考情報",
     "早見表": {
       "1.5℃・化石燃料フェーズアウトへの姿勢": "賛成（アンブレラ・グループ議長として「対策のない化石燃料」の世界的な段階的廃止を要求、2023年）。ただし石炭・LNGの輸出は継続",
@@ -2445,7 +2445,7 @@ window.MUN_DATA["countries"] = [
         "箇条書き": [
           "世界有数の化石燃料輸出国。2023年12月の報道では世界3位の化石燃料輸出国とされる（[The Guardian（Yahooニュース掲載）2023年12月9日](https://uk.news.yahoo.com/chris-bowen-backs-big-step-150724116.html)）。2023年前半のLNG輸出は米国に次ぐ世界2位だった（[Oil & Gas Journal（米エネルギー情報局EIAの分析を紹介、2023年）](https://www.ogj.com/general-interest/economics-markets/article/14298834/eia-us-was-top-lng-exporter-globally-in-first-half-2023)）。（参考・2025年：輸出した石炭・ガスが海外で燃えた分の排出は国内排出の約2.5倍、2022年以降31件の化石燃料事業を承認、[Climate Council](https://www.climatecouncil.org.au/resources/australias-2035-climate-target-is-one-of-the-most-critical-decisions-were-making/)）",
           "太平洋の島国は安全保障上の「裏庭」。中国の影響力に対抗するためにも、島国の信頼を失えない。",
-          "2023年11月、ツバルと「ファレピリ連合条約」を結んだ。海面上昇で国土が失われてもツバルの国家としての存続を認め、毎年280人の移住枠を設ける（[豪外務貿易省：ファレピリ連合条約](https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty)）。",
+          "2023年11月、ツバルと「ファレピリ連合条約」を結んだ。海面上昇で国土が失われてもツバルの国家としての存続を認め、年に最大280人の移住枠を設ける（[豪外務貿易省：ファレピリ連合条約](https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty)、[豪首相の記者会見（2023年11月10日）](https://pmtranscripts.pmc.gov.au/node/41171)）。",
           "2019〜20年の大規模森林火災（資料第3章）のように、気候災害の被害も大きい。"
         ]
       },
@@ -2846,7 +2846,7 @@ window.MUN_DATA["countries"] = [
             {
               "箇条書き": [
                 "**アンブレラ・グループの議長**：日本・米国・カナダなどEU以外の先進国のグループをまとめ、COP28では化石燃料の段階的廃止を求める声明を出した（[The Guardian（Yahooニュース掲載）2023年12月9日](https://uk.news.yahoo.com/chris-bowen-backs-big-step-150724116.html)）。（参考・2025年：COP31はトルコ開催で、オーストラリアが交渉議長を担う）",
-                "**太平洋との関係**：2023年11月、ツバルとファレピリ連合条約を結んだ。海面上昇で国土が失われてもツバルの国家としての存続を法的に認め、毎年280人の移住枠を設けた（[豪外務貿易省：ファレピリ連合条約](https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty)）。COP28では太平洋強靭化ファシリティに1億豪ドル、緑の気候基金に5000万豪ドルを出すと発表（[豪外務貿易省（2023年12月8日）](https://ministers.dfat.gov.au/minister/pat-conroy/media-release/supporting-pacific-family-cop28-respond-climate-change)）。",
+                "**太平洋との関係**：2023年11月、ツバルとファレピリ連合条約を結んだ。海面上昇で国土が失われてもツバルの国家としての存続を法的に認め、年に最大280人の移住枠を設けた（[豪外務貿易省：ファレピリ連合条約](https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty)、[豪首相の記者会見（2023年11月10日）](https://pmtranscripts.pmc.gov.au/node/41171)）。COP28では太平洋強靭化ファシリティに1億豪ドル、緑の気候基金に5000万豪ドルを出すと発表（[豪外務貿易省（2023年12月8日）](https://ministers.dfat.gov.au/minister/pat-conroy/media-release/supporting-pacific-family-cop28-respond-climate-change)）。",
                 "**政権交代で大きく変わった歴史**：前政権（2013〜2022年）は気候対策に消極的と批判されたが、2022年の政権交代で目標を大幅に引き上げた。"
               ]
             }
@@ -3053,7 +3053,7 @@ window.MUN_DATA["countries"] = [
       },
       {
         "箇条書き": [
-          "**論点①「1.5℃目標」の達成手段**：化石燃料の段階的廃止は「現実的でない」として反対（[Axios（2023年9月25日）](https://www.axios.com/2023/09/25/china-us-climate-talks-cop28)）。世界全体に同じ削減の目標を課すことにも反対する。COP28で再エネ3倍・省エネ2倍の誓約には署名しなかったが（化石燃料の段階的廃止の一文に反対したため）、米国との声明では再エネ3倍を支持した（[Carbon Brief：China Briefing（2023年12月14日）](https://www.carbonbrief.org/china-briefing-14-december-cop28-special-edition/)）。資金では、先進国が年1000億ドルの約束を果たし、適応資金を少なくとも2倍にし、2025年以降の新しい資金目標は「1000億ドルを大きく超える」ものにすべきだと主張する（[BASIC閣僚共同声明（2023年9月20日、中国生態環境部の掲載）](https://www.mee.gov.cn/ywdt/hjywnews/202310/t20231018_1043472.shtml)）。",
+          "**論点①「1.5℃目標」の達成手段**：化石燃料の段階的廃止は「現実的でない」として反対（[Axios（2023年9月25日）](https://www.axios.com/2023/09/25/china-us-climate-talks-cop28)）。世界全体に同じ削減の目標を課すことにも反対する。COP28で再エネ3倍・省エネ2倍の誓約には署名しなかったが（理由について、基準年が決まっていないためとする見方と、「対策のない化石燃料の段階的廃止」に触れた一文を受け入れられなかったためとする見方がある）、米国との声明では再エネ3倍を支持した（[Carbon Brief：China Briefing（2023年12月14日）](https://www.carbonbrief.org/china-briefing-14-december-cop28-special-edition/)）。資金では、先進国が年1000億ドルの約束を果たし、適応資金を少なくとも2倍にし、2025年以降の新しい資金目標は「1000億ドルを大きく超える」ものにすべきだと主張する（[BASIC閣僚共同声明（2023年9月20日、中国生態環境部の掲載）](https://www.mee.gov.cn/ywdt/hjywnews/202310/t20231018_1043472.shtml)）。",
           "**論点②ロス＆ダメージ基金**：拠出源について、BASICの声明は先進国がロス＆ダメージと基金のための資金を出すべきだとする（[BASIC閣僚共同声明（2023年9月20日、中国生態環境部の掲載）](https://www.mee.gov.cn/ywdt/hjywnews/202310/t20231018_1043472.shtml)）。中国はCOP28で基金への拠出を表明せず、南南協力など別の経路で支援すると説明した（[Carbon Brief：China Briefing（2023年12月14日）](https://www.carbonbrief.org/china-briefing-14-december-cop28-special-edition/)）。支援対象については、途上国側は「すべての途上国」を対象にすべきだと主張していた（[ハインリヒ・ベル財団（2023年11月19日）](https://www.boell.de/en/2023/11/19/what-know-about-transitional-committees-final-meeting)）。中国自身が支援を受けるかどうかも、先進国からの争点になりうる。"
         ]
       },
@@ -3084,7 +3084,7 @@ window.MUN_DATA["countries"] = [
     },
     "追加情報": [
       {
-        "文": "COP28で中国は、再エネ3倍・省エネ2倍の誓約に署名しなかった。化石燃料の段階的廃止の一文に反対したためと報じられた。ロス＆ダメージ基金にも拠出を表明しなかった。",
+        "文": "COP28で中国は、再エネ3倍・省エネ2倍の誓約に署名しなかった。理由については、基準年が決まっていないためとする見方と、化石燃料の段階的廃止に触れた一文に反対したためとする見方が報じられた（専門家の見方）。ロス＆ダメージ基金にも拠出を表明しなかった。",
         "年": "2023年12月",
         "出典名": "Carbon Brief：China Briefing（2023年12月14日）",
         "URL": "https://www.carbonbrief.org/china-briefing-14-december-cop28-special-edition/",
@@ -3418,7 +3418,7 @@ window.MUN_DATA["countries"] = [
               "箇条書き": [
                 "**「生態文明」**：2018年に憲法に書き込まれた国家理念。環境保護を経済成長と並ぶ国家目標に位置づけた。",
                 "**大気汚染との「戦争」（2014年〜）**：石炭ボイラーの廃止、工場の規制、暖房の石炭からガス・電気への転換を強力に進め、PM2.5を大きく減らした。（参考・2026年：2035年までに基準を25μg/m³に強化する計画、[Malay Mail](https://www.malaymail.com/news/world/2026/02/17/chinas-war-on-pollution-shows-progress-yet-smog-hotspots-remain/209469)）",
-                "**全国排出量取引（2021年〜）**：発電部門から始まり、対象排出量で世界最大の市場。鉄鋼・セメント・アルミにも広げている。",
+                "**全国排出量取引（2021年〜）**：発電部門だけを対象に始まり、対象排出量で世界最大の市場。（参考・2025年：3月に鉄鋼・セメント・アルミへ広げる計画が出され、2021年の開始以来初めての産業部門への拡大となった、[中国政府（2025年3月27日）](https://english.www.gov.cn/news/202503/27/content_WS67e487ddc6d0868f4e8f1358.html)）",
                 "**EV・再エネの産業政策**：補助金と規制で、太陽光・電池・EVで世界最大の産業を育てた。新車販売の大きな割合を新エネルギー車が占める。",
                 "**廃棄物の輸入禁止（2018年）**：海外のプラスチックごみなどの輸入を止め、世界のリサイクルの流れを変えた。",
                 "**生態保護レッドライン**：国土の一定割合を開発禁止区域に指定する仕組み。"
@@ -3627,7 +3627,7 @@ window.MUN_DATA["countries"] = [
       {
         "箇条書き": [
           "人口は2023年に中国を抜いて世界1位になり、電力需要が急増中。貧困削減と経済成長が最優先で、2022年の発電の74%を石炭に頼っている（[Ember 世界電力レビュー2023](https://ember-energy.org/latest-insights/global-electricity-review-2023/country-and-region-deep-dives)）。",
-          "一人あたり排出は2.4トンで世界平均6.3トンを大きく下回り、1850〜2019年の累積排出も世界の約4%にとどまる（[EastMojo（2023年6月7日）](https://eastmojo.com/national/2023/06/07/rich-over-emitting-nations-owe-india-usd-1446-per-capita-until-2050-new-study-says/)）。",
+          "一人あたりの温室効果ガス排出（土地利用を含む）は2.4トンで世界平均6.3トンを大きく下回り（2020年、UNEP「排出ギャップ報告2022」の値。基本データの約2.8トンはEDGAR 2023の2022年・土地利用を除く概算で、数え方が違う）、1850〜2019年の累積温室効果ガス排出も世界の約4%にとどまる（CO2だけを1850〜2021年で数えたCarbon Briefでは3.4%）（[EastMojo（2023年6月7日）](https://eastmojo.com/national/2023/06/07/rich-over-emitting-nations-owe-india-usd-1446-per-capita-until-2050-new-study-says/)）。",
           "COP28の国別声明では、2005〜2019年にGDPあたりの排出を33%減らし、非化石の発電設備は約40%に達したと説明した（[インド政府報道局（PIB）：COP28での国別声明（2023年12月9日）](https://pib.gov.in/PressReleasePage.aspx?PRID=1984434)）。「我々はやっている」と言える実績がある。",
           "猛暑や洪水の被害は深刻で、本当は脆弱国の顔も持つ。"
         ]
@@ -3769,7 +3769,7 @@ window.MUN_DATA["countries"] = [
         },
         {
           "項目": "累積排出",
-          "値": "860億トン（1850〜2021年、世界7位・3.4%）（Carbon Brief）。人口あたりの累積は米国の25分の1",
+          "値": "約850億トン（1850〜2021年、世界7位・3.4%。世界の累積2兆5,040億トンの3.4%として計算）（Carbon Brief）。人口あたりの累積は米国（1,547トン）の約25分の1（Carbon Briefの値を2021年の人口で割った概算）",
           "年": "1850〜2021年",
           "出典": [
             {
@@ -4210,7 +4210,7 @@ window.MUN_DATA["countries"] = [
       {
         "箇条書き": [
           "アマゾンの森林は世界最大級の炭素の貯蔵庫。森林保護で国際的な資金を呼び込みたい。",
-          "同時に石油の開発を進めている。2023年12月、国営石油会社ペトロブラスの投資計画は31%増とされ、政府はOPECプラスに「オブザーバー」として加わる計画を示した（[ヒューマン・ライツ・ウォッチ（2023年12月14日）](https://www.hrw.org/news/2023/12/14/missing-piece-brazils-climate-pledges)）。OPECプラスの協力憲章に2024年1月から加わるという発表は、COP28初日の2023年11月30日で、減産には加わらない見込みと報じられた（[S&P Global（2023年11月30日）](https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/113023-brazil-to-join-opec-in-2024-not-expected-to-adjust-oil-output-delegates)）。（参考・2024年：世界4位の産油国を目指し、アマゾン河口沖の油田開発に批判、[Mongabay](https://news.mongabay.com/2024/11/brazil-calls-for-ambition-at-cop-but-struggles-over-its-own-climate-policy/)）",
+          "同時に石油の開発を進めている。国営石油会社ペトロブラスは2023年11月に投資を31%増やす計画を発表し（[ペトロブラス（2023年11月23日）](https://noticias.petrobras.com.br/en/institutional/petrobras-unveils-strategic-plan-2024-2028-featuring-investments-of-usd-102-billion-23-11-2023/)）、政府は12月にOPECプラスに「オブザーバー」として加わる計画を示した（[ヒューマン・ライツ・ウォッチ（2023年12月14日）](https://www.hrw.org/news/2023/12/14/missing-piece-brazils-climate-pledges)）。OPECプラスの協力憲章に2024年1月から加わるという発表は、COP28初日の2023年11月30日で、減産には加わらない見込みと報じられた（[CNBC（2023年11月30日）](https://www.cnbc.com/2023/11/30/brazil-set-to-join-the-influential-opec-oil-producers-alliance.html)、[S&P Global（2023年11月30日）](https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/113023-brazil-to-join-opec-in-2024-not-expected-to-adjust-oil-output-delegates)）。（参考・2024年：世界4位の産油国を目指し、アマゾン河口沖の油田開発に批判、[Mongabay](https://news.mongabay.com/2024/11/brazil-calls-for-ambition-at-cop-but-struggles-over-its-own-climate-policy/)）",
           "農業大国でもあり、森林と農地の両立が国内の課題。"
         ]
       },
@@ -4260,9 +4260,16 @@ window.MUN_DATA["countries"] = [
     },
     "追加情報": [
       {
-        "文": "COP28で、ブラジルは2025年のCOP30の議長国として「1.5℃への道筋（ロードマップ）」を掲げ、化石燃料への依存を減らすと表明した。同じ会期中に、OPECプラスにオブザーバーとして加わる計画も伝えられ、矛盾を批判された。",
+        "文": "COP28で、ブラジルは2025年のCOP30の議長国として「1.5℃への道筋（ロードマップ）」を掲げ、化石燃料への依存を減らすと表明した。",
         "年": "2023年12月",
-        "出典名": "Carbon Brief：COP28の主な成果／ヒューマン・ライツ・ウォッチ",
+        "出典名": "Carbon Brief：COP28の主な成果（2023年12月13日）",
+        "URL": "https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/",
+        "確かさ": "報道で確認"
+      },
+      {
+        "文": "同じ会期中に、OPECプラスにオブザーバーとして加わる計画も伝えられ、矛盾を批判された。",
+        "年": "2023年12月",
+        "出典名": "ヒューマン・ライツ・ウォッチ（2023年12月14日）",
         "URL": "https://www.hrw.org/news/2023/12/14/missing-piece-brazils-climate-pledges",
         "確かさ": "報道で確認"
       },
@@ -4286,7 +4293,7 @@ window.MUN_DATA["countries"] = [
       "基本データ": [
         {
           "項目": "人口",
-          "値": "約2.1億人（南米最大）",
+          "値": "約2.0億人（南米最大。2022年の国勢調査で2億306万人）",
           "年": "",
           "出典": [],
           "概算": false,
@@ -4341,7 +4348,7 @@ window.MUN_DATA["countries"] = [
         },
         {
           "項目": "土地利用を含む排出",
-          "値": "森林破壊が大きく、土地利用を含めると排出が大きく増える。2023年のアマゾンの森林破壊は9001km²で前年より22.3%減（参考・2024年：土地利用を含む排出は21.4億トンで前年より約17%減、Argus/SEEG）",
+          "値": "森林破壊が大きく、土地利用を含めると排出が大きく増える。2023年7月までの1年間（PRODES）のアマゾンの森林破壊は9001km²で前年より22.3%減（参考・2024年：土地利用を含む排出は21.4億トンで前年より約17%減、Argus/SEEG）",
           "年": "2023年",
           "出典": [
             {
@@ -4358,7 +4365,7 @@ window.MUN_DATA["countries"] = [
         },
         {
           "項目": "一人あたり排出",
-          "値": "約6.1トン（2022年、土地利用を除く。EDGAR 2023の総量÷人口約2.15億人の概算。ほぼ世界平均）",
+          "値": "約6.5トン（2022年、土地利用を除く。EDGAR 2023の総量÷2022年国勢調査の人口約2.03億人の概算。ほぼ世界平均）",
           "年": "2022年",
           "出典": [
             {
@@ -4463,7 +4470,7 @@ window.MUN_DATA["countries"] = [
                 "**その他の生態系**：セラード（世界で最も生物が豊かなサバンナ）、パンタナール（世界最大級の湿地）、大西洋岸森林。",
                 "**生物多様性**：世界の生物種の1割以上が生息するとされ、世界最大級の生物多様性の国。",
                 "**水と鉱物**：世界の淡水の多くを持つ。鉄鉱石の世界的産出国。",
-                "**石油**：沖合の深い海底（プレソルト層）に大規模な油田がある。2023年12月、ペトロブラスの投資計画は31%増とされた（[ヒューマン・ライツ・ウォッチ（2023年12月14日）](https://www.hrw.org/news/2023/12/14/missing-piece-brazils-climate-pledges)）。（参考・2025年：石油生産は日量377万バレルで過去最高、前年比12.3%増、[MercoPress](https://en.mercopress.com/2026/02/05/brazilian-oil-and-gas-production-record-in-2025-4-987million-boe-d)）"
+                "**石油**：沖合の深い海底（プレソルト層）に大規模な油田がある。2023年11月、ペトロブラスは投資を31%増やす計画を発表した（[ペトロブラス（2023年11月23日）](https://noticias.petrobras.com.br/en/institutional/petrobras-unveils-strategic-plan-2024-2028-featuring-investments-of-usd-102-billion-23-11-2023/)、[ヒューマン・ライツ・ウォッチ（2023年12月14日）](https://www.hrw.org/news/2023/12/14/missing-piece-brazils-climate-pledges)）。（参考・2025年：石油生産は日量377万バレルで過去最高、前年比12.3%増、[MercoPress](https://en.mercopress.com/2026/02/05/brazilian-oil-and-gas-production-record-in-2025-4-987million-boe-d)）"
               ]
             }
           ]
@@ -4617,7 +4624,7 @@ window.MUN_DATA["countries"] = [
                 "**COP30の議長国（2025年、ベレン）**：COP28で「1.5℃への道筋（ロードマップ）」を掲げ、化石燃料への依存を減らすと表明した（[Carbon Brief：COP28の主な成果（2023年12月13日）](https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/)）。（参考・2026年：COP30で化石燃料からの移行ロードマップを主導したが最終文書に入らず、2026年11月に国連の枠外で公表、[Euronews](https://www.euronews.com/2026/11/04/the-transition-is-inevitable-brazil-releases-first-global-roadmap-for-phasing-out-fossil-f)）",
                 "**熱帯林を守る国への世界的な基金**：COP28で、森林を守り続ける国にお金を払う基金の構想を打ち出した（[ヒューマン・ライツ・ウォッチ（2023年12月14日）](https://www.hrw.org/news/2023/12/14/missing-piece-brazils-climate-pledges)）。（参考・2025年：熱帯林保全基金（TFFF）としてCOP30で発足し、初日に最大55億ドルの拠出が表明された、[Plans for the Planet](https://plansfortheplanet.substack.com/p/tfff-exceeds-expectations-with-55)）",
                 "**BASIC・BRICS**：中国・インド・南アフリカとともにBASICグループとして、先進国の歴史的責任と資金を求める（[BASIC閣僚共同声明（2023年9月20日、中国生態環境部の掲載）](https://www.mee.gov.cn/ywdt/hjywnews/202310/t20231018_1043472.shtml)）。",
-                "**OPECプラスへの接近**：COP28初日の2023年11月30日、OPECプラスの協力憲章に2024年1月から加わると発表し（減産には加わらない見込みと報道、[S&P Global](https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/113023-brazil-to-join-opec-in-2024-not-expected-to-adjust-oil-output-delegates)）、政府は「オブザーバー」のような参加と説明したが、COP28の場で批判された（[ヒューマン・ライツ・ウォッチ（2023年12月14日）](https://www.hrw.org/news/2023/12/14/missing-piece-brazils-climate-pledges)）。"
+                "**OPECプラスへの接近**：COP28初日の2023年11月30日、OPECプラスの協力憲章に2024年1月から加わると発表し（減産には加わらない見込みと報道、[CNBC（2023年11月30日）](https://www.cnbc.com/2023/11/30/brazil-set-to-join-the-influential-opec-oil-producers-alliance.html)、[S&P Global](https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/113023-brazil-to-join-opec-in-2024-not-expected-to-adjust-oil-output-delegates)）、政府は「オブザーバー」のような参加と説明したが、COP28の場で批判された（[ヒューマン・ライツ・ウォッチ（2023年12月14日）](https://www.hrw.org/news/2023/12/14/missing-piece-brazils-climate-pledges)）。"
               ]
             }
           ]
@@ -4639,7 +4646,7 @@ window.MUN_DATA["countries"] = [
                   ],
                   [
                     "石油と財政",
-                    "石油の利益・ロイヤルティは国と州の重要な収入。2023年12月、ペトロブラスの投資計画は31%増とされた（[ヒューマン・ライツ・ウォッチ（2023年12月14日）](https://www.hrw.org/news/2023/12/14/missing-piece-brazils-climate-pledges)）"
+                    "石油の利益・ロイヤルティは国と州の重要な収入。2023年11月、ペトロブラスは投資を31%増やす計画を発表した（[ペトロブラス（2023年11月23日）](https://noticias.petrobras.com.br/en/institutional/petrobras-unveils-strategic-plan-2024-2028-featuring-investments-of-usd-102-billion-23-11-2023/)、[ヒューマン・ライツ・ウォッチ（2023年12月14日）](https://www.hrw.org/news/2023/12/14/missing-piece-brazils-climate-pledges)）"
                   ],
                   [
                     "森林とお金",
@@ -4791,7 +4798,7 @@ window.MUN_DATA["countries"] = [
     ],
     "やさしく": {
       "レベル1": "アマゾンの大きな森がある国です。森を守ることは、CO2を減らすことにつながります。でも、石油をとる量は増やしています。「森を守るお金を、豊かな国も出して」と求めます。",
-      "レベル2": "2023年のアマゾンの森林破壊は9001km²で、前年より22.3%減りました（Agência Brasil、2023年11月10日）。目標は2030年に2005年比53%減と、森林破壊ゼロです（2023年に引き上げ）。2025年のCOP30の議長国で、COP28では「化石燃料への依存を減らす」ことに賛成しつつ、先進国が先に動くよう求めました。"
+      "レベル2": "2023年7月までの1年間のアマゾンの森林破壊は9001km²で、前の1年より22.3%減りました（Agência Brasil、2023年11月10日）。目標は2030年に2005年比53%減と、森林破壊ゼロです（2023年に引き上げ）。2025年のCOP30の議長国で、COP28では「化石燃料への依存を減らす」ことに賛成しつつ、先進国が先に動くよう求めました。"
     }
   },
   {
@@ -4957,11 +4964,16 @@ window.MUN_DATA["countries"] = [
         },
         {
           "項目": "一人あたり排出",
-          "値": "（参考・2025年：4.8トン、世界平均の約0.7倍）。2022年の値はこの作業では未確認",
-          "年": "",
-          "出典": [],
-          "概算": false,
-          "要確認": true
+          "値": "約4.5トン（2022年。EDGAR 2023の総量÷国連の人口推計（2022年）の概算。世界平均6.76トンの約3分の2）。（参考・2025年：4.8トン、世界平均の約0.7倍）",
+          "年": "2022年",
+          "出典": [
+            {
+              "名前": "EDGAR 2023",
+              "URL": "https://edgar.jrc.ec.europa.eu/report_2023"
+            }
+          ],
+          "概算": true,
+          "要確認": false
         },
         {
           "項目": "累積排出",
@@ -5536,9 +5548,14 @@ window.MUN_DATA["countries"] = [
       "基本データ": [
         {
           "項目": "人口",
-          "値": "約3400万人（約4割が外国人労働者など）",
-          "年": "",
-          "出典": [],
+          "値": "約3200万人（2022年の国勢調査。約4割（41.6%）が外国人労働者など）",
+          "年": "2022年",
+          "出典": [
+            {
+              "名前": "Saudi Gazette：2022年の国勢調査の結果（2023年5月）",
+              "URL": "https://saudigazette.com.sa/article/632956/SAUDI-ARABIA/Saudi-Arabias-population-crosses-32-million-census-results-show"
+            }
+          ],
           "概算": false,
           "要確認": false
         },
@@ -5629,11 +5646,16 @@ window.MUN_DATA["countries"] = [
         },
         {
           "項目": "一人あたり排出",
-          "値": "（参考・2025年：24.9トン、13か国で1位、世界平均の約3.8倍）。2022年の値はこの作業では未確認",
-          "年": "",
-          "出典": [],
-          "概算": false,
-          "要確認": true
+          "値": "約22.3トン（2022年。EDGAR 2023の総量÷国連の人口推計（2022年）の概算。13か国で1位、世界平均6.76トンの約3.3倍。2022年の国勢調査の人口約3,220万人で割ると約25トン）。（参考・2025年：24.9トン、13か国で1位、世界平均の約3.8倍）",
+          "年": "2022年",
+          "出典": [
+            {
+              "名前": "EDGAR 2023",
+              "URL": "https://edgar.jrc.ec.europa.eu/report_2023"
+            }
+          ],
+          "概算": true,
+          "要確認": false
         },
         {
           "項目": "輸出した石油の排出",
@@ -6174,9 +6196,14 @@ window.MUN_DATA["countries"] = [
       "基本データ": [
         {
           "項目": "人口",
-          "値": "約2.3億人（アフリカ最大、世界6位）。人口の大半が若者",
-          "年": "",
-          "出典": [],
+          "値": "約2.2億人（2022年、国連の推計。アフリカ最大、世界6位）。人口の大半が若者",
+          "年": "2022年",
+          "出典": [
+            {
+              "名前": "国連 World Population Prospects 2024（Worldometersの表）",
+              "URL": "https://www.worldometers.info/world-population/nigeria-population/"
+            }
+          ],
           "概算": false,
           "要確認": false
         },
@@ -6250,11 +6277,16 @@ window.MUN_DATA["countries"] = [
         },
         {
           "項目": "一人あたり排出",
-          "値": "（参考・2025年：1.6トン、世界平均の約4分の1）。2022年の値はこの作業では未確認",
-          "年": "",
-          "出典": [],
-          "概算": false,
-          "要確認": true
+          "値": "約1.9トン（2022年。EDGAR 2023の総量÷国連の人口推計（2022年）の概算。世界平均6.76トンの約4分の1）。（参考・2025年：1.6トン、世界平均の約4分の1）",
+          "年": "2022年",
+          "出典": [
+            {
+              "名前": "EDGAR 2023",
+              "URL": "https://edgar.jrc.ec.europa.eu/report_2023"
+            }
+          ],
+          "概算": true,
+          "要確認": false
         },
         {
           "項目": "累積排出",
@@ -6737,9 +6769,9 @@ window.MUN_DATA["countries"] = [
       },
       {
         "箇条書き": [
-          "国土は約26km²、最も高い地点でも海抜約2m。首相はCOP28で、首都フナフティの約4割が大潮のときに浸水すると訴えた（[ツバル首相演説 COP28](https://unfccc.int/sites/default/files/resource/TUVALU_cop28cmp18cma5_HLS_ENG.pdf)）。海面上昇で国土そのものが消える恐れがある（会議ガイドは平均の海抜を1.5mと紹介している）。",
+          "国土は約26km²で、最も高い地点でも海抜5m未満（[ツバルの更新版NDC](https://unfccc.int/sites/default/files/NDC/2023-02/Tuvalus%20Updated%20NDC%20for%20UNFCCC%20Submission.pdf)）。首相はCOP28で「最も高い所でも海抜2m」と述べ、満潮の時期には首都フナフティの約4割が海水につかると訴えた（[ツバル首相演説 COP28](https://unfccc.int/sites/default/files/resource/TUVALU_cop28cmp18cma5_HLS_ENG.pdf)）。海面上昇で国土そのものが消える恐れがある（会議ガイドは平均の海抜を1.5mと紹介している）。",
           "2023年9月に憲法を改正し（10月施行）、海面上昇で土地が失われても国家としての地位と海の境界は永久に続くと定めた（[Devpolicy 2023年9月](https://devpolicy.org/tuvalu-constitution-updated-culture-climate-change-and-decolonisation-20230921/)）。",
-          "2023年11月に豪州と「ファレピリ連合条約」に署名し、豪州がツバルの国家としての存続を認め、毎年280人が豪州に移住できる枠を設けた（[豪外務貿易省](https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty)）。首相はこれを「計画的で尊厳ある、自発的な移住」と説明した（[ツバル首相演説 COP28](https://unfccc.int/sites/default/files/resource/TUVALU_cop28cmp18cma5_HLS_ENG.pdf)）。（参考・2024年に発効、2025年12月に最初の280人が到着（[PINA](https://pina.com.fj/2026/06/01/understanding-the-climate-change-statelessness-nexus-in-the-asia-pacific-and-what-to-do-about-it/)）。）",
+          "2023年11月に豪州と「ファレピリ連合条約」に署名し、豪州がツバルの国家としての存続を認め、年に最大280人が豪州に移住できる枠を設けた（[豪外務貿易省](https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty)、[豪首相の記者会見（2023年11月10日）](https://pmtranscripts.pmc.gov.au/node/41171)）。首相はこれを「計画的で尊厳ある、自発的な移住」と説明した（[ツバル首相演説 COP28](https://unfccc.int/sites/default/files/resource/TUVALU_cop28cmp18cma5_HLS_ENG.pdf)）。（参考・2024年に発効、2025年12月に最初の280人が到着（[PINA](https://pina.com.fj/2026/06/01/understanding-the-climate-change-statelessness-nexus-in-the-asia-pacific-and-what-to-do-about-it/)）。）",
           "経済規模は極めて小さく、お金も交渉官の人数もない。あるのは「道義的な力」と「法」。"
         ]
       },
@@ -6792,7 +6824,7 @@ window.MUN_DATA["countries"] = [
     },
     "追加情報": [
       {
-        "文": "ナタノ首相はCOP28の首脳演説で、国土26km²・最高地点約2mのツバルでは首都の約4割が大潮で浸水すると述べ、化石燃料の世界的な段階的廃止への支持を表明した。",
+        "文": "ナタノ首相はCOP28の首脳演説で、国土26km²・最高地点約2m（首相の言い方。更新NDCは5m未満）のツバルでは、満潮の時期に首都の約4割が海水につかると述べ、化石燃料の世界的な段階的廃止への支持を表明した。",
         "年": "2023年12月",
         "出典名": "ツバル首相演説（UNFCCC）",
         "URL": "https://unfccc.int/sites/default/files/resource/TUVALU_cop28cmp18cma5_HLS_ENG.pdf",
@@ -6826,9 +6858,13 @@ window.MUN_DATA["countries"] = [
         },
         {
           "項目": "国土",
-          "値": "約26km²（東京の山手線の内側の約4割）。9つの環礁と島からなり、最も高い地点でも海抜約2m",
+          "値": "約26km²（東京の山手線の内側の約4割）。9つの環礁と島からなり、最も高い地点でも海抜5m未満（更新NDC）。首相はCOP28演説で「最も高い所でも2m」と述べた",
           "年": "2023年",
           "出典": [
+            {
+              "名前": "ツバルの更新版NDC（2022年11月）",
+              "URL": "https://unfccc.int/sites/default/files/NDC/2023-02/Tuvalus%20Updated%20NDC%20for%20UNFCCC%20Submission.pdf"
+            },
             {
               "名前": "ツバル首相演説 COP28",
               "URL": "https://unfccc.int/sites/default/files/resource/TUVALU_cop28cmp18cma5_HLS_ENG.pdf"
@@ -6984,7 +7020,7 @@ window.MUN_DATA["countries"] = [
                 "行": [
                   [
                     "海面上昇と浸水",
-                    "首都の約4割が大潮のときに浸水する（[ツバル首相演説 COP28](https://unfccc.int/sites/default/files/resource/TUVALU_cop28cmp18cma5_HLS_ENG.pdf)）。（参考・2024年のNASAの分析：今後30年で少なくとも15cm上昇し、高潮による浸水が2050年代に年25日程度に増えうる（[NASA](https://www.nasa.gov/science-research/earth-science/nasa-analysis-shows-irreversible-sea-level-rise-for-pacific-islands)））",
+                    "満潮の時期には首都の約4割が海水につかる（[ツバル首相演説 COP28](https://unfccc.int/sites/default/files/resource/TUVALU_cop28cmp18cma5_HLS_ENG.pdf)）。（参考・2024年のNASAの分析：今後30年で少なくとも15cm上昇し、高潮による浸水が2050年代に年25日程度に増えうる（[NASA](https://www.nasa.gov/science-research/earth-science/nasa-analysis-shows-irreversible-sea-level-rise-for-pacific-islands)））",
                     "世界の温暖化（熱膨張と氷の融解）。ツバル自身の排出はほぼゼロ"
                   ],
                   [
@@ -7077,7 +7113,7 @@ window.MUN_DATA["countries"] = [
                 "行": [
                   [
                     "首都フナフティの発電設備（2020年）",
-                    "太陽光735kWに対してディーゼル1800kW。太陽光の割合は約16%"
+                    "合計2,550kWのうちディーゼルが1,800kW（74%）。発電量では電気の約85%がディーゼル（ツバルの更新NDC、2022年）"
                   ],
                   [
                     "離島",
@@ -7115,7 +7151,7 @@ window.MUN_DATA["countries"] = [
               "箇条書き": [
                 "**小島嶼国連合（AOSIS）**：COP28で1.5℃の範囲にとどまることと、大排出国が率先する化石燃料の段階的廃止を求めた（[AOSIS](https://www.aosis.org/aosis-chair-statement-on-sids-priorities-at-cop28/)）。（参考・2026年9月：1.5℃をあきらめることは許されず、1.5℃は約束であり法的な義務だと声明（[CNC3](https://www.cnc3.co.tt/aosis-rejects-calls-to-abandon-1-5c-goal-amid-overshoot-warning/)）。）",
                 "**国際裁判所の勧告的意見を求める動き**：2023年3月に国連総会がICJへの諮問を決議し（[国連](https://press.un.org/en/2023/ga12497.doc.htm)）、2023年9月には小島嶼国の委員会の求めでITLOSが審理した（[DLA Piper](https://www.dlapiper.com/en/insights/publications/2023/11/climate-change-in-the-spotlight-the-advisory-opinion-proceedings-of-the-international-courts)）。（参考・2025年7月：ICJは1.5℃をパリ協定の「主たる温度目標」と認め、化石燃料の生産や補助金が国際法違反になりうること、国土が失われても国家としての地位は必ずしも失われないことも示した（[ENB/IISD](https://enb.iisd.org/international-court-justice-advisory-opinion-climate-change-briefing-note)）。）",
-                "**ファレピリ連合条約（2023年11月署名、豪州と）**：豪州がツバルの国家としての存続を認め、毎年280人が豪州に移住できる（[豪外務貿易省](https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty)）。（参考・2025年12月に最初の280人が到着（[PINA](https://pina.com.fj/2026/06/01/understanding-the-climate-change-statelessness-nexus-in-the-asia-pacific-and-what-to-do-about-it/)）。）",
+                "**ファレピリ連合条約（2023年11月署名、豪州と）**：豪州がツバルの国家としての存続を認め、年に最大280人が豪州に移住できる（[豪外務貿易省](https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty)、[豪首相の記者会見（2023年11月10日）](https://pmtranscripts.pmc.gov.au/node/41171)）。（参考・2025年12月に最初の280人が到着（[PINA](https://pina.com.fj/2026/06/01/understanding-the-climate-change-statelessness-nexus-in-the-asia-pacific-and-what-to-do-about-it/)）。）",
                 "**化石燃料の段階的廃止**：首相はCOP28で化石燃料の世界的な段階的廃止を支持した（[ツバル首相演説 COP28](https://unfccc.int/sites/default/files/resource/TUVALU_cop28cmp18cma5_HLS_ENG.pdf)）。（参考・2025年の報道：化石燃料の新規開発を止める「化石燃料不拡散条約」を主導している（[Al Jazeera](https://www.aljazeera.com/news/2025/10/10/we-dont-want-to-disappear-tuvalu-fights-for-climate-action-and-survival)）。）"
               ]
             }
@@ -7200,7 +7236,7 @@ window.MUN_DATA["countries"] = [
             {
               "箇条書き": [
                 "**基本スタンス**：1.5℃厳守・化石燃料フェーズアウトに大賛成。",
-                "**一番強いカード**：「国が沈む」当事者の声。首都の約4割が大潮で浸水する現実と、IPCCの「海面は戻らない」という科学。",
+                "**一番強いカード**：「国が沈む」当事者の声。満潮の時期には首都の約4割が海水につかる現実と、IPCCの「海面は戻らない」という科学。",
                 "**会議ガイドの論点での使い方**：論点①では「石炭だけでなく化石燃料全体の段階的廃止を」と主張する。論点②では「基金は島しょ国など特に脆弱な国に確実に届く形に」と求める（金額は出さない）。",
                 "**オーバーシュート議論での使い方**：「気温はいつか戻せても、海面は何百年も戻らない。超過の期間だけ海は上がり続け、私たちの島は戻ってこない」。超過の「規模と期間を最小に」を決議に入れさせるのが目標。",
                 "**最大の弱点**：経済的な交渉材料がないこと。感情に訴えるだけでなく、IPCCの数字や自国の被害の事実で詰める準備が必要。"
@@ -7293,8 +7329,8 @@ window.MUN_DATA["countries"] = [
       }
     ],
     "やさしく": {
-      "レベル1": "太平洋の小さな島の国です。一番高い所でも、海から約2mしかありません。海の水位が上がると、国がしずんでしまいます。「1.5℃は生き残るための線だ」と求めます。",
-      "レベル2": "国土は約26km²で、最も高い地点でも海抜約2mです（ツバル首相のCOP28演説）。1.5℃に抑えても、海面は今後2000年で2〜3m上がりうるとされます（ICCI：IPCC統合報告書の要約）。化石燃料の世界的な段階的廃止を強く支持し、ロス＆ダメージ基金の支援を必要とする当事者です。"
+      "レベル1": "太平洋の小さな島の国です。どの島も、海からの高さが5mもありません。海の水位が上がると、国がしずんでしまいます。「1.5℃は生き残るための線だ」と求めます。",
+      "レベル2": "国土は約26km²で、最も高い地点でも海抜5mに届きません（ツバルの更新版NDC）。首相はCOP28で「いちばん高い所でも2m」と訴えました。1.5℃に抑えても、海面は今後2000年で2〜3m上がりうるとされます（ICCI：IPCC統合報告書の要約）。化石燃料の世界的な段階的廃止を強く支持し、ロス＆ダメージ基金の支援を必要とする当事者です。"
     }
   },
   {
@@ -7405,9 +7441,14 @@ window.MUN_DATA["countries"] = [
       "基本データ": [
         {
           "項目": "人口",
-          "値": "約2.5億人（世界5位）",
-          "年": "",
-          "出典": [],
+          "値": "約2.4億人（2022年、国連の推計。世界5位。2023年の国勢調査では約2億4,149万人）",
+          "年": "2022年",
+          "出典": [
+            {
+              "名前": "国連 World Population Prospects 2024（Worldometersの表）",
+              "URL": "https://www.worldometers.info/world-population/pakistan-population/"
+            }
+          ],
           "概算": false,
           "要確認": false
         },
@@ -7485,11 +7526,16 @@ window.MUN_DATA["countries"] = [
         },
         {
           "項目": "一人あたり排出",
-          "値": "（参考・2025年：2.1トン、世界平均の約3分の1）。2022年の値はこの作業では未確認",
-          "年": "",
-          "出典": [],
-          "概算": false,
-          "要確認": true
+          "値": "約2.3トン（2022年。EDGAR 2023の総量÷国連の人口推計（2022年）の概算。世界平均6.76トンの約3分の1）。（参考・2025年：2.1トン、世界平均の約3分の1）",
+          "年": "2022年",
+          "出典": [
+            {
+              "名前": "EDGAR 2023",
+              "URL": "https://edgar.jrc.ec.europa.eu/report_2023"
+            }
+          ],
+          "概算": true,
+          "要確認": false
         },
         {
           "項目": "累積排出",
@@ -7963,7 +8009,7 @@ window.MUN_DATA["countries"] = [
       {
         "箇条書き": [
           "2022年の排出は約1.18億トンで、世界の約0.2%（[EDGAR 2023年版](https://edgar.jrc.ec.europa.eu/report_2023)）。それでも干ばつや洪水の被害は大きい。",
-          "2022年後半に国内で発電した電気の87.42%が再エネ（エネルギー・石油規制庁）。大統領が言った「93%」は誤りと検証された（[Africa Check/Polity 2023年9月](https://polity.org.za/article/acs23-verifying-kenyan-president-william-rutos-claims-at-africas-first-climate-summit-2023-09-21)）。大統領は再エネの設備を約3GWから2050年に100GWに増やす構想を示した（[ケニア大統領演説 COP28](https://www.unfccc.int/sites/default/files/resource/KENYA_cop28cmp18cma5_HLS_ENG.pdf)）。（参考・2026年の評価：電力は地熱43%、水力28%、風力14%（[CGS](https://country-ambition.cgs.umd.edu/sites/default/files/2026-08/UMD-CGS%202035%20NDC%20Assessment%20Kenya.pdf)）。地熱でCO2を直接回収する「グレート・カーボン・バレー」構想もある（[MIT Technology Review](https://www.technologyreview.com/2025/12/22/1130153/geothermal-energy-carbon-capture-kenya-climate-solution/amp/)）。）",
+          "2022年後半に国内で発電した電気の87.42%が再エネ（エネルギー・石油規制庁）。大統領が言った「93%」は誤りと検証された（[Africa Check/Polity 2023年9月](https://polity.org.za/article/acs23-verifying-kenyan-president-william-rutos-claims-at-africas-first-climate-summit-2023-09-21)）。大統領は、いま約3GWの発電設備を2050年までにすべて再エネで100GWに増やす構想を示した（[ケニア大統領演説 COP28](https://www.unfccc.int/sites/default/files/resource/KENYA_cop28cmp18cma5_HLS_ENG.pdf)）。（参考・2026年の評価：電力は地熱43%、水力28%、風力14%（[CGS](https://country-ambition.cgs.umd.edu/sites/default/files/2026-08/UMD-CGS%202035%20NDC%20Assessment%20Kenya.pdf)）。地熱でCO2を直接回収する「グレート・カーボン・バレー」構想もある（[MIT Technology Review](https://www.technologyreview.com/2025/12/22/1130153/geothermal-energy-carbon-capture-kenya-climate-solution/amp/)）。）",
           "2023年はアフリカ気候変動首脳委員会（CAHOSCC）の調整役を務め（[ケニア大統領府 2023年2月](https://president.go.ke/wp-content/uploads/OPENING-STATEMENT-BY-H.E.-HON.-WILLIAM-RUTO-PHD-PRESIDENT-OF-THE-REPUBLIC-OF-KENYA-AND-COORDINATOR-OF-THE-COMMITTEE-OF-AFRICAN-HEADS-OF-STATE-AND-GOVERNMENT-ON-CLIMATE-CHANGE-.pdf)）、9月にはナイロビで初のアフリカ気候サミットを開いた。アフリカの代弁者として発言力がある。（参考・炭素クレジットを「次の主要な輸出品」と呼んだ（[Sifted](https://sifted.eu/articles/european-climate-tech-kenya)）。）",
           "債務が重く、国際金融の仕組みそのものを変えたい。"
         ]
@@ -8043,9 +8089,14 @@ window.MUN_DATA["countries"] = [
       "基本データ": [
         {
           "項目": "人口",
-          "値": "約5600万人",
-          "年": "",
-          "出典": [],
+          "値": "約5400万人（2022年、国連の推計）",
+          "年": "2022年",
+          "出典": [
+            {
+              "名前": "国連 World Population Prospects 2024（Worldometersの表）",
+              "URL": "https://www.worldometers.info/world-population/kenya-population/"
+            }
+          ],
           "概算": false,
           "要確認": false
         },
@@ -8115,11 +8166,16 @@ window.MUN_DATA["countries"] = [
         },
         {
           "項目": "一人あたり排出",
-          "値": "（参考・2025年：1.9トン、世界平均の約3分の1）。2022年の値はこの作業では未確認",
-          "年": "",
-          "出典": [],
-          "概算": false,
-          "要確認": true
+          "値": "約2.2トン（2022年。EDGAR 2023の総量÷国連の人口推計（2022年）の概算。世界平均6.76トンの約3分の1）。（参考・2025年：1.9トン、世界平均の約3分の1）",
+          "年": "2022年",
+          "出典": [
+            {
+              "名前": "EDGAR 2023",
+              "URL": "https://edgar.jrc.ec.europa.eu/report_2023"
+            }
+          ],
+          "概算": true,
+          "要確認": false
         },
         {
           "項目": "削減目標（NDC）",

@@ -33,7 +33,7 @@ window.MUN_DATA["sources"] = {
     {
       "分類": "（参考・2024年以降）COP30・COP31の交渉",
       "項目": [
-        "[COP30の主な結果（Energy Institute）](https://ei-dev.energyinst.org/knowledge/new-energy-world/article?id=139983)",
+        "[COP30の主な結果（Carbon Brief、2025年11月23日）](https://www.carbonbrief.org/cop30-key-outcomes-agreed-at-the-un-climate-talks-in-belem/)",
         "[COP30の評価（bne IntelliNews / Carbon Brief）](https://www.intellinews.com/cop30-didn-t-go-far-enough-to-address-the-climes-crisis-carbon-brief-413396/)",
         "[化石燃料ロードマップの賛否（Carbon Brief）](https://www.carbonbrief.org/revealed-leak-casts-doubt-on-cop30s-informal-list-of-fossil-fuel-roadmap-opponents/)",
         "[COP30と化石燃料（Axios）](https://www.axios.com/2025/11/22/fossil-fuels-un-climate-talks)",

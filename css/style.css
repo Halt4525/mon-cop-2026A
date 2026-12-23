@@ -35,6 +35,8 @@ nav.main{background:var(--sky)}
 nav.main .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:thin}
 nav.main a{flex:none;padding:10px 14px;text-decoration:none;color:var(--ink);font-weight:700;font-size:14.5px;border-bottom:3px solid transparent}
 nav.main a.on{border-bottom-color:var(--un);color:var(--un-dk)}
+/* PC・タブレット幅では、メニュー12項目が横に隠れないよう折り返す（スマホは横スクロールのまま） */
+@media(min-width:601px){nav.main .wrap{flex-wrap:wrap;overflow-x:visible}nav.main a{padding:10px 10px}}
 
 /* 情報の時点 */
 .asof{display:inline-flex;align-items:center;gap:8px;background:var(--bg);border:2px solid var(--un);color:var(--un-dk);font-weight:800;border-radius:999px;padding:4px 14px;font-size:14px}
@@ -370,7 +372,7 @@ body.sources main li a{display:inline-block;padding:3px 0}
   .card{padding:10px 10px}
   .card .nm{font-size:16px}
   .card .flag{font-size:22px}
-  .card .sub{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .card .sub{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
   nav.main::after{content:"";position:absolute;right:0;top:0;bottom:0;width:28px;background:linear-gradient(90deg,rgba(220,240,251,0),var(--sky));pointer-events:none}
   .meeting{padding:10px 12px}
   .meet-btns .btn{flex:1 1 auto;justify-content:center}

@@ -1,7 +1,9 @@
 /* 専門用語20：カード＋図解（キーワードのページで使う） */
 (function () {
   var B = "#009edb", D = "#0b6fa4", S = "#dcf0fb", L = "#cfe5f3", H = "#e07b39", K = "#14324a", G = "#5a7287";
-  function t(x, y, s, o) { o = o || {}; return '<text x="' + x + '" y="' + y + '" font-size="' + (o.fs || 12) + '" fill="' + (o.c || K) + '"' + (o.a ? ' text-anchor="' + o.a + '"' : "") + (o.b ? ' font-weight="700"' : "") + ">" + s + "</text>"; }
+  /* 図の文字は、線や図形と同じ色のままだと背景との差が足りない（4.5:1 未満）ので、文字だけ濃い色にする（線・図形の色は変えない） */
+  var TX = {}; TX[H] = "#a84f16"; TX[B] = D; TX[G] = "#4f6478"; TX["#c49a2a"] = "#7a6110";
+  function t(x, y, s, o) { o = o || {}; return '<text x="' + x + '" y="' + y + '" font-size="' + (o.fs || 12) + '" fill="' + (TX[o.c] || o.c || K) + '"' + (o.a ? ' text-anchor="' + o.a + '"' : "") + (o.b ? ' font-weight="700"' : "") + ">" + s + "</text>"; }
   var AR = '<defs><marker id="ARW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker></defs>';
   function ar(x1, y1, x2, y2, c, w) { return '<line x1="' + x1 + '" y1="' + y1 + '" x2="' + x2 + '" y2="' + y2 + '" stroke="' + (c || D) + '" stroke-width="' + (w || 2.5) + '" marker-end="url(#ARW)"/>'; }
   var F = {
@@ -35,7 +37,7 @@
     },
     budget: function () {
       return t(10, 20, "1.5℃（確率50%）までに出せるCO2", { fs: 12, b: 1 }) +
-        '<rect x="10" y="34" width="300" height="34" rx="6" fill="' + S + '" stroke="' + B + '"/><rect x="10" y="34" width="262" height="34" rx="6" fill="' + B + '"/>' +
+        '<rect x="10" y="34" width="300" height="34" rx="6" fill="' + S + '" stroke="' + B + '"/><rect x="10" y="34" width="262" height="34" rx="6" fill="' + D + '"/>' +
         t(140, 56, "すでに出した分", { a: "middle", c: "#fff", b: 1 }) + t(292, 56, "残り", { a: "middle", fs: 11, b: 1, c: D }) +
         '<rect x="150" y="84" width="160" height="56" rx="10" fill="#fff" stroke="' + H + '" stroke-width="2"/>' +
         t(230, 106, "残り約2750億トン", { a: "middle", b: 1, c: H }) + t(230, 126, "今のペースで約7年", { a: "middle", fs: 12, b: 1 }) +

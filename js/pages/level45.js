@@ -1,7 +1,7 @@
 /* 専門の深掘り（難易度4〜5）。data/level45.json（mun_review/level45/merge_level45.py で作る）を描く */
 MUN.boot("level45", function (d) {
   var M = MUN, main = document.getElementById("main");
-  M.loadJSON("level45").then(function (L) {
+  return M.loadJSON("level45").then(function (L) {
     var parts = (L && L["部"]) || [];
     function paras(s) {
       return String(s || "").split(/\n+/).filter(function (x) { return x.trim(); }).map(function (x) { return "<p>" + M.md(x) + "</p>"; }).join("");
@@ -72,9 +72,17 @@ MUN.boot("level45", function (d) {
       main.querySelectorAll("details.l45-lv").forEach(function (x) { x.open = allOpen; });
       this.textContent = allOpen ? "レベル4・5をすべて閉じる" : "レベル4・5をすべて開く";
     });
-    if (location.hash) {
-      var el = document.getElementById(location.hash.slice(1));
-      if (el) { if (el.classList.contains("l45-t")) { var dd = el.querySelector("details.l45-4"); if (dd) dd.open = true; el.classList.add("focus"); } el.scrollIntoView(); }
+    /* ハッシュのトピックを開く。読み込んだときと、ページ内でハッシュが変わったとき（検索の結果・ページ内リンク）の両方で */
+    function openHash() {
+      var el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (!el) return;
+      if (el.classList.contains("l45-t")) {
+        main.querySelectorAll(".l45-t.focus").forEach(function (x) { if (x !== el) x.classList.remove("focus"); });
+        var dd = el.querySelector("details.l45-4"); if (dd) dd.open = true; el.classList.add("focus");
+      }
+      el.scrollIntoView();
     }
+    openHash();
+    window.addEventListener("hashchange", openHash);
   }).catch(function (e) { main.innerHTML = '<p class="muted">読み込めませんでした：' + M.esc(e.message) + "</p>"; });
 });

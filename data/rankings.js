@@ -503,7 +503,7 @@ window.MUN_DATA["rankings"] = {
               [
                 "Fガス",
                 "キガリ改正による代替フロンの段階的削減",
-                "エアコン・冷蔵庫のフロン類を減らす。完全に実施すれば今世紀末までに最大0.4℃の温暖化を回避（[UNEP](https://www.unep.org/index.php/resources/report/cooling-emissions-and-policy-synthesis-report)）",
+                "エアコン・冷蔵庫のフロン類を減らす。完全に実施すれば今世紀末までに最大0.4℃の温暖化を回避（[UNEP・IEA（2020年）](https://wedocs.unep.org/handle/20.500.11822/33094)）",
                 "すべての国"
               ],
               [
