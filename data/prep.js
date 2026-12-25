@@ -22,7 +22,7 @@ window.MUN_DATA["prep"] = {
         "箇条書き": [
           "バイデン政権はパリ協定に2021年2月19日に復帰した（2020年11月に前政権の離脱が発効していた）（[Harvard EELP](https://eelp.law.harvard.edu/tracker/paris-climate-agreement)）。1.5℃目標を支持し、「すべての主要排出国（特に中国）が削減を強めるべき」という立場。",
           "**【COP28】**化石燃料からの移行、再エネ3倍・省エネ2倍を含むGST決定に、コンセンサスの一員として加わった（[COP28決定 1/CMA.5](https://unfccc.int/documents/637073)）。",
-          "（参考・2025〜2027年：トランプ政権が2025年に再離脱を通告し、2026年1月27日に発効（[Harvard EELP](https://eelp.law.harvard.edu/tracker/paris-climate-agreement)）。UNFCCCからの脱退も通告し、2027年2月27日発効予定（[E&E News](https://www.eenews.net/articles/clock-starts-ticking-for-us-withdrawal-from-climate-treaty/)）。）"
+          "（参考・2025〜2027年：トランプ政権が2025年に再離脱を通告し、2026年1月27日に発効（[Harvard EELP](https://eelp.law.harvard.edu/tracker/paris-climate-agreement)）。UNFCCCからの脱退も通告し、2027年2月27日発効予定（[E&E News](https://www.eenews.net/articles/clock-starts-ticking-for-us-withdrawal-from-climate-treaty/)）。COP31には公式代表団を送らなかった（[Al-Monitor 2026年11月](https://www.al-monitor.com/originals/2026/11/absent-officially-unofficially-america-all-cop31)）。）"
         ]
       },
       {
@@ -513,7 +513,7 @@ window.MUN_DATA["prep"] = {
         "箇条書き": [
           "パリ協定を2016年に締結。毎年「ペータースベルク気候対話」を開き、COP前の閣僚対話を主導。",
           "**【COP28】**EUとして「排出削減対策のない化石燃料の世界的な段階的廃止」と再エネ3倍を求めた（[EU理事会の結論 2023年10月](https://data.consilium.europa.eu/doc/document/ST-14285-2023-INIT/en/pdf)）。最終的なGST決定は「化石燃料からの移行」となった（[COP28決定 1/CMA.5](https://unfccc.int/documents/637073)）。気候クラブを発足させ、基金にいち早く拠出した。",
-          "（参考・2025〜2026年：COP30では化石燃料ロードマップを求めた80か国超の側。COP31ではEU・英国・AOSISなど126か国がまとまり、化石燃料からの移行を含む第1回グローバル・ストックテイクへの言及などを求めて決定案の修正を求めたが、合意文書は採択されず、EUは議長案を、化石燃料に触れもせず「グリーンウォッシュ」になっていると批判（[Carbon Brief（COP31）](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)、[ENB（COP31）](https://enb.iisd.org/sites/default/files/2026-11/enb12912e.pdf)）。）"
+          "（参考・2025〜2026年：COP30では化石燃料ロードマップを求めた80か国超の側。COP31ではEU・英国・AOSISなど126か国がまとまり、化石燃料からの移行を含む第1回グローバル・ストックテイクへの言及などを求めて決定案の修正を求めたが、合意文書は採択されず、EUは議長案を、化石燃料に触れておらず「化石燃料産業のグリーンウォッシュ」になっていると批判（[Carbon Brief（COP31）](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)、[ENB（COP31）](https://enb.iisd.org/sites/default/files/2026-11/enb12912e.pdf)）。）"
         ]
       },
       {
@@ -699,7 +699,7 @@ window.MUN_DATA["prep"] = {
         "箇条書き": [
           "パリ協定を2016年に締結。京都議定書では1990年比108%まで排出を増やしてよいという、甘い目標を得ていた。先進国で増加を認められたのは、ほかにアイスランドとノルウェーだけだった（[UNFCCCの京都議定書のページ](https://unfccc.int/process/the-kyoto-protocol)）。",
           "2022年の政権交代後は、太平洋の代弁者として振る舞い、COP31の招致を進めている（[COP28での国別演説](https://minister.dcceew.gov.au/bowen/speeches/national-statement-cop28)）。",
-          "（参考・2026年：COP31の合意文書案は2026年11月22日に32か国以上の反対で採択されず、国連気候変動枠組条約のスティール事務局長は「深い失望」を示した（[Carbon Brief（COP31）](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)）。）"
+          "（参考・2026年：COP31の合意文書案は2026年11月22日に32か国以上の反対で採択されなかった（[Carbon Brief（COP31）](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)）。交渉の議長を務めたボーエン氏は「非常に残念」と述べ（[太平洋諸島ニュース協会PINA](https://pina.com.fj/2026/11/23/bowen-regrets-cop31-failure-to-agree-on-cover-decision-says-fossil-fuel-transition-is-irreversible/)）、「埋められない一線」に直面したと説明した（[SBS](https://www.sbs.com.au/news/article/how-cop31-failed-and-what-happens-next/veceu0wtw)）。）"
         ]
       },
       {
@@ -1066,7 +1066,7 @@ window.MUN_DATA["prep"] = {
           "2016年にパリ協定を締結。COP26（2021年）では石炭の「段階的廃止」を「段階的削減」に弱める修正を提案し、合意された（グラスゴー気候合意、1/CP.26）。",
           "2023年9月、G20議長国としてニューデリー首脳宣言をまとめ、世界の再エネ設備を3倍にする努力を追い求めることで一致した（[ニューデリー首脳宣言](https://www.mofa.go.jp/files/100550684.pdf)）。",
           "**【COP28】**GST決定が石炭だけでなく「化石燃料からの移行」となり、インドが求めてきた「すべての化石燃料を対象に」に近い形になった（[COP28決定 1/CMA.5](https://unfccc.int/documents/637073)）。閉幕の会合では決定を支持し、公平性と、先進国が先に動くことを改めて求めた（[インド政府](https://pib.gov.in/PressReleasePage.aspx?PRID=1985851)）。",
-          "（参考・2025年：COP30では、フランスの閣僚から、化石燃料の段階的廃止の文言を拒んだ国の1つとして名指しされた（[Dawn](https://www.dawn.com/news/1956786)）。）"
+          "（参考・2025年：COP30では、同志途上国グループとBASICを代表して演説した（[インド政府 2025年11月](https://pib.gov.in/PressReleasePage.aspx?PRID=2189018)）。フランスの閣僚からは、化石燃料の段階的廃止の文言を拒んだ国の1つとして名指しされた（[Dawn](https://www.dawn.com/news/1956786)）。）"
         ]
       },
       {
@@ -1189,7 +1189,7 @@ window.MUN_DATA["prep"] = {
           "石油生産を増やしており、アマゾン河口沖の新しい油田開発の是非が国内で議論になっている（2023年）。",
           "農業大国で、家畜（牛のげっぷなど）と森林破壊が排出の大きな部分を占める。森林と農地の両立が課題。",
           "**【COP28】**2025年のCOP30をブラジルのベレン（アマゾン）で開くことが決まった（[ENB COP28まとめ](https://enb.iisd.org/sites/default/files/2023-12/enb12842e.pdf)）。",
-          "（参考・2024年：政府は2029年までに世界4位の産油国になることを目指し、議論を呼んでいるアマゾン川河口沖の探査も含めて開発を広げる計画（[Mongabay（2024年11月）](https://news.mongabay.com/2024/11/brazil-calls-for-ambition-at-cop-but-struggles-over-its-own-climate-policy/)）。）"
+          "（参考・2024〜2025年：政府は2029年までに世界4位の産油国になることを目指し、議論を呼んでいるアマゾン川河口沖の探査も含めて開発を広げる計画（[Mongabay（2024年11月）](https://news.mongabay.com/2024/11/brazil-calls-for-ambition-at-cop-but-struggles-over-its-own-climate-policy/)）。ルーラ大統領は2025年10月、石油のお金をエネルギー移行に使うと述べた（[ブラジル通信](https://agenciabrasil.ebc.com.br/en/economia/noticia/2025-10/oil-revenues-will-be-used-energy-transition-says-lula)）。）"
         ]
       },
       {
@@ -1618,7 +1618,7 @@ window.MUN_DATA["prep"] = {
         "箇条書き": [
           "2016年にパリ協定を締結。COP26（2021年）では、中国やインドなどとともに、全体決定から1.5℃の記述を外すよう働きかけたと報じられた（[VOA 2021年11月12日](https://www.voanews.com/a/fact-check-despite-rhetoric-saudis-worked-to-weaken-global-climate-pact/6743193.html)）。",
           "**【COP28】**化石燃料を名指しする文言に強く反対した（[Carbon Brief COP28まとめ](https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/)）が、最終的に「化石燃料からの移行」を含むGST決定に加わった（[COP28決定 1/CMA.5](https://unfccc.int/documents/637073)）。",
-          "（参考・2025〜2026年：COP30でもサウジ率いるアラブ・グループの反対で化石燃料ロードマップが最終文書から消えた（[Axios](https://www.axios.com/2025/11/22/fossil-fuels-un-climate-talks)）。COP31では、削減（緩和）作業計画の決定案にロシアとともに反対し、採択されなかった（[Carbon Brief（COP31）](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)）。）"
+          "（参考・2025〜2026年：COP30でもサウジ率いるアラブ・グループの反対で化石燃料ロードマップが最終文書から消えた（[Axios](https://www.axios.com/2025/11/22/fossil-fuels-un-climate-talks)）。COP31では、削減（緩和）作業計画の決定案にロシアとともに反対し、採択されなかった（[Carbon Brief（COP31）](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)）。合意文書案でも、化石燃料に触れないよう求めたと報じられた（[ロイター・AJOT掲載](https://www.ajot.com/news/saudi-arabias-influence-loomed-large-over-failed-cop31-deal)）。）"
         ]
       },
       {
@@ -1870,7 +1870,8 @@ window.MUN_DATA["prep"] = {
         "箇条書き": [
           "1.5℃は「生き残れるかどうかの線」。小島嶼国連合（AOSIS）の一員として、すべての化石燃料の段階的廃止を求める。",
           "化石燃料の新規開発を止める「化石燃料不拡散条約」を、バヌアツに続いて2022年11月のCOP27で求めた（[CNBC](https://www.cnbc.com/2022/11/08/cop27-tuvalu-issues-call-for-global-treaty-to-phase-out-fossil-fuels.html)）。2023年3月には太平洋の6か国の閣僚らで「化石燃料のない太平洋への公正な移行を求めるポートビラの呼びかけ（Port Vila Call）」を出した（[太平洋諸島ニュース協会PINA](https://pina.com.fj/2023/03/17/port-vila-call-for-a-just-transition-to-a-fossil-fuel-free-pacific/)）。",
-          "**【COP28】**AOSISは、GST決定の採択の後、島国の代表が会場に戻る前に採択されたと抗議した。決定には「抜け穴が並んでいる」と指摘し、これまでの延長線上の少しの前進にとどまると述べた（2023年12月13日、[AOSISの閉会全体会合での声明](https://www.aosis.org/cop28-closing-plenary-aosis-statement-on-gst-decision/)）。"
+          "**【COP28】**AOSISは、GST決定の採択の後、島国の代表が会場に戻る前に採択されたと抗議した。決定には「抜け穴が並んでいる」と指摘し、これまでの延長線上の少しの前進にとどまると述べた（2023年12月13日、[AOSISの閉会全体会合での声明](https://www.aosis.org/cop28-closing-plenary-aosis-statement-on-gst-decision/)）。",
+          "（参考・2026年：AOSISは2026年9月、「1.5℃は北極星であり続けなければならない」と声明を出した（[トリニダード・トバゴのガーディアン紙](https://guardian.co.tt/news/aosis-rejects-calls-to-abandon-15c-goal-amid-overshoot-warning-6.2.2658682.7d64563680)）。COP31では、化石燃料に触れない改定案が出たあと、ツバルのタリア気候変動相が「まるでサウジアラビアと交渉しているようだ」と述べた（[ロイター・AJOT掲載](https://www.ajot.com/news/saudi-arabias-influence-loomed-large-over-failed-cop31-deal)）。）"
         ]
       },
       {
