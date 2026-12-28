@@ -23,4 +23,10 @@
   /* 対応表：印刷では閉じた項目も中身を出す */
   .aus-neg details::details-content{content-visibility:visible!important;block-size:auto!important}
   .aus-neg summary::after{content:none!important}
+  /* 組む国ガイド：出典も開いて印刷する。図と箱は途中で切らない */
+  body.partners .aus-src::details-content{content-visibility:visible!important;block-size:auto!important}
+  body.partners .aus-src{font-size:8.5pt}
+  .aus-fig,.aus-lead,.pt-draft,.pt-card,body.partners .aus-card{break-inside:avoid}
+  body.partners .aus-item{max-width:none}
+  body.partners .aus-item h2,body.partners .aus-item h4{break-after:avoid}
 }

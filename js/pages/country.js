@@ -35,8 +35,8 @@ MUN.boot("country", function (d) {
     { key: "sources", name: "出典" }
   ];
   var G = window.MUNDIAG; /* 12/23 D：図解（図8-10 ミニダッシュボード、図8-6 判定フロー、図8-8 会議の流れ） */
-  return Promise.all([M.loadJSON("videos"), M.loadJSON("prep").catch(function () { return {}; }), G ? M.loadJSON("rankings").catch(function () { return null; }) : null]).then(function (r) {
-    var videos = r[0] || {}, prep = r[1] || {}, rankings = r[2];
+  return Promise.all([M.loadJSON("videos"), M.loadJSON("prep").catch(function () { return {}; }), G ? M.loadJSON("rankings").catch(function () { return null; }) : null, M.loadJSON("partner_index").catch(function () { return []; })]).then(function (r) {
+    var videos = r[0] || {}, prep = r[1] || {}, rankings = r[2], partners = r[3];
     function parse() {
       var hsh = decodeURIComponent(location.hash.slice(1)), tab = "stance", id = hsh;
       TABS.forEach(function (tb) { if (hsh.slice(-tb.key.length - 1) === "-" + tb.key) { id = hsh.slice(0, -tb.key.length - 1); tab = tb.key; } });
@@ -119,6 +119,10 @@ MUN.boot("country", function (d) {
       /* 図8-10：国名と「ひとこと」の下。スマホでは閉じた状態（タブまでの距離を短くする）、パソコンでは開いた状態 */
       if (G && rankings) h += '<details class="dgfold dgdash"' + (window.matchMedia && matchMedia("(min-width: 761px)").matches ? " open" : "") + '><summary>' + M.esc(c["国名"]) + "のミニダッシュボード（排出・責任・姿勢・同じグループの国）</summary>" + G.dashboard(c, rankings, d.site, cs) + "</details>";
       h += '<p class="l45-link"><a class="btn" href="level45.html#' + M.esc(c.id) + '">' + M.esc(c["国名"]) + "を専門レベル（難易度4〜5）で読む</a></p>";
+      /* 組む国ガイド：公開済みの国だけ */
+      var pt = partners.filter(function (x) { return x.id === c.id && x.items; })[0];
+      if (pt) h += '<a class="box aus-entry" href="partners.html#' + M.esc(c.id) + '"><h4>オーストラリアが' + M.esc(c["国名"]) + 'と組むには</h4><span class="meta">組む国ガイド：' + pt.items.length + "項目、A4で" + pt.pages + "ページ分。組める文の案、想定問答、話し方</span></a>";
+      if (c.id === "australia") h += M.partnerLinks(partners, "組む国ガイド：この国と組むには");
       if (c.id === "australia") h += '<p><a class="btn primary" href="australia.html">オーストラリア深掘り（本冊50項目・COP28での動き20項目）を読む</a></p>';
       var tabs = TABS.filter(function (tb) { return !tb.only || c[tb.only]; });
       if (!tabs.some(function (tb) { return tb.key === p.tab; })) p.tab = "stance";

@@ -20,12 +20,17 @@ mun_site/
 ├─ data.html         データ比較（排出量ランキング・削減と除去の方法一覧。並べ替えできる表あり）
 ├─ conflicts.html    対立軸と派閥
 ├─ country.html      13か国（country.html#usa のように開く）
+├─ australia.html    オーストラリア深掘り（本冊50項目・COP28での動き20項目・会議カード）
+├─ partners.html     組む国ガイド（partners.html#japan＝国、#japan-3＝項目のように開く）
 ├─ videos.html       動画
 ├─ glossary.html     キーワード（20語）
 ├─ sources.html      出典
 ├─ css/              見た目（style.css）と印刷用（print.css）
 ├─ js/               common.js（共通部品）と pages/（ページごとの動き）
 ├─ images/diagrams/  図（d1〜d4.svg）
+├─ images/flags/     13か国の国旗（flag-icons、MITライセンス）
+├─ images/partners/  組む国ガイドの図（国ごと。m/ はスマホ用）
+├─ pdf/partners/     組む国ガイドのA4のPDF（国ごと）
 ├─ videos/           動画（overview.mp4 と 国のid.mp4）、posters/（再生前に見せる最初のコマ）
 ├─ make_data_js.bat  JSONを書き換えたらダブルクリック（data/*.js を作り直す）
 ├─ tools/            drive_links.html（動画のリンクを入れる画面）・make_data_js.ps1（上のbatが使う）・make_data_js.py（Python用）
@@ -37,7 +42,10 @@ mun_site/
     ├─ rankings.json    排出量ランキングと、削減・除去の方法一覧
     ├─ glossary.json    キーワード
     ├─ sources.json     出典一覧
-    └─ *.js             上の7つと同じ中身（ダブルクリックで開く用。自動で作るので書き換えない）
+    ├─ partner_index.json   組む国ガイドの一覧（12か国。items のない国は「準備中」と出る）
+    ├─ partner_<国のid>.json 組む国ガイドの本文（国を開いたときだけ読む）
+    ├─ search_yomi.json  サイト内検索で使う読みと別名（国・ページ・用語。用語を足したらここにも読みを足す）
+    └─ *.js             上のJSONと同じ中身（ダブルクリックで開く用。自動で作るので書き換えない）
 ```
 
 ## JSONを書き換えたら
@@ -50,6 +58,11 @@ mun_site/
 3. 開いているページを再読み込み（F5）する
 
 Pythonが使える場合は `python3 tools/make_data_js.py` でも同じです。ネット上（GitHub Pages など）では JSON を直接読みます。
+
+### 組む国ガイドの直し方
+
+`partner_*.json`、`images/partners/`、`pdf/partners/` は、Markdownの原稿から変換スクリプトで作っています（原稿とスクリプトはこのリポジトリの外）。
+JSONを直接直すと、次に変換したときに消えます。原稿を直して変換し、そのあと `make_data_js` を実行してください。
 
 ## 文章の書き方（data/*.json）
 

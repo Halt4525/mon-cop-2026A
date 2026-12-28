@@ -553,3 +553,44 @@ ul.lvlist>li>b{display:block;margin-bottom:2px}
 .l45-link{margin:10px 0}
 @media (max-width:760px){.l45-t h3{font-size:16px}.l45-jump a{font-size:13px;padding:4px 10px}}
 @media print{.l45-tools,.l45-jump{display:none}.l45-t details{display:block}}
+
+/* 組む国ガイド（partners.html）。項目の本文は、オーストラリア深掘り（aus-*）の部品を使う */
+.pt-how{max-width:760px;margin:14px 0}
+.pt-how ol{margin:4px 0;padding-left:1.5em}
+.pt-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px}
+.pt-card{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--bg)}
+a.pt-card:hover{border-color:var(--un);background:var(--bg2)}
+.pt-top{display:flex;align-items:center;gap:10px;font-size:19px}
+a.pt-card .pt-top b{color:var(--un-dk)}
+.pt-line{font-size:14px;line-height:1.6;flex:1}
+.pt-meta{font-size:13px;font-weight:700;color:var(--muted)}
+.pt-meta .badge{margin-left:0}
+.pt-card.off{background:var(--bg2);border-style:dashed}
+.pt-card.off .pt-flag{opacity:.55}
+.pt-flag,.pt-chips img{display:block;flex:none;border-radius:4px;box-shadow:0 0 0 1px var(--line)}
+.pt-h{display:flex;align-items:center;gap:14px;font-size:clamp(26px,4vw,36px);line-height:1.3;margin:6px 0 8px;word-break:auto-phrase}
+.pt-chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.pt-in{margin:18px 0}
+.pt-draft{border-left:5px solid var(--un);border-radius:0 12px 12px 0;background:var(--bg2);padding:10px 16px;margin:12px 0}
+.pt-draft b{font-size:13px;color:var(--un-dk)}
+.pt-draft p{margin:2px 0 0;font-weight:600}
+.cite{padding:0 2px;text-underline-offset:3px}
+body.partners main{padding-top:10px;padding-bottom:48px}
+body.partners .aus-item h4{font-size:17px;line-height:1.5;margin:26px 0 6px;padding-left:10px;border-left:4px solid var(--un)}
+body.partners .aus-item td{line-height:1.65}
+body.partners .aus-item .meta{line-height:1.6;margin:-2px 0 14px}
+body.partners .aus-src li.focus{background:#fff4c2;box-shadow:0 0 0 4px #fff4c2;border-radius:4px}
+@media(max-width:600px){
+  /* 表は積まずに、表の中だけ横にスクロールする。1列目は残す */
+  body.partners .tw table{min-width:0}
+  body.partners .tw table.c3{min-width:480px}
+  body.partners .tw table.c4{min-width:600px}
+  body.partners .tw :is(.c3,.c4) :is(td,th):first-child{position:sticky;left:0;z-index:1;width:104px;background:var(--bg);box-shadow:inset -1px 0 0 var(--line)}
+  body.partners .tw :is(.c3,.c4) th:first-child{background:var(--sky)}
+  .pt-list{grid-template-columns:1fr 1fr;gap:8px}
+  .pt-card{padding:10px}
+  .pt-top{font-size:14.5px;gap:6px}
+  .pt-card .pt-flag{width:32px;height:24px}
+  .pt-meta{font-size:12px}
+  .pt-line{font-size:13px}
+}

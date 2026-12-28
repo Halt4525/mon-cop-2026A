@@ -16,8 +16,10 @@ MUN.boot("australia", function () {
   var W = window.AUSW;
   /* 言葉の説明が読めなくても、ページそのものは開けるようにする */
   var words = W ? M.loadJSON("aus_terms").then(function (d) { W.init(d); return true; }).catch(function () { return false; }) : Promise.resolve(false);
-  return Promise.all([M.loadJSON("aus_index"), M.loadJSON("videos"), words]).then(function (r) {
+  return Promise.all([M.loadJSON("aus_index"), M.loadJSON("videos"), words, M.loadJSON("partner_index").catch(function () { return []; })]).then(function (r) {
     var idx = r[0], vids = r[1]["深掘り"] || [];
+    /* 組む国ガイドへの入口（項目35「組みやすい国・ぶつかる国の整理」、交渉カード、国ごとの対応表に置く） */
+    var partners = M.partnerLinks(r[3], "この国と組むには（組む国ガイド）");
     var all = [], byId = {}, chap = {};
     ["本冊", "別冊"].forEach(function (b) {
       idx[b].forEach(function (c) {
@@ -106,6 +108,7 @@ MUN.boot("australia", function () {
           '<button type="button" class="jump" data-to="s-src">出典</button></nav>';
         if (at) h += '<div class="aus-vid no-print"><button type="button" class="btn" id="ausvid" data-src="' + esc(v["動画ファイル"]) + '" data-at="' + sec(at) + '" data-poster="' + esc(v["サムネイル"]) + '">この項目を動画で見る（' + esc(at) + " から）</button></div>";
         h += '<div class="aus-use" id="s-use"><h2>会議でどう使うか</h2>' + x.use + "</div>";
+        if (id === "i35") h += partners;
         h += secs.map(function (s, i) { return (s.t ? '<h2 id="s-' + i + '">' + esc(s.t) + "</h2>" : "") + s.h; }).join("");
         if (x.note) h += '<div class="aus-note"><h2>その後の動き（参考。会議では使わない）</h2>' + x.note + "</div>";
         h += '<details class="aus-src" id="s-src"><summary>出典（' + (x.src.match(/<li/g) || []).length + "件）</summary>" + x.src + "</details></section>";
@@ -162,6 +165,7 @@ MUN.boot("australia", function () {
         var x = d[id];
         main.innerHTML = head("cards") + subNav(id) + '<h2 class="aus-dt">' + esc(x.t) + "</h2>" + x.lead +
           (x.claim ? '<p class="aus-claim">' + esc(x.claim) + "</p>" : "") +
+          (id === "nego" ? partners : "") +
           '<section id="' + id + '" class="aus-sp">' + x.h + "</section>";
         document.title = x.t + "｜オーストラリア深掘り";
         subToc(main.querySelector("section"));
@@ -178,7 +182,7 @@ MUN.boot("australia", function () {
     function pages(tab) {
       return M.loadJSON("aus_pages").then(function (p) {
         var h = head(tab === "summary" ? "cop28" : tab);
-        if (tab === "cards") h += subNav("cards") + videosOf("cards").map(function (v) { return '<p><a class="btn" href="#v-' + esc(v.id) + '">会議カードと用語の動画を見る（' + esc(v["長さ"]) + "）</a></p>"; }).join("") + '<section id="cards"><p class="note-claim">「譲れる線」「譲れない線」と「◎○△×」は、公表された発言をもとにこのレポートで整理したもので、オーストラリア政府の公式な立場ではありません。</p>' + p.cards.h + "<h2>" + esc(p.hayami.t) + "</h2>" + p.hayami.h + "</section>";
+        if (tab === "cards") h += subNav("cards") + videosOf("cards").map(function (v) { return '<p><a class="btn" href="#v-' + esc(v.id) + '">会議カードと用語の動画を見る（' + esc(v["長さ"]) + "）</a></p>"; }).join("") + '<section id="cards"><p class="note-claim">「譲れる線」「譲れない線」と「◎○△×」は、公表された発言をもとにこのレポートで整理したもので、オーストラリア政府の公式な立場ではありません。</p>' + partners + p.cards.h + "<h2>" + esc(p.hayami.t) + "</h2>" + p.hayami.h + "</section>";
         if (tab === "guide") h += '<section id="guide">' + p.front.concat(p.front2).map(function (x) { return "<h2>" + esc(x.t) + "</h2>" + x.h.replace(/<(\/?)h2>/g, "<$1h3>"); }).join("") + "</section>";
         if (tab === "summary") h += '<section id="summary"><h2>' + esc(p.summary2[0].t) + "</h2>" + p.summary2[0].h + '<p><a class="btn" href="#cop28">20項目の一覧へ</a></p></section>';
         if (tab === "words" && r[2]) h += W.listHTML(p.abbr);

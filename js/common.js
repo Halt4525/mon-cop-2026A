@@ -13,6 +13,7 @@
     { href: "country.html", name: "13か国", key: "country", words: "国別 基本情報 立場 準備シート" },
     { href: "level45.html", name: "専門の深掘り", key: "level45", words: "難易度4 難易度5 レベル4 レベル5 専門 深掘り 根拠 反論 返し 一言 武器" },
     { href: "australia.html", name: "オーストラリア深掘り", key: "australia", words: "担当国 豪州 本冊 50項目 別冊 COP28での動き 20項目 交渉カード 会議カード スピーチ 成果文書 対応表 用語 略語" },
+    { href: "partners.html", name: "組む国ガイド", key: "partners", words: "組む国 パートナー 協力 二国間 共同提案 想定問答 論点 話し方 オーストラリアと組む" },
     { href: "videos.html", name: "動画", key: "videos", words: "動画 入門編 解説" },
     { href: "glossary.html", name: "キーワード", key: "glossary", words: "用語 キーワード" },
     { href: "sources.html", name: "出典", key: "sources", words: "出典 参考文献" }
@@ -305,8 +306,26 @@
     document.body.appendChild(foot);
   }
 
-  /* 検索：国名・キーワード・ページ名・見出しに加えて、本文（議題の基礎・対立軸・COP28の結果と科学・各国のページ・準備シート・データ）も探す。
-     空白で区切った複数の語は「すべて含む」で探す。 */
+  /* 検索：国名・キーワード・ページ名・見出しに加えて、本文（議題の基礎・対立軸・COP28の結果と科学・各国のページ・準備シート・データ・深掘り・組む国ガイド）も探す。
+     空白で区切った複数の語は「すべて含む」で探す。
+     並び順（点が小さいほど上）：0＝名前や読みと同じ、1＝先頭が同じ、2＝途中の語の先頭、3＝名前の途中、4＝見出し、5＝説明、6＝本文。
+     1文字のときは0〜1だけ、ひらがな2文字までは0〜2だけを出す（「か」で助詞の「か」を拾わないため）。
+     読みがなと別名は data/search_yomi.json。 */
+  /* 大文字と小文字、全角と半角、ひらがなとカタカナの違いをなくす。文字数は変えない（色付けの位置を合わせるため） */
+  function nz(t) {
+    return String(t == null ? "" : t).replace(/[\uff01-\uff5e]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0xfee0); })
+      .replace(/[\u30a1-\u30f6]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0x60); })
+      .replace(/[A-Z]/g, function (c) { return c.toLowerCase(); }).replace(/[　\s]/g, " ").replace(/度/g, "℃");
+  }
+  /* 名前・見出し用：中点・空白・かぎかっこも外す */
+  function nzName(t) { return nz(t).replace(/[・･ 「」"'’]/g, ""); }
+  /* 語の途中から始まる英字は拾わない（ira が Miralles に当たらないように）。見つからなければ -1 */
+  function findAt(t, w, from) {
+    var i = t.indexOf(w, from || 0);
+    if (!/^[a-z]/.test(w)) return i;
+    while (i > 0 && /[a-z]/.test(t.charAt(i - 1))) i = t.indexOf(w, i + 1);
+    return i;
+  }
   function textOf(b, out) {
     if (b == null) return out;
     if (typeof b === "string") { out.push(plain(b)); return out; }
@@ -326,16 +345,41 @@
   function initSearch(site, countries, glossary) {
     var q = document.getElementById("q"), res = document.getElementById("qres"), stat = document.getElementById("qstat");
     if (!q) return;
-    var idx = [], extraLoaded = false;
-    /* kind: 0=国・ページ・用語（名前で当たる）、1=見出し、2=本文 */
-    function add(label, sub, href, text, kind) { idx.push({ label: label, sub: sub, href: href, text: text, low: text.toLowerCase(), kind: kind }); }
+    var idx = [], extraLoaded = false, bodyLoaded = false, ptList = [], yomi = null;
+    /* kind: 0=国・ページ・用語（名前と読みで当たる）、1=見出し、2=本文。text は説明や本文（名前とは分けて持つ） */
+    function add(label, sub, href, text, kind) { idx.push({ label: label, sub: sub, href: href, text: text || "", low: nz(text), head: kind ? nzName(label) : "", kind: kind, at: idx.length }); }
+    /* names＝名前の一覧、key＝[読みがなの種類, キー]、ord＝同じ点のときの並び（小さいほど上） */
+    function addName(label, sub, href, names, text, key, ord) {
+      add(label, sub, href, text, 0);
+      var x = idx[idx.length - 1];
+      x.key = key;
+      x.ord = ord;
+      x.names = names;
+      setYomi(x);
+    }
+    /* 名前と読みを、語の切れ目ごとに探せる形にする：full＝つなげた形、part＝途中の語の先頭からの形 */
+    function setYomi(x) {
+      var all = x.names.concat(yomi && yomi[x.key[0]] && yomi[x.key[0]][x.key[1]] || []);
+      x.full = [];
+      x.orig = [];
+      x.part = [];
+      all.forEach(function (n, k) {
+        /* 「CDR（CO2除去）」は、かっこの前と中を別の名前としても数える */
+        [n].concat(/[（(／\/]/.test(n) ? n.split(/[（）()／\/]/) : []).forEach(function (m) {
+          var f = nzName(m);
+          if (f && x.full.indexOf(f) < 0) { x.full.push(f); x.orig.push([m.trim(), k < x.names.length || /^[\u3041-\u3096ー ]+$/.test(m)]); }
+        });
+        var w = nz(n).split(/[・･ 「」]+/).filter(Boolean);
+        for (var i = 1; i < w.length; i++) x.part.push(w.slice(i).join(""));
+      });
+    }
     countries.forEach(function (c) {
-      add(c["国旗"] + " " + c["国名"], "13か国 ・ " + c["4分類"], "country.html#" + c.id, [c["国名"], c["正式名"], c.id, c["4分類"], plain(c["ひとこと"])].join(" "), 0);
+      addName(c["国旗"] + " " + c["国名"], "13か国 ・ " + c["4分類"], "country.html#" + c.id, [c["国名"], c["正式名"], c.id], c["4分類"] + " " + plain(c["ひとこと"]), ["国", c.id], 0);
     });
+    PAGES.forEach(function (p) { addName(p.name, "ページ", p.href, [p.name], p.words, ["ページ", p.name], 1); });
     (glossary || []).forEach(function (g, i) {
-      add(g["用語"], "キーワード", "glossary.html#term-" + (i + 1), g["用語"] + " " + plain(g["意味"]), 0);
+      addName(g["用語"], "キーワード", "glossary.html#term-" + (i + 1), [g["用語"]], plain(g["意味"]), ["語", g["用語"]], 2);
     });
-    PAGES.forEach(function (p) { add(p.name, "ページ", p.href, p.name + " " + p.words, 0); });
     function body(label, sub, href, blocksArr) {
       textOf(blocksArr, []).forEach(function (t) { if (t && t.trim()) add(label, sub, href, t, 2); });
     }
@@ -373,10 +417,32 @@
         body(nm + "：" + plain(s["見出し"]), "13か国・深掘り", "country.html#" + c.id + "-deep", s["内容"]);
       });
     });
+    function strip(h) { return String(h || "").replace(/<sup[\s\S]*?<\/sup>/g, "").replace(/<[^>]+>/g, " ").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&amp;/g, "&").replace(/\s+/g, " "); }
+    /* 組む国ガイドの本文：1か国ずつ順に読む */
+    function loadBody() {
+      if (bodyLoaded || !ptList.length) return;
+      bodyLoaded = true;
+      ptList.reduce(function (p, c) {
+        return p.then(function () { return loadJSON("partner_" + c.id); }).then(function (d) {
+          d.items.forEach(function (x) {
+            var nm = c.name + " " + x.no + ". " + x.t, u = "partners.html#" + c.id + "-" + x.no;
+            add(nm + "：会議でどう使うか", "組む国ガイド", u, strip(x.use), 2);
+            x.s.forEach(function (s) { add(nm + (s.t ? "：" + s.t : ""), "組む国ガイド", u, strip(s.h), 2); });
+            if (x.note) add(nm + "：その後の動き（参考）", "組む国ガイド", u, strip(x.note), 2);
+          });
+          if (q.value.trim()) run();
+        }).catch(function () {});
+      }, Promise.resolve());
+    }
     /* 準備シートとデータ比較は、検索欄を使い始めたときに読み込む（ふだんのページを軽くするため） */
     function loadExtra() {
       if (extraLoaded) return;
       extraLoaded = true;
+      loadJSON("search_yomi").then(function (y) {
+        yomi = y;
+        idx.forEach(function (x) { if (x.names) setYomi(x); });
+        if (q.value.trim()) run();
+      }).catch(function () {});
       loadJSON("prep").then(function (p) {
         var byId = {};
         countries.forEach(function (c) { byId[c.id] = c; });
@@ -403,7 +469,7 @@
       loadJSON("terms20").then(function (t) {
         (t["グループ"] || []).forEach(function (g) {
           (g["用語"] || []).forEach(function (x) {
-            add(x["用語"] + "（専門用語20）", "キーワード", "glossary.html#t20-" + x.id, x["用語"] + " " + x["正式"] + " " + x["一言"], 0);
+            addName(x["用語"] + "（専門用語20）", "キーワード", "glossary.html#t20-" + x.id, [x["用語"]].concat(x["正式"].split(/[（）／]/)), plain(x["一言"]), ["語", x["用語"]], 3);
             body(x["用語"] + "（専門用語20）", "キーワード", "glossary.html#t20-" + x.id, [x["仕組み"], x["重要"]]);
           });
         });
@@ -420,8 +486,17 @@
         });
         if (q.value.trim()) run();
       }).catch(function () {});
+      /* 組む国ガイド：公開済みの国の、項目の題と一言。本文は量が多いので、2文字以上打ったときに読む（loadBody） */
+      loadJSON("partner_index").then(function (list) {
+        list.forEach(function (c) {
+          if (!c.items) return;
+          ptList.push(c);
+          add(c.name + "と組むには（組む国ガイド）", "組む国ガイド", "partners.html#" + c.id, "パートナー 協力 共同提案 論点 想定問答", 1);
+          c.items.forEach(function (x) { add(c.name + " " + x.no + ". " + x.t, "組む国ガイド", "partners.html#" + c.id + "-" + x.no, x.lead, 1); });
+        });
+        if (q.value.trim()) run();
+      }).catch(function () {});
       loadJSON("aus_index").then(function (ix) {
-        var strip = function (h) { return String(h || "").replace(/<sup[\s\S]*?<\/sup>/g, "").replace(/<[^>]+>/g, " ").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&amp;/g, "&").replace(/\s+/g, " "); };
         var cs = [];
         ["本冊", "別冊"].forEach(function (b) {
           (ix[b] || []).forEach(function (c) {
@@ -441,64 +516,110 @@
           }).catch(function () {});
         });
         loadJSON("aus_terms").then(function (d) {
-          d.terms.forEach(function (t) { add(t.n, "オーストラリア深掘り・用語", "australia.html#t-" + t.id, [t.f.join(" "), t.en, t.m, t.w].join(" "), 1); });
+          d.terms.forEach(function (t) { addName(t.n, "オーストラリア深掘り・用語", "australia.html#t-" + t.id, [t.n].concat(t.f, t.en), strip([t.m, t.w].join(" ")), ["語", t.n], 4); });
           if (q.value.trim()) run();
         }).catch(function () {});
         loadJSON("aus_pages").then(function (p) {
-          p.abbr.forEach(function (a, i) { add(strip(a[0]), "オーストラリア深掘り・略語", "australia.html#a-" + (i + 1), strip(a.join(" ")), 1); });
-          add("交渉カード", "オーストラリア深掘り", "australia.html#cards", strip(p.cards.h), 1);
-          add("COP28での動きの総括", "オーストラリア深掘り", "australia.html#summary", strip(p.summary2[0].h), 1);
+          p.abbr.forEach(function (a, i) { var n = strip(a[0]); addName(n, "オーストラリア深掘り・略語", "australia.html#a-" + (i + 1), [n].concat(a.slice(1).map(strip)), "", ["語", n], 5); });
+          [["交渉カード", "cards", p.cards.h], ["COP28での動きの総括", "summary", p.summary2[0].h]].forEach(function (x) { addName(x[0], "オーストラリア深掘り", "australia.html#" + x[1], [x[0]], strip(x[2]), ["語", x[0]], 1); });
           if (q.value.trim()) run();
         }).catch(function () {});
         loadJSON("aus_speech").then(function (d) {
-          [["speech", "2分スピーチ"], ["draft", "成果文書の案"], ["nego", "国ごとの対応表"]].forEach(function (x) { add(x[1], "オーストラリア深掘り・会議カード", "australia.html#" + x[0], strip(x[0] === "nego" ? d.nego.h.split('<section id="n-')[0] : d[x[0]].h), 1); });
+          [["speech", "2分スピーチ"], ["draft", "成果文書の案"], ["nego", "国ごとの対応表"]].forEach(function (x) { addName(x[1], "オーストラリア深掘り・会議カード", "australia.html#" + x[0], [x[1]], strip(x[0] === "nego" ? d.nego.h.split('<section id="n-')[0] : d[x[0]].h), ["語", x[1]], 1); });
           d.nego.h.split('<section id="n-').slice(1).forEach(function (h, i) { add("対応表" + (i + 1) + "：" + d.nego.items[i].t, "オーストラリア深掘り・会議カード", "australia.html#n-" + (i + 1), strip(h.replace(/^[^>]*>/, "").split("<h2>")[0]), 1); });
           if (q.value.trim()) run();
         }).catch(function () {});
       }).catch(function () {});
     }
-    function terms() { return q.value.trim().toLowerCase().split(/[\s　]+/).filter(Boolean); }
-    function snippet(t, ws) {
-      var low = t.toLowerCase(), i = low.indexOf(ws[0]);
-      var a = Math.max(0, i - 24), s = (a > 0 ? "…" : "") + t.slice(a, a + 80) + (a + 80 < t.length ? "…" : "");
-      var h = esc(s);
-      ws.forEach(function (w) {
-        var ew = esc(w).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-        h = h.replace(new RegExp(ew, "gi"), function (m) { return "<mark>" + m + "</mark>"; });
-      });
-      return h;
+    function terms() { return nz(q.value).trim().split(/ +/).filter(Boolean); }
+    /* 1語と1件の合い方を点にする。合わなければ 9 */
+    function score(x, w, solo, kana) {
+      var n = nzName(w) || w, i, few = w.length < 2, best = 9;
+      if (x.names) {
+        for (i = 0; i < x.full.length; i++) {
+          if (x.full[i] === n) { x.via = x.orig[i][0]; return 0; }
+          /* 別名（炭素予算の「カーボンバジェット」など）の先頭は、名前と読みの先頭の次 */
+          if (x.full[i].indexOf(n) === 0) { var b = x.orig[i][1] ? 1 : 1.5; if (b < best) { best = b; x.via = x.orig[i][0]; } }
+        }
+        if (best < 9) return best;
+        if (few && solo) return 9;
+        for (i = 0; i < x.part.length; i++) if (x.part[i].indexOf(n) === 0) return 2;
+      }
+      if (few && solo) return 9;
+      if (kana && w.length < 3) return 9;
+      if (x.names) for (i = 0; i < x.full.length; i++) if (findAt(x.full[i], n) >= 0) return 3;
+      if (x.kind === 1 && findAt(x.head, n) >= 0) return 4;
+      if (findAt(x.low, w) >= 0) return x.kind === 2 ? 6 : 5;
+      return x.kind === 2 && findAt(x.head, n) >= 0 ? 7 : 9; /* 本文の件で、見出しにだけある語 */
     }
-    var last = [];
+    function snippet(t, ws) {
+      var low = nz(t), i = -1;
+      ws.forEach(function (w) { if (i < 0) i = findAt(low, w); });
+      var a = Math.max(0, i - 24), z = Math.min(t.length, a + 80), h = "", p = a;
+      while (p < z) {
+        var hit = -1, len = 0;
+        ws.forEach(function (w) { var k = findAt(low, w, p); if (k >= 0 && (hit < 0 || k < hit || (k === hit && w.length > len))) { hit = k; len = w.length; } });
+        if (hit < 0 || hit >= z) break;
+        h += esc(t.slice(p, hit)) + "<mark>" + esc(t.slice(hit, hit + len)) + "</mark>";
+        p = hit + len;
+      }
+      return (a > 0 ? "…" : "") + h + esc(t.slice(p, Math.max(p, z))) + (z < t.length ? "…" : "");
+    }
+    var last = [], LIM = 20;
     function run() {
       var ws = terms();
       if (!ws.length) { res.classList.remove("on"); res.innerHTML = ""; stat.textContent = ""; q.setAttribute("aria-expanded", "false"); return; }
-      var hits = idx.filter(function (x) { return ws.every(function (w) { return x.low.indexOf(w) >= 0 || x.label.toLowerCase().indexOf(w) >= 0; }); });
-      hits.sort(function (a, b) { return a.kind - b.kind; });
-      /* 同じ行き先・同じ見出しの本文は1件にまとめる */
-      var seen = {}, out = [];
-      hits.forEach(function (x) {
-        var k = x.href + "|" + x.label + "|" + (x.kind === 2 ? "b" : "h");
-        if (seen[k]) return;
+      var solo = ws.every(function (w) { return w.length < 2; });
+      /* ひらがなで打った語（「ガス」のようにカタカナで打った語は、短くても本文まで探す） */
+      var kana = q.value.trim().split(/[\s　]+/).map(function (w) { return /^[\u3041-\u3096ー]+$/.test(w); });
+      if (!solo) loadBody();
+      var hits = [];
+      idx.forEach(function (x) {
+        var sum = 0, top = 0, low = 9;
+        x.via = "";
+        for (var i = 0; i < ws.length; i++) {
+          var p = score(x, ws[i], solo, kana[i]);
+          if (p === 9) return;
+          sum += p;
+          top = Math.max(top, p);
+          low = Math.min(low, p);
+        }
+        if (low === 7) return; /* 本文には1語も入っていない（同じ見出しの件が別にある） */
+        hits.push({ x: x, p: top, s: sum });
+      });
+      function ord(x) { return x.ord === undefined ? 9 : x.ord; }
+      hits.sort(function (a, b) { return a.p - b.p || a.s - b.s || ord(a.x) - ord(b.x) || a.x.kind - b.x.kind || a.x.at - b.x.at; });
+      /* 同じ行き先・同じ見出しは1件にまとめる */
+      var seen = {}, names = {}, out = [];
+      hits.forEach(function (o) {
+        var k = o.x.href + "|" + o.x.label;
+        /* 略語の一覧は、同じ語の説明がほかに出ているときは省く */
+        if (seen[k] || (o.x.ord === 5 && names[nzName(o.x.label)])) return;
         seen[k] = 1;
-        out.push(x);
+        if (o.x.names) o.x.full.forEach(function (f) { names[f] = 1; });
+        out.push(o);
       });
       var total = out.length;
-      out = out.slice(0, 20);
+      out = out.slice(0, LIM);
       last = out;
-      res.innerHTML = out.length ? out.map(function (x, i) {
-        return '<a href="' + esc(x.href) + '" data-i="' + i + '">' + esc(x.label) + "<small>" + esc(x.sub) + "</small>" +
-          (x.kind === 2 ? '<span class="snip">' + snippet(x.text, ws) + "</span>" : "") + "</a>";
+      res.scrollTop = 0;
+      res.innerHTML = (out.length ? out.map(function (o, i) {
+        var x = o.x;
+        return '<a href="' + esc(x.href) + '" data-i="' + i + '">' + esc(x.label) + "<small>" + esc(x.sub) + (o.p < 2 && x.via && nzName(x.label).indexOf(nzName(x.via)) < 0 ? " ・ " + esc(x.via.replace(/([\u3041-\u3096ー]) +/g, "$1")) : "") + "</small>" +
+          (o.p >= 5 ? '<span class="snip">' + snippet(x.text, ws) + "</span>" : "") + "</a>";
       }).join("") + (total > out.length ? '<p class="more">ほかに' + (total - out.length) + "件。語を足すとしぼり込めます（空白で区切る）。</p>" : "")
-        : '<p class="none">見つかりませんでした<small>別のことばで試してください（空白で区切ると「すべて含む」で探します）</small></p>';
+        : '<p class="none">見つかりませんでした<small>別のことばで試してください（空白で区切ると「すべて含む」で探します）</small></p>') +
+        (solo ? '<p class="more">1文字のときは、国名・ページ・キーワードの先頭だけを探します。2文字目を打つと広がります。</p>' : "");
       stat.textContent = total ? total + "件見つかりました。下矢印キーで結果に移れます。" : "見つかりませんでした。";
       res.classList.add("on");
       q.setAttribute("aria-expanded", "true");
     }
     function go(a, e) {
-      var x = last[+a.getAttribute("data-i")];
-      var ws = terms();
+      var o = last[+a.getAttribute("data-i")], x = o && o.x;
       if (!x) return;
-      try { sessionStorage.setItem("mun_find", JSON.stringify({ w: x.kind === 2 ? ws : [], t: Date.now() })); } catch (err) {}
+      /* 見出しにだけある語（「日本 石炭」の「日本」など）は、移った先の本文で探さない */
+      var ws = o.p >= 5 ? terms().filter(function (w) { return findAt(x.low, w) >= 0; }) : [];
+      try { sessionStorage.setItem("mun_find", JSON.stringify({ w: ws, t: Date.now() })); } catch (err) {}
       var href = x.href, page = href.split("#")[0], here = location.pathname.split("/").pop() || "index.html";
       if (page === here) {
         if (e) e.preventDefault();
@@ -506,13 +627,14 @@
         var hash = href.indexOf("#") >= 0 ? href.slice(href.indexOf("#")) : "";
         var moved = hash && hash !== location.hash;
         if (moved) location.hash = hash;
-        /* オーストラリア深掘りは本文を後から読むので、読み終わってからページ側で語を探す */
-        if (!(moved && page === "australia.html")) setTimeout(findTerm, 150);
+        /* オーストラリア深掘りと組む国ガイドは本文を後から読むので、読み終わってからページ側で語を探す */
+        if (!(moved && (page === "australia.html" || page === "partners.html"))) setTimeout(findTerm, 150);
       }
     }
     q.addEventListener("input", run);
     q.addEventListener("focus", function () { loadExtra(); run(); });
     q.addEventListener("keydown", function (e) {
+      if (e.isComposing || e.keyCode === 229) return; /* かな漢字変換の確定や候補選びのキーでは動かさない */
       if (e.key === "Escape") { q.value = ""; run(); }
       if (e.key === "ArrowDown") { var f = res.querySelector("a[href]"); if (f) { e.preventDefault(); f.focus(); } }
       if (e.key === "Enter") { var a = res.querySelector("a[href]"); if (a) { e.preventDefault(); go(a, null); if (res.classList.contains("on")) location.href = a.getAttribute("href"); } }
@@ -538,20 +660,22 @@
     var id = decodeURIComponent(location.hash.slice(1));
     var sec = id && document.getElementById(id);
     if (sec && main.contains(sec) && (sec.tagName === "SECTION" || sec.tagName === "ARTICLE")) scope = sec;
-    var els = scope.querySelectorAll("p, li, td, th, h2, h3, h4, dd, figcaption");
-    for (var i = 0; i < els.length; i++) {
-      var el = els[i];
-      if (el.closest("[hidden]") || el.closest(".intoc")) continue;
-      var t = el.textContent.toLowerCase();
-      if (f.w.every(function (w) { return t.indexOf(w) >= 0; })) {
-        var dt = el.closest("details");
-        if (dt) dt.open = true;
-        el.classList.add("found");
-        el.scrollIntoView({ block: "center" });
-        setTimeout(function () { el.classList.remove("found"); }, 3000);
-        return;
+    var els = Array.prototype.filter.call(scope.querySelectorAll("p, li, td, th, h2, h3, h4, dd, figcaption, summary"), function (el) { return !el.closest("[hidden]") && !el.closest(".intoc"); });
+    function hit(all) {
+      for (var i = 0; i < els.length; i++) {
+        var t = nz(els[i].textContent), ok = all ? f.w.every(function (w) { return findAt(t, w) >= 0; }) : findAt(t, f.w[0]) >= 0;
+        if (ok) return els[i];
       }
+      return null;
     }
+    /* 全部の語が入っている所、なければ最初の語がある所 */
+    var el = hit(true) || hit(false);
+    if (!el) return;
+    var dt = el.closest("details");
+    if (dt) dt.open = true;
+    el.classList.add("found");
+    el.scrollIntoView({ block: "center" });
+    setTimeout(function () { el.classList.remove("found"); }, 3000);
   }
 
   /* 4分類の色：site.json の「色」で上書きできるが、白い文字との差が 4.5:1 に届かない色は使わない（読みにくくなるため） */
@@ -757,6 +881,14 @@
     }
   }
 
+  /* 組む国ガイド（partners.html）への入口。公開済みの国だけを国旗つきで並べる。1か国もなければ空 */
+  function partnerLinks(list, title) {
+    var on = (list || []).filter(function (c) { return c.items; });
+    return on.length ? '<div class="box pt-in no-print"><b>' + esc(title) + '</b><div class="pt-chips">' + on.map(function (c) {
+      return '<a class="btn" href="partners.html#' + esc(c.id) + '"><img src="images/flags/' + esc(c.flag) + '.svg" width="24" height="18" alt="">' + esc(c.name) + "</a>";
+    }).join("") + "</div></div>" : "";
+  }
+
   function fail(err) {
     var m = document.getElementById("main") || document.body;
     m.innerHTML = '<div class="box"><b>データを読み込めませんでした。</b><p>' + esc(err.message || err) +
@@ -821,6 +953,6 @@
   window.MUN = {
     boot: boot, loadJSON: loadJSON, esc: esc, md: md, plain: plain, isEmpty: isEmpty, safeURL: safeURL,
     table: table, blocks: blocks, section: section, toc: toc, addInfo: addInfo, sourceList: sourceList,
-    countryLink: countryLink, catClass: catClass, videoBlock: videoBlock, findTerm: findTerm, ASOF: ASOF, enhance: function () { enhance(document.body.className.split(" ")[0]); }
+    countryLink: countryLink, catClass: catClass, videoBlock: videoBlock, partnerLinks: partnerLinks, findTerm: findTerm, ASOF: ASOF, enhance: function () { enhance(document.body.className.split(" ")[0]); }
   };
 })();

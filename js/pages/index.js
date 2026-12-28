@@ -51,6 +51,7 @@ MUN.boot("index", function (d) {
 
     if (G) h += G.siteFlow(d, videos);
     h += '<a class="box aus-entry" href="australia.html"><h4>オーストラリア深掘り</h4><span class="meta">担当国オーストラリアの本冊50項目と、COP28での動き20項目、2分スピーチと成果文書の案。会議でどう使うか、図と数字、出典つき</span></a>';
+    h += '<a class="box aus-entry" href="partners.html"><h4>組む国ガイド</h4><span class="meta">オーストラリアと組む可能性のある国を、1か国ごとに12項目で深く。組める文の案、想定問答、話し方。A4のPDFつき</span></a>';
     h += '<div class="two">' +
       '<a class="box" href="additional.html"><h4>COP28で決まったことと科学</h4><span class="meta">2023年12月時点の結果と数字</span></a>' +
       '<a class="box" href="conflicts.html"><h4>対立軸と派閥</h4><span class="meta">誰と組み、誰とぶつかるか</span></a></div>';
