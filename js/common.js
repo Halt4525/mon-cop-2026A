@@ -806,7 +806,7 @@
   }
 
   /* ローディング画面：1日の最初の1回だけ見せる（判定はHTMLの<head>の小さなスクリプト）。
-     見せるときは一瞬で消えないよう最低0.8秒、2回目以降と「動きを減らす」設定のときはすぐ消す。 */
+     見せるときは一瞬で消えないよう最低1.8秒（国旗が回るのが見える長さ）、2回目以降と「動きを減らす」設定のときはすぐ消す。 */
   var T0 = Date.now();
   function hideLoader() {
     var el = document.getElementById("loader");
@@ -815,7 +815,7 @@
     setTimeout(function () {
       el.classList.add("done");
       setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, quick ? 0 : 350);
-    }, quick ? 0 : Math.max(0, 800 - (Date.now() - T0)));
+    }, quick ? 0 : Math.max(0, 1800 - (Date.now() - T0)));
   }
 
   window.MUN = {
