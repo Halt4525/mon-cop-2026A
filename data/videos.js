@@ -5956,6 +5956,990 @@ window.MUN_DATA["videos"] = {
         ],
         "音声": "字幕のみ（音楽あり）"
       }
+    ],
+    "indonesia": [
+      {
+        "id": "p-indonesia-a",
+        "国": "indonesia",
+        "短い題": "前半（項目1〜6）",
+        "タイトル": "インドネシアと組むには：前半（項目1〜6）",
+        "項目": [
+          "1. 森の約束から電気の約束へ：隣どうしの首脳が交わしてきた言葉",
+          "2. 石炭では競争相手、ニッケルでも競争相手、それでも小麦と牛は欠かせない",
+          "3. 約束したこと、進んだこと、止まったこと：両国の気候の共同事業",
+          "4. 援助される国から、いっしょに支える国へ：人と研究と地域の席",
+          "5. 石炭を早く閉じる工場、石炭で動く電池の工場：インドネシアの現場",
+          "6. 大統領選の2か月前：石炭とお金の決まりを、だれが動かせるのか"
+        ],
+        "動画ファイル": "videos/p-indonesia-a.mp4",
+        "サムネイル": "videos/posters/p-indonesia-a.jpg",
+        "外部URL": "",
+        "長さ": "8分32秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:26 1 森の約束から電気の約束へ",
+          "1:43 2 石炭とニッケルでは競争相手",
+          "2:53 3 約束したこと、進んだこと、止まったこと",
+          "4:14 4 援助される国から、いっしょに支える国へ",
+          "5:22 5 石炭を閉じる工場、石炭で動く工場",
+          "6:34 6 大統領選の2か月前",
+          "7:46 まとめ",
+          "8:09 会議での注意",
+          "8:24 出典"
+        ],
+        "出典": [
+          {
+            "名前": "豪外務貿易省「Indonesia country brief」",
+            "URL": "https://www.dfat.gov.au/geo/indonesia/Pages/indonesia-country-brief"
+          },
+          {
+            "名前": "豪首相府 PM Transcripts「Australia - Indonesia Joint Leaders' Statement on Climate Change」（2008年6月13日）",
+            "URL": "https://pmtranscripts.pmc.gov.au/node/24539"
+          },
+          {
+            "名前": "豪議会図書館「Live export: a chronology」",
+            "URL": "https://www.aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/Research/Chronologies/2019-20/LiveExport"
+          },
+          {
+            "名前": "Al Jazeera「Indonesia freezes ties with Australia」（2013年11月21日）",
+            "URL": "https://www.aljazeera.com/news/2013/11/21/indonesia-freezes-ties-with-australia"
+          },
+          {
+            "名前": "豪外務貿易省「Joint Declaration on a Comprehensive Strategic Partnership」（2018年8月31日）",
+            "URL": "https://dfat.gov.au/geo/indonesia/joint-declaration-comprehensive-strategic-partnership-between-the-commonwealth-of-australia-and-republic-of-indonesia"
+          },
+          {
+            "名前": "豪首相府「Joint Communiqué: Indonesia-Australia Annual Leaders' Meeting」（2022年6月6日）",
+            "URL": "https://www.pm.gov.au/media/joint-communique-indonesia-australia-annual-leaders-meeting"
+          },
+          {
+            "名前": "インドネシア内閣官房「Joint Press Statement ... at Bogor Presidential Palace」（2022年6月6日）",
+            "URL": "https://setkab.go.id/en/joint-press-statement-of-president-of-the-republic-of-indonesia-and-prime-minister-of-australia-at-bogor-presidential-palace-west-java-province-june-6-2022/"
+          },
+          {
+            "名前": "豪首相府 PM Transcripts「Joint Communiqué: Australia-Indonesia Annual Leaders' Meeting」（2023年7月4日）",
+            "URL": "https://pmtranscripts.pmc.gov.au/node/40806"
+          },
+          {
+            "名前": "インドネシア内閣官房「Statement of President ... during Annual Leaders' Meeting, Sydney」（2023年7月4日）",
+            "URL": "https://setkab.go.id/en/statement-of-president-of-the-republic-of-indonesia-during-annual-leaders-meeting-sydney-australia-july-4-2023/"
+          },
+          {
+            "名前": "豪国防省「Joint Statement on the Eighth Australia-Indonesia Foreign and Defence Ministers' 2+2 Meeting」（2023年2月10日）",
+            "URL": "https://www.minister.defence.gov.au/statements/2023-02-10/joint-statement-eighth-australia-indonesia-foreign-defence-ministers-22-meeting"
+          },
+          {
+            "名前": "豪外務貿易省「SAES 2040 Indonesia country profile and action plan」（2023年9月）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/saes-2040-country-profile-action-plan-indonesia.pdf"
+          },
+          {
+            "名前": "豪外務貿易省「IA-CEPA factsheet」",
+            "URL": "https://www.dfat.gov.au/sites/default/files/the-indonesia-australia-comprehensive-economic-partnership-agreement-factsheet.pdf"
+          },
+          {
+            "名前": "豪輸出金融公社（EFA）「Country profile: Indonesia」",
+            "URL": "https://exportfinance.gov.au/resources/country-profiles/indonesia"
+          },
+          {
+            "名前": "IEA「Coal 2023: Trade」（2023年12月）",
+            "URL": "https://www.iea.org/reports/coal-2023/trade"
+          },
+          {
+            "名前": "インドネシア・エネルギー鉱物資源省「Preventing Power Outages, Gov't Temporarily Bans Coal Export」（2022年1月1日）",
+            "URL": "https://esdm.go.id/en/media-center/news-archives/preventing-power-outages-govt-temporarily-bans-coal-export"
+          },
+          {
+            "名前": "Global Voices「An overview of Indonesia's coal export ban and Asia's energy crisis」（2022年1月18日）",
+            "URL": "https://globalvoices.org/2022/01/18/an-overview-of-indonesias-coal-export-ban-and-asias-energy-crisis/"
+          },
+          {
+            "名前": "WTO「DS592: Indonesia — Measures Relating to Raw Materials」",
+            "URL": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds592_e.htm"
+          },
+          {
+            "名前": "豪産業・科学・資源省「Resources and Energy Quarterly December 2023」",
+            "URL": "https://www.industry.gov.au/sites/default/files/2023-12/resources-and-energy-quarterly-december-2023.pdf"
+          },
+          {
+            "名前": "西オーストラリア州政府「Action plan powers critical minerals investment and opportunity for WA and Indonesia」（2023年7月4日）",
+            "URL": "https://www.wa.gov.au/government/media-statements/Cook-Labor-Government/Action-plan-powers-critical-minerals-investment-and-opportunity-for-WA-and-Indonesia-20230704"
+          },
+          {
+            "名前": "Tempo「Mining Contributes 53 Percent to East Kalimantan GRDP」（2023年2月13日）",
+            "URL": "https://en.tempo.co/amp/1690757/mining-contributes-53-percent-to-east-kalimantan-grdp"
+          },
+          {
+            "名前": "World Grain「Indonesia wheat imports decline in 2022-23」（米農務省の報告による、2023年8月4日）",
+            "URL": "https://world-grain.com/articles/18864-indonesia-wheat-imports-decline-in-2022-23"
+          },
+          {
+            "名前": "Asia News Network（Jakarta Post転載）「Indonesia wants to double lithium pact with Australia to 120,000 tonnes」（2023年7月12日）",
+            "URL": "https://asianews.network/?p=105358"
+          },
+          {
+            "名前": "Center for Global Development「The Indonesia-Australia Forest Carbon Partnership」（Robin Davies、2015年）",
+            "URL": "https://www.cgdev.org/sites/default/files/CGD-Climate-Forest-Paper-Series-21-Davies-Indonesia-Australia-Forest-Carbon.pdf"
+          },
+          {
+            "名前": "豪輸出金融公社「Supporting Indonesia's clean energy transition」（2023年9月5日）",
+            "URL": "https://exportfinance.gov.au/newsroom/supporting-indonesias-clean-energy-transition/"
+          },
+          {
+            "名前": "豪産業・科学相「Indonesia and Australia cooperation on electric vehicles」（2023年11月）",
+            "URL": "https://www.minister.industry.gov.au/ministers/husic/media-releases/indonesia-and-australia-cooperation-electric-vehicles"
+          },
+          {
+            "名前": "Tempo「Indonesia, Australia Team Up to Develop Electric Vehicle and the Battery Ecosystem」（2023年11月24日）",
+            "URL": "https://en.tempo.co/amp/1800778/indonesia-australia-team-up-to-develop-electric-vehicle-and-the-battery-ecosystem"
+          },
+          {
+            "名前": "PV Tech「Multi-gigawatt Australian solar-storage Sun Cable project clears further hurdle」（2021年9月23日）",
+            "URL": "https://www.pv-tech.org/multi-gigawatt-australian-solar-storage-sun-cable-project-clears-further-hurdle"
+          },
+          {
+            "名前": "Yahoo Finance（Reuters配信）「Billionaire Cannon-Brookes acquires Sun Cable renewables project」（2023年5月26日）",
+            "URL": "https://sg.finance.yahoo.com/news/1-billionaire-cannon-brookes-acquires-054001640.html"
+          },
+          {
+            "名前": "ドイツ大使館ジャカルタ「JETP Joint Statement」（2023年11月22日）",
+            "URL": "https://jakarta.diplo.de/id-en/joint-statement-2632552"
+          },
+          {
+            "名前": "豪首相府 PM Transcripts「Press Conference, Jakarta」（ハワード首相、2005年1月5日）",
+            "URL": "https://pmtranscripts.pmc.gov.au/node/29048"
+          },
+          {
+            "名前": "豪外務貿易省「Australia's Official Development Assistance: Development Budget Summary 2023-24」（2023年5月）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/oda-development-budget-summary-2023-24.pdf"
+          },
+          {
+            "名前": "豪外務貿易省「Objective 2: Climate-resilient communities」",
+            "URL": "https://www.dfat.gov.au/geo/indonesia/development-assistance/australia-partnership-indonesia/objective-2-climate-resilient-communities"
+          },
+          {
+            "名前": "豪外務貿易省「KONEKSI design document」（2022年8月）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/koneksi-design-document.pdf"
+          },
+          {
+            "名前": "豪外務貿易省「KONEKSI flyer」",
+            "URL": "https://www.dfat.gov.au/sites/default/files/koneksi-flyer.pdf"
+          },
+          {
+            "名前": "インドネシア内閣官房「Press Statement ... after the Closing Ceremony of the AIS Forum Summit」（2023年10月11日）",
+            "URL": "https://setkab.go.id/en/press-statement-of-president-of-the-republic-of-indonesia-after-the-closing-ceremony-of-the-archipelagic-and-island-states-forum-summit-october-11-2023/"
+          },
+          {
+            "名前": "Jakarta Post「Indonesia calls on Australia to honor nonproliferation duties after AUKUS details emerge」（2023年3月15日）",
+            "URL": "https://www.thejakartapost.com/world/2023/03/15/indonesia-calls-on-australia-to-honor-nonproliferation-duties-after-aukus-details-emerge"
+          },
+          {
+            "名前": "Lowy Institute「Indonesia Poll 2021: Global powers and leaders」",
+            "URL": "https://interactives.lowyinstitute.org/features/indonesia-poll-2021/topic/global-powers-and-leaders/"
+          },
+          {
+            "名前": "駐インドネシア豪大使館「Indonesia and Australia Advance Low-Emissions Energy Transition」（2023年10月4日）",
+            "URL": "https://indonesia.embassy.gov.au/jakt/MR23_055.html"
+          },
+          {
+            "名前": "IEA「Enhancing Indonesia's Power System: Executive summary」",
+            "URL": "https://www.iea.org/reports/enhancing-indonesias-power-system/executive-summary"
+          },
+          {
+            "名前": "アジア開発銀行「New Agreement Aims to Retire Indonesia 660-MW Coal Plant Almost 7 Years Early」（2023年12月3日）",
+            "URL": "https://www.adb.org/news/new-agreement-aims-retire-indonesia-660-mw-coal-plant-almost-7-years-early"
+          },
+          {
+            "名前": "Climate Policy Initiative「Highlights from Indonesia's JETP Comprehensive Investment and Policy Plan」（2023年12月5日）",
+            "URL": "https://www.climatepolicyinitiative.org/highlights-from-indonesias-jetp-comprehensive-investment-and-policy-plan/"
+          },
+          {
+            "名前": "Global Energy Monitor・CREA「Emerging captive coal power in Indonesia」（2023年9月）",
+            "URL": "https://globalenergymonitor.org/report/emerging-captive-coal-power-in-indonesia-dark-clouds-on-clean-energys-horizon/"
+          },
+          {
+            "名前": "Mongabay「Activists slam coal pollution from Indonesia's production of clean batteries」（2023年8月23日）",
+            "URL": "https://news.mongabay.com/2023/08/activists-slam-coal-pollution-from-indonesias-production-of-clean-batteries/"
+          },
+          {
+            "名前": "Nickel Industries「2022年12月期 年次決算」（2023年2月28日）",
+            "URL": "https://announcements.asx.com.au/asxpdf/20230228/pdf/45m4kl71rl5w8v.pdf"
+          },
+          {
+            "名前": "インドネシア内閣官房「President Jokowi Inaugurates Cirata Floating Solar Power Plant」（2023年11月9日）",
+            "URL": "https://setkab.go.id/en/president-jokowi-inaugurates-cirata-floating-solar-power-plant/"
+          },
+          {
+            "名前": "Asia News Network（Jakarta Post転載）「China's big firms put reputation at risk in Batang Toru power plant」（2023年2月）",
+            "URL": "https://asianews.network/chinas-big-firms-put-reputation-at-risk-in-batang-toru-power-plant/"
+          },
+          {
+            "名前": "ThePrint（Reuters配信）「Indonesia, ADB, owners agree to shutter first coal-fired power station early」（2023年12月3日）",
+            "URL": "https://theprint.in/environment/indonesia-adb-owners-agree-to-shutter-first-coal-fired-power-station-early/1869558/"
+          },
+          {
+            "名前": "Mongabay「Indonesian voters want a clean energy plan, but candidates haven't delivered」（2023年9月6日）",
+            "URL": "https://news.mongabay.com/2023/09/indonesia-presidential-election-clean-energy-transition-coal-fossil-fuel-prabowo-ganjar-anies/"
+          },
+          {
+            "名前": "ストックホルム環境研究所（SEI）インドネシアの石炭の報告（2023年10月）",
+            "URL": "https://www.sei.org/wp-content/uploads/2023/10/sei2023-051-coal-indonesia.pdf"
+          },
+          {
+            "名前": "Asia News Network（Jakarta Post転載）「Indonesia's presidential candidates vow to stay the course on energy transition」（2023年11月10日）",
+            "URL": "https://asianews.network/indonesias-presidential-candidates-vow-to-stay-the-course-on-energy-transition/"
+          },
+          {
+            "名前": "Jakarta Post「Prabowo surges ahead in next year's presidential race」（2023年12月11日）",
+            "URL": "https://www.thejakartapost.com/indonesia/2023/12/11/prabowo-surges-ahead-in-next-years-presidential-race"
+          },
+          {
+            "名前": "Jakarta Post「Analysis: RI seeks to kickstart coal-fired power plant retirement ahead of COP 28」（2023年11月8日）",
+            "URL": "https://www.thejakartapost.com/opinion/2023/11/08/analysis-ri-seeks-to-kickstart-coal-fired-power-plant-retirement-ahead-of-cop-28"
+          },
+          {
+            "名前": "Asia News Network（Jakarta Post転載）「Indonesia publishes JETP plan for review, skirts thorny captive power issue」（2023年11月3日）",
+            "URL": "https://asianews.network/indonesia-publishes-just-energy-transition-partnership-plan-for-review-skirts-thorny-captive-power-issue/"
+          },
+          {
+            "名前": "Jakarta Post「Customary forests recognition remains challenging」（2023年5月12日）",
+            "URL": "https://www.thejakartapost.com/indonesia/2023/05/12/customary-forests-recognition-remains-challenging"
+          },
+          {
+            "名前": "Mongabay「Indonesia awards biggest Indigenous forest claim yet to Bornean Dayaks」（2023年9月5日）",
+            "URL": "https://news.mongabay.com/2023/09/indonesia-awards-biggest-indigenous-forest-claim-yet-to-bornean-dayaks/"
+          },
+          {
+            "名前": "Indoleft「Jokowi urged to deal with Jakarta pollution after court's clean air ruling」（2023年11月18日）",
+            "URL": "https://indoleft.org/news/2023-11-18/jokowi-urged-to-deal-with-jakarta-pollution-after-courts-clean-air-ruling.html"
+          },
+          {
+            "名前": "Greenpeace Indonesia「上告が最高裁で退けられた」（2023年11月17日・インドネシア語）",
+            "URL": "https://www.greenpeace.org/indonesia/cerita/57527/kasasi-ditolak-mahkamah-agung-koalisi-ibukota-desak-pemerintah-segera-laksanakan-putusan-pengadilan/"
+          },
+          {
+            "名前": "MUI「気候変動の抑制に関するファトワ 2023年第86号」英訳（2023年11月10日付、Greenpeace掲載）",
+            "URL": "https://www.greenpeace.org/static/planet4-ummah-stateless/2024/03/c7f3dcc3-indonesian-ulema-council-fatwa-concerning-global-climate-change-control-law.pdf"
+          },
+          {
+            "名前": "Conventus Law「Long-Awaited Reform Of Indonesia's Renewable Energy Sector」",
+            "URL": "https://conventuslaw.com/report/long-awaited-reform-of-indonesias-renewable-energy-sector/"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      },
+      {
+        "id": "p-indonesia-b",
+        "国": "indonesia",
+        "短い題": "後半（項目7〜12）",
+        "タイトル": "インドネシアと組むには：後半（項目7〜12）",
+        "項目": [
+          "7. 沈む首都、燃える泥炭、足りなくなるコメ：インドネシアの被害と備え",
+          "8. 200億ドルの多くは貸し付けだった：インドネシアに届くお金、届かないお金",
+          "9. 名前を書くが、条件も書く国：インドネシアの誓約とCOP28会期中の動き",
+          "10. 「お金が来れば早くする」を、確かめられる文にする：論点①",
+          "11. 「弱い国」の名簿にない島国をどう迎えるか：論点②",
+          "12. 相手の言葉から入る：インドネシアと話す順番と想定問答"
+        ],
+        "動画ファイル": "videos/p-indonesia-b.mp4",
+        "サムネイル": "videos/posters/p-indonesia-b.jpg",
+        "外部URL": "",
+        "長さ": "8分18秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:22 7 沈む首都、燃える泥炭、足りなくなるコメ",
+          "1:43 8 200億ドルの多くは貸し付けだった",
+          "2:54 9 名前を書くが、条件も書く国",
+          "4:16 10 論点①「お金が来れば早く」を文に",
+          "5:26 11 論点②「弱い国」の名簿にない島国",
+          "6:31 12 相手の言葉から入る",
+          "7:36 まとめ",
+          "7:56 会議での注意",
+          "8:09 出典"
+        ],
+        "出典": [
+          {
+            "名前": "Databoks（BNPBの集計）「Flooding Dominates Disasters in Indonesia through Early December 2023」（2023年12月）",
+            "URL": "https://databoks.katadata.co.id/en/environment/statistics/f1b155cca7ceb18/flooding-dominates-disasters-in-indonesia-through-early-december-2023"
+          },
+          {
+            "名前": "Jakarta Post「Jakarta sinking at slower rate, ministry official says」（2023年11月13日）",
+            "URL": "https://www.thejakartapost.com/indonesia/2023/11/13/jakarta-sinking-at-slower-rate-ministry-official-says"
+          },
+          {
+            "名前": "National Geographic「Indonesia's giant capital city is sinking」（2022年7月29日）",
+            "URL": "https://www.nationalgeographic.com/environment/article/indonesias-giant-capital-city-is-sinking-can-the-governments-plan-save-it"
+          },
+          {
+            "名前": "detikFinance「巨大防潮堤の進み具合」（2022年12月29日・インドネシア語）",
+            "URL": "https://finance.detik.com/infrastruktur/d-6487295/begini-progres-proyek-tanggul-laut-raksasa-yang-disinggung-jokowi"
+          },
+          {
+            "名前": "Tempo「Jokowi Orders Immediate Construction of Giant Sea Wall」（2023年1月24日）",
+            "URL": "https://en.tempo.co/amp/1683336/jokowi-orders-immediate-construction-of-giant-sea-wall"
+          },
+          {
+            "名前": "世界銀行「The Cost of Fire: An Economic Analysis of Indonesia's 2015 Fire Crisis」",
+            "URL": "https://documents1.worldbank.org/curated/pt/776101467990969768/pdf/103668-BRI-Cost-of-Fires-Knowledge-Note-PUBLIC-ADD-NEW-SERIES-Indonesia-Sustainable-Landscapes-Knowledge-Note.pdf"
+          },
+          {
+            "名前": "Al Jazeera「Forest fires cost Indonesia $5.2bn and counting: World Bank」（2019年12月11日）",
+            "URL": "https://www.aljazeera.com/economy/2019/12/11/forest-fires-cost-indonesia-5-2bn-and-counting-world-bank"
+          },
+          {
+            "名前": "Mongabay「2023 fires increase fivefold in Indonesia amid El Niño」（2023年1〜10月の環境林業省の集計を使用）",
+            "URL": "https://news.mongabay.com/2024/01/2023-fires-increase-fivefold-in-indonesia-amid-el-nino"
+          },
+          {
+            "名前": "Jakarta Post「Indonesia's forest fires decline by 30 percent despite El Niño: Ministry」（2023年11月15日）",
+            "URL": "https://www.thejakartapost.com/indonesia/2023/11/15/indonesias-forest-fires-decline-by-30-percent-despite-el-nio-ministry"
+          },
+          {
+            "名前": "Mongabay「Indonesian children locked out of school as El Niño haze chokes parts of Sumatra & Kalimantan」（2023年10月5日）",
+            "URL": "https://news.mongabay.com/2023/10/indonesian-children-locked-out-of-school-as-el-nino-haze-chokes-parts-of-sumatra-kalimantan/"
+          },
+          {
+            "名前": "Jakarta Post「RI rice output to decline by 650,000 tonnes this year」（2023年10月16日）",
+            "URL": "https://www.thejakartapost.com/business/2023/10/16/ri-rice-output-to-decline-by-650000-tonnes-this-year"
+          },
+          {
+            "名前": "米農務省「El Nino Conditions Compel Indonesia to Import Additional 2 MMT of Rice」（2023年9月）",
+            "URL": "https://fas.usda.gov/data/indonesia-el-nino-conditions-compel-indonesia-import-additional-2-mmt-rice"
+          },
+          {
+            "名前": "The Star「El Nino phenomenon disrupts rice production」（2023年11月6日）",
+            "URL": "https://www.thestar.com.my/business/business-news/2023/11/06/el-nino-phenomenon-disrupts-rice-production"
+          },
+          {
+            "名前": "Antara「Six residents in drought-hit Papua died of hunger: minister」（2023年8月9日）",
+            "URL": "https://en.antaranews.com/news/290661/six-residents-in-drought-hit-papua-died-of-hunger-minister"
+          },
+          {
+            "名前": "豪外務貿易省「SIAP SIAGA Mid Term Review」（2023年10月）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/siap-siaga-mid-term-review.pdf"
+          },
+          {
+            "名前": "豪気象局「Annual climate statement 2019」（2020年1月）",
+            "URL": "https://www.bom.gov.au/climate/current/annual/aus/2019/"
+          },
+          {
+            "名前": "PwC Indonesia（現地報道の英訳）「2022 State Budget realisation: Limited movement of debt ratio」（2023年1月16日）",
+            "URL": "https://pwc.com/id/en/media-centre/infrastructure-news/january-2023/2022-state-budget-realisation-limited-movement-of-debt-ratio.html"
+          },
+          {
+            "名前": "Kompas「One Year Passes the Promise of IDR 300 Trillion JETP Program」（2023年11月30日）",
+            "URL": "https://www.kompas.id/baca/english/2023/11/30/en-ficer-sekelumit-ujud-pendanaan-transisi-energi"
+          },
+          {
+            "名前": "Databoks「Indonesia's JETP Financing Plan Primarily Relies on Debt」（2023年11月）",
+            "URL": "https://databoks.katadata.co.id/en/market/statistics/e1f550d1e9d6526/indonesias-jetp-financing-plan-primarily-relies-on-debt"
+          },
+          {
+            "名前": "Climate Policy Initiative「Highlights from Indonesia's JETP Comprehensive Investment and Policy Plan」（2023年12月5日）",
+            "URL": "https://www.climatepolicyinitiative.org/highlights-from-indonesias-jetp-comprehensive-investment-and-policy-plan/"
+          },
+          {
+            "名前": "緑の気候基金「FP130: Indonesia REDD-plus RBP for results period 2014-2016」",
+            "URL": "https://www.greenclimate.fund/project/FP130"
+          },
+          {
+            "名前": "Mongabay「In new climate deal, Norway will pay Indonesia $56 million for drop in deforestation, emissions」（2022年11月1日）",
+            "URL": "https://news.mongabay.com/2022/11/in-new-climate-deal-norway-will-pay-indonesia-56-million-for-drop-in-deforestation-emissions/"
+          },
+          {
+            "名前": "ノルウェー政府「Indonesia and Norway strengthen joint efforts to beat climate change」（2023年12月1日）",
+            "URL": "https://www.regjeringen.no/en/aktuelt/indonesia-and-norway-strengthen-joint-efforts-to-beat-climate-change2/id3016606/"
+          },
+          {
+            "名前": "世界銀行「Indonesia Receives First Payment for Reducing Emissions in East Kalimantan」（2022年11月8日）",
+            "URL": "https://www.worldbank.org/en/news/press-release/2022/11/08/indonesia-receives-first-payment-for-reducing-emissions-in-east-kalimantan"
+          },
+          {
+            "名前": "Tempo「BPDLH CEO: Environmental Fund Management Agency Is Like a Locker」（2022年11月2日）",
+            "URL": "https://en.tempo.co/amp/1652326/bpdlh-ceo-djoko-hendratto-environmental-fund-management-agency-is-like-a-locker"
+          },
+          {
+            "名前": "インドネシア財務省「Green Sukuk Allocation and Impact Report 2023」  ／割合は Databoks",
+            "URL": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/18D7F060-7F13-41F5-9FE9-4B254B58D3E6"
+          },
+          {
+            "名前": "S&P Global「Indonesia launches state-backed carbon trading exchange」（2023年9月26日）",
+            "URL": "https://spglobal.com/commodity-insights/en/news-research/latest-news/energy-transition/092623-indonesia-launches-state-backed-carbon-trading-exchange"
+          },
+          {
+            "名前": "VOI（金融庁OJKの12月4日の発表）「OJK Leaks Still 71.95 Percent Carbon Emissions Haven't Been Sold」（2023年12月）",
+            "URL": "https://voi.id/en/amp/335877"
+          },
+          {
+            "名前": "インドネシア財務省 財政政策庁「災害の積立金（Pooling Fund Bencana）」",
+            "URL": "https://fiskal.kemenkeu.go.id/parb/en/pfb-2/"
+          },
+          {
+            "名前": "豪首相府「ASEAN Summits: Working together on shared prosperity, security and stability」（2023年9月8日）  ／7月分は「Joint Communiqué」（2023年7月4日）",
+            "URL": "https://www.pm.gov.au/media/asean-summits-working-together-shared-prosperity-security-and-stability-indo-pacific"
+          },
+          {
+            "名前": "国連OHRLLS「List of SIDS」",
+            "URL": "https://www.un.org/ohrlls/content/list-sids"
+          },
+          {
+            "名前": "UNCTAD「UN list of least developed countries」（現在の一覧）",
+            "URL": "https://unctad.org/dmfas/topic/least-developed-countries/list"
+          },
+          {
+            "名前": "Cambridge University Press『From Crisis to Action』序章「The 70 Member States of the CVF-V20」",
+            "URL": "https://www.cambridge.org/core/books/from-crisis-to-action/introduction-monitoring-the-impact/CED53D0C4CD027FB716528C790A94680"
+          },
+          {
+            "名前": "Tempo「Archipelagic, Island Countries Agree to Transform AIS Forum into International Organization」（2023年10月）",
+            "URL": "https://en.tempo.co/amp/1782939/archipelagic-island-countries-agree-to-transform-ais-forum-into-international-organization"
+          },
+          {
+            "名前": "Mongabay「How do the U.N. forest declarations compare?」（署名国の一覧つき、2021年11月）",
+            "URL": "https://news.mongabay.com/2021/11/how-do-the-u-n-forest-declarations-compare/"
+          },
+          {
+            "名前": "Al Jazeera「Indonesia signals about-face on COP26 deforestation pledge」（2021年11月4日）",
+            "URL": "https://www.aljazeera.com/news/2021/11/4/indonesia-signals-about-face-on-cop26-deforestation-pledge"
+          },
+          {
+            "名前": "Engineering News（Bloomberg配信）「Small print gives Indonesia a way out in COP coal pledge」（2021年11月5日）",
+            "URL": "https://www.engineeringnews.co.za/article/small-pring-gives-indonesia-a-way-out-in-cop-coal-pledge-2021-11-05"
+          },
+          {
+            "名前": "米ホワイトハウス（記録保存）「G20 Bali Leaders' Declaration」（2022年11月16日）",
+            "URL": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2022/11/16/g20-bali-leaders-declaration/"
+          },
+          {
+            "名前": "豪ボーエン大臣・プリバセク大臣「Australia joins International Mangrove Alliance for Climate」（2022年11月、COP27）",
+            "URL": "https://minister.dcceew.gov.au/bowen/media-releases/australia-joins-international-mangrove-alliance-climate"
+          },
+          {
+            "名前": "ASEAN「Joint Statement on Climate Change to the UNFCCC COP28」（2023年9月）",
+            "URL": "https://asean.org/wp-content/uploads/2023/09/ASEAN-JS-on-Climate-Change-to-the-UNFCCC-COP28.pdf"
+          },
+          {
+            "名前": "Asia News Network（Jakarta Post転載）「Indonesia cites financing, feasibility as reasons for rejecting G20 energy proposal」（2023年7月26日）",
+            "URL": "https://asianews.network/indonesia-cites-financing-feasibility-as-reasons-for-rejecting-g20-energy-proposal"
+          },
+          {
+            "名前": "インドネシア内閣官房「Remarks of President ... during the COP28 Summit」（2023年12月1日）",
+            "URL": "https://setkab.go.id/en/remarks-of-president-of-the-republic-of-indonesia-during-the-cop28-summit-in-dubai-the-united-arab-emirates-december-1-2023/"
+          },
+          {
+            "名前": "Tempo「Indonesia Urges Developed Countries to Fund 'Climate Change Loss' Funding」（2023年12月）",
+            "URL": "https://en.tempo.co/read/1804616/indonesia-urges-developed-countries-to-fund-climate-change-loss-funding-of-developing-countries"
+          },
+          {
+            "名前": "インドネシア内閣官房「Remarks of President ... at the Summit of the G77 and China」（2023年12月2日）",
+            "URL": "https://setkab.go.id/en/remarks-of-president-of-the-republic-of-indonesia-at-the-summit-of-the-g77-and-the-peoples-republic-of-china-plenary-al-ghafat-expo-city-dubai-united-arab-emirates-december-2-2023/"
+          },
+          {
+            "名前": "Eco-Business「Concern about fossil fuel language seen holding Southeast Asia back from adopting COP28 renewables pledge」（2023年12月）",
+            "URL": "https://www.eco-business.com/ms/news/concern-about-fossil-fuel-language-seen-holding-southeast-asia-back-from-adopting-cop28-renewables-pledge/"
+          },
+          {
+            "名前": "Climate Home News「Why didn't China and India sign Cop28 tripling renewables pledge?」（2023年12月11日）  ／COP28「再エネ・省エネの誓約」参加国の名簿",
+            "URL": "https://climatechangenews.com/?p=49702"
+          },
+          {
+            "名前": "ドイツ連邦政府「COP28のまとめ（気候クラブの参加国）」（2023年12月・ドイツ語）",
+            "URL": "https://www.bundesregierung.de/breg-de/service/archiv-bundesregierung/cop-28-2247402"
+          },
+          {
+            "名前": "Global Methane Pledge 参加国の名簿（現在）  ／署名の時期：Climate Action Tracker「Indonesia: Policies & action」（2023年12月4日）  ／豪ボーエン大臣「Australia joins Global Methane Pledge」（2022年10月）",
+            "URL": "https://www.globalmethanepledge.org/"
+          },
+          {
+            "名前": "COP28「農業・食料の宣言」参加国の名簿",
+            "URL": "https://www.cop28.com/en/food-and-agriculture"
+          },
+          {
+            "名前": "COP28「気候と健康の宣言」附属書の名簿",
+            "URL": "https://climahealth.info/wp-content/uploads/2023/12/COP28-Declaration-on-Climate-and-Health-Annex.pdf"
+          },
+          {
+            "名前": "英政府「World leaders launch Forests and Climate Leaders' Partnership at COP27」（2022年11月）",
+            "URL": "https://www.gov.uk/government/news/world-leaders-launch-forests-and-climate-leaders-partnership-at-cop27"
+          },
+          {
+            "名前": "CHAMP 参加国の名簿",
+            "URL": "https://cities-and-regions.org/wp-content/uploads/champ-info-pack-endorsers.pdf"
+          },
+          {
+            "名前": "COP28「冷房の誓約」参加国の名簿",
+            "URL": "https://www.cop28.com/en/global-cooling-pledge-for-cop28"
+          },
+          {
+            "名前": "脱石炭国際連盟（PPCA）「Our Network」加盟者の名簿",
+            "URL": "https://poweringpastcoal.org/our-network/"
+          },
+          {
+            "名前": "フランス大統領府「石炭からの公正な移行を加速する取り組み」（2023年12月2日・フランス語）",
+            "URL": "https://www.elysee.fr/emmanuel-macron/2023/12/02/initiative-visant-a-accelerer-une-transition-juste-du-charbon"
+          },
+          {
+            "名前": "SBS News「Australia criticised for not joining nations pledging to quit coal at COP26」（2021年11月4日）",
+            "URL": "https://www.sbs.com.au/news/article/australia-criticised-for-not-joining-nations-pledging-to-quit-coal-at-cop26/4gbc84ywd"
+          },
+          {
+            "名前": "Gulf News「UAE, Indonesia unveil Mangrove Alliance for Climate at COP27」（2022年11月8日）",
+            "URL": "https://gulfnews.com/world/mena/uae-indonesia-unveil-mangrove-alliance-for-climate-at-cop27-1.91851281"
+          },
+          {
+            "名前": "インドネシア政府「Enhanced Nationally Determined Contribution」（2022年9月23日）",
+            "URL": "https://unfccc.int/sites/default/files/NDC/2022-09/23.09.2022_Enhanced%20NDC%20Indonesia.pdf"
+          },
+          {
+            "名前": "S&P Global「Indonesia to allow new coal-fired power plants under specific conditions」（2022年9月16日）",
+            "URL": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/091622-indonesia-to-allow-new-coal-fired-power-plants-under-specific-conditions"
+          },
+          {
+            "名前": "Climate Action Tracker「Indonesia: Policies & action」（2023年12月4日）",
+            "URL": "https://climateactiontracker.org/countries/indonesia/2023-12-04/policies-action/"
+          },
+          {
+            "名前": "ノルウェー政府「Norway delivers US$ 56 million in results-based support for Indonesia's FOLU Net Sink 2030」（2022年10月19日）",
+            "URL": "https://www.regjeringen.no/en/aktuelt/norway-delivers-us$-56-million-in-results-based-support-for-indonesias-folu-net-sink-2030-climate-goals/id2936675"
+          },
+          {
+            "名前": "Asia News Network「Indonesia returns to upper-middle income status」（2023年7月）",
+            "URL": "https://asianews.network/indonesia-returns-to-upper-middle-income-status/"
+          },
+          {
+            "名前": "UNFCCC「移行委員会の報告（FCCC/CP/2023/9–FCCC/PA/CMA/2023/9）」附属書I・II（2023年11月）",
+            "URL": "https://unfccc.int/sites/default/files/resource/cp2023_09_cma2023_09.pdf"
+          },
+          {
+            "名前": "移行委員会アジア太平洋枠の委員の提出文書（2023年）",
+            "URL": "https://unfccc.int/sites/default/files/resource/Submission%20by%20the%20Asia-Pacific%20Constituency%20member%20to%20the%20G77%28final%29.pdf"
+          },
+          {
+            "名前": "緑の気候基金「Status of Pledges」（2023年1月31日）",
+            "URL": "https://www.greenclimate.fund/sites/default/files/document/1706-status-pledges-website-january-31-2023.pdf"
+          },
+          {
+            "名前": "Antara「フィジーの学校再建への支援」（2023年8月10日）",
+            "URL": "https://en.antaranews.com/news/290739/homepage-v2.html"
+          },
+          {
+            "名前": "豪外相「Supporting the Pacific family at COP28 to respond to climate change」（2023年12月8日）",
+            "URL": "https://www.foreignminister.gov.au/minister/penny-wong/media-release/supporting-pacific-family-cop28-respond-climate-change"
+          },
+          {
+            "名前": "豪気候変動・エネルギー相「Partnering with Indonesia on climate and energy」（2022年8月。ページに日付はなく、8月31日のG20の会合にふれた本文から読める）",
+            "URL": "https://minister.dcceew.gov.au/bowen/media-releases/partnering-indonesia-climate-and-energy"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      }
+    ],
+    "brazil": [
+      {
+        "id": "p-brazil-a",
+        "国": "brazil",
+        "短い題": "前半（項目1〜6）",
+        "タイトル": "ブラジルと組むには：前半（項目1〜6）",
+        "項目": [
+          "1. サッカーと水素から話し直した2023年：豪伯の78年",
+          "2. 同じ棚に並ぶ売り手：鉄鉱石・牛肉・砂糖の競争と、石炭の片道切符",
+          "3. 泥の川と青いタンク：豪州企業がブラジルに残した傷と、これからの計画",
+          "4. 教室と会議室：人でつながる豪伯、ブラジルが座る部屋",
+          "5. きれいな電気の裏側：ベロモンテ、カエテス、グアリバ、アマゾン河口",
+          "6. ひとつの政府に3つの心：ルーラ大統領、議会の農業議員団、最高裁"
+        ],
+        "動画ファイル": "videos/p-brazil-a.mp4",
+        "サムネイル": "videos/posters/p-brazil-a.jpg",
+        "外部URL": "",
+        "長さ": "8分28秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:25 1 サッカーと水素から話し直した2023年",
+          "1:27 2 同じ棚に並ぶ売り手",
+          "2:42 3 泥の川と青いタンク",
+          "3:57 4 教室と会議室",
+          "5:10 5 きれいな電気の裏側",
+          "6:30 6 ひとつの政府に3つの心",
+          "7:46 まとめ",
+          "8:06 会議での注意",
+          "8:20 出典"
+        ],
+        "出典": [
+          {
+            "名前": "オーストラリア外務貿易省（DFAT）「Brazil country brief」",
+            "URL": "https://www.dfat.gov.au/geo/brazil/brazil-country-brief"
+          },
+          {
+            "名前": "ブラジル通信（Agência Brasil）「Lula meets with Australian Prime Minister in Japan」（2023年5月19日）",
+            "URL": "https://agenciabrasil.ebc.com.br/en/internacional/noticia/2023-05/hiroshima-lula-meets-australian-prime-minister"
+          },
+          {
+            "名前": "DFAT「Memorandum of Understanding between Australia and Brazil for the Establishment of an Enhanced Partnership」（2010年）",
+            "URL": "https://www.dfat.gov.au/geo/brazil/memorandum-of-understanding-between-australia-and-brazil-for-the-establishment-of-an-enhanced-partnership"
+          },
+          {
+            "名前": "オーストラリア首相府の記録（PM Transcripts）「豪伯の共同声明」（2012年6月21日）",
+            "URL": "https://pmtranscripts.pmc.gov.au/node/27211"
+          },
+          {
+            "名前": "The Conversation「The Madrid climate talks failed spectacularly. Here's what went down」（2019年12月15日）",
+            "URL": "https://theconversation.com/the-madrid-climate-talks-failed-spectacularly-heres-what-went-down-128921"
+          },
+          {
+            "名前": "英国政府「World leaders summit on 'Action on forests and land use'」（参加国の一覧つき、2022年1月21日時点）",
+            "URL": "https://gov.uk/government/publications/cop26-world-leaders-summit-on-action-on-forests-and-land-use-2-november-2021/world-leaders-summit-on-action-on-forests-and-land-use"
+          },
+          {
+            "名前": "ブラジル労働組合中央組織（CUT）「No Japão, Lula reforça prioridade ambiental em encontro com premiê da Austrália」（2023年5月19日、大統領府の発表にもとづく）",
+            "URL": "https://www.cut.org.br/noticias/no-japao-lula-reforca-prioridade-ambiental-em-encontro-com-premie-da-australia-a13b"
+          },
+          {
+            "名前": "DFAT「Brazil – trade and economic fact sheet」（2018年の統計、PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/braz.pdf"
+          },
+          {
+            "名前": "Fastmarkets「Brazilian miners bet on high-grade iron metallics in race for Scope 3 carbon neutrality」（2023年11月30日）",
+            "URL": "https://www.fastmarkets.com/insights/brazilian-miners-bet-on-high-grade-iron-metallics-in-race-for-scope-3-carbon-neutrality/"
+          },
+          {
+            "名前": "米農務省「Sugar: World Markets and Trade」（2023年5月、PDF）",
+            "URL": "https://esmis.nal.usda.gov/sites/default/release-files/z029p472x/34850z273/mc87r490z/sugar.pdf"
+          },
+          {
+            "名前": "Canal Solar「EPE: renovabilidade da matriz energética brasileira sobe para 47,4% em 2022」（2023年6月30日）",
+            "URL": "https://canalsolar.com.br/epe-renovabilidade-da-matriz-energetica-brasileira-sobe-para-474-em-2022/"
+          },
+          {
+            "名前": "ブラジル政府通信（Agência Gov）「2023年9月の石油・ガス生産が過去最高」（2023年11月1日、国家石油庁の統計）",
+            "URL": "https://agenciagov.ebc.com.br/noticias/202311/em-setembro-o-brasil-teve-recorde-na-producao-de-petroleo-e-gas-bem-como-no-pre-sal"
+          },
+          {
+            "名前": "オーストラリア気候変動・エネルギー省「Electricity generation」（Australian Energy Statistics、2022年の値）",
+            "URL": "https://www.energy.gov.au/energy-data/australian-energy-statistics/electricity-generation"
+          },
+          {
+            "名前": "Mining.com.au「Latin Resources flags 241% boost to Colina deposit mineral resource, Brazil」（2023年6月20日）",
+            "URL": "https://www.mining.com.au/latin-resources-flags-241-boost-to-colina-deposit-mineral-resource-brazil/"
+          },
+          {
+            "名前": "The Law Society Gazette「Parties in multi-billion dollar dam collapse claim argue over liability contributions」（2023年7月）",
+            "URL": "https://www.lawgazette.co.uk/news/parties-in-multi-billion-dollar-dam-collapse-claim-argue-over-liability-contributions/5116605.article"
+          },
+          {
+            "名前": "Insurance Journal（Reuters配信）「BHPをめぐる英国の訴訟」（2023年7月13日）",
+            "URL": "https://www.insurancejournal.com/news/international/2023/07/13/730416.htm"
+          },
+          {
+            "名前": "Agência Brasil「Australian company to produce green hydrogen in Brazil」（2023年11月9日）",
+            "URL": "https://agenciabrasil.ebc.com.br/en/geral/noticia/2023-11/australian-company-produce-green-hydrogen-brazil"
+          },
+          {
+            "名前": "Engineering News「Meteoric buys REE licences in Minas Gerais」（2023年4月24日）",
+            "URL": "https://www.engineeringnews.co.za/article/meteoric-buys-ree-licences-in-minas-gerais-2023-04-24"
+          },
+          {
+            "名前": "Karoon Energy「June 2023 Quarterly Report」（PDF）",
+            "URL": "https://www.karoonenergy.com.au/wp-content/uploads/June-2023-Quarterly-Report.pdf"
+          },
+          {
+            "名前": "Revista Cultivar「乾燥地がEMBRAPAとオーストラリア大使館の協力の優先に」（2019年3月）",
+            "URL": "https://revistacultivar.com.br/noticias/semiarido-e-prioridade-em-cooperacao-entre-embrapa-e-embaixada-da-australia"
+          },
+          {
+            "名前": "ブラジル下院（Agência Câmara）「低炭素の水素の認証と優遇の法案を可決」（2023年11月28日）",
+            "URL": "https://www.camara.leg.br/noticias/1020557-CAMARA-APROVA-CERTIFICACAO-E-INCENTIVOS-PARA-HIDROGENIO-COM-BAIXA-EMISSAO-DE-CARBONO"
+          },
+          {
+            "名前": "ブラジル農業連盟（CNA）「EMBRAPAとオーストラリアの協力の署名に参加」（2019年3月13日）",
+            "URL": "https://cnabrasil.org.br/noticias/cna-participa-de-assinatura-de-cooperacao-entre-embrapa-e-australia-para-beneficiar-o-semiarido"
+          },
+          {
+            "名前": "豪内務省・移民担当大臣「Australia opens Work and Holiday program to Brazil」（2022年）",
+            "URL": "https://minister.homeaffairs.gov.au/AlexHawke/Pages/aust-opens-work-holiday-program-to-brazil.aspx"
+          },
+          {
+            "名前": "Mistry ほか「New perspectives in fire management in South American savannas」（Ambio誌、2019年）",
+            "URL": "https://link.springer.com/article/10.1007/s13280-018-1054-7"
+          },
+          {
+            "名前": "Carbon Brief「Q&A: What the Amazon summit means for deforestation and climate change」（2023年8月）",
+            "URL": "https://www.carbonbrief.org/qa-what-the-amazon-summit-means-for-deforestation-and-climate-change/"
+          },
+          {
+            "名前": "「XV BRICS Summit: Johannesburg II Declaration」（2023年8月23日、東京大学「世界と日本」データベースの全文）",
+            "URL": "https://worldjpn.net/documents/texts/BRICS/20230823.D1E.html"
+          },
+          {
+            "名前": "ルーラ大統領の寄稿（2023年12月1日、トロント大学G20情報センターの掲載）",
+            "URL": "https://www.g20.utoronto.ca/2024/231201-lula.html"
+          },
+          {
+            "名前": "Cairns Group Farm Leaders「COP27に向けた声明」（Beef Centralの掲載、日付の記載なし）",
+            "URL": "https://www.beefcentral.com/wp-content/uploads/2023/11/Cairns-Group-Statement-COP27.pdf"
+          },
+          {
+            "名前": "Mongabay「Second chance for Lula as controversial Amazon dam goes up for renewal」（2023年5月）",
+            "URL": "https://news.mongabay.com/2023/05/second-chance-for-lula-as-controversial-amazon-dam-goes-up-for-renewal/"
+          },
+          {
+            "名前": "Brasil de Fato「Energia limpa, mas nem tanto: os parques eólicos que abalam vidas e destroem casas em Pernambuco」（2021年10月19日、現地の報道）",
+            "URL": "https://www.brasildefato.com.br/2021/10/19/energia-limpa-mas-nem-tanto-osparqueseolicos-que-abalam-vidas-e-destroem-casas-em-pernambuco"
+          },
+          {
+            "名前": "Canal Solar「電力系統運用者（ONS）が8月15日の停電の最終報告を公表」（2023年）",
+            "URL": "https://canalsolar.com.br/en/ons-releases-final-version-of-the-rap-and-concludes-analysis-of-the-erasure-on-August-15th/"
+          },
+          {
+            "名前": "NovaCana「Raízen inicia operação de planta de etanol de segunda geração em Guariba (SP)」（2023年10月6日）",
+            "URL": "https://www.novacana.com/noticias/raizen-inicia-operacao-planta-etanol-segunda-geracao-guariba-sp-061023"
+          },
+          {
+            "名前": "米ホワイトハウス「Readout of the Launch of the Global Biofuels Alliance」（2023年9月9日）",
+            "URL": "https://www.presidency.ucsb.edu/documents/readout-launch-global-biofuels-alliance"
+          },
+          {
+            "名前": "Offshore誌「Petrobras looking to appeal offshore Amazon region drilling veto」（2023年5月19日）",
+            "URL": "https://offshore-mag.com/drilling-completion/article/14294092/petrobras-looking-to-appeal-offshore-amazon-region-drilling-veto"
+          },
+          {
+            "名前": "AFP（Phys.org掲載）「アマゾン河口の石油掘削を環境機関が不許可に」（2023年5月）",
+            "URL": "https://phys.org/news/2023-05-oil-amazon-river-mouth-blocked.html"
+          },
+          {
+            "名前": "350.org「ブラジル政府、石炭火力を2040年まで支える法律」（2022年1月）",
+            "URL": "https://350.org/brazilian-government-coal-2040/"
+          },
+          {
+            "名前": "A Cidade ON「石炭火力の契約は消費者に年8億4,000万レアルの負担、と業界団体」（2021年12月）",
+            "URL": "https://www.acidadeon.com/economia/contratacao-de-termicas-a-carvao-custara-r-840-mi-por-ano-para-consumidores-diz-associacao/"
+          },
+          {
+            "名前": "Canal Rural「Marco temporal, reforma tributária e outros projetos: FPA faz balanço do 1º semestre」（2023年7月14日）",
+            "URL": "https://www.canalrural.com.br/politica/marco-temporal-reforma-tributaria-e-outros-projetos-fpa-faz-balanco-do-1o-semestre/"
+          },
+          {
+            "名前": "Al Jazeera「Brazil's Congress weakens environmental, Indigenous ministries」（2023年6月1日）",
+            "URL": "https://www.aljazeera.com/news/2023/6/1/brazils-congress-weakens-environmental-indigenous-ministries"
+          },
+          {
+            "名前": "Mongabay「Outcry as Brazil Congress overrides president to revive anti-Indigenous law」（2023年12月）",
+            "URL": "https://news.mongabay.com/2023/12/outcry-as-brazil-congress-overrides-president-to-revive-anti-indigenous-law"
+          },
+          {
+            "名前": "Verfassungsblog「Guardian of the Amazon」（2022年7月6日）",
+            "URL": "https://verfassungsblog.de/guardian-of-the-amazon/"
+          },
+          {
+            "名前": "Agência Brasil「Brasil divulga plano ecológico na COP28 como proposta do Sul Global」（2023年12月1日）",
+            "URL": "https://agenciabrasil.ebc.com.br/internacional/noticia/2023-12/brasil-divulga-plano-ecologico-na-cop28-como-proposta-do-sul-global/"
+          },
+          {
+            "名前": "ブラジル上院「CMA exclui agronegócio e aprova projeto que regulamenta mercado de carbono」（2023年10月4日）",
+            "URL": "https://www12.senado.leg.br/noticias/noticias/materias/2023/10/04/cma-exclui-agronegocio-e-aprova-projeto-que-regulamenta-mercado-de-carbono"
+          },
+          {
+            "名前": "O Liberal「Na COP 28, Consórcio Amazônia Legal lança manifesto contra projeto de lei sobre mercado de carbono」（2023年12月1日）",
+            "URL": "https://www.oliberal.com/na-cop-28-consorcio-amazonia-legal-lanca-manifesto-contra-projeto-de-lei-sobre-mercado-de-carbono-1.753201"
+          },
+          {
+            "名前": "Yahoo News（Reuters配信）「Lula says Brazil will never be full OPEC member」（2023年12月3日）",
+            "URL": "https://www.yahoo.com/news/lula-says-brazil-never-full-153914684.html"
+          },
+          {
+            "名前": "Yahoo Finance（Reuters配信）「Brazil confirms OPEC+ invite, minister says eager to join」（2023年11月30日）",
+            "URL": "https://au.finance.yahoo.com/news/1-brazil-confirms-opec-invite-170937602.html"
+          },
+          {
+            "名前": "Agência Brasil「Brasil vai para Opep+ para influenciar transição energética, diz Lula」（2023年12月2日）",
+            "URL": "https://agenciabrasil.ebc.com.br/politica/noticia/2023-12/brasil-vai-para-opep-para-influenciar-transicao-energetica-diz-lula/"
+          },
+          {
+            "名前": "Agência Brasil「Por 9 votos a 2, Supremo invalida tese do marco temporal」（2023年9月21日）",
+            "URL": "https://agenciabrasil.ebc.com.br/justica/noticia/2023-09/por-9-votos-2-supremo-invalida-tese-do-marco-temporal"
+          },
+          {
+            "名前": "InfoMoney「Marina Silva: a história da ambientalista que volta a ser ministra ao lado de Lula」（2022年12月）",
+            "URL": "https://www.infomoney.com.br/?p=2018544"
+          },
+          {
+            "名前": "列国議会同盟（IPU）「Brazil」（下院の議席の数）",
+            "URL": "https://data.ipu.org/parliament/BR"
+          },
+          {
+            "名前": "ブラジル下院「The Federal Senate」（上院の議席の数）",
+            "URL": "https://www2.camara.leg.br/english/the-federal-senate"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      },
+      {
+        "id": "p-brazil-b",
+        "国": "brazil",
+        "短い題": "後半（項目7〜12）",
+        "タイトル": "ブラジルと組むには：後半（項目7〜12）",
+        "項目": [
+          "7. 干上がる北、流される南：ブラジルの2023年と、豪州の火の知恵",
+          "8. 結果を出してから受け取る：アマゾン基金と、森に値段をつける仕組み",
+          "9. 議長席をねらう国：ブラジルが名を連ねた誓約と、「1.5への任務」",
+          "10. 「だれが先に、いつまでに」を書けば近づく相手：論点①",
+          "11. 「すべての途上国に」と言う大国を、枠の味方にできるか：論点②",
+          "12. ブラジルの席へ行く前に：火の話から始め、順番の話で終える"
+        ],
+        "動画ファイル": "videos/p-brazil-b.mp4",
+        "サムネイル": "videos/posters/p-brazil-b.jpg",
+        "外部URL": "",
+        "長さ": "8分49秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:23 7 干上がる北、流される南",
+          "1:38 8 結果を出してから受け取る",
+          "2:57 9 議長席をねらう国",
+          "4:14 10 論点①「だれが先に、いつまでに」",
+          "5:35 11 論点②「すべての途上国に」",
+          "6:55 12 ブラジルの席へ行く前に",
+          "8:04 まとめ",
+          "8:26 会議での注意",
+          "8:41 出典"
+        ],
+        "出典": [
+          {
+            "名前": "ブラジル政府通信（Agência Gov）「ルーラ大統領のCOP28での演説」（2023年12月1日・ポルトガル語）",
+            "URL": "https://agenciagov.ebc.com.br/noticias/202311/presidente-lula-discursa-na-sessao-de-abertura-da-cop-28"
+          },
+          {
+            "名前": "Correio Braziliense「州と市は2日前に危険を知らされていた」（2023年2月・ポルトガル語）",
+            "URL": "https://www.correiobraziliense.com.br/brasil/2023/02/5075395-governo-e-prefeitura-foram-avisados-dois-dias-antes-sobre-risco-de-desastre.html"
+          },
+          {
+            "名前": "リオグランデ・ド・スル州「死者は50人に」（2023年9月27日・ポルトガル語）",
+            "URL": "https://estado.rs.gov.br/12h-apos-identificacao-de-corpo-chega-a-50-o-numero-de-mortos-nas-enchentes-do-vale-do-taquari"
+          },
+          {
+            "名前": "ブラジル政府通信「アマゾナス州への連邦の支援は6億2,700万レアル」（2023年10月18日・ポルトガル語）",
+            "URL": "https://agenciagov.ebc.com.br/noticias/202310/amazonas-apoio-do-governo-federal-ja-soma-r-627-milhoes-para-combater-crise-hidrica"
+          },
+          {
+            "名前": "ブラジル政府通信「Cemadenは人口の55%が住む町を見守る」（2023年11月1日・ポルトガル語）",
+            "URL": "https://agenciagov.ebc.com.br/noticias/202311/cemaden-monitora-cidades-onde-estao-55-da-populacao-brasileira-meta-e-ampliar-municipios-acompanhados"
+          },
+          {
+            "名前": "国連大学「Fire Management Study Tour」（2014年5月14〜24日）",
+            "URL": "https://tfm.unu.edu/events/archive/workshop/fire-management-study-tour.html"
+          },
+          {
+            "名前": "国連大学「イバマが先住民の土地で進める総合的な火の管理」",
+            "URL": "https://tfm.unu.edu/publications/articles/ibama-prepara-atividades-de-manejo-integrado-do-fogo-nas-terras-indigenas.html"
+          },
+          {
+            "名前": "ブラジル政府通信「財政の正義なしに気候の正義はない、とルーラ大統領がG77＋中国で」（2023年12月2日・ポルトガル語）",
+            "URL": "https://agenciagov.ebc.com.br/noticias/202312/sem-justica-financeira-nao-ha-justica-climatica-possivel-afirma-lula-em-reuniao-do-g77-china-2"
+          },
+          {
+            "名前": "在ブラジル・ノルウェー大使館「アマゾン基金へ5,000万米ドルを追加」（2023年12月11日・ポルトガル語）",
+            "URL": "https://www.norway.no/pt/brasil/noruega-brasil/noticias-eventos/brasil/noruega-doa-mais-US$50-milhoes-fundo-amazonia/"
+          },
+          {
+            "名前": "ブラジル環境・気候変動省「2023年のアマゾン基金のまとめ」（ポルトガル語）",
+            "URL": "https://www.gov.br/mma/pt-br/com-r-s-1-3-bilhao-para-projetos-e-chamadas-publicas-fundo-amazonia-tem-recorde-historico-em-2023/balanco-do-fundo-amazonia-em-2023-1.pdf"
+          },
+          {
+            "名前": "緑の気候基金「FP100: REDD-PLUS results-based payments for results achieved by Brazil」",
+            "URL": "https://www.greenclimate.fund/project/fp100"
+          },
+          {
+            "名前": "Agência Brasil「初めてのグリーン国債で20億ドル」（2023年11月13日・ポルトガル語）",
+            "URL": "https://agenciabrasil.ebc.com.br/economia/noticia/2023-11/primeira-emissao-de-titulos-verdes-rende-us-2-bilhoes/"
+          },
+          {
+            "名前": "Agência Brasil「COPで熱帯林を守る案を発表」（2023年12月1日・ポルトガル語）",
+            "URL": "https://agenciabrasil.ebc.com.br/internacional/noticia/2023-12/brasil-apresenta-na-cop-proposta-para-manter-florestas-tropicais-em-pe"
+          },
+          {
+            "名前": "Earth Negotiations Bulletin「COP28 日報 11月30日」",
+            "URL": "https://enb.iisd.org/united-arab-emirates-climate-change-conference-cop28-daily-report-30nov2023"
+          },
+          {
+            "名前": "UNFCCC「BASICの議題の提案（一方的な貿易措置）」（2023年）",
+            "URL": "https://unfccc.int/sites/default/files/resource/COP28_BASIC-Agenda%20proposal.pdf"
+          },
+          {
+            "名前": "Earth Negotiations Bulletin「COP28 日報 12月10日」  ／「12月11日」",
+            "URL": "https://enb.iisd.org/united-arab-emirates-climate-change-conference-cop28-daily-report-10dec2023"
+          },
+          {
+            "名前": "COP28「再エネ・省エネの誓約」参加国の名簿  ／「冷房の誓約」",
+            "URL": "https://www.cop28.com/en/global-renewables-and-energy-efficiency-pledge"
+          },
+          {
+            "名前": "COP28「農業・食料の宣言」参加国の名簿  ／「気候・救援・復興・平和の宣言」",
+            "URL": "https://www.cop28.com/en/food-and-agriculture"
+          },
+          {
+            "名前": "「気候と健康の宣言」参加国の名簿  ／「CHAMP」  ／「水素の認証の宣言」",
+            "URL": "https://climahealth.info/wp-content/uploads/2023/12/COP28-Declaration-on-Climate-and-Health-Annex.pdf"
+          },
+          {
+            "名前": "COP28「気候・自然・人びとの共同声明」（2023年12月9日）  ／ 独連邦政府「気候クラブ」  ／ 英国政府「森林・気候リーダーズ」（2022年11月）  ／「世界メタン誓約」  ／ Mongabay「COP26の森林宣言」",
+            "URL": "https://rg-cop-prd-corewebsite-rendering.azurewebsites.net/en/joint-statement-on-climate-nature"
+          },
+          {
+            "名前": "UNFCCC「ブラジルの議題の提案 Mission 1.5」（2023年）",
+            "URL": "https://unfccc.int/sites/default/files/resource/Brazil%20-%20agenda%20item%20-%20Mission%201.5%20and%20positive%20incentives.pdf"
+          },
+          {
+            "名前": "Rádio Itatiaia「ルーラ大統領のCOP28での演説」（2023年12月1日・ポルトガル語）",
+            "URL": "https://www.itatiaia.com.br/politica/lula-quer-reducao-de-gases-efeito-estufa-ate-cop-30-mas-diz-que-meta-de-15-nao-sera-alcancada/"
+          },
+          {
+            "名前": "Agência Pública「1.5℃の目標を軸に世界の結束を求めるブラジル」（2023年11月25日・ポルトガル語）",
+            "URL": "https://apublica.org/2023/11/cop28-de-olho-em-belem-brasil-quer-uniao-global-em-torno-da-meta-de-15c/"
+          },
+          {
+            "名前": "ウニシノス人文研究所（IHU）「化石燃料を捨てなければならない、だが豊かな国が率いるべきだ、と環境相」（2023年12月9日の演説・ポルトガル語）",
+            "URL": "https://ihu.unisinos.br/635102-marina-silva-precisamos-abandonar-os-combustiveis-fosseis-mas-paises-ricos-devem-liderar-esforco"
+          },
+          {
+            "名前": "UNFCCC「Brazil First NDC 2023 adjustment」（2023年10月27日）",
+            "URL": "https://unfccc.int/sites/default/files/NDC/2023-11/Brazil%20First%20NDC%202023%20adjustment.pdf"
+          },
+          {
+            "名前": "UNFCCC「第1回の世界全体の点検、技術対話でのABUの発言」（2023年）",
+            "URL": "https://unfccc.int/sites/default/files/resource/TD%201_3%20ABU%20closing%20plenary_RevFinal.pdf"
+          },
+          {
+            "名前": "Valor Econômico「アナ・トニ局長へのインタビュー」（2023年12月10日・ポルトガル語）",
+            "URL": "https://gesel.ie.ufrj.br/wp-content/uploads/2023/12/Entrevista-Ana-Toni-Valor-Economico-10.12.2023.pdf"
+          },
+          {
+            "名前": "Agência Pública「COP28の終盤、化石燃料への期待に冷水」（2023年12月11日の議長案への反応・ポルトガル語）",
+            "URL": "https://apublica.org/2023/12/reta-final-da-cop28-vai-da-esperanca-sobre-abandono-de-fosseis-ao-balde-de-agua-fria/"
+          },
+          {
+            "名前": "タラノア研究所「Brazil sets absolute emissions targets in revised NDC」（2023年11月8日）",
+            "URL": "https://politicaporinteiro.org/2023/11/08/brazil-sets-absolute-emissions-targets-in-revised-ndc/"
+          },
+          {
+            "名前": "ハインリヒ・ベル財団「Moving from the Technical to the Political, the Transitional Committee Struggles to Bridge Fundamental Differences」（2023年9月28日）",
+            "URL": "https://us.boell.org/en/2023/09/28/moving-political-transitional-committee-struggles-bridge-fundamental-differences"
+          },
+          {
+            "名前": "UNFCCC「移行委員会の報告と勧告」（2023年11月）",
+            "URL": "https://unfccc.int/sites/default/files/resource/cp2023_09_cma2023_09.pdf"
+          },
+          {
+            "名前": "ジェトロ「ルーラ大統領、COP28で2030年までのアマゾンなど森林破壊完全収束目標を発表」（2023年12月14日）",
+            "URL": "https://www.jetro.go.jp/biznews/2023/12/e107103808b9823e.html"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      }
     ]
   }
 };
