@@ -6938,6 +6938,1234 @@
         ],
         "音声": "字幕のみ（音楽あり）"
       }
+    ],
+    "pakistan": [
+      {
+        "id": "p-pakistan-a",
+        "国": "pakistan",
+        "短い題": "前半（項目1〜6）",
+        "タイトル": "パキスタンと組むには：前半（項目1〜6）",
+        "項目": [
+          "1. 1960年の川の基金から2010年の野外病院まで：水が結んだ豪州とパキスタン",
+          "2. 綿・豆・菜種を買う国と、届かなかったLNG：豪パの貿易とエネルギー",
+          "3. 川の水を分ける計算機と、59億ドルの仲裁：残った協力、こじれた事業",
+          "4. 8万9,633人の隣人と、帰国を迫られるアフガン人：人でつながる両国",
+          "5. 砂漠の石炭、泥で埋まるダム、溶ける氷河：発電所を1つずつ見る",
+          "6. 半年だけの大臣と、4つの州と、IMF：約束を守るのは誰か"
+        ],
+        "動画ファイル": "videos/p-pakistan-a.mp4",
+        "サムネイル": "videos/posters/p-pakistan-a.jpg",
+        "外部URL": "",
+        "長さ": "8分33秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:26 1 川の基金から野外病院まで",
+          "1:44 2 綿・豆・菜種と届かなかったLNG",
+          "3:02 3 川の水を分ける計算機と59億ドルの仲裁",
+          "4:20 4 8万9,633人の隣人とアフガン人",
+          "5:32 5 砂漠の石炭、泥で埋まるダム、溶ける氷河",
+          "6:43 6 半年だけの大臣と、4つの州と、IMF",
+          "7:49 まとめ",
+          "8:09 会議での注意",
+          "8:25 出典"
+        ],
+        "出典": [
+          {
+            "名前": "オーストラリア外務貿易省（DFAT）「Pakistan country brief」",
+            "URL": "https://www.dfat.gov.au/geo/pakistan/pakistan-country-brief"
+          },
+          {
+            "名前": "DFAT「Documents on Australian Foreign Policy 第24巻 263号」（1953年10月10日）",
+            "URL": "https://www.dfat.gov.au/about-us/publications/historical-documents/Pages/volume-24/263-Paper-by-Department-of-External-Affairs"
+          },
+          {
+            "名前": "国連条約集 第444巻「Indus Basin Development Fund Agreement」（1960年9月19日、PDF）",
+            "URL": "https://treaties.un.org/doc/Publication/UNTS/Volume%20444/volume-444-I-6371-English.pdf"
+          },
+          {
+            "名前": "オーストラリア首相府の記録「Address at luncheon for the President of the Islamic Republic of Pakistan」（2005年6月15日）",
+            "URL": "https://pmtranscripts.pmc.gov.au/node/29267"
+          },
+          {
+            "名前": "Arab News「Howard Pledges More Quake Aid」（2005年11月24日）",
+            "URL": "https://www.arabnews.com/node/276404"
+          },
+          {
+            "名前": "オーストラリア空軍「Operation Pakistan Assist II」",
+            "URL": "https://www.airforce.gov.au/about-us/history/our-journey/operation-pakistan-assist-ii"
+          },
+          {
+            "名前": "DFAT「Pakistan Monsoon Floods: Overview of Australia's Assistance」（2011年2月、PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/pakistan-factsheet-floods-2011.pdf"
+          },
+          {
+            "名前": "SBS News「Rudd tours flood-stricken Pakistan」（2010年9月17日）",
+            "URL": "https://www.sbs.com.au/news/article/rudd-tours-flood-stricken-pakistan/veis1v22a"
+          },
+          {
+            "名前": "オーストラリア外相「Joint press conference with Sartaj Aziz, National Security & Foreign Affairs Adviser to the Prime Minister of Pakistan」（2015年5月6日）",
+            "URL": "https://www.foreignminister.gov.au/minister/julie-bishop/transcript-eoe/joint-press-conference-sartaj-aziz-national-security-foreign-affairs-adviser-prime-minister-pakistan"
+          },
+          {
+            "名前": "ICC「Australia confirm first tour of Pakistan in 24 years」（2022年）",
+            "URL": "https://www.icc-cricket.com/news/australia-confirm-first-tour-of-pakistan-in-24-years"
+          },
+          {
+            "名前": "パキスタン外務省「Pakistan-Australia Senior Official Talks and Trade Talks」（2023年3月17日）",
+            "URL": "https://mofa.gov.pk/press-releases/pakistan-australia-senior-official-talks-and-trade-talks"
+          },
+          {
+            "名前": "オーストラリア外務省の閣僚発表「Additional humanitarian assistance in response to Pakistan floods」（2022年9月18日）",
+            "URL": "https://ministers.dfat.gov.au/minister/pat-conroy/media-release/additional-humanitarian-assistance-response-pakistan-floods"
+          },
+          {
+            "名前": "パキスタン商工会議所連合会（FPCCI）「Australia」国別の貿易資料（PDF）",
+            "URL": "https://fpcci.org.pk/wp-content/uploads/2021/06/AUSTRALIA.pdf"
+          },
+          {
+            "名前": "米国農務省「Pakistan: Cotton and Products Annual」（2023/24年度）",
+            "URL": "https://www.fas.usda.gov/data/pakistan-cotton-and-products-annual-7"
+          },
+          {
+            "名前": "オーストラリア国際農業研究センター（ACIAR）「Annual Operational Plan 2022–23 Pakistan」（PDF）",
+            "URL": "https://www.aciar.gov.au/sites/default/files/2022-11/ACIAR_AOP-2022-23_05-3-4_Pakistan.pdf"
+          },
+          {
+            "名前": "Dawn「Imports of pulses hit record $946m」（2023年8月5日）",
+            "URL": "https://dawn.com/news/1768430"
+          },
+          {
+            "名前": "Profit「The GMO oilseed saga comes to a close」（2023年10月15日）",
+            "URL": "https://profit.pakistantoday.com.pk/2023/10/15/the-gmo-oilseed-saga-comes-to-a-close"
+          },
+          {
+            "名前": "オーストラリア資源相「Resources and energy exports power path to net zero」（2023年）",
+            "URL": "https://www.minister.industry.gov.au/ministers/king/media-releases/resources-and-energy-exports-power-path-net-zero"
+          },
+          {
+            "名前": "Dawn「Cold winter on the cards as govt fails to secure gas」（2023年6月21日）",
+            "URL": "https://dawn.com/news/1760904"
+          },
+          {
+            "名前": "Business Recorder（ロイター配信）「Govt plans to quadruple coal-fired power」（2023年2月15日）",
+            "URL": "https://www.brecorder.com/news/40226374/govt-plans-to-quadruple-coal-fired-power"
+          },
+          {
+            "名前": "Dawn「Pakistan, Australian firm ink gas deal」（2005年11月23日）",
+            "URL": "https://www.dawn.com/news/166684/pakistan-australian-firm-ink-gas-deal"
+          },
+          {
+            "名前": "Express Tribune「Divestment: BHP agrees to sell gas business」（2015年2月16日）",
+            "URL": "https://tribune.com.pk/story/839430/divestment-bhp-agrees-to-sell-gas-business?amp=1"
+          },
+          {
+            "名前": "（参考の数字）DFAT「Pakistan – fact sheet」（PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/pakistan-cef.pdf"
+          },
+          {
+            "名前": "DFAT「Pakistan Aid Program Performance Report 2018–19」（PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/pakistan-appr-2018-19.pdf"
+          },
+          {
+            "名前": "CSIRO「Supporting sustainable and productive water use in Pakistan」",
+            "URL": "https://www.csiro.au/en/research/natural-environment/water/international-water-work/pakistan"
+          },
+          {
+            "名前": "CSIRO「Better tools for irrigation water allocation and distributions in Pakistan」（2017年12月11日）",
+            "URL": "https://research.csiro.au/sdip/better-tools-irrigation-water-allocation-distributions-pakistan"
+          },
+          {
+            "名前": "ACIAR「Supporting Inter-Provincial Water Allocation Decision Making in Pakistan」最終報告（2023年10月9日、PDF）",
+            "URL": "https://www.aciar.gov.au/sites/default/files/2023-10/wac-2021-103-final-report.pdf"
+          },
+          {
+            "名前": "ACIAR「Annual Operational Plan 2023–24 South Asia region」（PDF）",
+            "URL": "https://www.aciar.gov.au/sites/default/files/2024-02/Sth-Asia_region_AOP2023-24.pdf"
+          },
+          {
+            "名前": "DFAT「Evaluation of the Sustainable Development Investment Portfolio Phase 2」（PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/sustainable-development-investment-portfolio-phase-2-evaluation.pdf"
+          },
+          {
+            "名前": "国際持続可能開発研究所（IISD）「Tribunal finds Pakistan breached FET, expropriation and non-impairment obligations in the context of a mining joint venture with Australian investor Tethyan Copper Company」（2019年12月17日）",
+            "URL": "https://www.iisd.org/itn/en/2019/12/17/tribunal-finds-pakistan-breached-fet-expropriation-non-impairment-obligations-mining-joint-venture-with-australian-investor-tethyan-copper-company-tethyan-copper-company-v-pakistan-icsid-arb-12-1/"
+          },
+          {
+            "名前": "バリック社「Massive Reko Diq Project Gets All Clear, Barrick Starts Updating Plans」（2022年12月15日）",
+            "URL": "https://www.barrick.com/English/news/news-details/2022/massive-reko-diq-project-gets-all-clear-barrick-starts-updating-plans/default.aspx"
+          },
+          {
+            "名前": "Dawn「$900m okayed for Chilean firm to exit Reko Diq」（2022年12月12日）",
+            "URL": "https://www.dawn.com/news/1725908/900m-okayed-for-chilean-firm-to-exit-reko-diq"
+          },
+          {
+            "名前": "SBS「'A backwards step' - Why has Australia cut bilateral aid to Pakistan?」（2019年12月12日）",
+            "URL": "https://www.sbs.com.au/language/english/a-backwards-step-why-has-australia-cut-bilateral-aid-to-pakistan"
+          },
+          {
+            "名前": "DFAT「2021-22 Pakistan Development Program Progress Report」（PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/2021-22-pakistan-development-program-progress-report.pdf"
+          },
+          {
+            "名前": "（参考の数字）オーストラリア教育省「International students who have studied in Australia on student visas between 2005 and 2023 by nationality」",
+            "URL": "https://education.gov.au/download/14794/international-students-studying-australia-2005-2023/36972/international-students-studying-australia-2002-2022/pdf"
+          },
+          {
+            "名前": "オーストラリア内務省「Country profile – Pakistan」",
+            "URL": "https://www.homeaffairs.gov.au/research-and-statistics/statistics/country-profiles/profiles/pakistan"
+          },
+          {
+            "名前": "オーストラリア統計局「2021 Census: People in Australia who were born in Pakistan」",
+            "URL": "https://www.abs.gov.au/census/find-census-data/quickstats/2021/7106_AUS"
+          },
+          {
+            "名前": "SBS Urdu「SBS's radiothon connected Australians to flood affected Pakistanis」（2022年9月30日）",
+            "URL": "https://www.sbs.com.au/language/urdu/en/article/sbs-radiothon-brought-communties-together/ah0bu38cs"
+          },
+          {
+            "名前": "SBS News「Calls for Australia to increase aid to Pakistan flood disaster as reparations question tabled」（2022年9月6日）",
+            "URL": "https://www.sbs.com.au/news/article/calls-for-australia-to-increase-aid-to-pakistan-flood-disaster-as-reparations-question-tabled/mvxj0l0y7"
+          },
+          {
+            "名前": "Business Recorder「Flood response: Australia to give A$5m aid for life-saving nutrition support」（2023年4月5日）",
+            "URL": "https://www.brecorder.com/news/40235501"
+          },
+          {
+            "名前": "DFAT（Australia Awards Global Tracer Facility）「Case Study in Pakistan in governance and leadership」（2019年6月、PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/australia-awards-global-tracer-facility-pakistan-alumni-case-study.pdf"
+          },
+          {
+            "名前": "DFAT「Regional Humanitarian Strategy: Afghanistan and Pakistan 2021–24」（PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/regional-humanitarian-strategy-afghanistan-pakistan-2021-2024.pdf"
+          },
+          {
+            "名前": "国連難民高等弁務官事務所「Pakistan-Afghanistan Returns Emergency Response Update #7」（2023年12月、PDF）",
+            "URL": "https://www.unhcr.org/sites/default/files/2023-12/UNHCR%20Pakistan-Afghanistan%20Returns%20Emergency%20Response%20Update%20%237.pdf"
+          },
+          {
+            "名前": "オーストラリア上院の議事録（OpenAustralia）「Questions without Notice: Pakistan: Floods」（2022年9月5日）",
+            "URL": "https://www.openaustralia.org.au/senate/?id=2022-09-05.56.1"
+          },
+          {
+            "名前": "Al Jazeera「Pakistan wants undocumented migrants to leave by November 1 or get deported」（2023年10月3日）",
+            "URL": "https://www.aljazeera.com/news/2023/10/3/pakistan-wants-undocumented-migrants-to-leave-by-november-1-or-get-deported"
+          },
+          {
+            "名前": "ネパール外務省「Nepal and SAARC」",
+            "URL": "https://www.mofa.gov.np/pages/nepal-and-saarc-5/"
+          },
+          {
+            "名前": "Dawn「Transmission constraints leave Thar plants underutilised」（2023年2月24日）",
+            "URL": "https://www.dawn.com/news/1738824"
+          },
+          {
+            "名前": "Dawn「'Desert to see economic boom': PM Shehbaz inaugurates 1,650MW coal-fired power plants in Thar」（2023年3月22日）",
+            "URL": "https://www.dawn.com/news/1743580"
+          },
+          {
+            "名前": "パキスタン民間電力・インフラ庁（PPIB）「CPEC Projects」",
+            "URL": "https://ppib.gov.pk/cpec.html"
+          },
+          {
+            "名前": "Express Tribune「Beijing asks for $1.5b payment」（2023年3月15日）",
+            "URL": "https://tribune.com.pk/story/2406105/entertainment"
+          },
+          {
+            "名前": "Dawn「'Mountain' of silt cuts Tarbela's capacity by 40pc」（2022年12月20日）",
+            "URL": "https://www.dawn.com/news/1727296/mountain-of-silt-cuts-tarbelas-capacity-by-40pc"
+          },
+          {
+            "名前": "アジアインフラ投資銀行（AIIB）「Project Implementation Monitoring Report (#19): Tarbela 5 Hydropower Extension」（2022年11月〜2023年4月の報告、PDF）",
+            "URL": "https://www.aiib.org/en/projects/details/2023/_download/pakistan/AIIB-PIMR_SBF_Pakistan_P000005_Tarbela-5-Hydropower-Extension_No19_May_2023_Public-Version.pdf"
+          },
+          {
+            "名前": "国連開発計画（UNDP）「GLOF-II Project Brief」（2022年12月、PDF）",
+            "URL": "https://www.undp.org/sites/g/files/zskgke326/files/2023-04/GLOF%20II%20Project%20%28Dec%202022%29_Project%20Brief_2023.pdf"
+          },
+          {
+            "名前": "Dialogue Earth「Timely warnings avert loss of life from surging glacier in Pakistan」（2022年6月10日）",
+            "URL": "https://dialogue.earth/en/climate/timely-warnings-avert-loss-of-life-shishper-glacier-pakistan/"
+          },
+          {
+            "名前": "Arab News（ロイター配信）「Pakistan's generators produced more power than required to cause countrywide system collapse — inquiry report」（2023年1月26日）",
+            "URL": "https://www.arabnews.pk/node/2239571/pakistan"
+          },
+          {
+            "名前": "Dawn「Import of solar equipment halves on LC curbs」（2023年7月8日）",
+            "URL": "https://www.dawn.com/news/1763578"
+          },
+          {
+            "名前": "Business Recorder「Coal mines, power plants polluting Thar's groundwater: study」（2022年10月27日）",
+            "URL": "https://www.brecorder.com/news/amp/40205396"
+          },
+          {
+            "名前": "Dialogue Earth「China to stop building new coal power projects overseas」（2021年9月22日）",
+            "URL": "https://dialogue.earth/en/energy/china-to-stop-building-new-coal-power-projects-overseas/"
+          },
+          {
+            "名前": "The Nation「SEPA, SECMC reject Thar Coal poisoning water report」（2023年5月14日）",
+            "URL": "https://www.nation.com.pk/14-May-2023/sepa-secmc-reject-thar-coal-poisoning-water-report"
+          },
+          {
+            "名前": "ProPakistani「Govt Won't Relocate 300MW Gwadar Power Plant to Thar」（2023年2月22日）",
+            "URL": "https://propakistani.pk/2023/02/22/govt-wont-relocate-300mw-gwadar-power-plant-to-thar/amp/"
+          },
+          {
+            "名前": "Dawn「The cost of toxic coal mining in Thar」（2023年10月2日）",
+            "URL": "https://www.dawn.com/news/1778887/the-cost-of-toxic-coal-mining-in-thar"
+          },
+          {
+            "名前": "Dawn「Kakar inducts two dozen into cabinet」（2023年8月18日）",
+            "URL": "https://www.dawn.com/news/1770754/kakar-inducts-two-dozen-into-cabinet"
+          },
+          {
+            "名前": "Dawn「ECP agrees to hold elections on Feb 8」（2023年11月3日）",
+            "URL": "https://www.dawn.com/news/1786006/ecp-agrees-to-hold-elections-on-feb-8"
+          },
+          {
+            "名前": "Dawn「Election Act amended to grant additional powers to interim set-up」（2023年7月26日）",
+            "URL": "https://www.dawn.com/news/1766930"
+          },
+          {
+            "名前": "ジンナー研究所（レーマン氏の寄稿）「Pakistan's Climate Journey in 16 Months」（2023年8月15日）",
+            "URL": "https://jinnah-institute.org/?p=8176"
+          },
+          {
+            "名前": "パキスタン財務省「1st Biannual Monitoring on the Implementation of NFC Award, July–December 2022」（PDF）",
+            "URL": "https://finance.gov.pk/nfc/1st_biannual_nfc_july_dec_2022.pdf"
+          },
+          {
+            "名前": "APP通信「Govt earmarks over Rs4bln for Climate Change Division」（2023年6月9日）",
+            "URL": "https://www.app.com.pk/?p=643744"
+          },
+          {
+            "名前": "IMF「IMF Executive Board Approves US$3 billion Stand-By Arrangement for Pakistan」（2023年7月12日）",
+            "URL": "https://www.imf.org/en/News/Articles/2023/07/12/pr23261-pakistan-imf-exec-board-approves-us3bil-sba"
+          },
+          {
+            "名前": "Business Recorder「Pakistan's power sector circular debt swells to Rs2.31tr in FY23」（2023年9月19日）",
+            "URL": "https://www.brecorder.com/news/40263993"
+          },
+          {
+            "名前": "Al Jazeera「Pakistan traders hold nationwide shutdown over electricity bills, inflation」（2023年9月2日）",
+            "URL": "https://www.aljazeera.com/news/2023/9/2/pakistan-traders-hold-nationwide-shutdown-over-electricity-bills-inflation"
+          },
+          {
+            "名前": "International IDEA「Leghari v Federation of Pakistan (Lahore High Court, 2015)」",
+            "URL": "https://www.idea.int/climate-rulings-implementation-tracker/leghari-v-federation-pakistan-lahore-high-court-2015"
+          },
+          {
+            "名前": "国際自然保護連合（IUCN）「The D.G. Khan Cement Case: Pakistan Judiciary Again Leads the Way」（2021年4月23日）",
+            "URL": "https://www.iucn.org/news/world-commission-environmental-law/202104/dg-khan-cement-case-pakistan-judiciary-again-leads-way"
+          },
+          {
+            "名前": "Ipsos「Pakistan Floods 2022: Perceptions and Response」（2022年9月22日、PDF）",
+            "URL": "https://www.ipsos.com/sites/default/files/ct/news/documents/2022-09/Pakistan%20Floods%202022%20-%20Ipsos%20nationwide%20survey-22Sep22.pdf"
+          },
+          {
+            "名前": "Dawn「Govt tenure comes to end as President Alvi signs off on NA dissolution」（2023年8月9日）",
+            "URL": "https://www.dawn.com/news/1769231/govt-tenure-comes-to-end-as-president-alvi-signs-off-on-na-dissolution"
+          },
+          {
+            "名前": "The News「Govt wins over allies, confers more powers on caretaker setup」（2023年7月27日）",
+            "URL": "https://thenews.com.pk/print/1094468-caretaker-not-empowered-to-make-new-accords"
+          },
+          {
+            "名前": "気候訴訟データベース（Climate Case Chart）「D.G. Khan Cement Company v. Government of Punjab」（2021年4月15日の判決）",
+            "URL": "https://www.climatecasechart.com/document/d-g-khan-cement-company-v-government-of-punjab_38a8"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      },
+      {
+        "id": "p-pakistan-b",
+        "国": "pakistan",
+        "短い題": "後半（項目7〜12）",
+        "タイトル": "パキスタンと組むには：後半（項目7〜12）",
+        "項目": [
+          "7. 51℃の町、流された橋、約205万戸の家：2022年にパキスタンで続いた3つの災害",
+          "8. 約束は97億ドル、8か月で届いたのは14.8億ドル：パキスタンに入る気候のお金",
+          "9. 基金をまとめた議長国から、誓約の名簿まで：国際舞台のパキスタン",
+          "10. 石炭を閉じる値段まで書いてある計画書：論点①はパキスタンの「条件つき」から入る",
+          "11. 「枠」の外に立つ3,300万人：論点②でいちばんずれる国と、橋のかけ方",
+          "12. 「もう一度、洪水の話から始めますか」：パキスタンの席での話し方と想定問答"
+        ],
+        "動画ファイル": "videos/p-pakistan-b.mp4",
+        "サムネイル": "videos/posters/p-pakistan-b.jpg",
+        "外部URL": "",
+        "長さ": "8分24秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:24 7 51℃の町、流された橋、約205万戸の家",
+          "1:43 8 約束97億ドル、届いたのは14.8億ドル",
+          "2:53 9 基金をまとめた議長国から、誓約の名簿まで",
+          "4:05 10 石炭を閉じる値段まで書いてある計画書",
+          "5:16 11 「枠」の外に立つ3,300万人",
+          "6:34 12 「もう一度、洪水の話から始めますか」",
+          "7:45 まとめ",
+          "8:04 会議での注意",
+          "8:16 出典"
+        ],
+        "出典": [
+          {
+            "名前": "パキスタン政府・ADB・EU・UNDP・世界銀行「Pakistan Floods 2022: Post-Disaster Needs Assessment」（2022年10月）",
+            "URL": "https://global-prod.acquia.undp.org/sites/g/files/zskgke326/files/2022-12/Pakistan%20PDNA%20Main%20Report%20-%20Final.pdf"
+          },
+          {
+            "名前": "Inside Climate News「ジャコババードの暑さと健康」（2022年6月20日）",
+            "URL": "https://insideclimatenews.org/news/20062022/jacobabad-pakistan-heat-health/"
+          },
+          {
+            "名前": "Amnesty International「パキスタンの暑さと健康の報告書（ASA 33/6823/2023）」（2023年6月）",
+            "URL": "https://amnesty.org/en/wp-content/uploads/2023/06/ASA3368232023ENGLISH.pdf"
+          },
+          {
+            "名前": "Dialogue Earth「Timely warnings avert loss of life at Shishper glacier」（2022年6月10日）",
+            "URL": "https://dialogue.earth/en/climate/timely-warnings-avert-loss-of-life-shishper-glacier-pakistan/"
+          },
+          {
+            "名前": "UNDP「GLOF-II Project Brief」（2022年12月）",
+            "URL": "https://www.undp.org/sites/g/files/zskgke326/files/2023-04/GLOF%20II%20Project%20%28Dec%202022%29_Project%20Brief_2023.pdf"
+          },
+          {
+            "名前": "Al Jazeera「Thick smog shuts down Pakistan's Lahore, sickens tens of thousands」（2023年11月9日）",
+            "URL": "https://www.aljazeera.com/news/2023/11/9/thick-smog-shuts-down-pakistans-lahore-sickens-tens-of-thousands"
+          },
+          {
+            "名前": "Dawn「Climate change likely made Pakistan's extreme rainfall more intense: study」（2022年9月）",
+            "URL": "https://www.dawn.com/news/1710415"
+          },
+          {
+            "名前": "オーストラリア気象局「Annual Climate Statement 2022」",
+            "URL": "https://www.bom.gov.au/climate/current/annual/aus/2022/"
+          },
+          {
+            "名前": "オーストラリア外相「Additional humanitarian assistance in response to Pakistan floods」（2022年9月18日）",
+            "URL": "https://www.foreignminister.gov.au/minister/penny-wong/media-release/additional-humanitarian-assistance-response-pakistan-floods"
+          },
+          {
+            "名前": "Business Recorder「Flood response: Australia to give A$5m aid for life-saving nutrition support」（2023年4月5日）",
+            "URL": "https://www.brecorder.com/news/40235501"
+          },
+          {
+            "名前": "IMF「IMF Executive Board Approves US$3 billion Stand-By Arrangement for Pakistan」（2023年7月12日）",
+            "URL": "https://www.imf.org/en/news/articles/2023/07/12/pr23261-pakistan-imf-exec-board-approves-us3bil-sba"
+          },
+          {
+            "名前": "Dawn「Almost 90pc of Geneva pledges are project loans, Dar reveals」（2023年1月11日）",
+            "URL": "https://www.dawn.com/news/1731101/almost-90pc-of-geneva-pledges-are-project-loans-dar-reveals"
+          },
+          {
+            "名前": "Geo News「Geneva flood pledges: Pakistan receives only $1.48bn of $10.9bn」（2023年9月20日）",
+            "URL": "https://www.geo.tv/latest/510750-geneva-flood-pledges-pakistan-receives-only-148bn-of-109bn"
+          },
+          {
+            "名前": "国連人道問題調整事務所「Pakistan: 2022 Monsoon Floods Situation Report No. 16」（2023年5月8日）",
+            "URL": "https://reliefweb.int/report/pakistan/pakistan-2022-monsoon-floods-situation-report-no-16-8-may-2023"
+          },
+          {
+            "名前": "緑の気候基金「FP018 Scaling-up of GLOF risk reduction in Northern Pakistan」",
+            "URL": "https://www.greenclimate.fund/projects/fp018"
+          },
+          {
+            "名前": "パキスタン政府「Updated Nationally Determined Contributions 2021」（2021年10月）",
+            "URL": "https://unfccc.int/sites/default/files/NDC/2022-06/Pakistan%20Updated%20NDC%202021.pdf"
+          },
+          {
+            "名前": "緑の気候基金「FP207 Recharge Pakistan」",
+            "URL": "https://www.greenclimate.fund/project/fp207"
+          },
+          {
+            "名前": "Dawn「Pakistan among seven states to get climate disaster funding」（2022年11月15日）",
+            "URL": "https://www.dawn.com/news/1721042"
+          },
+          {
+            "名前": "V20「Ministerial Dialogue XI Communiqué」（2023年10月15日）",
+            "URL": "https://www.v-20.org/wp-content/uploads/2023/09/V20-Ministerial-Dialogue-XI-Communique_Adopted-on-15-October-2023.pdf"
+          },
+          {
+            "名前": "UNFCCC「List of UNFCCC negotiating groups」（日付の記載なし）",
+            "URL": "https://unfccc.int/sites/default/files/resource/list_of_unfccc_negotiating_groups_april_web_version.pdf"
+          },
+          {
+            "名前": "V20「Ministerial Communiqué」（2022年10月16日）",
+            "URL": "https://www.v-20.org/wp-content/uploads/2022/10/V20-Ministerial-Communique_16-October-2022-adopted-1.pdf"
+          },
+          {
+            "名前": "UNFCCC「Membership - Transitional Committee」（2023年11月3日時点）",
+            "URL": "https://unfccc.int/ar/node/624646"
+          },
+          {
+            "名前": "Dawn「PM Kakar demands urgent execution of $100bn commitments for climate change finance」（2023年12月2日）",
+            "URL": "https://www.dawn.com/news/1794493"
+          },
+          {
+            "名前": "パキスタン気候変動・環境調整省「COP 28 Post Visit Report」",
+            "URL": "https://www.mocc.gov.pk/SiteImage/Misc/files/COP%2028%20Post%20Visit%20Report.pdf"
+          },
+          {
+            "名前": "COP28「冷房の誓約」参加国の名簿",
+            "URL": "https://www.cop28.com/en/global-cooling-pledge-for-cop28"
+          },
+          {
+            "名前": "COP28「気候・救援・復興・平和の宣言」参加国の名簿",
+            "URL": "https://www.cop28.com/en/cop28-declaration-on-climate-relief-recovery-and-peace"
+          },
+          {
+            "名前": "英政府「World leaders launch Forests and Climate Leaders' Partnership at COP27」（2022年11月7日）",
+            "URL": "https://www.gov.uk/government/news/world-leaders-launch-forests-and-climate-leaders-partnership-at-cop27"
+          },
+          {
+            "名前": "COP28「再エネ・省エネの誓約」参加国の名簿",
+            "URL": "https://www.cop28.com/en/global-renewables-and-energy-efficiency-pledge"
+          },
+          {
+            "名前": "COP28「農業・食料の宣言」参加国の名簿",
+            "URL": "https://www.cop28.com/en/food-and-agriculture"
+          },
+          {
+            "名前": "COP28「気候と健康の宣言」（2023年12月1日時点の名簿）",
+            "URL": "https://heathealth.info/wp-content/uploads/cop28-uae-climate-and-health-declaration.pdf"
+          },
+          {
+            "名前": "CHAMP 参加国の名簿",
+            "URL": "https://cities-and-regions.org/wp-content/uploads/champ-info-pack-endorsers.pdf"
+          },
+          {
+            "名前": "Global Methane Pledge 参加国の名簿  ／豪ボーエン大臣「Australia joins Global Methane Pledge」（2022年10月）",
+            "URL": "https://www.globalmethanepledge.org/"
+          },
+          {
+            "名前": "Radio Pakistan「Pakistan joins global pledge to cut methane emissions」（2021年10月12日）",
+            "URL": "https://www.radio.gov.pk/12-10-2021/pakistan-joins-global-pledge-to-cut-methane-emissions"
+          },
+          {
+            "名前": "COP28議長国の発表（Zawya掲載）「COP28 launches partnership to support women's economic empowerment and ensure a gender-responsive just transition」（2023年12月）",
+            "URL": "https://zawya.com/en/press-release/events-and-conferences/cop28-launches-partnership-to-support-womens-economic-empowerment-and-ensure-a-gender-responsive-just-transition-at-cop28-gender-equality-day-ubfdrp5g"
+          },
+          {
+            "名前": "Reuters（Dawn掲載）「Pakistan plans to quadruple domestic coal-fired power, move away from gas」（2023年2月14日）",
+            "URL": "https://www.dawn.com/news/1737099"
+          },
+          {
+            "名前": "Carbon Brief「Q&A: The fight over the 'loss and damage' fund for climate change」（2023年11月）",
+            "URL": "https://www.carbonbrief.org/qa-the-fight-over-the-loss-and-damage-fund-for-climate-change/"
+          },
+          {
+            "名前": "パキスタン外務省「Remarks by the Foreign Minister: Ministerial Consultations on Funding Arrangements for Responding to Loss and Damage」（2023年9月22日）",
+            "URL": "https://mofa.gov.pk/press-releases/remarks-by-the-foreign-minister-ministerial-consultations-on-funding-arrangements-for-responding-to-loss-and-damage"
+          },
+          {
+            "名前": "UNFCCC「Pakistan's Submission to TC-4」（2023年9月10日）",
+            "URL": "https://unfccc.int/sites/default/files/resource/Pakistan%27s%20Submission%20to%20TC-4.pdf"
+          },
+          {
+            "名前": "UNFCCC「移行委員会の報告と勧告（FCCC/CP/2023/9）」（2023年11月）",
+            "URL": "https://unfccc.int/sites/default/files/resource/cp2023_09_cma2023_09.pdf"
+          },
+          {
+            "名前": "Dawn「Elusive climate justice」（2023年11月9日）",
+            "URL": "https://www.dawn.com/news/1787729"
+          },
+          {
+            "名前": "Dawn「Warner, Marsh fireworks as Australia outclass Pakistan by 62 runs」（2023年10月20日）",
+            "URL": "https://www.dawn.com/news/1782334"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      }
+    ],
+    "nigeria": [
+      {
+        "id": "p-nigeria-a",
+        "国": "nigeria",
+        "短い題": "前半（項目1〜6）",
+        "タイトル": "ナイジェリアと組むには：前半（項目1〜6）",
+        "項目": [
+          "1. 首脳どうしは会ってきたのに、気候は言葉だけ：豪州とナイジェリアの歩み",
+          "2. 豪州が買う側になる貿易：原油、LNGの同業者、足りない国内のガス",
+          "3. 協定ではなく、虫に強い豆と村の太陽光：動いた協力と、これからの協力",
+          "4. 海を渡る留学生と、気候の名前がない援助：人のつながりと地域の輪",
+          "5. 町じゅうの発電機と、消えない炎：ナイジェリアのエネルギーの現場",
+          "6. 大統領、組合、36の州、そして法廷：ナイジェリアの国内で動く力"
+        ],
+        "動画ファイル": "videos/p-nigeria-a.mp4",
+        "サムネイル": "videos/posters/p-nigeria-a.jpg",
+        "外部URL": "",
+        "長さ": "8分20秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:27 1 首脳は会ってきたのに、気候は言葉だけ",
+          "1:35 2 豪州が買う側になる貿易",
+          "2:49 3 虫に強い豆と村の太陽光",
+          "3:59 4 留学生と、気候の名前がない援助",
+          "5:06 5 町じゅうの発電機と、消えない炎",
+          "6:15 6 大統領、組合、36の州、法廷",
+          "7:35 まとめ",
+          "7:57 会議での注意",
+          "8:11 出典"
+        ],
+        "出典": [
+          {
+            "名前": "Vanguard「豪高等弁務官ポール・レーマンへの取材」（2016年11月）",
+            "URL": "https://www.vanguardngr.com/2016/11/meet-boss-nigeria-australia-many-things-common/amp/"
+          },
+          {
+            "名前": "オーストラリア外相「High Commissioner to the Federal Republic of Nigeria」（2023年11月12日）",
+            "URL": "https://www.foreignminister.gov.au/minister/penny-wong/media-release/high-commissioner-federal-republic-nigeria"
+          },
+          {
+            "名前": "オーストラリア首相の記録「メンジーズ首相の声明」（1966年1月6日）",
+            "URL": "https://pmtranscripts.pmc.gov.au/node/11933"
+          },
+          {
+            "名前": "Commonwealth Oral Histories「Seven Wise Men」（賢人グループの名簿）",
+            "URL": "https://commonwealthoralhistories.org/explandict/seven-wise-men/"
+          },
+          {
+            "名前": "The Christian Science Monitor「Commonwealth report urges broad S. Africa sanctions」（1986年6月13日）",
+            "URL": "https://www.csmonitor.com//1986/0613/ocom-f1.html"
+          },
+          {
+            "名前": "UPI「Commonwealth suspends Nigeria」（1995年11月11日）",
+            "URL": "https://www.upi.com/Archives/1995/11/11/Commonwealth-suspends-Nigeria/4384816066000/"
+          },
+          {
+            "名前": "オーストラリア首相の記録「キーティング首相の取材対応、クイーンズタウン」（1995年11月12日）",
+            "URL": "https://pmtranscripts.pmc.gov.au/node/20550"
+          },
+          {
+            "名前": "南アフリカ外務省掲載「Commonwealth Marlborough House Statement」（2002年3月19日）",
+            "URL": "https://dirco1.azurewebsites.net/docs/2002/zimb0319a.htm"
+          },
+          {
+            "名前": "オーストラリア首相の記録「ハワード首相の記者会見、アブジャ」（2003年12月4日）",
+            "URL": "https://pmtranscripts.pmc.gov.au/node/28505"
+          },
+          {
+            "名前": "イギリス議会議事録「Commonwealth Heads of Government Meeting」（2003年12月9日）",
+            "URL": "https://api.parliament.uk/historic-hansard/commons/2003/dec/09/commonwealth-heads-of-government-meeting"
+          },
+          {
+            "名前": "オーストラリア首相の記録「ハワード首相の記者会見、アブジャ」（2003年12月8日）",
+            "URL": "https://pmtranscripts.pmc.gov.au/node/28510"
+          },
+          {
+            "名前": "オーストラリア高等弁務官事務所（アブジャ）「首相特使の訪問」（2012年4月15〜17日、PDF）",
+            "URL": "https://nigeria.embassy.gov.au/files/aaja/Prime%20Minister%20Special%20Envoy%20Hewitt%20Visit%20to%20Nigeria%2015-17%20April%202012.pdf"
+          },
+          {
+            "名前": "Vanguard「Jonathan raises Nigeria's mining profile」（2011年11月1日）",
+            "URL": "https://www.vanguardngr.com/2011/11/jonathan-raises-nigeria%E2%80%99s-mining-profile/amp/"
+          },
+          {
+            "名前": "オーストラリア高等弁務官事務所（アブジャ）「Aussie News 第5号」（2013年2月、PDF）",
+            "URL": "https://nigeria.embassy.gov.au/files/aaja/Aussie%20News%20Issue%205_February%202013%20FINAL%20small.pdf"
+          },
+          {
+            "名前": "Daily Trust「Nigeria, Australia partner on mining, others」（2020年2月11日）",
+            "URL": "https://dailytrust.com/nigeria-australia-partner-on-mining-others"
+          },
+          {
+            "名前": "DFAT「Address to the Africa Down Under Conference 2023」（2023年9月8日）",
+            "URL": "https://ministers.dfat.gov.au/minister/tim-watts/speech/address-africa-down-under-conference-2023"
+          },
+          {
+            "名前": "PRNigeria「Nigeria, Australia partner on climate change, environmental problems」（2020年6月23日）",
+            "URL": "https://prnigeria.com/2020/06/23/nigeria-australia-climate-environmental"
+          },
+          {
+            "名前": "OEC「Australia–Nigeria」（2022年の物の貿易）",
+            "URL": "https://oec.world/profile/bilateral-country/aus/partner/nga"
+          },
+          {
+            "名前": "DFAT「Australia's goods and services by top 25 imports 2023」（2022年の値もある、PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/australias-goods-and-services-by-top-25-imports-2023.pdf"
+          },
+          {
+            "名前": "（参考の数字）DFAT「Nigeria – fact sheet」（PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/ngra-cef.pdf"
+          },
+          {
+            "名前": "Nairametrics「Nigeria emerges seventh global LNG exporter in 2022」（2023年7月13日）",
+            "URL": "https://nairametrics.com/2023/07/13/nigeria-emerges-seventh-global-lng-exporter-in-2022/"
+          },
+          {
+            "名前": "Nairametrics「NLNG force majeure still active after a year」（2023年11月8日）",
+            "URL": "https://nairametrics.com/2023/11/08/nlng-force-majeure-still-active-after-a-year/"
+          },
+          {
+            "名前": "Nairametrics「NLNG Train 7 has reached 52% completion」（2023年11月7日）",
+            "URL": "https://nairametrics.com/2023/11/07/nlng-train-7-has-reached-52-completion-philip-mshelbila/"
+          },
+          {
+            "名前": "Nairametrics「NLNG delivered only 40% of Nigeria's LPG demand in 2022」（2023年1月1日）",
+            "URL": "https://nairametrics.com/2023/01/01/nlng-delivered-only-40-of-nigerias-lpg-demand-in-2022/"
+          },
+          {
+            "名前": "Nairametrics「FG reduces price of gas to power from $2.50 to $2.18」（2021年7月30日）",
+            "URL": "https://nairametrics.com/2021/07/30/fg-reduces-price-of-gas-to-power-from-2-50-to-2-18/"
+          },
+          {
+            "名前": "オーストラリア財務相「Finalised Gas Code delivers for Australians」（2023年7月10日）",
+            "URL": "https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/finalised-gas-code-delivers-australians"
+          },
+          {
+            "名前": "カーボン・トラッカー「Petrostates set to lose $8 trillion」（2023年12月1日）",
+            "URL": "https://carbontracker.org/petrostates-set-to-lose-8-trillion-on-demand-hit-to-oil-and-gas-revenues/"
+          },
+          {
+            "名前": "ThisDay「Nigeria Tops List of Vulnerable PetroStates」（2023年12月5日）",
+            "URL": "https://thisdaylive.com/index.php/2023/12/05/nigeria-tops-list-of-vulnerable-petrostates-as-energy-transition-threatens-to-wipe-out-8tn-revenues-by-2040"
+          },
+          {
+            "名前": "世界銀行「Nigeria Development Update」（2023年6月の発表資料、PDF）",
+            "URL": "https://thedocs.worldbank.org/en/doc/caacf9757c30c98d6145df40b64d378b-0360012023/original/Nigeria-Development-Update-2023-Presentation.pdf"
+          },
+          {
+            "名前": "InDaily「Nigerian steel project moves head office to Adelaide」（2020年4月16日）",
+            "URL": "https://www.indailysa.com.au/news/archive/2020/04/16/nigerian-steel-project-moves-head-office-to-adelaide"
+          },
+          {
+            "名前": "Mining Weekly「Kogi raises $5m for Nigeria iron project」（2022年3月30日）",
+            "URL": "https://www.miningweekly.com/article/kogi-raises-5m-for-nigeria-iron-project-2022-03-30"
+          },
+          {
+            "名前": "Mining Weekly「Mining starts at Macy」（2018年7月6日）",
+            "URL": "https://www.miningweekly.com/article/mining-starts-at-macy-2018-07-06"
+          },
+          {
+            "名前": "Business News（西オーストラリア）「Symbol crashes into administration」（2019年6月13日。無料で読める部分だけを確認）",
+            "URL": "https://www.businessnews.com.au/article/Symbol-crashes-into-administration"
+          },
+          {
+            "名前": "アメリカ農務省「Nigeria: Grain and Feed Annual」（2022年4月7日、PDF）",
+            "URL": "https://agriexchange.apeda.gov.in/MarketReport/Reports/Grain_Feed_Nigeria2305.pdf"
+          },
+          {
+            "名前": "オーストラリア国税庁「Foreign exchange rates: annual 2022 calendar year」（2022年の平均レート）",
+            "URL": "https://www.ato.gov.au/tax-rates-and-codes/foreign-exchange-rates-annual-2022-calendar-year"
+          },
+          {
+            "名前": "BusinessDay「Gas-rich Nigeria can't find enough for its power plants」（ページに日付なし。2021年7月より後の記事）",
+            "URL": "https://businessday.ng/energy/oilandgas/article/gas-rich-nigeria-cant-find-enough-for-its-power-plants/"
+          },
+          {
+            "名前": "CSIRO「An insect-resistant future for cowpeas in Nigeria and beyond」（2021年8月20日）",
+            "URL": "https://www.csiro.au/en/news/all/articles/2021/august/insect-resistant-future-for-cowpeas"
+          },
+          {
+            "名前": "CSIRO「Insect protected cowpeas」（2023年2月27日更新）",
+            "URL": "https://www.csiro.au/en/work-with-us/industries/agriculture/securing-our-agrifood-systems/insect-protected-cowpeas"
+          },
+          {
+            "名前": "HOMEF「組み換えササゲの許可に反対する声明」（2019年2月4日）",
+            "URL": "https://homef.org/2019/02/04/homef-others-denounce-issuance-of-permits-for-commercial-release-of-bt-cowpea-beans-and-reject-application-for-cassava-field-trials/"
+          },
+          {
+            "名前": "ACIAR「CROP/2021/165 事業の概要」（PDF）",
+            "URL": "https://www.aciar.gov.au/sites/default/files/pdf/project/crop-2021-165.pdf"
+          },
+          {
+            "名前": "BusinessDay「Okra Solar raises $3m to power 290,000 Nigerian homes」（ページの日付は表示のたびに変わる。「300万ドル」は豪ドルで、正しい米ドルの額は出典13）",
+            "URL": "https://businessday.ng/energy/article/okra-solar-raises-3m-to-power-290000-nigerian-homes/"
+          },
+          {
+            "名前": "Techpoint Africa「Okra Solar raises $12m」（2023年9月4日）",
+            "URL": "https://techpoint.africa/news/okra-solar-raises-12m/"
+          },
+          {
+            "名前": "ナイジェリア情報省「Alake secures free study for mining professionals from Australia state」（2023年9月7日）",
+            "URL": "https://fmino.gov.ng/alake-secures-free-study-for-mining-professionals-from-australia-state/"
+          },
+          {
+            "名前": "Nairametrics「Mining companies will be required to invest in domestic processing – Dele Alake」（2023年10月17日）",
+            "URL": "https://nairametrics.com/2023/10/17/mining-companies-will-be-required-to-invest-in-domestic-processing-dele-alake"
+          },
+          {
+            "名前": "allAfrica（ドイツの放送局DWの記事とみられる）「ナイジェリアのリチウム採掘の規則」（2023年10月19日）",
+            "URL": "https://allafrica.com/stories/202310190012.html"
+          },
+          {
+            "名前": "Okra Solarの発表（PR Newswire、TechNode Global掲載）「Okra Solar closes AU $3m million in Pre-Series A round」（2022年6月23日）",
+            "URL": "https://technode.global/prnasia/okra-solar-closes-au-3m-million-in-pre-series-a-round"
+          },
+          {
+            "名前": "Nairametrics「10,000 Nigerians studied in Australia between 2015 and 2019」（2023年11月5日）",
+            "URL": "https://nairametrics.com/2023/11/05/10000-nigerians-studied-in-australia-between-2015-and-2019-australian-envoy"
+          },
+          {
+            "名前": "WFP「Australia contributes AUD$3 million to WFP's emergency response in northeast Nigeria」（ページに日付なし。同じ発表をBusiness247 Newsが2017年7月17日に伝えている）",
+            "URL": "https://www.wfp.org/news/australia-contributes-aud3-us22-million-wfps-emergency-response-northeast-nigeria"
+          },
+          {
+            "名前": "在ナイジェリア・オーストラリア高等弁務官事務所「Development cooperation」",
+            "URL": "https://nigeria.embassy.gov.au/aaja/Development_cooperat.html"
+          },
+          {
+            "名前": "DFAT「Australia's ODA Statistical Summary 2022-23」（PDF、表5）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/australias-official-development-assistance-statistical-summary-2022-23.pdf"
+          },
+          {
+            "名前": "Digital Earth Africa「Annual Report 2022」（PDF）",
+            "URL": "https://digitalearthafrica.org/sites/default/files/2023-04/DEAfrica_Annual%20Report_2022.pdf"
+          },
+          {
+            "名前": "ECOWAS「ティヌブ大統領を首脳会議の議長に選出」（2023年7月9日）",
+            "URL": "https://ecowas.int/president-bola-ahmed-tinubu-of-nigeria-elected-as-chairman-of-the-ecowas-authority-of-heads-of-states-and-government/"
+          },
+          {
+            "名前": "This Day「Tinubu Elected ECOWAS Chairman 41 Days after Swearing in as President」（2023年7月10日、見出しで確認）",
+            "URL": "https://www.thisdaylive.com/2023/07/10/tinubu-elected-ecowas-chairman-41-days-after-swearing-in-as-president/"
+          },
+          {
+            "名前": "Africanews「Nigeria cuts electricity to Niger after coup」（2023年8月2日）",
+            "URL": "https://www.africanews.com/2023/08/02/nigeria-cuts-electricity-to-niger-after-coup/"
+          },
+          {
+            "名前": "ECOWAS「Regional Climate Strategy：Press kit」（2022年4月、PDF）",
+            "URL": "https://ecowap.ecowas.int/media/ecowap/file_document/2022_Press_kit_-_ECOWAS_Regional_Climate_Strategy_EN.pdf"
+          },
+          {
+            "名前": "The Guardian Nigeria「10,000 Nigerians studied in Australia between 2015 and 2019, says envoy」（2023年11月16日）",
+            "URL": "https://guardian.ng/features/10000-nigerians-studied-in-australia-between-2015-and-2019-says-envoy/"
+          },
+          {
+            "名前": "国連気候変動枠組条約「Party Groupings」（交渉グループの説明）",
+            "URL": "https://unfccc.int/node/11056"
+          },
+          {
+            "名前": "Nairametrics「Power minister breaks silence on cause of national grid collapse」（2023年9月14日）",
+            "URL": "https://nairametrics.com/2023/09/14/power-minister-breaks-silence-on-cause-of-national-grid-collapse"
+          },
+          {
+            "名前": "オーストラリア・エネルギー評議会「Energy Dynamics Report」（2023年11月9日）",
+            "URL": "https://energycouncil.com.au/analysis/energy-dynamics-report-a-tale-of-minimum-operational-demand-and-wholesale-price-declines"
+          },
+          {
+            "名前": "Engineering News「Nigeria unplugs from dirty generators in sudden solar gamble」（2023年11月6日）",
+            "URL": "https://www.engineeringnews.co.za/article/nigeria-unplugs-from-dirty-generators-in-sudden-solar-gamble-2023-11-06"
+          },
+          {
+            "名前": "Pulse Nigeria「40% of Nigerian households use generators」（2022年6月のStears・Sterlingの報告書を紹介。記事に日付なし。同じ報告書を出典15も伝えている）",
+            "URL": "https://www.pulse.ng/business/40-nigerian-households-use-generators-spend-dollar14bn-on-fuel-report/syl9xtv"
+          },
+          {
+            "名前": "世界銀行「The Cost of Air Pollution in Lagos」（2020年9月7日）",
+            "URL": "https://www.worldbank.org/en/topic/environment/publication/the-cost-of-air-pollution-in-lagos"
+          },
+          {
+            "名前": "RMI「Mokoloki Anniversary Report」（2022年2月、PDF）",
+            "URL": "https://rmi.org/wp-content/uploads/2022/03/mokoloki_anniversary_report.pdf"
+          },
+          {
+            "名前": "TheCable「How Delta women use heat from gas flaring sites to dry tapioca」（2021年3月8日）",
+            "URL": "https://www.thecable.ng/?p=528930"
+          },
+          {
+            "名前": "Climate Home News「Will Nigeria's climate change law put the brakes on gas flaring?」（2022年3月11日）",
+            "URL": "https://www.climatechangenews.com/2022/03/11/will-nigerias-climate-change-law-put-the-brakes-on-gas-flaring/"
+          },
+          {
+            "名前": "UNEP「Ogoniland oil assessment」（2011年8月）",
+            "URL": "https://www.unep.org/news-and-stories/story/unep-ogoniland-oil-assessment-reveals-extent-environmental-contamination-and"
+          },
+          {
+            "名前": "BusinessDay「Why $1bn Ogoni cleanup is less than one-third completed」（2023年8月）",
+            "URL": "https://businessday.ng/news/article/why-1bn-ogoni-cleanup-is-less-than-one-third-completed/"
+          },
+          {
+            "名前": "AEMO「Renewables push NEM electricity prices down to historical levels」（2023年10月23日）",
+            "URL": "https://www.aemo.com.au/Newsroom/Media-Release/Renewables-push-NEM-electricity-prices-down-to-historical-levels"
+          },
+          {
+            "名前": "S&P Global「Australia expands auction plan, aiming for 32 GW new renewables, storage」（2023年11月23日）",
+            "URL": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/112323-australia-expands-auction-plan-aiming-for-32-gw-new-renewables-storage"
+          },
+          {
+            "名前": "ThisDay「Renewable Energy as Viable Solution to Nigeria's Electricity Crisis」（2022年7月5日）",
+            "URL": "https://www.thisdaylive.com/2022/07/05/renewable-energy-as-viable-solution-to-nigerias-electricity-crisis/"
+          },
+          {
+            "名前": "HYPREP「Newsletter September 2023」（2023年9月）",
+            "URL": "https://hyprep.gov.ng/download/38/news-letter/9231/hyprep-newsletter-september-2023"
+          },
+          {
+            "名前": "Al Jazeera「Nigeria's Supreme Court affirms Tinubu's presidential victory」（2023年10月26日）",
+            "URL": "https://www.aljazeera.com/news/2023/10/26/nigerias-supreme-court-affirms-tinubus-presidential-victory"
+          },
+          {
+            "名前": "OrderPaper「10th NASS: Composition of the Nigerian House of Representatives」（2023年6月21日）",
+            "URL": "https://orderpaper.ng/2023/06/21/10th-nass-composition-of-the-nigerian-house-of-representatives-age-gender/"
+          },
+          {
+            "名前": "ジェトロ「燃料補助金撤廃に抗議デモ発生、政府との間で裁判沙汰に」（2023年8月）",
+            "URL": "https://www.jetro.go.jp/biznews/2023/08/67ac7f4deca3c7c9.html"
+          },
+          {
+            "名前": "ナイジェリア情報省「政府とNLC・TUCの覚書」（2023年10月2日）",
+            "URL": "https://fmino.gov.ng/memorandum-of-understanding-reached-between-the-federal-government-of-nigeria-and-the-nigeria-labour-congress-nlc-and-trade-union-congress-of-nigeria-tuc-as-a-result-of-dispute-arising-from-withdr/"
+          },
+          {
+            "名前": "「Climate Change Act, 2021」（FAOLEXの全文、PDF）",
+            "URL": "https://faolex.fao.org/docs/pdf/NIG208055.pdf"
+          },
+          {
+            "名前": "TheCable「気候変動評議会の発足」（2022年9月28日）",
+            "URL": "https://thecable.ng/?p=755758"
+          },
+          {
+            "名前": "TheCable「Climate change council holds inaugural meeting as Buhari approves work plan」（2023年2月11日）",
+            "URL": "https://www.thecable.ng/climate-change-council-holds-inaugural-meeting-as-buhari-approves-work-plan"
+          },
+          {
+            "名前": "Nairametrics「2023 Electricity Act: Why states will determine its success」（2023年6月12日）",
+            "URL": "https://nairametrics.com/2023/06/12/2023-electricity-act-why-states-will-determine-its-success/"
+          },
+          {
+            "名前": "ブルッキングス研究所「Nigeria's Petroleum Industry Act」（2021年11月24日）",
+            "URL": "https://www.brookings.edu/articles/nigerias-petroleum-industry-act-addressing-old-problems-creating-new-ones"
+          },
+          {
+            "名前": "ハーグ高等裁判所「Shell Nigeria liable for oil spills in Nigeria」（2021年1月29日）",
+            "URL": "https://www.rechtspraak.nl/Organisatie-en-contact/Organisatie/Gerechtshoven/Gerechtshof-Den-Haag/Nieuws/Paginas/Shell-Nigeria-liable-for-oil-spills-in-Nigeria.aspx"
+          },
+          {
+            "名前": "The Irish Times「Shell agrees to pay Nigerian villages €15m over oil leaks」（2022年12月27日）",
+            "URL": "https://www.irishtimes.com/world/africa/2022/12/27/shell-agrees-to-pay-nigerian-villages-15m-over-oil-leaks"
+          },
+          {
+            "名前": "イギリス高等法院の判決文 [2023] EWHC 2961 (KB)（2023年11月22日、PDF。住民側の法律事務所のサイトに掲載）",
+            "URL": "https://www.leighday.co.uk/media/4upifxjk/full-judgement-hand-down.pdf"
+          },
+          {
+            "名前": "アフロバロメーター「Nigerians look to government to limit harmful effects of climate change」（2022年3月の調査）",
+            "URL": "https://www.afrobarometer.org/articles/nigerians-look-to-government-to-limit-harmful-effects-of-climate-change/"
+          },
+          {
+            "名前": "Nairametrics「Electricity Act: What is the difference between what President Tinubu signed and what Buhari signed in March 2023」（2023年6月10日）",
+            "URL": "https://nairametrics.com/2023/06/10/electricity-act-what-is-the-difference-between-what-president-tinubu-signed-and-what-buhari-signed-in-march-2023"
+          },
+          {
+            "名前": "KPMG「Commentaries on the Electricity Act, 2023」（2023年6月）",
+            "URL": "https://kpmg.com/ng/en/home/insights/2023/06/commentaries-on-the-electricity-act--2023.html"
+          },
+          {
+            "名前": "ThisDay「Shell to Face Human Rights Claims over Oil Pollution in Niger Delta」（2023年11月26日）",
+            "URL": "https://www.thisdaylive.com/2023/11/26/shell-to-face-human-rights-claims-over-oil-pollution-in-niger-delta/"
+          },
+          {
+            "名前": "OrderPaper「Membership shift in 6 months of the 10th House」（開会から半年の集計）",
+            "URL": "https://orderpaper.ng/update-membership-shift-in-6-months-of-the-10th-house"
+          },
+          {
+            "名前": "ジェトロ「燃料補助金撤廃への反対活動、政府が労働組合への訴訟を取り下げ」（2023年8月）",
+            "URL": "https://www.jetro.go.jp/biznews/2023/08/02d2c3e90a376920.html"
+          },
+          {
+            "名前": "The Guardian Nigeria「Constitutional Amendments 2023: Implications of expanded state powers in electricity sector」（2023年）",
+            "URL": "https://guardian.ng/features/law/constitutional-amendments-2023-implications-of-expanded-state-powers-in-electricity-sector/"
+          },
+          {
+            "名前": "PLAC（ナイジェリアの法律の調査団体）「Electricity Act, Constitution alteration aim to improve power sector」（2023年。署名の日を6月5日とするが、本文は出典15の6月8日に従った）",
+            "URL": "https://placng.org/Legist/electricity-act-constitution-alteration-aim-to-improve-power-sector/"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      },
+      {
+        "id": "p-nigeria-b",
+        "国": "nigeria",
+        "短い題": "後半（項目7〜12）",
+        "タイトル": "ナイジェリアと組むには：後半（項目7〜12）",
+        "項目": [
+          "7. 上流のダム、消えかけた湖、削られる海岸：ナイジェリアの被害は一つの形をしていない",
+          "8. 必要額の1割、しかも7割は借金：ナイジェリアに届く気候のお金",
+          "9. 誓約には名を連ね、「廃止」には首を振る：ナイジェリアの国際的な動き",
+          "10. 「なくす」は不可、「公正に減らす」なら可：論点①でのナイジェリア",
+          "11. 被害は大きいのに、どの名簿にもいない：論点②でのナイジェリア",
+          "12. ナイジェリア代表との話し方：順番を決めるのは相手、文を直すのは一緒に"
+        ],
+        "動画ファイル": "videos/p-nigeria-b.mp4",
+        "サムネイル": "videos/posters/p-nigeria-b.jpg",
+        "外部URL": "",
+        "長さ": "8分56秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:24 7 上流のダム、消えかけた湖、削られる海岸",
+          "1:37 8 必要額の1割、しかも7割は借金",
+          "2:57 9 誓約には名を連ね、「廃止」には首を振る",
+          "4:18 10 「なくす」は不可、「公正に減らす」なら可",
+          "5:40 11 被害は大きいのに、どの名簿にもいない",
+          "7:00 12 ナイジェリア代表との話し方",
+          "8:10 まとめ",
+          "8:33 会議での注意",
+          "8:47 出典"
+        ],
+        "出典": [
+          {
+            "名前": "Leadership「Nigeria Lost $6.68bn To 2022 Flooding」（2023年1月28日）",
+            "URL": "https://leadership.ng/nigeria-lost-6-68bn-to-2022-flooding-jigawa-rivers-taraba-worst-hit-says-federal-govt"
+          },
+          {
+            "名前": "世界銀行「Assessing Post-Disaster Needs in Nigeria」（2014年7月22日）",
+            "URL": "https://www.worldbank.org/en/results/2014/07/22/assessing-post-disaster-needs-nigeria"
+          },
+          {
+            "名前": "Channels TV「Flooding: FG Blames State Govts For Disregarding Early Warnings」（2022年10月8日）",
+            "URL": "https://www.channelstv.com/2022/10/08/flooding-fg-blames-state-govts-for-disregarding-early-warnings/"
+          },
+          {
+            "名前": "Dubawa「Did release of Cameroon's Lagdo Dam cause Nigeria's recent flooding?」（事実確認の記事。2022年の放流とダムの計画の経緯を含む）",
+            "URL": "https://dubawa.org/did-release-of-cameroons-lagdo-dam-cause-nigerias-recent-flooding/"
+          },
+          {
+            "名前": "Channels TV「Flooding: No Agreement With Cameroon On Dam Construction, Says FG」（2022年10月19日）",
+            "URL": "https://www.channelstv.com/2022/10/19/flooding-no-agreement-with-cameroon-on-dam-construction-says-fg/amp/"
+          },
+          {
+            "名前": "Climate Diplomacy「Lake Chad not shrinking, but climate is fuelling terror groups: report」（2019年5月16日）",
+            "URL": "https://climate-diplomacy.org/magazine/conflict/lake-chad-not-shrinking-climate-fuelling-terror-groups-report"
+          },
+          {
+            "名前": "Pham-Ducほか「The Lake Chad hydrology under current climate change」Scientific Reports（2020年）",
+            "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7099084"
+          },
+          {
+            "名前": "アムネスティ・インターナショナル「Government failures fuel escalating conflict between farmers and herders」（2018年12月）",
+            "URL": "https://www.amnesty.org/en/latest/news/2018/12/nigeria-government-failures-fuel-escalating-conflict-between-farmers-and-herders-as-death-toll-nears-4000/"
+          },
+          {
+            "名前": "ナイジェリア予算・国家計画省ほか「緑の大壁の点検報告」（2023年8月公開）",
+            "URL": "https://nationalplanning.gov.ng/wp-content/uploads/2023/08/NEW-MBNP-Copy-Updated-consolidated-Report-with-MBNP-and-NAGGW.pdf"
+          },
+          {
+            "名前": "AFP（Phys.org掲載）「Waves of change: Nigeria's Lagos battles Atlantic erosion」（2019年7月）",
+            "URL": "https://phys.org/news/2019-07-nigeria-lagos-atlantic-erosion.pdf"
+          },
+          {
+            "名前": "The New Daily「Queensland flood victims lose High Court fight」（2022年4月12日）",
+            "URL": "https://www.thenewdaily.com.au/news/state/qld/2022/04/12/queensland-flood-victims-lose-high-court-fight"
+          },
+          {
+            "名前": "Daily Maverick「Nigeria's worst flood in a decade caused billions in damage」（2023年12月1日）",
+            "URL": "https://www.dailymaverick.co.za/article/2023-12-01-nigerias-worst-flood-in-a-decade-caused-billions-in-damage/"
+          },
+          {
+            "名前": "ナイジェリア「COP27 首脳級会合での演説」（2022年11月15日）",
+            "URL": "https://unfccc.int/sites/default/files/resource/NIGERIA_cop27cmp17cma4_HLS_ENG.pdf"
+          },
+          {
+            "名前": "ニューサウスウェールズ州最高裁判所「Queensland Floods Class Action」（裁判の経過）",
+            "URL": "https://supremecourt.nsw.gov.au/cases/class-actions/completed-class-actions/qld-floods.html"
+          },
+          {
+            "名前": "Climate Policy Initiative「Landscape of Climate Finance in Nigeria」（2022年10月4日）",
+            "URL": "https://www.climatepolicyinitiative.org/publication/landscape-of-climate-finance-in-nigeria/"
+          },
+          {
+            "名前": "同報告書の本文（FSD Africa掲載・2022年10月）",
+            "URL": "https://fsdafrica.org/wp-content/uploads/2022/10/Landscape-of-Climate-Finance-in-Nigeria.pdf"
+          },
+          {
+            "名前": "Arise News「DMO: $20.79bn Multilateral Loans Account for Over 48% of Nigeria's External Debt」（2023年9月17日）",
+            "URL": "https://arise.tv/dmo-20-79bn-multilateral-loans-account-for-over-48-of-nigerias-external-debt"
+          },
+          {
+            "名前": "Nairametrics「World Bank says Nigeria used 96% of revenue to service debt」（2023年4月17日）",
+            "URL": "https://nairametrics.com/2023/04/17/debt-crisis-world-bank-says-nigeria-used-96-of-revenue-to-service-debt"
+          },
+          {
+            "名前": "Nairametrics「Osinbajo proposes debt-for-climate swap deal」（2022年9月3日）",
+            "URL": "https://nairametrics.com/2022/09/03/osinbajo-proposes-debt-for-climate-swap-deal-to-ensure-energy-transition-plan/"
+          },
+          {
+            "名前": "Climate Bonds Initiative「Nigeria: First nation to issue a Climate Bonds Certified Sovereign Green Bond」（2017年12月）",
+            "URL": "https://www.climatebonds.net/news-events/press-room/press-releases/nigeria-first-nation-issue-climate-bonds-certified-sovereign-green-bond"
+          },
+          {
+            "名前": "ハインリッヒ・ベル財団「Nigeria's Green Bond Programme」（2022年2月9日）",
+            "URL": "https://ng.boell.org/en/2022/02/09/nigerias-green-bond-programme"
+          },
+          {
+            "名前": "ナイジェリア政府「Green Bond Impact Report」（2017年発行分の報告）",
+            "URL": "https://doclib.ngxgroup.com/products-site/bonds-site/Documents/GREEN%20BOND%20IMPACT%20REPORT%20FINAL%20COPY.pdf"
+          },
+          {
+            "名前": "SEforALL「Nigeria's Vice President launches Energy Transition Plan」（2022年8月）",
+            "URL": "https://www.seforall.org/news/nigerias-vice-president-launches-energy-transition-plan-as-country-seeks-usd-10-billion"
+          },
+          {
+            "名前": "Daily Trust「How fossil fuel policy weakens Nigeria's leadership role」（2023年9月25日）",
+            "URL": "https://dailytrust.com/climate-change-how-fossil-fuel-policy-weakens-nigerias-leadership-role/"
+          },
+          {
+            "名前": "SEforALL「Africa Carbon Markets Initiative inaugurated at COP27」（2022年11月9日）",
+            "URL": "https://www.seforall.org/news/africa-carbon-markets-initiative-inaugurated-at-cop27"
+          },
+          {
+            "名前": "世界銀行「Nigeria to Expand Access to Clean Energy for 17.5 Million People」（2023年12月14日）",
+            "URL": "https://www.worldbank.org/en/news/press-release/2023/12/15/nigeria-to-expand-access-to-clean-energy-for-17-5-million-people"
+          },
+          {
+            "名前": "S&P Global「COP28: OPEC urges members to reject fossil fuel phaseout」（2023年12月8日）",
+            "URL": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/120823-cop28-opec-urges-members-to-reject-fossil-fuel-phaseout"
+          },
+          {
+            "名前": "ガス輸出国フォーラム「Overview」（加盟国の一覧）",
+            "URL": "https://www.gecf.org/About-Us/Overview"
+          },
+          {
+            "名前": "気候脆弱国フォーラム「首脳宣言」（2023年9月21日）",
+            "URL": "https://www.v-20.org/wp-content/uploads/2023/09/CVF-Leaders-Declaration_Adopted-21-September-2023.pdf"
+          },
+          {
+            "名前": "高い野心連合「2023 Leaders' Meeting」",
+            "URL": "https://highambitioncoalition.org/statements/hac2023-leaders-meeting"
+          },
+          {
+            "名前": "TheCable「Why Tinubu failed to deliver national statement at COP28」（2023年12月4日）",
+            "URL": "https://www.thecable.ng/?p=940436"
+          },
+          {
+            "名前": "ThisDay「At COP28 Summit, Tinubu Commits Nigeria to Ending Gas Flaring」（2023年12月3日）",
+            "URL": "https://www.thisdaylive.com/2023/12/03/at-cop28-summit-tinubu-commits-nigeria-to-ending-gas-flaring/"
+          },
+          {
+            "名前": "Nigerian Bulletin「Nigeria's Minister Urges Strong Climate Action at COP28 on Behalf of Tinubu」（2023年12月9日）",
+            "URL": "https://nigerianbulletin.com/ams/nigerias-minister-urges-strong-climate-action-at-cop28-on-behalf-of-tinubu.1539"
+          },
+          {
+            "名前": "Nairametrics「Only 422 persons make up the FG-funded delegation to COP28」（2023年12月4日）",
+            "URL": "https://nairametrics.com/2023/12/04/only-422-persons-make-up-the-fg-funded-delegation-to-cop28-presidency/"
+          },
+          {
+            "名前": "TheCable「Fossil fuel phase-out not in line with Nigeria's position」（2023年12月9日）",
+            "URL": "https://www.thecable.ng/?p=943094"
+          },
+          {
+            "名前": "Argus「Cop: African producers open to fossil fuel phase down」（2023年12月、ページに日付なし）",
+            "URL": "https://www.argusmedia.com/en/news/2518188-cop-african-producers-open-to-fossil-fuel-phase-down"
+          },
+          {
+            "名前": "COP28「再エネ・省エネの誓約」参加国の名簿",
+            "URL": "https://www.cop28.com/en/global-renewables-and-energy-efficiency-pledge"
+          },
+          {
+            "名前": "COP28「農業・食料の宣言」参加国の名簿",
+            "URL": "https://www.cop28.com/en/food-and-agriculture"
+          },
+          {
+            "名前": "COP28「冷房の誓約」参加国の名簿  ／「救援・復興・平和の宣言」",
+            "URL": "https://www.cop28.com/en/global-cooling-pledge-for-cop28"
+          },
+          {
+            "名前": "CHAMP 参加国の名簿",
+            "URL": "https://cities-and-regions.org/wp-content/uploads/champ-info-pack-endorsers.pdf"
+          },
+          {
+            "名前": "Offshore Energy「50 oil & gas players pen decarbonization charter」（2023年12月）",
+            "URL": "https://www.offshore-energy.biz/cop28-brings-historic-action-as-50-oil-gas-players-pen-decarbonization-charter/"
+          },
+          {
+            "名前": "ドイツ連邦政府「COP28のまとめ（気候クラブの参加国）」（2023年12月・ドイツ語）",
+            "URL": "https://www.bundesregierung.de/breg-de/service/archiv-bundesregierung/cop-28-2247402"
+          },
+          {
+            "名前": "IISD「Putting Promises Into Practice: CETP commitments」（2023年11月）",
+            "URL": "https://www.iisd.org/system/files/2023-11/putting-promises-into-practice-cetp-commitments.pdf"
+          },
+          {
+            "名前": "Global Methane Pledge 参加国の名簿",
+            "URL": "https://www.globalmethanepledge.org/"
+          },
+          {
+            "名前": "オーストラリア外務貿易省「Clean Energy Transition Partnership」（2023年12月5日に参加）",
+            "URL": "https://www.dfat.gov.au/publications/international-relations/clean-energy-transition-partnership-cetp"
+          },
+          {
+            "名前": "The EastAfrican「Why Uganda, South Africa and Nigeria skipped Africa Climate Summit」（2023年9月。見出しだけを確認。本文は表示されなかった）",
+            "URL": "https://www.theeastafrican.co.ke/tea/news/east-africa/why-uganda-south-africa-and-nigeria-skipped-acs-4362448"
+          },
+          {
+            "名前": "気候行動トラッカー「Nigeria: Policies & action」（2023年7月13日）",
+            "URL": "https://climateactiontracker.org/countries/nigeria/2023-07-13/policies-action/"
+          },
+          {
+            "名前": "国際エネルギー機関（IEA）政策データベース「上流のメタン管理の指針」（2022年）",
+            "URL": "https://www.iea.org/policies/16952-guidelines-for-management-of-fugitive-methane-and-greenhouse-gases-emissions-in-the-upstream-oil-and-gas-operations-in-nigeria"
+          },
+          {
+            "名前": "Enerdata「Nigeria awards 49 flare sites」（2023年9月）",
+            "URL": "https://www.enerdata.net/publications/daily-energy-news/nigeria-awards-49-flare-sites-be-developed-auction-process.html"
+          },
+          {
+            "名前": "アイリッシュ・タイムズ「Cop28: Australia, US and UK say they won't sign draft agreement」（2023年12月12日）",
+            "URL": "https://www.irishtimes.com/environment/climate-crisis/2023/12/12/cop28-australia-us-and-uk-say-they-wont-sign-draft-agreement-as-opposition-to-uae-proposal-hardens/"
+          },
+          {
+            "名前": "SEforALL「Nigeria IEPT: Clean Cooking Report」",
+            "URL": "https://www.seforall.org/Nigeria_IEPT-Clean_Cooking_Report"
+          },
+          {
+            "名前": "The Maritime Executive「Nigeria LNG declares force majeure due to flooded gas fields」（2022年10月）",
+            "URL": "https://maritime-executive.com/article/nigeria-lng-terminal-declares-force-majeure-due-to-flooded-gas-fields"
+          },
+          {
+            "名前": "世界銀行「Global Flaring and Venting Regulations: Nigeria」（国ごとの規則と目標のまとめ）",
+            "URL": "https://flaringventingregulations.worldbank.org/nigeria"
+          },
+          {
+            "名前": "世界銀行「2030年までに日常のフレアをゼロに：賛同した政府と会社」（いまの名簿）",
+            "URL": "https://www.worldbank.org/en/programs/zero-routine-flaring-by-2030/endorsers"
+          },
+          {
+            "名前": "ThisDay「COP28: Honour $100bn Climate Financing Commitment, Tinubu Tells Developed Nations」（2023年12月13日）",
+            "URL": "https://thisdaylive.com/index.php/2023/12/13/cop28-honour-100bn-climate-financing-commitment-tinubu-tells-developed-nations"
+          },
+          {
+            "名前": "移行委員会「ロス＆ダメージ基金に関する報告」附属書II（2023年11月）",
+            "URL": "https://unfccc.int/sites/default/files/resource/cp2023_09_cma2023_09.pdf"
+          },
+          {
+            "名前": "移行委員会の途上国の委員「資金の仕組みについての提案」（2023年9月1日）",
+            "URL": "https://unfccc.int/sites/default/files/resource/Developing%20country%20TC%20const_FA%20submission_VF.pdf"
+          },
+          {
+            "名前": "国連アフリカ経済委員会「Africa's common position for COP28」（2023年）",
+            "URL": "https://www.uneca.org/eca-events/sites/default/files/resources/documents/ACPC/CCDA11/africas_common_position_for_cop_28.pdf"
+          },
+          {
+            "名前": "ボーエン気候変動・エネルギー相「Press conference at COP28, Dubai」（2023年12月、ページに日付なし）",
+            "URL": "https://minister.dcceew.gov.au/bowen/transcripts/press-conference-cop28-dubai"
+          },
+          {
+            "名前": "ThisDay「COP28: Developed Countries Responsible for Most Greenhouse Emissions, Says Nigeria」（2023年12月4日）",
+            "URL": "https://www.thisdaylive.com/2023/12/04/cop28-developed-countries-responsible-for-most-greenhouse-emissions-says-nigeria/"
+          },
+          {
+            "名前": "ナイジェリア大統領府「ティヌブ大統領の寄稿」（2023年12月12日公表）",
+            "URL": "https://statehouse.gov.ng/?p=43113"
+          },
+          {
+            "名前": "Semafor「Nigeria floods: demands for climate compensation from rich nations」（2022年10月25日）",
+            "URL": "https://www.semafor.com/article/10/25/2022/nigeria-floods-demands-climate-compensation-from-rich-nations"
+          },
+          {
+            "名前": "オーストラリア準備銀行「Box B: 自然災害の影響の続報」（2011年5月）",
+            "URL": "https://www.rba.gov.au/publications/smp/2011/may/box-b.html"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      }
     ]
   }
 }
