@@ -37,6 +37,7 @@ nav.main a{flex:none;padding:10px 14px;text-decoration:none;color:var(--ink);fon
 nav.main a.on{border-bottom-color:var(--un);color:var(--un-dk)}
 /* PC・タブレット幅では、メニュー12項目が横に隠れないよう折り返す（スマホは横スクロールのまま） */
 @media(min-width:601px){nav.main .wrap{flex-wrap:wrap;overflow-x:visible}nav.main a{padding:10px 10px}}
+@media(min-width:1180px){nav.main .wrap{gap:0;justify-content:space-between}nav.main a{padding:10px 6px;font-size:14px}}
 
 /* 情報の時点 */
 .asof{display:inline-flex;align-items:center;gap:8px;background:var(--bg);border:2px solid var(--un);color:var(--un-dk);font-weight:800;border-radius:999px;padding:4px 14px;font-size:14px}
