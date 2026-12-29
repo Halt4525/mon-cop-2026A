@@ -9448,6 +9448,606 @@ window.MUN_DATA["videos"] = {
         ],
         "音声": "字幕のみ（音楽あり）"
       }
+    ],
+    "saudi": [
+      {
+        "id": "p-saudi-a",
+        "国": "saudi",
+        "短い題": "前半（項目1〜6）",
+        "タイトル": "サウジアラビアと組むには：前半（項目1〜6）",
+        "項目": [
+          "1. 同じG20の席、同じ「燃料と排出は別」の理屈：サウジアラビアとの薄くて長い関係",
+          "2. 大麦を送り、肥料を買う：石油の国との、石油ではない貿易",
+          "3. 二国間の協定はない。それでも同じ名簿に載っている：CO2回収・水素・鉱山の接点",
+          "4. 援助の関係ではなく、学生とサンゴと麦の関係：人と研究、地域の枠組み",
+          "5. 電気をつくるために石油を燃やす国：油田・太陽光・淡水化工場・ガス田を回る",
+          "6. 決める人は少なく、決まれば速い：王室・エネルギー省・アラムコ・ガソリンの値段"
+        ],
+        "動画ファイル": "videos/p-saudi-a.mp4",
+        "サムネイル": "videos/posters/p-saudi-a.jpg",
+        "外部URL": "",
+        "長さ": "9分05秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:25 1 同じG20の席、同じ理屈",
+          "1:49 2 大麦を送り、肥料を買う",
+          "3:03 3 協定はないが、同じ名簿に載る",
+          "4:19 4 援助ではなく、学生とサンゴと麦",
+          "5:36 5 電気をつくるために石油を燃やす国",
+          "6:57 6 決める人は少なく、決まれば速い",
+          "8:20 まとめ",
+          "8:42 会議での注意",
+          "8:57 出典"
+        ],
+        "出典": [
+          {
+            "名前": "湾岸研究センター（GRC）「Australia-GCC Relations」（2023年、PDF）",
+            "URL": "https://www.grc.net/documents/642d70a8446d8AustraliaGCCRelations.pdf"
+          },
+          {
+            "名前": "オーストラリア外務貿易省（DFAT）「Australia-Gulf Cooperation Council (GCC) FTA」",
+            "URL": "https://www.dfat.gov.au/trade-and-investment/australia-gulf-cooperation-council-gcc-fta"
+          },
+          {
+            "名前": "DFAT「Australia-GCC FTA: request for stakeholder submissions」（締め切り2022年4月30日）",
+            "URL": "https://www.dfat.gov.au/news/news/australia-gulf-cooperation-council-gcc-fta-request-stakeholder-submissions"
+          },
+          {
+            "名前": "inkl「G20: climate change statement's evolution reveals backroom battle」（2014年11月）",
+            "URL": "https://www.inkl.com/news/g20-climate-change-statement-s-evolution-reveals-backroom-battle"
+          },
+          {
+            "名前": "G20「Leaders' Declaration, G20 Riyadh Summit」（2020年11月、外務省掲載のPDF。第32項）",
+            "URL": "https://www.mofa.go.jp/files/100117981.pdf"
+          },
+          {
+            "名前": "トロント大学G20研究グループ「2020 Riyadh Final Compliance Report: Circular Carbon Economy」（2021年11月、PDF）",
+            "URL": "https://www.g20.utoronto.ca/compliance/2020riyadh-final/19-2020-g20-compliance-final-cce-211110.pdf"
+          },
+          {
+            "名前": "Unearthed（グリーンピースの調査報道部門）「Leaked climate lobbying」（2021年10月21日）",
+            "URL": "https://unearthed.greenpeace.org/2021/10/21/leaked-climate-lobbying-ipcc-glasgow"
+          },
+          {
+            "名前": "SBS News「Australia rejects leaked claims it lobbied to change major UN climate report」（2021年10月22日）",
+            "URL": "https://www.sbs.com.au/news/article/australia-rejects-leaked-claims-it-lobbied-to-change-major-un-climate-report/pqlkym823"
+          },
+          {
+            "名前": "オーストラリア外相「Jamal Khashoggi」（2018年10月20日）",
+            "URL": "https://www.foreignminister.gov.au/minister/marise-payne/media-release/jamal-khashoggi"
+          },
+          {
+            "名前": "Saudi Gazette「サウジ・オーストラリア・ビジネスフォーラム」（2023年2月13日）",
+            "URL": "https://saudigazette.com.sa/article/629804"
+          },
+          {
+            "名前": "オーストラリア外務副大臣「Visit to Lebanon, Saudi Arabia and the United Arab Emirates」（2023年6月4日）",
+            "URL": "https://ministers.dfat.gov.au/minister/tim-watts/media-release/visit-lebanon-saudi-arabia-and-united-arab-emirates"
+          },
+          {
+            "名前": "ボーエン気候変動・エネルギー相「Press conference at COP28, Dubai」（2023年12月、会期の後半）",
+            "URL": "https://minister.dcceew.gov.au/bowen/transcripts/press-conference-cop28-dubai-0"
+          },
+          {
+            "名前": "PINA「Saudi Arabia pledge US$50 million to kick start the Pacific Resilience Facility」（2023年11月11日）",
+            "URL": "https://pina.com.fj/2023/11/11/saudi-arabia-pledge-us50-million-to-kick-start-the-pacific-resilience-facility/"
+          },
+          {
+            "名前": "ボーエン気候変動・エネルギー相「Press conference at COP28, Dubai」（2023年12月、PRFへの拠出の発表）",
+            "URL": "https://minister.dcceew.gov.au/bowen/transcripts/press-conference-cop28-dubai"
+          },
+          {
+            "名前": "PINA「Approach Saudi Arabia's climate commitment with caution – PICAN」（2023年11月21日）",
+            "URL": "https://pina.com.fj/2023/11/21/approach-saudi-arabias-climate-commitment-with-caution-pican/"
+          },
+          {
+            "名前": "OEC（経済複雑性観測所）「Australia–Saudi Arabia」（2022年の値）",
+            "URL": "https://www.oec.world/profile/bilateral-country/aus/partner/sau"
+          },
+          {
+            "名前": "Sheep Central「Emanuel Exports gets approvals for live sheep to Saudi Arabia」（2023年10月30日）",
+            "URL": "https://www.sheepcentral.com/emanuel-exports-gets-approvals-for-live-sheep-to-saudi-arabia/"
+          },
+          {
+            "名前": "SALIC「Saudi Arabia's SALIC announces first agricultural investment in Australia」（2019年4月4日、Zawya掲載）",
+            "URL": "https://www.zawya.com/en/press-release/saudi-arabias-salic-announces-first-agricultural-investment-in-australia-vq4mc1dj"
+          },
+          {
+            "名前": "Argaam「SAGO receives first shipment of SALIC-produced Australian wheat」（2021年6月23日）",
+            "URL": "https://www.argaam.com/en/article/articledetail/id/1476772"
+          },
+          {
+            "名前": "オーストラリア農業省「Snapshot of global fertiliser trade」（2022年9月、PDF）",
+            "URL": "https://www.agriculture.gov.au/sites/default/files/documents/september-2022-snapshot-global-fertiliser-trade.pdf"
+          },
+          {
+            "名前": "S&P Global「Aramco's trading arm inks product supply deal with Australia's United Petroleum」（2021年12月23日）",
+            "URL": "https://www.spglobal.com/commodity-insights/en/news-research/latest-news/crude-oil/122321-aramcos-trading-arm-inks-product-supply-deal-with-australias-united-petroleum"
+          },
+          {
+            "名前": "Offshore Energy「Saudi giant awards unconventional gas deals to Australian player」（2022年7月18日）",
+            "URL": "https://www.offshore-energy.biz/saudi-giant-awards-unconventional-gas-deals-to-australian-player/"
+          },
+          {
+            "名前": "米国エネルギー情報局（EIA）「Country Analysis Brief: Saudi Arabia」（2023年、PDF）",
+            "URL": "https://www.eia.gov/international/content/analysis/countries_long/Saudi_Arabia/pdf/saudi_arabia_2023.pdf"
+          },
+          {
+            "名前": "サウジアラムコ「Aramco announces full-year 2022 results」（2023年3月12日）",
+            "URL": "https://www.aramco.com/en/news-media/news/2023/aramco-announces-full-year-2022-results"
+          },
+          {
+            "名前": "国際通貨基金（IMF）「Saudi Arabia: Staff Concluding Statement of the 2023 Article IV Mission」（2023年6月6日）",
+            "URL": "https://www.imf.org/en/News/Articles/2023/06/06/saudi-arabia-staff-concluding-statement-of-the-2023-article-iv-mission"
+          },
+          {
+            "名前": "Saudi Gazette「IMARC（シドニー）でのサウジ代表団」（2022年11月3日）",
+            "URL": "https://www.saudigazette.com.sa/article/626633"
+          },
+          {
+            "名前": "PM Transcripts「Global Carbon Capture and Storage Institute の発足」（2009年4月16日）",
+            "URL": "https://pmtranscripts.pmc.gov.au/node/25066"
+          },
+          {
+            "名前": "Asharq Al-Awsat「Saudi Arabia Joins Global CCS Institute」（2023年10月12日）",
+            "URL": "https://english.aawsat.com/business/4600661-saudi-arabia-joins-global-ccs-institute?page=1"
+          },
+          {
+            "名前": "米国エネルギー省「CSLF Members」",
+            "URL": "https://hgeo.energy.gov/archives/cslf/Members.html"
+          },
+          {
+            "名前": "クリーンエネルギー大臣会合CCUSイニシアティブ「CCUS policies and programmes」（2023年7月18日、PDF）",
+            "URL": "https://www.cleanenergyministerial.org/content/uploads/2023/07/ccusprogrammes-18july2023-forrelease.pdf"
+          },
+          {
+            "名前": "Clean Air Task Force「COP28 launch of Carbon Management Challenge」（2023年12月18日）",
+            "URL": "https://www.catf.us/2023/12/world-leaders-recognize-carbon-management-essential-climate-tool-cop28-launch-carbon-management-challenge/"
+          },
+          {
+            "名前": "米国エネルギー省「The United Arab Emirates Joins as Sixth Member of the Net-Zero Producers Forum」（2022年5月13日）",
+            "URL": "https://www.energy.gov/articles/united-arab-emirates-joins-sixth-member-net-zero-producers-forum"
+          },
+          {
+            "名前": "World Oil「Chevron's flagship carbon capture and storage project \"stuck\" at one-third capacity」（2023年5月17日）",
+            "URL": "https://worldoil.com/news/2023/5/17/chevron-s-flagship-carbon-capture-and-storage-project-stuck-at-one-third-capacity/"
+          },
+          {
+            "名前": "オーストラリア貿易投資促進庁（Austrade）「Fresh prospects for Australian METS in Saudi Arabia」（2023年4月5日）",
+            "URL": "https://www.austrade.gov.au/news/insights/fresh-prospects-for-australian-mining-equipment-technology-and-services-mets-in-saudi-arabia"
+          },
+          {
+            "名前": "PV Tech「Saudi 4GW green hydrogen project secures US$8.4 billion in financial close」（2023年5月23日）",
+            "URL": "https://www.pv-tech.org/saudi-4gw-green-hydrogen-project-secures-us8-4-billion-in-financial-close/"
+          },
+          {
+            "名前": "オーストラリア再生可能エネルギー機関（ARENA）「Australia's first large scale hydrogen plant to be built in Pilbara」（2022年9月16日）",
+            "URL": "https://arena.gov.au/news/australias-first-large-scale-hydrogen-plant-to-be-built-in-pilbara"
+          },
+          {
+            "名前": "ARENA「$2 billion for scaling up green hydrogen production in Australia」（2023年5月9日）",
+            "URL": "https://arena.gov.au/news/2-billion-for-scaling-up-green-hydrogen-production-in-australia"
+          },
+          {
+            "名前": "Saudi Gazette「ネットゼロ生産国フォーラムの発足」（2021年4月24日）",
+            "URL": "https://www.saudigazette.com.sa/article/605928"
+          },
+          {
+            "名前": "Arab News「Phosphate, gold, copper lead Saudi Arabia's $1.3 trillion untapped mining market」（2022年1月11日）",
+            "URL": "https://www.arabnews.com/business/phosphate-gold-copper-lead-saudi-arabias-13-trillion-untapped-mining-market-2001831"
+          },
+          {
+            "名前": "S&P Global「EV Metals Group signs engineering agreement for lithium chemicals plant in Saudi Arabia」（2022年2月8日）",
+            "URL": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/020822-ev-metals-group-signs-engineering-agreement-for-lithium-chemicals-plant-in-saudi-arabia"
+          },
+          {
+            "名前": "オーストラリア外務貿易省（DFAT）「Saudi Arabia country brief」",
+            "URL": "https://www.dfat.gov.au/geo/saudi-arabia/saudi-arabia-country-brief"
+          },
+          {
+            "名前": "Arab News「Saudi students boosting Australia ties, says envoy」（2021年4月24日）",
+            "URL": "https://arabnews.com/node/1848241"
+          },
+          {
+            "名前": "Universities Australia「UAE CEPA and GCC FTA submission」（2022年4月29日、PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/universities-australia-uae-cepa-and-gcc-fta-submission.pdf"
+          },
+          {
+            "名前": "The Cultural Atlas「Saudi Arabian Culture: Population Statistics」（2021年国勢調査の値）",
+            "URL": "https://theculturalatlas.org/saudi-arabian-culture/saudi-arabian-culture-population-statistics"
+          },
+          {
+            "名前": "ISAAA「Saudi Arabia and Australia to Deliver Salt Tolerant Crops」（2013年8月14日）",
+            "URL": "https://www.isaaa.org/kc/cropbiotechupdate/article/default.asp?ID=11332"
+          },
+          {
+            "名前": "CORDAP「2023 Progress Report」（PDF）",
+            "URL": "https://cordap.org/wp-content/uploads/Digital-Format-CORDAP-2023-Progress-Report.pdf"
+          },
+          {
+            "名前": "Al Jazeera「OPEC+ agrees voluntary oil production cuts」（2023年11月30日）",
+            "URL": "https://www.aljazeera.com/news/2023/11/30/opec-agrees-voluntary-oil-production-cuts"
+          },
+          {
+            "名前": "サウジ・グリーン・イニシアティブ「Middle East Green Initiative (MGI) ministers communiqué」（会合は2022年10月26日）",
+            "URL": "https://sgi.gov.sa/knowledge-hub/middle-east-green-initiative-mgi-ministers-communique/"
+          },
+          {
+            "名前": "サウジアラビア外務省「Middle East Green Initiative Summit 2022」（2022年11月7日）",
+            "URL": "https://mofa.gov.sa/en/ministry/news/Pages/HRH-the-Crown-Prince-and-Egyptian-President-Convene-World-Leaders-at-the-Middle-East-Green-Initiative-Summit-2022.aspx"
+          },
+          {
+            "名前": "国際持続可能開発研究所（IISD）「MENA Climate Week 2023: Summary report」（2023年10月）",
+            "URL": "https://enb.iisd.org/middle-east-north-africa-mena-climate-week-2023-summary"
+          },
+          {
+            "名前": "アメリカ・環境保護庁（EPA）「GHG Equivalencies Calculator: Calculations and References」",
+            "URL": "https://www.epa.gov/energy/ghg-equivalencies-calculator-calculations-and-references"
+          },
+          {
+            "名前": "World Oil「Saudi Aramco reveals sharp output drop at its major fields」（2019年4月2日）",
+            "URL": "https://www.worldoil.com/news/2019/4/2/saudi-aramco-reveals-sharp-output-drop-at-its-major-fields"
+          },
+          {
+            "名前": "S&P Global「Saudi Arabia's first wind farm starts power generation」（2021年8月8日）",
+            "URL": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/080821-saudi-arabias-first-wind-farm-starts-power-generation"
+          },
+          {
+            "名前": "S&P Global「Saudi Arabia solar target raised after seven projects added」（2021年4月26日）",
+            "URL": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/042621-saudi-arabia-solar-target-raised-after-seven-projects-added-including-record-low-cost"
+          },
+          {
+            "名前": "AGBI「Saudi's 2030 clean electricity target behind schedule」（2022年10月）",
+            "URL": "https://www.agbi.com/analysis/energy/2022/10/saudis-2030-clean-electricity-target-behind-schedule/"
+          },
+          {
+            "名前": "Al-Monitor／AFP「Water-starved Saudi confronts desalination's heavy toll」（2023年9月）",
+            "URL": "https://www.al-monitor.com/originals/2023/09/water-starved-saudi-confronts-desalinations-heavy-toll"
+          },
+          {
+            "名前": "ACWAパワー「Shuaibah 3の逆浸透への転換」（2022年6月）",
+            "URL": "https://acwapower.com/en/media-center/latest-news/acwa-power-and-saudi-water-partnership-company-to-reconfigure-shuaibah-3-from-an-energy-intensive-water-and-power-facility-to-a-greenfield-reverse-osmosis-plant/"
+          },
+          {
+            "名前": "S&P Global「Saudi Arabia targets 1 million b/d domestic oil demand reduction」（2021年3月16日）",
+            "URL": "https://www.spglobal.com/commodity-insights/en/news-research/latest-news/crude-oil/031621-saudi-arabia-targets-1-million-bd-domestic-oil-demand-reduction"
+          },
+          {
+            "名前": "S&P Global「Saudi Arabia forges ahead with shale gas play」（2021年11月29日）",
+            "URL": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/112921-saudi-arabia-forges-ahead-with-shale-gas-play-in-unconventional-push-to-cut-oil-use"
+          },
+          {
+            "名前": "Dezeen「Everything you need to know about Saudi mega-project Neom」（2023年2月14日）",
+            "URL": "https://www.dezeen.com/2023/02/14/neom-guide-line-saudi-arabia/"
+          },
+          {
+            "名前": "西オーストラリア州水道公社（Water Corporation）「Desalination」（ページに日付なし）",
+            "URL": "https://pw-cdn.watercorporation.com.au/Our-water/Desalination"
+          },
+          {
+            "名前": "クライメート・アクション・トラッカー（CAT）「Saudi Arabia: Policies & action」（2023年12月1日版）",
+            "URL": "https://climateactiontracker.org/countries/saudi-arabia/2023-12-01/policies-action/"
+          },
+          {
+            "名前": "Dezeen「Saudi Arabia denies Neom human rights abuses in response to UN report」（2023年7月）",
+            "URL": "https://www.dezeen.com/?p=1954455"
+          },
+          {
+            "名前": "Power Technology「サウジアラビアの再エネ目標」（2019年1月22日）",
+            "URL": "https://www.power-technology.com/comment/saudi-renewable-energy-targets/"
+          },
+          {
+            "名前": "オーストラリア気象局「National Water Account 2022：Perth」",
+            "URL": "https://www.bom.gov.au/water/nwa/2022/perth/regiondescription/geographicinformation.shtml"
+          },
+          {
+            "名前": "Al Jazeera「Saudi's new oil minister is a royal. That is a big deal」（2019年9月9日）",
+            "URL": "https://www.aljazeera.com/economy/2019/9/9/saudis-new-oil-minister-is-a-royal-that-is-a-big-deal"
+          },
+          {
+            "名前": "サウジアラビア政府「Fourth National Communication」（2022年3月、UNFCCC、PDF）",
+            "URL": "https://unfccc.int/sites/default/files/resource/7123846_Saudi%20Arabia-NC4-1-Fourth%20National%20Communication%20NC4%20Kingdom%20of%20Saudi%20Arabia%20March%202022.pdf"
+          },
+          {
+            "名前": "The National「Saudi government transfers 4% stake in Aramco to PIF-owned Sanabil Investments」（2023年4月16日）",
+            "URL": "https://thenationalnews.com/business/markets/2023/04/16/saudi-government-transfers-4-stake-in-aramco-to-pif-owned-sanabil-investments"
+          },
+          {
+            "名前": "ロイター（Yahoo Finance掲載）「Factbox: IPO prospectus lays out main risks to Aramco's operations」（2019年11月10日）",
+            "URL": "https://finance.yahoo.com/news/factbox-ipo-prospectus-lays-main-233723624.html"
+          },
+          {
+            "名前": "Gulf Business「Saudi prince unveils plans to end \"addiction\" to oil」（2016年4月26日）",
+            "URL": "https://gulfbusiness.com/in-depth-saudi-prince-unveils-plans-to-end-addiction-to-oil/"
+          },
+          {
+            "名前": "サウサンプトン大学の公開庫にある論文（サウジアラビアのエネルギー価格改革の効果、2023年、PDF）",
+            "URL": "https://eprints.soton.ac.uk/476156/1/1_s2.0_S0140988323000877_main.pdf"
+          },
+          {
+            "名前": "The National「Saudi Arabia caps petrol prices in July to support local economy」（2021年7月11日）",
+            "URL": "https://www.thenationalnews.com/business/energy/2021/07/11/saudi-arabia-caps-petrol-prices-in-july-to-support-local-economy"
+          },
+          {
+            "名前": "サウジ・グリーン・イニシアティブ「2060年の実質ゼロの発表」（2021年10月23日）",
+            "URL": "https://www.sgi.gov.sa/news/hrh-the-crown-prince-and-prime-minister-announces"
+          },
+          {
+            "名前": "S&P Global「Oil giant Saudi Arabia pledges to achieve carbon neutrality by 2060」（2021年10月23日）",
+            "URL": "https://www.spglobal.com/commodity-insights/en/news-research/latest-news/crude-oil/102321-oil-giant-saudi-arabia-pledges-to-achieve-carbon-neutrality-by-2060"
+          },
+          {
+            "名前": "クライメート・アクション・トラッカー（CAT）「Saudi Arabia: Net zero targets」（2023年12月1日版）",
+            "URL": "https://climateactiontracker.org/countries/saudi-arabia/2023-12-01/net-zero-targets/"
+          },
+          {
+            "名前": "CAT「Saudi Arabia」（2023年12月1日版）",
+            "URL": "https://climateactiontracker.org/countries/saudi-arabia/2023-12-01/"
+          },
+          {
+            "名前": "Arab News「59% of Saudi residents acknowledge climate change is real」（2023年4月5日、ヴェオリアとエラブの調査）",
+            "URL": "https://www.arabnews.pk/node/2281716"
+          },
+          {
+            "名前": "オーストラリア議会図書館「Budget Review 2022–23: Cost of living measures」",
+            "URL": "https://aph.gov.au/About_Parliament/Parliamentary_Departments/Parliamentary_Library/pubs/rp/BudgetReview202223/CostOfLivingMeasures"
+          },
+          {
+            "名前": "IMF「Saudi Arabia: 2023 Article IV Consultation Staff Report」（2023年9月。囲み2の試算）",
+            "URL": "https://www.imf.org/-/media/files/publications/cr/2023/english/1sauea2023001.pdf.md"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      },
+      {
+        "id": "p-saudi-b",
+        "国": "saudi",
+        "短い題": "後半（項目7〜12）",
+        "タイトル": "サウジアラビアと組むには：後半（項目7〜12）",
+        "項目": [
+          "7. 48℃の巡礼、8時間で180mmの雨：サウジアラビアの被害と備え",
+          "8. 出し手の財布と「出し手ではない」という立場：サウジアラビアのお金",
+          "9. 名簿にいない国、会社の憲章をつくった国：サウジアラビアの動き",
+          "10. 「燃料ではなく排出を」と言う相手に、「移行」をどこまで通せるか：論点①",
+          "11. 「被害」と「対策の影響」を混ぜない：論点②でサウジアラビアと文を作る",
+          "12. サウジアラビアの席へ行く前に：賛成ではなく「反対しない」をもらう"
+        ],
+        "動画ファイル": "videos/p-saudi-b.mp4",
+        "サムネイル": "videos/posters/p-saudi-b.jpg",
+        "外部URL": "",
+        "長さ": "8分57秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:24 7 48℃の巡礼、8時間で180mmの雨",
+          "1:42 8 出し手の財布と「出し手ではない」立場",
+          "3:05 9 名簿にいない国、会社の憲章をつくった国",
+          "4:25 10 「移行」をどこまで通せるか（論点①）",
+          "5:49 11 「被害」と「対策の影響」を混ぜない",
+          "7:02 12 サウジアラビアの席へ行く前に",
+          "8:11 まとめ",
+          "8:34 会議での注意",
+          "8:49 出典"
+        ],
+        "出典": [
+          {
+            "名前": "Al-Monitor（AFP）「2,000 hajj pilgrims hit by heat stress」（2023年6月29日）",
+            "URL": "https://www.al-monitor.com/originals/2023/06/2000-hajj-pilgrims-hit-heat-stress-saudi-officials"
+          },
+          {
+            "名前": "Middle East Eye「Jeddah floods: residents count losses」（2022年11月26日）",
+            "URL": "https://www.middleeasteye.net/news/saudi-arabia-jeddah-floods-scrap-yards-residents-count-losses"
+          },
+          {
+            "名前": "The National「Jeddah's Katrina back in spotlight as officials face trial over deadly floods」（2012年8月31日）",
+            "URL": "https://www.thenationalnews.com/world/mena/jeddah-s-katrina-back-in-spotlight-as-officials-face-trial-over-deadly-floods-1.571453"
+          },
+          {
+            "名前": "Al Arabiya「Jeddah sees highest ever recorded rain」（2022年11月25日）",
+            "URL": "https://english.alarabiya.net/News/saudi-arabia/2022/11/25/Jeddah-sees-highest-ever-recorded-rain-flooding-coastal-city-Saudi-Arabia-s-NCM"
+          },
+          {
+            "名前": "サウジアラビア環境・水・農業省「National Water Strategy」",
+            "URL": "https://www.mewa.gov.sa/en/Ministry/Agencies/TheWaterAgency/Topics/Pages/Strategy.aspx"
+          },
+          {
+            "名前": "ギネス世界記録「World's lowest energy water desalination plant built in Saudi desert」（2021年3月24日）",
+            "URL": "https://www.guinnessworldrecords.com/news/commercial/2021/3/worlds-lowest-energy-water-desalination-plant-built-in-saudi-desert-653013"
+          },
+          {
+            "名前": "サウジ・グリーン・イニシアティブ「300% increase in installed renewables capacity, 43.9 million trees planted」（2023年12月4日）",
+            "URL": "https://www.sgi.gov.sa/knowledge-hub/saudi-arabia-announces-300-increase-in-installed-renewables-capacity-439-million-trees-planted-since-launch-of-saudi-green-initiative/"
+          },
+          {
+            "名前": "サウジ・グリーン・イニシアティブ「How do you plant 10bn trees?」（工程表の発表は2023年10月9日）",
+            "URL": "https://sgi.gov.sa/knowledge-hub/how-do-you-plant-10bn-trees/"
+          },
+          {
+            "名前": "（参考）Zawya「2023 is the lowest recorded year for dust incidents in Saudi Arabia」",
+            "URL": "https://zawya.com/en/life/2023-is-the-lowest-recorded-year-for-dust-incidents-in-saudi-arabia-rel63qss"
+          },
+          {
+            "名前": "オーストラリア気象局「National Water Account 2022: Perth」",
+            "URL": "https://www.bom.gov.au/water/nwa/2022/perth/"
+          },
+          {
+            "名前": "KAUST「Hosting a global initiative to save corals」（2022年）",
+            "URL": "https://www.kaust.edu.sa/news/hosting-a-global-initiative-to-save-corals"
+          },
+          {
+            "名前": "CORDAP「Our Governance」（委員会の名簿は今の版）",
+            "URL": "https://cordap.org/members/"
+          },
+          {
+            "名前": "OECD「Development Co-operation Profiles 2023: Saudi Arabia」（2023年6月）",
+            "URL": "https://www.oecd.org/en/publications/2023/06/development-co-operation-profiles_17afa013/full-report/saudi-arabia_497b0e60.html"
+          },
+          {
+            "名前": "Arab News「Saudi Fund for Development finances $18.4bn worth of projects」（2022年9月8日）",
+            "URL": "https://www.arabnews.com/business/saudi-fund-for-development-finances-184bn-worth-of-projects-in-developing-countries-2158756"
+          },
+          {
+            "名前": "公共投資基金「Second green bond issuance」（2023年2月10日）",
+            "URL": "https://pif.gov.sa/en/news-and-insights/press-releases/2023/second-green-bond-issuance"
+          },
+          {
+            "名前": "公共投資基金「Allocation and Impact Report」（2023年9月）",
+            "URL": "https://www.pif.gov.sa/-/media/project/pif-corporate/pif-corporate-site/our-financials/capital-markets-program/pdf/pif-allocation-and-impact-report.pdf"
+          },
+          {
+            "名前": "アラムコ「Aramco announces sustainability fund」（2022年10月26日）",
+            "URL": "https://www.aramco.com/en/news-media/news/2022/aramco-announces-sustainability-fund"
+          },
+          {
+            "名前": "公共投資基金「Largest-ever voluntary carbon credit auction」（2023年6月14日）",
+            "URL": "https://pif.gov.sa/en/news-and-insights/newswire/2023/largest-ever-voluntary-carbon-credit-auction-sees-tons-of-credits-sold"
+          },
+          {
+            "名前": "The National「Saudi Arabia to back $2bn fund to provide access to clean cooking fuel」（2021年10月27日）",
+            "URL": "https://thenationalnews.com/business/road-to-net-zero/2021/10/27/fii-saudi-arabia-to-back-2bn-fund-to-provide-access-to-clean-cooking-fuel"
+          },
+          {
+            "名前": "IISD「MENA Climate Week 2023 Summary」（2023年10月）",
+            "URL": "https://enb.iisd.org/middle-east-north-africa-mena-climate-week-2023-summary"
+          },
+          {
+            "名前": "OPEC基金「COP28 Statement by Director-General」（2023年11月ごろ）",
+            "URL": "https://opecfund.org/news/cop28-statement-by-dr.-abdulhamid-alkhalifa-director-general-of-the-opec-fund-for-international-development"
+          },
+          {
+            "名前": "OPEC基金「Arab Coordination Group commits to US$24 billion」（2022年11月9日）",
+            "URL": "https://opecfund.org/news-events/press-releases/2022/arab-coordination-group-commits-to-us-24-billion-of-climate-action-financing-by-2030"
+          },
+          {
+            "名前": "Gulf News（ロイター）「Saudi Arabia changing no-strings aid」（2023年1月18日）",
+            "URL": "https://gulfnews.com/business/markets/davos-2023-saudi-arabia-changing-no-strings-aid-minister-says-1.93287874"
+          },
+          {
+            "名前": "Arab News「Saudi Arabia signs $533m deals with Africa」（2023年11月9日）",
+            "URL": "https://arabnews.com/node/2405881"
+          },
+          {
+            "名前": "The New Arab「COP28: Reports of rift grow within Arab Group」（2023年12月8日）",
+            "URL": "https://www.newarab.com/features/cop28-reports-rift-grow-within-arab-group?amp"
+          },
+          {
+            "名前": "Climate Change Laws of the World「Submission by Saudi Arabia on behalf of the Like-Minded Developing Countries」（2023年。登録のページで題名と年を確認）",
+            "URL": "https://climate-laws.org/document/submission-by-saudi-arabia-on-behalf-of-the-like-minded-developing-countries-views-on-the-approach-to-the-consideration-of-outputs-component-of-the-first-global-stocktake_3f5d"
+          },
+          {
+            "名前": "CBC「U.S., Russia, Kuwait and Saudis block key climate study at COP24」（2018年12月）",
+            "URL": "https://www.cbc.ca/news/science/un-climate-welcome-study-report-objections-cop24-1.4938765"
+          },
+          {
+            "名前": "COP28「再エネ・省エネの誓約」参加国の名簿",
+            "URL": "https://www.cop28.com/en/global-renewables-and-energy-efficiency-pledge"
+          },
+          {
+            "名前": "UNFCCC「サウジアラビアの首脳級演説」（2023年12月・アラビア語）",
+            "URL": "https://unfccc.int/sites/default/files/resource/SAUDI_ARABIA_cop28cmp18cma5_HLS_AR.pdf"
+          },
+          {
+            "名前": "COP28「農業・食料の宣言」参加国の名簿",
+            "URL": "https://www.cop28.com/en/food-and-agriculture"
+          },
+          {
+            "名前": "Zawya（COP28議長国の発表）「Oil and Gas Decarbonization Charter launched」（2023年12月）",
+            "URL": "https://www.zawya.com/en/press-release/events-and-conferences/oil-and-gas-decarbonization-charter-launched-to-accelerate-climate-action-lb2y49f3"
+          },
+          {
+            "名前": "Global Methane Pledge 参加国の名簿",
+            "URL": "https://www.globalmethanepledge.org/"
+          },
+          {
+            "名前": "アメリカ・エネルギー省「UAE Joins as Sixth Member of the Net-Zero Producers Forum」（2022年5月13日）  ／発足のとき：Saudi Gazette（2021年4月24日）",
+            "URL": "https://www.energy.gov/articles/united-arab-emirates-joins-sixth-member-net-zero-producers-forum"
+          },
+          {
+            "名前": "IISD「COP28 Daily Report 6 December 2023」",
+            "URL": "https://enb.iisd.org/united-arab-emirates-climate-change-conference-cop28-daily-report-6dec2023"
+          },
+          {
+            "名前": "S&P Global「COP28: OPEC urges members to reject fossil fuel phaseout」（2023年12月8日）",
+            "URL": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/120823-cop28-opec-urges-members-to-reject-fossil-fuel-phaseout"
+          },
+          {
+            "名前": "COP28「冷房の誓約」  ／「救援・復興・平和の宣言」",
+            "URL": "https://www.cop28.com/en/global-cooling-pledge-for-cop28"
+          },
+          {
+            "名前": "アメリカ・エネルギー省「水素の認証の宣言」  ／「原子力3倍の宣言」",
+            "URL": "https://www.energy.gov/node/4835813"
+          },
+          {
+            "名前": "ドイツ連邦政府「COP28のまとめ（気候クラブの参加国）」（ドイツ語）  ／CHAMPの名簿",
+            "URL": "https://www.bundesregierung.de/breg-de/service/archiv-bundesregierung/cop-28-2247402"
+          },
+          {
+            "名前": "オーストラリア気候変動・エネルギー省「Press conference at COP28, Dubai」（2023年12月、ページに日付なし）",
+            "URL": "https://minister.dcceew.gov.au/bowen/transcripts/press-conference-cop28-dubai-0"
+          },
+          {
+            "名前": "IISD「COP28 Daily Report 10 December 2023」",
+            "URL": "https://enb.iisd.org/united-arab-emirates-climate-change-conference-cop28-daily-report-10dec2023"
+          },
+          {
+            "名前": "Al-Monitor（AFP）「Saudis, Iraq stand firm as COP28 targets fossil fuels」（2023年12月10日）",
+            "URL": "https://www.al-monitor.com/originals/2023/12/saudis-iraq-stand-firm-cop28-targets-fossil-fuels"
+          },
+          {
+            "名前": "Al-Monitor（AFP）「Saudi Arabia says 'absolutely not' to oil phase-down at COP28」（2023年12月4日）",
+            "URL": "https://www.al-monitor.com/originals/2023/12/saudi-arabia-says-absolutely-not-oil-phaseout-cop28"
+          },
+          {
+            "名前": "サウジアラビア「Updated First Nationally Determined Contribution」（2021年）",
+            "URL": "https://rise.esmap.org/data/files/library/saudi-arabia/Renewable%20Energy/Kingdom%20of%20Saudi%20Arabia_UPDATED%20FIRST%20NATIONALLY%20DETERMINED%20CONTRIBUTION_2021.pdf"
+          },
+          {
+            "名前": "アラムコ「Carbon capture, utilization, and storage」（今の版のページ）",
+            "URL": "https://www.aramco.com/en/sustainability/climate-change/managing-our-footprint/carbon-capture-utilization-and-storage"
+          },
+          {
+            "名前": "Carbon Brief「Saudi Arabia is trying to block a global deal to end fossil fuels, negotiators say」（2023年12月11日。ニューヨーク・タイムズの記事の要約）",
+            "URL": "https://www.carbonbrief.org/saudi-arabia-is-trying-to-block-a-global-deal-to-end-fossil-fuels-negotiators-say"
+          },
+          {
+            "名前": "UNFCCC「移行委員会の委員の名簿」（2023年11月3日時点）",
+            "URL": "https://unfccc.int/node/624646"
+          },
+          {
+            "名前": "Third World Network「移行委員会第4回会合の記録」（2023年10月）",
+            "URL": "https://twn.my/title2/climate/info.service/2023/cc231005.htm"
+          },
+          {
+            "名前": "Third World Network「移行委員会第5回会合の記録」（2023年11月）",
+            "URL": "https://twn.my/title2/climate/info.service/2023/cc231101.htm"
+          },
+          {
+            "名前": "UNFCCC「移行委員会の報告と勧告 FCCC/CP/2023/9」（附属書I 第12・13項、附属書II 第42項・第60項）",
+            "URL": "https://unfccc.int/sites/default/files/resource/cp2023_09_cma2023_09.pdf"
+          },
+          {
+            "名前": "フィナンシャル・タイムズ（Hargreaves Lansdown掲載）「Western countries clash with Saudi over UN climate fund」（2023年11月3日）",
+            "URL": "https://www.hl.co.uk/news/the-financial-times-western-countries-clash-with-saudi-over-un-climate-fund"
+          },
+          {
+            "名前": "Third World Network「ドバイ気候ニュース第16号：対応措置の交渉」（2023年12月11日）",
+            "URL": "https://twn.my/title2/climate/info.service/2023/cc231219.htm"
+          },
+          {
+            "名前": "ハインリヒ・ベル財団「移行委員会の最終会合について」（2023年11月19日）",
+            "URL": "https://www.boell.de/en/2023/11/19/what-know-about-transitional-committees-final-meeting"
+          },
+          {
+            "名前": "Saudi Gazette「アル・ジュベイル気候特使の発言」（2023年12月4日）",
+            "URL": "https://saudigazette.com.sa/article/638351"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      }
     ]
   }
 };
