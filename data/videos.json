@@ -3345,5 +3345,1499 @@
       ],
       "音声": "字幕のみ（音楽あり）"
     }
-  ]
+  ],
+  "組む国": {
+    "japan": [
+      {
+        "id": "p-japan-a",
+        "国": "japan",
+        "短い題": "前半（項目1〜6）",
+        "タイトル": "日本と組むには：前半（項目1〜6）",
+        "項目": [
+          "1. 石炭の約束から脱炭素の約束へ：日豪の首脳が交わした言葉",
+          "2. 石炭・LNG・牛肉・レアアース：日本の財布と豪州の輸出",
+          "3. 約束した事業はどこまで進んだか：水素、CCS、ガス田、鉱物",
+          "4. 災害で助け合い、同じ席に座る：人・援助・観測のつながり",
+          "5. 碧南・神戸・君津・秋田・九州：日本のエネルギーの現場を歩く",
+          "6. 日本の気候政策は誰が決めるか：会議、経済界、裁判所、世論"
+        ],
+        "動画ファイル": "videos/p-japan-a.mp4",
+        "サムネイル": "videos/posters/p-japan-a.jpg",
+        "外部URL": "",
+        "長さ": "8分15秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:24 1 石炭の約束から脱炭素の約束へ",
+          "1:36 2 石炭・LNG・牛肉・レアアース",
+          "2:41 3 約束した事業はどこまで進んだか",
+          "3:59 4 災害で助け合い、同じ席に座る",
+          "5:08 5 碧南・神戸・君津・秋田・九州",
+          "6:15 6 日本の気候政策は誰が決めるか",
+          "7:31 まとめ",
+          "7:52 会議での注意",
+          "8:07 出典"
+        ],
+        "出典": [
+          {
+            "名前": "オーストラリア外務貿易省（DFAT）「Japan country brief」",
+            "URL": "https://www.dfat.gov.au/geo/japan/japan-country-brief"
+          },
+          {
+            "名前": "外務省「オーストラリア連邦 基礎データ」",
+            "URL": "https://www.mofa.go.jp/mofaj/area/australia/data.html"
+          },
+          {
+            "名前": "外務省「Joint Statement by Japan and Australia on the Enhancement of Cooperation on Climate Change and Energy Security」（2007年9月9日）",
+            "URL": "https://www.mofa.go.jp/region/asia-paci/australia/joint0709.html"
+          },
+          {
+            "名前": "豪首相府 PM Transcripts「Joint Statement ... on Comprehensive Strategic, Security and Economic Partnership」（2008年6月12日）",
+            "URL": "https://pmtranscripts.pmc.gov.au/node/24534"
+          },
+          {
+            "名前": "外務省「Japan-Australia Partnership on Decarbonisation through Technology」（2021年6月13日）",
+            "URL": "https://www.mofa.go.jp/files/100199970.pdf"
+          },
+          {
+            "名前": "豪首相府「Australia-Japan Leaders' Meeting Joint Statement」（2022年10月22日）",
+            "URL": "https://www.pm.gov.au/media/australia-japan-leaders-meeting-joint-statement"
+          },
+          {
+            "名前": "経済産業省「第4回日豪経済閣僚対話 共同声明」（2022年10月11日）",
+            "URL": "https://www.meti.go.jp/press/2022/10/20221011006/20221011006-1.pdf"
+          },
+          {
+            "名前": "S&P Global「Japan concerned Australian gas security policy change could threaten LNG trade」（2023年2月22日）",
+            "URL": "https://www.spglobal.com/energy/en/news-research/latest-news/lng/022223-japan-concerned-australian-gas-security-policy-change-could-threaten-lng-trade-official"
+          },
+          {
+            "名前": "ABC News（inkl転載）「Why is Japan worried about Australia's energy policies?」（掲載日の表示なし。講演は2023年3月末）",
+            "URL": "https://inkl.com/news/why-is-japan-worried-about-australia-s-energy-policies-and-will-the-lights-go-out-in-tokyo"
+          },
+          {
+            "名前": "外務省「日豪首脳会談」（2023年9月9日）  ／（2023年5月21日）",
+            "URL": "https://www.mofa.go.jp/a_o/ocn/au/page1e_000761.html"
+          },
+          {
+            "名前": "豪貿易・観光相「Australia-Japan Ministerial Economic Dialogue Joint Ministerial Statement」（2023年10月8日）",
+            "URL": "https://www.trademinister.gov.au/minister/don-farrell/statements/australia-japan-ministerial-economic-dialogue-joint-ministerial-statement"
+          },
+          {
+            "名前": "日本貿易会『日本貿易の現状 2023』第2章（財務省貿易統計）",
+            "URL": "https://www.jftc.or.jp/research/pdf/ForeignTrade2023/chapter2.pdf"
+          },
+          {
+            "名前": "資源エネルギー庁『エネルギー白書2023』第2部第1章第3節",
+            "URL": "https://www.enecho.meti.go.jp/about/whitepaper/2023/html/2-1-3.html"
+          },
+          {
+            "名前": "DFAT「Australia's goods and services by top 15 partners 2023」",
+            "URL": "https://www.dfat.gov.au/sites/default/files/australias-goods-and-services-by-top-15-partners-2023.pdf"
+          },
+          {
+            "名前": "資源エネルギー庁「もっと知りたい！エネルギー基本計画⑥ 火力発電」",
+            "URL": "https://www.enecho.meti.go.jp/about/special/johoteikyo/energykihonkeikaku2021_kaisetu06.html"
+          },
+          {
+            "名前": "オーストラリア準備銀行「Towards Net Zero: Implications for Australia of Energy Policies in East Asia」（2021年9月）",
+            "URL": "https://www.rba.gov.au/publications/bulletin/2021/sep/towards-net-zero-implications-for-australia-of-energy-policies-in-east-asia.html"
+          },
+          {
+            "名前": "農林水産省「オセアニア：農林水産物の輸入（2022年）」",
+            "URL": "https://www.maff.go.jp/j/yusyutu_kokusai/kokuchi/oseania/pdf/index-1.pdf"
+          },
+          {
+            "名前": "外務省「日豪経済連携協定の概要」",
+            "URL": "https://www.mofa.go.jp/mofaj/files/000062053.pdf"
+          },
+          {
+            "名前": "MINING.COM「Lynas gets $134 million funding from Japan to boost output」（2023年3月）",
+            "URL": "https://mining.com/web/lynas-gets-134-million-funding-from-japan-to-boost-output"
+          },
+          {
+            "名前": "CS Energy「Callide Oxyfuel Project」",
+            "URL": "https://www.csenergy.com.au/what-we-do/generating-energy/callide-power-station/callide-oxyfuel-project"
+          },
+          {
+            "名前": "CSIRO HyResource「Liquefied Hydrogen Supply Chain Commercial Demonstration Project」  ／ 投資額の報道：The Guardian（inkl転載、2023年3月）",
+            "URL": "https://research.csiro.au/hyresource/liquefied-hydrogen-supply-chain-commercial-demonstration-project"
+          },
+          {
+            "名前": "ARENA「Stanwell and international consortium progress large scale renewable hydrogen project in Gladstone」（2023年5月26日）",
+            "URL": "https://arena.gov.au/news/stanwell-and-international-consortium-progress-large-scale-renewable-hydrogen-project-in-gladstone"
+          },
+          {
+            "名前": "Rio Tinto「Rio Tinto and Sumitomo to build Gladstone hydrogen pilot plant」（2023年7月12日）",
+            "URL": "https://www.riotinto.com/en/news/releases/2023/rio-tinto-and-sumitomo-to-build-gladstone-hydrogen-pilot-plant-to-trial-lower-carbon-alumina-refining"
+          },
+          {
+            "名前": "S&P Global「INPEX CEO flags impact on Ichthys LNG economics from Australia's Safeguard Mechanism」（2023年8月9日）",
+            "URL": "https://www.spglobal.com/energy/en/news-research/latest-news/lng/080923-inpex-ceo-flags-impact-on-ichthys-lng-economics-from-australias-safeguard-mechanism"
+          },
+          {
+            "名前": "Oil & Gas Journal「INPEX-led CCS JV wins storage assessment permit offshore Australia」（2022年8月24日）",
+            "URL": "https://www.ogj.com/energy-transition/article/14281767/inpex-led-ccs-jv-wins-storage-assessment-permit-offshore-australia"
+          },
+          {
+            "名前": "Santos「Santos completes sale of 12.5% Barossa interest to JERA」（2022年4月）  ／ Oil & Gas Journal「Santos loses appeal」（2022年12月）",
+            "URL": "https://www.santos.com/news/santos-completes-sale-of-12-5-barossa-interest-to-jera"
+          },
+          {
+            "名前": "InDaily「Santos allowed to start work on contested gas pipeline」（2023年11月16日）",
+            "URL": "https://www.indailysa.com.au/news/business/2023/11/16/santos-allowed-to-start-work-on-contested-gas-pipeline/"
+          },
+          {
+            "名前": "S&P Global「Australia's Woodside to sell 10% stake in Scarborough project to LNG Japan」（2023年8月8日）  ／ Oil & Gas Journal「Woodside to sell 10% Scarborough interest to LNG Japan」（2023年8月）",
+            "URL": "https://www.spglobal.com/energy/en/news-research/latest-news/lng/080823-australias-woodside-to-sell-10-stake-in-scarborough-project-to-lng-japan"
+          },
+          {
+            "名前": "首相官邸「Partnership concerning Critical Minerals between Japan and Australia」（2022年10月22日）",
+            "URL": "https://japan.kantei.go.jp/101_kishida/documents/2022/_00019.html"
+          },
+          {
+            "名前": "経済産業省「第5回日豪経済閣僚対話 共同声明」（2023年10月8日）",
+            "URL": "https://www.meti.go.jp/press/2023/10/20231008001/20231008001-arr.pdf"
+          },
+          {
+            "名前": "オーストラリア内務省「Working Holiday Maker visa program report」（2023年6月30日）",
+            "URL": "https://www.homeaffairs.gov.au/research-and-stats/files/working-holiday-report-jun-23.pdf"
+          },
+          {
+            "名前": "オーストラリア空軍「RAAF assistance following 2011 Tohoku earthquake & tsunami」",
+            "URL": "https://www.airforce.gov.au/about-us/history/our-journey/raaf-assistance-following-2011-tohoku-earthquake-tsunami"
+          },
+          {
+            "名前": "オーストラリア国防相「Japan joins Operation Bushfire Assist」（2020年1月15日）",
+            "URL": "https://www.minister.defence.gov.au/media-releases/2020-01-15/japan-joins-operation-bushfire-assist"
+          },
+          {
+            "名前": "オーストラリア気象局「Himawari satellites – facts and figures」",
+            "URL": "https://www.bom.gov.au/video/himawari-satellites-facts-and-figures"
+          },
+          {
+            "名前": "外務省『White Paper on Development Cooperation 2023』第2部",
+            "URL": "https://www.mofa.go.jp/policy/oda/white/2023/html/honbun/b2/s1.html"
+          },
+          {
+            "名前": "SPREP（太平洋地域環境計画）「The Pacific Climate Change Centre」",
+            "URL": "https://www.sprep.org/node/63588"
+          },
+          {
+            "名前": "NEC「East Micronesia Cable System」（2023年6月6日）",
+            "URL": "https://www.nec.com/en/press/202306/global_20230606_02.html"
+          },
+          {
+            "名前": "外務省「Quad Climate Change Adaptation and Mitigation Package (Q-CHAMP)」（2022年5月）",
+            "URL": "https://www.mofa.go.jp/files/100347798.pdf"
+          },
+          {
+            "名前": "UNFCCC「移行委員会の報告と勧告」（英語、2023年11月28日）",
+            "URL": "https://unfccc.int/sites/default/files/resource/cp2023_09_cma2023_09.pdf"
+          },
+          {
+            "名前": "ニュースイッチ（日刊工業新聞）「JERA 碧南火力のアンモニア混焼」（2023年7月4日）",
+            "URL": "https://newswitch.jp/p/37563"
+          },
+          {
+            "名前": "気候ネットワーク「日本のアンモニア混焼計画とパリ協定の目標」（2023年11月）",
+            "URL": "https://kikonet.org/kiko/wp-content/uploads/2023/11/202311_Japans-Ammonia-Co-firing-Plans-Threaten-Paris-Goals_JP.pdf"
+          },
+          {
+            "名前": "神戸新聞「神鋼石炭火力の行政訴訟、最高裁が上告退ける」（2023年3月）",
+            "URL": "https://www.kobe-np.co.jp/news/sougou/202303/0016128380.shtml"
+          },
+          {
+            "名前": "気候ネットワーク「日本の石炭火力訴訟」（2023年8月2日の資料）  ／ 神戸製鋼所の発表（2023年3月20日）",
+            "URL": "https://www.kikonet.org/wp/wp-content/uploads/2023/07/20230802_Sugita_JP.pdf"
+          },
+          {
+            "名前": "気候ネットワーク「横須賀火力1号機の営業運転開始について」（2023年6月30日）",
+            "URL": "https://www.kikonet.org/wp/wp-content/uploads/2023/06/PR-Yokosuka-20230630.pdf"
+          },
+          {
+            "名前": "日本製鉄「水素還元試験炉でCO2削減22%を確認」（2023年8月4日）",
+            "URL": "https://www.nipponsteel.com/news/20230804_200.html"
+          },
+          {
+            "名前": "丸紅「秋田港・能代港洋上風力発電所の全面商業運転」（2023年1月31日）",
+            "URL": "https://www.marubeni.com/jp/news/2023/release/00014.html"
+          },
+          {
+            "名前": "資源エネルギー庁「浮体式洋上風力発電に関する国内外の動向等について」（2022年12月）",
+            "URL": "https://www.meti.go.jp/shingikai/sankoshin/green_innovation/green_power/pdf/004_04_00.pdf"
+          },
+          {
+            "名前": "資源エネルギー庁「再エネの出力制御に関する短期見通し等」（系統WG、2023年8月3日）",
+            "URL": "https://www.meti.go.jp/shingikai/enecho/shoene_shinene/shin_energy/keito_wg/pdf/047_01_00.pdf"
+          },
+          {
+            "名前": "nippon.com「日本の原子力発電所の現状」（2023年8月時点）  ／ 千葉日報「高浜原発2号機の再稼働」（2023年9月15日）",
+            "URL": "https://www.nippon.com/ja/japan-data/h01752/"
+          },
+          {
+            "名前": "気候ネットワーク「GX基本方針パブリックコメントに関するウェビナー資料」（2023年1月16日）",
+            "URL": "https://www.kikonet.org/wp/wp-content/uploads/2023/01/20230116_asaoka_GX_public-comment_webinar.pdf"
+          },
+          {
+            "名前": "経団連タイムス「GX実現に向けた基本方針」（2023年2月9日）",
+            "URL": "https://www.keidanren.or.jp/journal/times/2023/0209_06.html"
+          },
+          {
+            "名前": "InfluenceMap「日本のGX政策とIPCCの1.5℃の道筋」（2023年11月14日）",
+            "URL": "https://influencemap.org/pressrelease/New-Study-Finds-Japan-s-1Tr-GX-Green-Transformation-Climate-Plan-Misaligned-with-IPCC-Climate-Science-Pathways-to-1-5-C-24775"
+          },
+          {
+            "名前": "気候変動イニシアティブ「G7に向けたメッセージ」（2023年4月）",
+            "URL": "https://japanclimate.org/wp/wp-content/uploads/2023/04/JCI-message-g7-release_jp.pdf"
+          },
+          {
+            "名前": "時事通信（英語版）「GX推進法が成立」（2023年5月12日）",
+            "URL": "https://sp.m.jiji.com/english/show/26240"
+          },
+          {
+            "名前": "衆議院「第211回国会 閣法第12号 審議経過」",
+            "URL": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DD847A.htm"
+          },
+          {
+            "名前": "しんぶん赤旗「原発推進等5法が成立」（2023年6月1日。反対した共産党の機関紙）",
+            "URL": "https://www.jcp.or.jp/akahata/aik23/2023-06-01/2023060101_01_0.html"
+          },
+          {
+            "名前": "グリーンピース・ジャパン「東京都の太陽光パネル設置義務」",
+            "URL": "https://www.greenpeace.org/japan/result/tokyo-rooftop-solar-panel/"
+          },
+          {
+            "名前": "内閣府「気候変動に関する世論調査」（2023年7〜9月）",
+            "URL": "https://survey.gov-online.go.jp/r05/r05-kikohendo/gairyaku.pdf"
+          },
+          {
+            "名前": "World Nuclear News「Poll finds record support for Japanese reactor restarts」（2023年2月）",
+            "URL": "https://world-nuclear-news.org/articles/poll-finds-record-support-for-japanese-reactor-res"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      },
+      {
+        "id": "p-japan-b",
+        "国": "japan",
+        "短い題": "後半（項目7〜12）",
+        "タイトル": "日本と組むには：後半（項目7〜12）",
+        "項目": [
+          "7. 警報は出ていたのに逃げ遅れた日本と、同じ壁にぶつかったオーストラリア",
+          "8. 金額は世界最大級、でも多くは「貸すお金」：日本の気候資金",
+          "9. 日本は何に入り、何に入らないか：誓約の名簿で読む",
+          "10. 論点①「1.5℃への手段」：石炭の「期限」を避ければ、日本は提案側に回れる",
+          "11. 論点②「ロス＆ダメージ基金」：「誰に」「誰が」で日豪はほぼ同じ文を書ける",
+          "12. 日本との話し合いの進め方：最初の五分と、想定問答八つ"
+        ],
+        "動画ファイル": "videos/p-japan-b.mp4",
+        "サムネイル": "videos/posters/p-japan-b.jpg",
+        "外部URL": "",
+        "長さ": "8分01秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:22 7 警報は出ていたのに逃げ遅れた",
+          "1:29 8 多くは「貸すお金」の日本の気候資金",
+          "2:41 9 日本は何に入り、何に入らないか",
+          "3:48 10 論点①「1.5℃への手段」",
+          "4:57 11 論点②「ロス＆ダメージ基金」",
+          "6:09 12 日本との話し合いの進め方",
+          "7:20 まとめ",
+          "7:38 会議での注意",
+          "7:53 出典"
+        ],
+        "出典": [
+          {
+            "名前": "内閣府「平成31年版 防災白書」平成30年7月豪雨災害（2019年1月9日時点の被害）",
+            "URL": "https://www.bousai.go.jp/kaigirep/hakusho/h31/honbun/0b_1s_01_01.html"
+          },
+          {
+            "名前": "気象庁「大雨の変化と要因分析」（気候変動に関する懇談会 資料）",
+            "URL": "https://www.data.jma.go.jp/cpdinfo/kikohendo_kondankai/part6/part6_3.pdf"
+          },
+          {
+            "名前": "内閣府（中央防災会議のワーキンググループ）「平成30年7月豪雨を踏まえた水害・土砂災害からの避難のあり方について（報告）」（2018年12月）",
+            "URL": "https://www.bousai.go.jp/fusuigai/suigai_dosyaworking/pdf/honbun.pdf"
+          },
+          {
+            "名前": "内閣府「令和2年版 防災白書」令和元年東日本台風（2020年4月10日時点の被害）",
+            "URL": "https://www.bousai.go.jp/kaigirep/hakusho/r02/honbun/0b_1s_01_03.html"
+          },
+          {
+            "名前": "国土交通省「令和元年の水害被害額（確報値）」",
+            "URL": "https://www.mlit.go.jp/report/press/content/001396912.pdf"
+          },
+          {
+            "名前": "国土交通省「平成30年の水害被害額（暫定値）」",
+            "URL": "https://www.mlit.go.jp/report/press/mizukokudo03_hh_000985.html"
+          },
+          {
+            "名前": "消防庁「令和5年版 消防白書」熱中症の救急搬送（2023年）",
+            "URL": "https://www.fdma.go.jp/publication/hakusho/r5/report2/66797.html"
+          },
+          {
+            "名前": "文部科学省・気象庁気象研究所「令和5年夏の大雨および記録的な高温に地球温暖化が与えた影響」（2023年9月19日）",
+            "URL": "https://www.mext.go.jp/content/20230919-mxt_kankyou-000031916_1.pdf"
+          },
+          {
+            "名前": "豪王立委員会「Royal Commission into National Natural Disaster Arrangements: Report」（2020年10月）",
+            "URL": "https://oia.pmc.gov.au/sites/default/files/posts/2022/11/Royal%20Commission%20into%20National%20Natural%20Disaster%20Arrangements%20-%20Report%20%20%5Baccessible%5D.pdf"
+          },
+          {
+            "名前": "オーストラリア災害レジリエンス研究所（AIDR）「Australian Warning System」",
+            "URL": "https://knowledge.aidr.org.au/resources/australian-warning-system/"
+          },
+          {
+            "名前": "豪国防相「Japan joins Operation Bushfire Assist」（2020年1月15日）",
+            "URL": "https://www.minister.defence.gov.au/media-releases/2020-01-15/japan-joins-operation-bushfire-assist"
+          },
+          {
+            "名前": "内閣府「令和3年版 防災白書」災害対策基本法の改正",
+            "URL": "https://www.bousai.go.jp/kaigirep/hakusho/r03/honbun/0b_2s_01_02.html"
+          },
+          {
+            "名前": "外務省「我が国の気候変動に関する支援」（2021年のコミットメント）",
+            "URL": "https://www.mofa.go.jp/mofaj/files/100200535.pdf"
+          },
+          {
+            "名前": "外務省「COP28 世界気候行動サミット 岸田総理スピーチ」（2023年12月1日）",
+            "URL": "https://www.mofa.go.jp/mofaj/files/100645331.pdf"
+          },
+          {
+            "名前": "日本政府「第8回国別報告書・第5回隔年報告書」（2022年12月、英語）",
+            "URL": "https://www.env.go.jp/content/000102303.pdf"
+          },
+          {
+            "名前": "Oxfam「Climate Finance Shadow Report 2023」（2023年6月）",
+            "URL": "https://www.oxfamnovib.nl/Files/rapporten/2023/Climate%20Finance%20Shadow%20Report.pdf"
+          },
+          {
+            "名前": "JICA「Signing of Loan Agreement with Fiji」（2020年2月21日）",
+            "URL": "https://www.jica.go.jp/english/news/press/2019/20200221_11_en.html"
+          },
+          {
+            "名前": "環境省「早期警戒システムの官民連携協議会の設立」（2023年5月25日発表、6月27日初会合）",
+            "URL": "https://www.env.go.jp/press/press_01628.html"
+          },
+          {
+            "名前": "環境省「投資促進支援パッケージ 概要」（2023年12月9日）",
+            "URL": "https://www.env.go.jp/content/000177280.pdf"
+          },
+          {
+            "名前": "Oil Change International「Japan fossil finance backgrounder」（2023年11月）",
+            "URL": "https://priceofoil.org/content/uploads/2023/11/Japan-fossil-finance-backgrounder.pdf"
+          },
+          {
+            "名前": "The Japan Times「石炭火力への援助の中止」（2022年6月23日）",
+            "URL": "https://japantimes.co.jp/news/2022/06/23/national/japan-aid-coal-indonesia-bangladesh"
+          },
+          {
+            "名前": "ODI「A fair share of climate finance?」（2023年8月）",
+            "URL": "https://media.odi.org/documents/ODI-OM-FairShare-WP-Aug23-Proof06_urGrtOo.pdf"
+          },
+          {
+            "名前": "外務省「緑の気候基金（GCF）第2次増資ハイレベル・プレッジング会合」（2023年10月10日）",
+            "URL": "https://www.mofa.go.jp/mofaj/ic/ch/page22_004147.html"
+          },
+          {
+            "名前": "DFAT「Supporting the Pacific family at COP28」（2023年12月8日）",
+            "URL": "https://ministers.dfat.gov.au/minister/pat-conroy/media-release/supporting-pacific-family-cop28-respond-climate-change"
+          },
+          {
+            "名前": "外務省「ロス＆ダメージ基金の運用化に関する決定の採択」（2023年12月1日）",
+            "URL": "https://www.mofa.go.jp/mofaj/ic/ch/pagew_000001_00015.html"
+          },
+          {
+            "名前": "JICA「フィジー 災害復旧スタンドバイ借款（第2次）事業事前評価表」（英語）",
+            "URL": "https://www2.jica.go.jp/en/evaluation/pdf/2024_FJ-SB2_1_s.pdf"
+          },
+          {
+            "名前": "豪外相ほか「Increasing support for our region's climate action and economic growth」（2021年11月1日）",
+            "URL": "https://www.foreignminister.gov.au/minister/marise-payne/media-release/increasing-support-regions-climate-action-and-economic-growth"
+          },
+          {
+            "名前": "JICA「太平洋における気候変動に対する強靱性向上のための能力強化プロジェクト 完了報告書」（英語、2023年1月）",
+            "URL": "https://openjicareport.jica.go.jp/pdf/1000049378.pdf"
+          },
+          {
+            "名前": "外務省「COP21（結果）」（2015年12月）",
+            "URL": "https://www.mofa.go.jp/mofaj/ic/ch/page18_000435.html"
+          },
+          {
+            "名前": "環境省「令和5年版 環境白書」気候変動の国際的な動向（COP27）",
+            "URL": "https://www.env.go.jp/policy/hakusyo/r05/html/hj23010103.html"
+          },
+          {
+            "名前": "時事通信「石炭火力廃止、46カ国・地域が署名 日米中は不参加」（2021年11月5日）",
+            "URL": "https://sp.m.jiji.com/english/show/15922"
+          },
+          {
+            "名前": "Yahoo News Australia「Australia 'nowhere in sight' as 190 leaders commit to cancel coal」（2021年11月）",
+            "URL": "https://au.news.yahoo.com/australia-nowhere-in-sight-190-leaders-commit-end-coal-cop26-093917816.html"
+          },
+          {
+            "名前": "外務省「G7広島首脳コミュニケ（仮訳）」（2023年5月20日）",
+            "URL": "https://www.mofa.go.jp/files/100507035.pdf"
+          },
+          {
+            "名前": "外務省「COP28で日本が参加した取り組み」（英語）",
+            "URL": "https://www.mofa.go.jp/ic/ch/pagewe_000001_00017.html"
+          },
+          {
+            "名前": "Argus「Japan justifies coal use with abatement technology」（2023年12月8日）",
+            "URL": "https://www.argusmedia.com/ja/news-and-insights/latest-market-news/2517167-japan-justifies-coal-use-with-abatement-technology"
+          },
+          {
+            "名前": "豪気候変動・エネルギー相「Press conference at COP28, Dubai」（2023年12月）",
+            "URL": "https://minister.dcceew.gov.au/bowen/transcripts/press-conference-cop28-dubai-0"
+          },
+          {
+            "名前": "The Guardian（Yahoo News掲載）「Chris Bowen backs 'a big step forward' on phasing out fossil fuels at Cop28」（2023年12月9日）",
+            "URL": "https://uk.news.yahoo.com/chris-bowen-backs-big-step-150724116.html"
+          },
+          {
+            "名前": "豪気候変動・エネルギー相「Australia supports global renewable and energy efficiency pledge」（2023年12月）",
+            "URL": "https://minister.dcceew.gov.au/bowen/media-releases/australia-supports-global-renewable-and-energy-efficiency-pledge-0"
+          },
+          {
+            "名前": "米エネルギー省「Declaration to Triple Nuclear Energy」の参加国（2023年12月）",
+            "URL": "https://www.energy.gov/articles/cop28-countries-launch-declaration-triple-nuclear-energy-capacity-2050-recognizing-key?ref=hackernoon.com"
+          },
+          {
+            "名前": "SBS「Global Cooling Pledge backed by 63 nations, but not Australia」（2023年12月9日）",
+            "URL": "https://www.sbs.com.au/news/podcast-episode/interview-global-cooling-pledge-backed-by-63-nations-but-not-australia/073bzd4fu"
+          },
+          {
+            "名前": "気候と健康の宣言の参加国名簿（2023年12月）",
+            "URL": "https://climahealth.info/wp-content/uploads/2023/12/COP28-Declaration-on-Climate-and-Health-Annex.pdf"
+          },
+          {
+            "名前": "CHAMP参加国の名簿",
+            "URL": "https://cities-and-regions.org/wp-content/uploads/champ-info-pack-endorsers.pdf"
+          },
+          {
+            "名前": "Global Trade Review「Australia, Norway latest to pledge an end to overseas public fossil fuel finance」（2023年12月）",
+            "URL": "https://www.gtreview.com/news/sustainability/australia-norway-latest-to-pledge-an-end-to-overseas-public-fossil-fuel-finance/"
+          },
+          {
+            "名前": "PPCA「COP28での新しい加盟国」（2023年12月）",
+            "URL": "https://poweringpastcoal.org/news/cop28-opens-with-remarkable-international-actions-on-coal-phase-out/"
+          },
+          {
+            "名前": "NewClimate Institute「Powering Past Coal Alliance」（日豪が加盟していないことの確認用、参考）",
+            "URL": "https://newclimate.org/sites/default/files/2026-07/NewClimate_Non-state-actors_Initiatives_2_Powering-past-coal-alliance_Jul2026.pdf"
+          },
+          {
+            "名前": "CAN「Fossil of the Day 3 December」（2023年12月3日）",
+            "URL": "https://climatenetwork.org/2023/12/03/fossil-of-the-day-3-december-new-zealand-japan-usa/"
+          },
+          {
+            "名前": "環境省「伊藤大臣記者会見録」（2023年12月9日、ドバイ）",
+            "URL": "https://www.env.go.jp/annai/kaiken/kaiken_00168.html"
+          },
+          {
+            "名前": "環境省「COP28の概要」（会議後の公表。会期中の日本の発信の部分だけ使用）",
+            "URL": "https://www.env.go.jp/content/000222766.pdf"
+          },
+          {
+            "名前": "G7札幌 気候・エネルギー・環境大臣会合コミュニケ（英語、2023年4月16日）",
+            "URL": "https://g7.utoronto.ca/environment/2023-communique.html"
+          },
+          {
+            "名前": "Oil Change International「オーストラリアのCETP参加についての発表」（英語、2023年12月5日）",
+            "URL": "https://oilchange.org/?p=53311"
+          },
+          {
+            "名前": "DFAT「Clean Energy Transition Partnership (CETP)」（参加日は2023年12月5日）",
+            "URL": "https://www.dfat.gov.au/publications/international-relations/clean-energy-transition-partnership-cetp"
+          },
+          {
+            "名前": "Cool Coalition「冷房の誓約の参加国名簿」（英語）",
+            "URL": "https://coolcoalition.org/members"
+          },
+          {
+            "名前": "資源エネルギー庁「自動車の“脱炭素化”のいま（前編）」",
+            "URL": "https://www.enecho.meti.go.jp/about/special/johoteikyo/xev_2022now.html"
+          },
+          {
+            "名前": "UNFCCC「移行委員会の委員名簿」（英語）",
+            "URL": "https://unfccc.int/node/624646"
+          },
+          {
+            "名前": "UNFCCC「第5回移行委員会 共同議長まとめ」（英語、2023年11月）",
+            "URL": "https://unfccc.int/sites/default/files/resource/TC5_CoChairsSummary.pdf"
+          },
+          {
+            "名前": "UNFCCC「移行委員会の報告と勧告」（英語、2023年11月）",
+            "URL": "https://unfccc.int/sites/default/files/resource/cp2023_09_cma2023_09.pdf"
+          },
+          {
+            "名前": "外務省「ロス＆ダメージに関する閣僚級会合での日本政府代表の発言」（英語、2023年9月）",
+            "URL": "https://www.mofa.go.jp/mofaj/files/100559268.pdf"
+          },
+          {
+            "名前": "PINA「Vulnerable Pacific countries must get maximum benefit from Loss and Damage Fund」（2023年11月22日）",
+            "URL": "https://pina.com.fj/2023/11/22/vulnerable-pacific-countries-must-get-maximum-benefit-from-loss-and-damage-fund-australian-climate-minister-says/"
+          },
+          {
+            "名前": "外務省「ロス＆ダメージへの対応のための資金面での措置に関する閣僚級会合」（2023年9月22日、ニューヨーク）",
+            "URL": "https://www.mofa.go.jp/mofaj/ic/ch/page22_004135.html"
+          },
+          {
+            "名前": "JICA「太平洋気候変動センター建設計画 事後評価報告書」（英語、2022年までの実績を使用）",
+            "URL": "https://www2.jica.go.jp/en/evaluation/pdf/2024_1660290_4_f.pdf"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      }
+    ],
+    "usa": [
+      {
+        "id": "p-usa-a",
+        "国": "usa",
+        "短い題": "前半（項目1〜6）",
+        "タイトル": "アメリカと組むには：前半（項目1〜6）",
+        "項目": [
+          "1. 一緒に離れ、別々に戻った二つの国：米豪の気候外交の30年",
+          "2. 同盟国でLNGの競争相手：お金と鉱物で結ばれた米豪の貿易",
+          "3. 協定の中身は進んでいるか：米豪の共同事業の中間点検",
+          "4. 人、大学、衛星、太平洋の援助：選挙で切れにくいつながり",
+          "5. 風力の州テキサス、油田のパーミアン：米国のエネルギーの現場",
+          "6. 大統領だけでは約束できない国：議会・裁判所・州が動かす気候政策"
+        ],
+        "動画ファイル": "videos/p-usa-a.mp4",
+        "サムネイル": "videos/posters/p-usa-a.jpg",
+        "外部URL": "",
+        "長さ": "8分14秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:23 1 一緒に離れ、別々に戻った二つの国",
+          "1:36 2 同盟国でLNGの競争相手",
+          "2:54 3 協定の中身は進んでいるか",
+          "3:57 4 人、大学、衛星、太平洋の援助",
+          "5:03 5 風力の州テキサス、油田のパーミアン",
+          "6:20 6 大統領だけでは約束できない国",
+          "7:30 まとめ",
+          "7:52 会議での注意",
+          "8:06 出典"
+        ],
+        "出典": [
+          {
+            "名前": "ブッシュ大統領「Letter to Members of the Senate on the Kyoto Protocol on Climate Change」（2001年3月13日）",
+            "URL": "https://www.presidency.ucsb.edu/documents/letter-members-the-senate-the-kyoto-protocol-climate-change"
+          },
+          {
+            "名前": "豪上院委員会報告「Kyoto Protocol Ratification Bill」第2章（2002年6月5日のハワード首相の答弁を収録）",
+            "URL": "https://aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/Completed_inquiries/2002-04/kyoto/report/c02"
+          },
+          {
+            "名前": "同報告 付録4「Australia's Bilateral Partnerships on Climate Change」",
+            "URL": "https://aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/Completed_inquiries/2002-04/kyoto/report/e04"
+          },
+          {
+            "名前": "米ホワイトハウス「Fact Sheet: The Asia-Pacific Partnership on Clean Development and Climate」（2006年1月11日）",
+            "URL": "https://presidency.ucsb.edu/documents/fact-sheet-the-asia-pacific-partnership-clean-development-and-climate-implementation"
+          },
+          {
+            "名前": "EBSCO Research Starters「Asia-Pacific Partnership (APP)」",
+            "URL": "https://www.ebsco.com/research-starters/environmental-sciences/asia-pacific-partnership-app"
+          },
+          {
+            "名前": "ラッド首相「Ratifying the Kyoto Protocol」（2007年12月3日）",
+            "URL": "https://pmtranscripts.pmc.gov.au/node/24260"
+          },
+          {
+            "名前": "Al Jazeera「Rudd urges US to sign Kyoto pact」（2007年12月5日）",
+            "URL": "https://www.aljazeera.com/news/2007/12/5/rudd-urges-us-to-sign-kyoto-pact"
+          },
+          {
+            "名前": "米ホワイトハウス「Remarks by President Obama at the University of Queensland」（2014年11月15日）",
+            "URL": "https://obamawhitehouse.archives.gov/the-press-office/2014/11/15/remarks-president-obama-university-Queensland"
+          },
+          {
+            "名前": "豪外相「Australia committed to Paris Agreement on climate change」（2017年6月2日）",
+            "URL": "https://www.foreignminister.gov.au/minister/julie-bishop/media-release/australia-committed-paris-agreement-climate-change"
+          },
+          {
+            "名前": "SBS News「Australia's climate change action labelled 'insufficient' by Biden administration」（2021年4月22日）",
+            "URL": "https://www.sbs.com.au/news/australia-s-climate-change-action-labelled-insufficient-by-biden-administration-ahead-of-crucial-summit"
+          },
+          {
+            "名前": "米ホワイトハウス「Australia-United States Joint Leaders' Statement: An Alliance for Our Times」（2023年5月20日）",
+            "URL": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2023/05/20/australia-united-states-joint-leaders-statement-an-alliance-for-our-times/"
+          },
+          {
+            "名前": "豪首相府「Climate, Critical Minerals and Clean Energy Transformation Compact」（2023年5月20日）",
+            "URL": "https://www.pm.gov.au/media/australia-united-states-climate-critical-minerals-and-clean-energy-transformation-compact"
+          },
+          {
+            "名前": "WBUR「Senate Energy」（上院の気候法案断念の報道、2010年7月23日）",
+            "URL": "https://www.wbur.org/news/2010/07/23/senate-energy"
+          },
+          {
+            "名前": "米ホワイトハウス「Remarks by President Obama and Prime Minister Gillard of Australia in Joint Press Conference」（2011年11月16日）",
+            "URL": "https://obamawhitehouse.archives.gov/the-press-office/2011/11/16/remarks-president-obama-and-prime-minister-gillard-australia-joint-press"
+          },
+          {
+            "名前": "豪外務貿易省（DFAT）「Australia's goods and services by top 15 partners, 2023」",
+            "URL": "https://www.dfat.gov.au/sites/default/files/australias-goods-and-services-by-top-15-partners-2023.pdf"
+          },
+          {
+            "名前": "DFAT「United States – Country economic fact sheet」（投資は2023年、貿易は2023〜24年度）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/usa-cef.pdf"
+          },
+          {
+            "名前": "米エネルギー情報局（EIA）「2022年の世界のLNG貿易」（2023年）",
+            "URL": "https://www.eia.gov/todayinenergy/detail.php?id=57000"
+          },
+          {
+            "名前": "EIA「2023年上半期、米国が世界最大のLNG輸出国に」（2023年9月）",
+            "URL": "https://www.eia.gov/todayinenergy/detail.php?id=60361"
+          },
+          {
+            "名前": "豪産業科学資源省「Resources and Energy Quarterly: September 2023」",
+            "URL": "https://www.industry.gov.au/sites/default/files/2023-10/resources-and-energy-quarterly-september-2023.pdf"
+          },
+          {
+            "名前": "米ホワイトハウス「Treasury, DOE release proposed guidance to strengthen domestic supply chains for batteries and electric vehicles」（2023年12月1日）",
+            "URL": "https://bidenwhitehouse.archives.gov/cleanenergy/tax-guidance-explainers/2023/12/01/treasury-doe-release-proposed-guidance-to-strengthen-domestic-supply-chains-for-batteries-and-electric-vehicles-ensure-the-u-s-leads-the-clean-vehicle-future/"
+          },
+          {
+            "名前": "豪戦略政策研究所（ASPI）「Proposed US rule for electric vehicles could shut out Australia's critical minerals」（2023年10月31日）",
+            "URL": "https://www.aspistrategist.org.au/proposed-us-rule-for-electric-vehicles-could-shut-out-australias-critical-minerals/print/"
+          },
+          {
+            "名前": "Reuters（Yahoo Finance掲載）「Australia's Fortescue approves $750 mln investment for three green projects」（2023年11月）",
+            "URL": "https://sg.finance.yahoo.com/news/2-australias-fortescue-approves-750-235118646.html"
+          },
+          {
+            "名前": "豪議会図書館「Budget review 2023–24: Energy transition」（2023年）",
+            "URL": "https://www.aph.gov.au/About_Parliament/Parliamentary_departments/Parliamentary_Library/Budget/reviews/2023-24/EnergyTransition"
+          },
+          {
+            "名前": "豪財務省 チャーマーズ財務相「Keynote address to the Economic and Social Outlook Conference」（2023年11月2日）",
+            "URL": "https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/speeches/keynote-address-economic-and-social-outlook-conference"
+          },
+          {
+            "名前": "Mining.com「US finalizes $102.1m loan to Syrah Resources for Louisiana plant」（2022年7月）",
+            "URL": "https://www.mining.com/web/us-finalizes-102-1m-loan-to-syrah-resources-for-louisiana-plant"
+          },
+          {
+            "名前": "米エネルギー省「LPO Announces Conditional Commitment to Ioneer Rhyolite Ridge」（2023年1月13日）",
+            "URL": "https://www.energy.gov/node/4825595"
+          },
+          {
+            "名前": "米国防総省「DoD Awards Key Contract for Domestic Heavy Rare Earth Separation Capability」（2023年9月19日）",
+            "URL": "https://www.businessdefense.gov/news/2023/DoD-Awards-Key-Contract-for-Domestic-Heavy-Rare-Earth-Separation-Capability.html"
+          },
+          {
+            "名前": "米エネルギー省「Interpretation of Foreign Entity of Concern」（案、連邦官報2023年12月4日）",
+            "URL": "https://regulations.justia.com/regulations/fedreg/2023/12/04/2023-26479.html"
+          },
+          {
+            "名前": "米エネルギー省「Australia and U.S. Join Forces on the Path to Net-Zero」（2022年7月12日）",
+            "URL": "https://www.energy.gov/articles/australia-and-us-join-forces-path-net-zero"
+          },
+          {
+            "名前": "米ホワイトハウス「Fact Sheet: Delivering on the Next Generation of Innovation and Partnership with Australia」（2023年10月25日）",
+            "URL": "https://www.presidency.ucsb.edu/documents/fact-sheet-delivering-the-next-generation-innovation-and-partnership-with-australia"
+          },
+          {
+            "名前": "CSIRO「Australian institutes spearhead global efforts in clean energy innovation」（2023年9月19日）",
+            "URL": "https://www.csiro.au/en/news/All/News/2023/September/Australian-institutes-spearhead-global-efforts-in-clean-energy-innovation"
+          },
+          {
+            "名前": "同（成立後の更新版）",
+            "URL": "https://www.everycrsreport.com/reports/IN12221.html"
+          },
+          {
+            "名前": "豪外務貿易省「Memorandum of Understanding between Australia and the State of California」（2023年8月16日）",
+            "URL": "https://www.dfat.gov.au/news/media-release/memorandum-understanding-between-government-commonwealth-australia-and-government-state-california-united-states-america"
+          },
+          {
+            "名前": "米商務省「IPEF Clean Economy Agreement Factsheet」（2023年11月16日）",
+            "URL": "https://www.commerce.gov/sites/default/files/2023-11/US-Factsheet-SF-Pillar-III.pdf"
+          },
+          {
+            "名前": "豪外務貿易省「United States of America country brief」",
+            "URL": "https://dfat.gov.au/geo/united-states-of-america/united-states-of-america-country-brief"
+          },
+          {
+            "名前": "米地質調査所「New Era of Space Collaboration between Australia and U.S.」（2015年6月18日）",
+            "URL": "https://www.usgs.gov/news/new-era-space-collaboration-between-australia-and-us"
+          },
+          {
+            "名前": "米国立公園局「2019–2020 Australia Wildfire Response」",
+            "URL": "https://www.nps.gov/articles/2019-2020-australia-wildfire-response.htm"
+          },
+          {
+            "名前": "ローウィー研究所「Pacific Aid Map: Key Findings Report 2023」",
+            "URL": "https://pacificaidmap.lowyinstitute.org/Lowy-Institute-Pacific-Aid-Map-Key-Findings-Report-2023.pdf"
+          },
+          {
+            "名前": "外交問題評議会（CFR）「How Washington's Budget Fights Are Affecting Three Critical Pacific Island States」（2023年12月12日）  ／成立は米議会調査局 IF12194",
+            "URL": "https://www.cfr.org/blog/how-washingtons-budget-fights-are-affecting-three-critical-pacific-island-states"
+          },
+          {
+            "名前": "米ホワイトハウス「Roadmap for a 21st-Century U.S.-Pacific Island Partnership」（2022年9月29日）",
+            "URL": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2022/09/29/fact-sheet-roadmap-for-a-21st-century-u-s-pacific-island-partnership/"
+          },
+          {
+            "名前": "米ホワイトハウス「Fact Sheet: Enhancing the U.S.-Pacific Islands Partnership」（2023年9月25日）",
+            "URL": "https://www.presidency.ucsb.edu/documents/fact-sheet-enhancing-the-us-pacific-islands-partnership"
+          },
+          {
+            "名前": "ラジオ・フリー・アジア「Solomons Prime Minister tells US not to lecture Pacific leaders」（2023年9月27日）",
+            "URL": "https://rfa.org/english/news/pacific/sogavare-09272023123606.html"
+          },
+          {
+            "名前": "米ホワイトハウス「Joint Statement on Partners in the Blue Pacific」（2022年6月24日）",
+            "URL": "https://www.presidency.ucsb.edu/documents/joint-statement-australia-japan-new-zealand-the-united-kingdom-and-the-united-states-the"
+          },
+          {
+            "名前": "ニュージーランド外務貿易省「Pacific Islands Forum Declaration on Statehood and Sea-Level Rise」（2023年11月9日の宣言）",
+            "URL": "https://mfat.govt.nz/en/media-and-resources/pacific-islands-forum-declaration-on-statehood-and-sea-level-rise"
+          },
+          {
+            "名前": "クアッド4か国「Quad Leaders' Summit Fact Sheet」（2023年5月20日）",
+            "URL": "https://www.presidency.ucsb.edu/documents/quad-leaders-summit-fact-sheet"
+          },
+          {
+            "名前": "EIA「2023年6月の熱波とERCOTの電源」（2023年）",
+            "URL": "https://www.eia.gov/todayinenergy/detail.php?id=57240"
+          },
+          {
+            "名前": "米連邦エネルギー規制委員会（FERC）「Final Report on February 2021 Freeze Underscores Winterization Recommendations」（2021年11月）",
+            "URL": "https://ferc.gov/news-events/news/final-report-february-2021-freeze-underscores-winterization-recommendations"
+          },
+          {
+            "名前": "EIA「パーミアン盆地の天然ガス生産が2022年に過去最高」（2023年）",
+            "URL": "https://www.eia.gov/todayinenergy/detail.php?id=56800"
+          },
+          {
+            "名前": "環境防衛基金（EDF）「Satellite Data Reveals Extreme Methane Emissions from Permian Oil & Gas Operations」（2020年4月22日）",
+            "URL": "https://www.edf.org/media/satellite-data-reveals-extreme-methane-emissions-permian-oil-gas-operations-shows-highest"
+          },
+          {
+            "名前": "米環境保護庁（EPA）「Biden-Harris Administration Finalizes Standards to Slash Methane Pollution」（2023年12月2日）",
+            "URL": "https://epa.gov/newsreleases/biden-harris-administration-finalizes-standards-slash-methane-pollution-combat-climate"
+          },
+          {
+            "名前": "米内務省「Interior Department Substantially Reduces Scope of Willow Project」（2023年3月13日）",
+            "URL": "https://doi.gov/pressreleases/interior-department-substantially-reduces-scope-willow-project"
+          },
+          {
+            "名前": "NPR「Judge rules Willow oil project in Alaska's Arctic can proceed」（2023年11月9日）",
+            "URL": "https://www.npr.org/2023/11/09/1212016595/judge-rules-willow-oil-project-in-alaskas-arctic-can-proceed"
+          },
+          {
+            "名前": "NPR「Offshore wind projects in New Jersey canceled」（2023年11月1日）",
+            "URL": "https://www.npr.org/2023/11/01/1209986572/offshore-wind-energy-new-jersey-orsted"
+          },
+          {
+            "名前": "EIA「ボーグル3号機の営業運転」（2023年8月1日）",
+            "URL": "https://www.eia.gov/TodayinEnergy/detail.php?id=57280"
+          },
+          {
+            "名前": "World Oil「Chevron's flagship carbon capture and storage project \"stuck\" at one-third capacity」（2023年5月17日）",
+            "URL": "https://worldoil.com/news/2023/5/17/chevron-s-flagship-carbon-capture-and-storage-project-stuck-at-one-third-capacity/"
+          },
+          {
+            "名前": "Oil & Gas Journal「Senate Democrats approve budget bill with higher costs, some leasing for oil and gas」（2022年8月8日）",
+            "URL": "https://www.ogj.com/general-interest/government/article/14280964/senate-democrats-approve-budget-bill-with-higher-costs-some-leasing-for-oil-and-gas"
+          },
+          {
+            "名前": "S&P Global「New US House speaker likely to sustain GOP push to roll back climate policies」（2023年10月26日）",
+            "URL": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2023/10/new-us-house-speaker-likely-to-sustain-gop-push-to-roll-back-climate-policies-78070439"
+          },
+          {
+            "名前": "Inside Climate News「With a New Speaker of the House, Billions in Climate and Energy Funding Hang in the Balance」（2023年12月9日）",
+            "URL": "https://insideclimatenews.org/news/09122023/speaker-of-the-house-mike-johnson-climate-energy-funding-red-states/"
+          },
+          {
+            "名前": "E2「Clean Economy Works: IRA One-Year Review」（2023年8月。IRAを支持する団体の集計）",
+            "URL": "https://e2.org/wp-content/uploads/2023/08/Release-for-Clean-Economy-Works-IRA-One-Year-Review_FINAL.pdf"
+          },
+          {
+            "名前": "Climate Home News「US tees up Congress battle with $3bn Green Climate Fund pledge」（2023年12月2日）",
+            "URL": "https://www.climatechangenews.com/2023/12/02/us-tees-up-congress-battle-with-3bn-green-climate-fund-pledge/"
+          },
+          {
+            "名前": "米連邦最高裁「West Virginia v. EPA」判決（2022年6月30日、Justia掲載）",
+            "URL": "https://supreme.justia.com/cases/federal/us/597/20-1530"
+          },
+          {
+            "名前": "NPR「An EPA proposal to (almost) eliminate climate pollution from power plants」（2023年5月11日）",
+            "URL": "https://www.npr.org/2023/05/11/1169967646/an-epa-proposal-to-almost-eliminate-climate-pollution-from-power-plants"
+          },
+          {
+            "名前": "NPR「Judge rules in favor of Montana youths in a landmark climate decision」（2023年8月14日）",
+            "URL": "https://www.npr.org/2023/08/14/1193780700/montana-climate-change-trial-ruling"
+          },
+          {
+            "名前": "米国気候同盟「Annual Report 2023: Executive Summary」（2023年12月）",
+            "URL": "https://usclimatealliance.org/wp-content/uploads/2023/12/USClimateAlliance_AnnualReport_ExecutiveSummary_2023.pdf"
+          },
+          {
+            "名前": "ピュー・リサーチ・センター「What the data says about Americans' views of climate change」（2023年8月9日）",
+            "URL": "https://www.pewresearch.org/short-reads/2023/08/09/what-the-data-says-about-americans-views-of-climate-change/"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      },
+      {
+        "id": "p-usa-b",
+        "国": "usa",
+        "短い題": "後半（項目7〜12）",
+        "タイトル": "アメリカと組むには：後半（項目7〜12）",
+        "項目": [
+          "7. 山火事で助け合う両国：カリフォルニア、フロリダ、マウイの教訓",
+          "8. 大統領が約束し、議会が財布を握る：アメリカの気候資金",
+          "9. 誓約の表で見る両国：メタンでは並び、石炭と原子力で分かれる",
+          "10. 論点①で組む：「対策のない化石燃料」をどこまでなくすと書くか",
+          "11. 論点②で組む：「自発的」の一語をどこに置くか",
+          "12. 話し合いの進め方：最初の一言から共同提案まで"
+        ],
+        "動画ファイル": "videos/p-usa-b.mp4",
+        "サムネイル": "videos/posters/p-usa-b.jpg",
+        "外部URL": "",
+        "長さ": "8分38秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:22 7 山火事で助け合う両国",
+          "1:48 8 大統領が約束し、議会が財布を握る",
+          "3:12 9 誓約の表で見る両国",
+          "4:23 10 論点①で組む",
+          "5:33 11 論点②で組む",
+          "6:48 12 話し合いの進め方",
+          "7:54 まとめ",
+          "8:14 会議での注意",
+          "8:30 出典"
+        ],
+        "出典": [
+          {
+            "名前": "米海洋大気庁（NOAA）「U.S. struck with record 25 separate billion-dollar disasters so far this year」（2023年11月8日）  、「2023 Atlantic hurricane season ends as nation remains at 25 separate billion-dollar disasters so far this year」（2023年12月8日）",
+            "URL": "https://noaa.gov/node/13173"
+          },
+          {
+            "名前": "カリフォルニア州消防局（CAL FIRE）「2018 Incident Archive」  、「2020 Incident Archive」",
+            "URL": "https://www.fire.ca.gov/incidents/%202018"
+          },
+          {
+            "名前": "米国立ハリケーンセンター「Tropical Cyclone Report: Hurricane Ian」（2023年4月）",
+            "URL": "https://www.nhc.noaa.gov/data/tcr/AL092022_Ian.pdf"
+          },
+          {
+            "名前": "CBS News「マウイ島の火災の死者と警報サイレン」（2023年8月12日更新）",
+            "URL": "https://www.cbsnews.com/news/hawaii-wildfires-maui-lahaina-death-toll-warning-sirens"
+          },
+          {
+            "名前": "米国立公園局「2019-2020 Australia Wildfire Response」",
+            "URL": "https://www.nps.gov/articles/2019-2020-australia-wildfire-response.htm"
+          },
+          {
+            "名前": "米国立省庁間火災センター（NIFC）「United States Welcomes Australian Firefighting Aircraft」（2021年7月28日）",
+            "URL": "https://www.nifc.gov/fire-information/news-releases/united-states-welcomes-australian-firefighting-aircraft"
+          },
+          {
+            "名前": "オーストラリア王立委員会「Royal Commission into National Natural Disaster Arrangements: Report」（2020年10月）  、オーストラリア運輸安全局（ATSB、消防機の事故の日付）",
+            "URL": "https://oia.pmc.gov.au/sites/default/files/posts/2022/11/Royal%20Commission%20into%20National%20Natural%20Disaster%20Arrangements%20-%20Report%20%20%5Baccessible%5D.pdf"
+          },
+          {
+            "名前": "Carbon Brief「US: Congress offers $1bn for climate aid, falling short of Biden's pledge」（2022年12月21日）",
+            "URL": "https://www.carbonbrief.org/us-congress-offers-1bn-for-climate-aid-falling-short-of-bidens-pledge"
+          },
+          {
+            "名前": "ホワイトハウス「FACT SHEET: Biden-Harris Administration Leverages Historic U.S. Climate Leadership at Home and Abroad」（2023年12月2日、カリフォルニア大学の保存版）",
+            "URL": "https://www.presidency.ucsb.edu/documents/fact-sheet-biden-harris-administration-leverages-historic-us-climate-leadership-home-and"
+          },
+          {
+            "名前": "Climate Home News「US tees up Congress battle with $3bn Green Climate Fund pledge」（2023年12月2日）",
+            "URL": "https://www.climatechangenews.com/2023/12/02/us-tees-up-congress-battle-with-3bn-green-climate-fund-pledge/"
+          },
+          {
+            "名前": "米政府「Helping the World PREPARE」（2023年10月掲載）",
+            "URL": "https://bidenwhitehouse.archives.gov/wp-content/uploads/2023/10/Helping-the-World-Prepare.pdf"
+          },
+          {
+            "名前": "ODI「A fair share of climate finance? The adaptation edition」（2023年9月）",
+            "URL": "https://media.odi.org/documents/ODI-OM-FairShare-WP-Aug23-Proof06_urGrtOo.pdf"
+          },
+          {
+            "名前": "オーストラリア外相「Supporting the Pacific family at COP28 to respond to climate change」（2023年12月8日）",
+            "URL": "https://www.foreignminister.gov.au/minister/penny-wong/media-release/supporting-pacific-family-cop28-respond-climate-change"
+          },
+          {
+            "名前": "PreventionWeb（SPREP）「Australia pledges AUD 30 million to support Weather Ready Pacific」（2023年3月20日）",
+            "URL": "https://www.preventionweb.net/news/australia-pledges-aud-30-million-support-weather-ready-pacific"
+          },
+          {
+            "名前": "IISD Earth Negotiations Bulletin「COP28 30 November 2023」",
+            "URL": "https://enb.iisd.org/united-arab-emirates-climate-change-conference-cop28-30Nov2023"
+          },
+          {
+            "名前": "SBS News「Australia joins Paris climate coalition」（2015年12月11日）",
+            "URL": "https://www.sbs.com.au/news/article/australia-joins-paris-climate-coalition/iypj9ncns"
+          },
+          {
+            "名前": "Inside Climate News「At COP27, an 11th-Hour Deal Comes Together as the US Reverses Course on 'Loss and Damage'」（2022年11月19日）",
+            "URL": "https://insideclimatenews.org/news/19112022/at-cop27-an-11th-hour-deal-climate-reparations/"
+          },
+          {
+            "名前": "南カリフォルニア大学米中研究所「Sunnylands Statement（全文）」（2023年11月14日）",
+            "URL": "https://china.usc.edu/node/21230"
+          },
+          {
+            "名前": "ホワイトハウス「Remarks by Vice President Harris at COP28 Leaders Session」（2023年12月2日）  、ケリー特使の発言はGulf News（2023年12月6日）  、ボーエン大臣の発言はThe Irish Times「Cop28: Australia, US and UK say they won't sign draft agreement as opposition to UAE proposal hardens」（2023年12月12日）",
+            "URL": "https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2023/12/02/remarks-by-vice-president-harris-at-cop28-leaders-session-fast-tracking-the-just-equitable-and-orderly-energy-transition"
+          },
+          {
+            "名前": "脱石炭国際連盟（PPCA）「The United States heads a group of countries making new commitments to phasing out coal」（2023年12月）",
+            "URL": "https://poweringpastcoal.org/news/the-united-states-heads-a-group-of-countries-making-new-commitments-to-phasing-out-coal/"
+          },
+          {
+            "名前": "米環境保護庁（EPA）「Biden-Harris Administration Finalizes Standards to Slash Methane Pollution」（2023年12月2日）",
+            "URL": "https://epa.gov/newsreleases/biden-harris-administration-finalizes-standards-slash-methane-pollution-combat-climate"
+          },
+          {
+            "名前": "COP28議長国「Global Renewables and Energy Efficiency Pledge（参加国一覧）」  、「COP28 UAE Declaration on Climate and Health（参加国一覧）」  、米国エネルギー省「原子力3倍宣言の参加国」（宣言は2023年12月2日付）  、COP28議長国「Global Cooling Pledge（参加国一覧）」",
+            "URL": "https://www.cop28.com/en/global-renewables-and-energy-efficiency-pledge"
+          },
+          {
+            "名前": "豪ボーエン大臣「Australia joins Global Methane Pledge」（2022年10月）  、Argus Media「Cop: Australia to stop financing overseas fossil fuels」（2023年12月5日）",
+            "URL": "https://minister.dcceew.gov.au/bowen/media-releases/australia-joins-global-methane-pledge"
+          },
+          {
+            "名前": "豪議会上院 環境・通信委員会「原子力の禁止をなくす法案の調査報告 第1章」（2023年8月）",
+            "URL": "https://aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/Nuclearprohibitions/Report/Chapter_1_-_Introduction"
+          },
+          {
+            "名前": "The Guardian（Yahoo News UK配信）「Chris Bowen backs 'big step' …（アンブレラ・グループの声明、12月8日のケリー特使の発言）」（2023年12月9日）",
+            "URL": "https://uk.news.yahoo.com/chris-bowen-backs-big-step-150724116.html"
+          },
+          {
+            "名前": "米エネルギー情報局（EIA）「2023年上半期のLNG輸出」（2023年9月12日）",
+            "URL": "https://www.eia.gov/todayinenergy/detail.php?id=60361"
+          },
+          {
+            "名前": "Gulf News「US climate envoy backs some phasing out of fossil fuels to reach net-zero targets」（2023年12月6日）",
+            "URL": "https://gulfnews.com/uae/environment/cop28-us-climate-envoy-backs-some-phasing-out-of-fossil-fuels-to-reach-netzero-targets-1.1701884884684"
+          },
+          {
+            "名前": "The Irish Times「Cop28: Australia, US and UK say they won't sign draft agreement as opposition to UAE proposal hardens」（2023年12月12日）",
+            "URL": "https://www.irishtimes.com/environment/climate-crisis/2023/12/12/cop28-australia-us-and-uk-say-they-wont-sign-draft-agreement-as-opposition-to-uae-proposal-hardens/"
+          },
+          {
+            "名前": "UNFCCC「移行委員会の報告（FCCC/CP/2023/9）」（2023年11月）",
+            "URL": "https://unfccc.int/sites/default/files/resource/cp2023_09_cma2023_09.pdf"
+          },
+          {
+            "名前": "Third World Network「移行委員会 第5回会合の報告」（2023年11月）",
+            "URL": "https://twn.my/title2/climate/info.service/2023/cc231101.htm"
+          },
+          {
+            "名前": "Reuters（Yahoo News配信）「Analysis-Impasse broken on climate fund before COP28 but tough road ahead」（2023年11月）",
+            "URL": "https://www.yahoo.com/news/analysis-impasse-broken-climate-fund-152244719.html"
+          },
+          {
+            "名前": "米国がUNFCCCに提出した「移行委員会の勧告に関する記録のための声明」（2023年11月）",
+            "URL": "https://unfccc.int/sites/default/files/resource/U.S._statement_for_record_on_TC_recommendations.pdf"
+          },
+          {
+            "名前": "米国がUNFCCCに提出した「ロス＆ダメージに関する橋渡し提案」（2023年8月27日）",
+            "URL": "https://unfccc.int/sites/default/files/resource/United_States_2023-08-27%20U.S.%20Submission_LD%20bridging%20proposal_0.pdf"
+          },
+          {
+            "名前": "PINA（太平洋諸島ニュース協会）「Vulnerable Pacific countries must get maximum benefit from Loss and Damage Fund」（2023年11月22日）",
+            "URL": "https://pina.com.fj/2023/11/22/vulnerable-pacific-countries-must-get-maximum-benefit-from-loss-and-damage-fund-australian-climate-minister-says/"
+          },
+          {
+            "名前": "ハインリッヒ・ベル財団「Moving from the Technical to the Political, the Transitional Committee Struggles to Bridge Fundamental Differences」（2023年9月28日）  、ケリー特使の7月の発言はCNBC（2023年7月14日）",
+            "URL": "https://us.boell.org/en/2023/09/28/moving-political-transitional-committee-struggles-bridge-fundamental-differences"
+          },
+          {
+            "名前": "UNFCCC「パリ協定と決定1/CP.21」（2015年12月12日）",
+            "URL": "https://unfccc.int/resource/docs/2015/cop21/eng/10a01.pdf"
+          },
+          {
+            "名前": "SBS News「Australia joins 117 other nations in pledge to triple renewable energy capacity」（2023年12月3日）",
+            "URL": "https://www.sbs.com.au/news/article/australia-joins-117-other-nations-in-pledge-to-triple-renewable-energy-capacity/pmjzlxnpc"
+          },
+          {
+            "名前": "Carbon Brief「COP28: Key outcomes agreed at the UN climate talks in Dubai」（2023年12月、ケリー特使の発言の部分だけを使用）",
+            "URL": "https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/"
+          },
+          {
+            "名前": "ホワイトハウス「Remarks by Vice President Harris Delivering the U.S. Statement at COP28」（2023年12月2日）",
+            "URL": "https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2023/12/02/remarks-by-vice-president-harris-delivering-the-u-s-statement-at-cop28/"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      }
+    ],
+    "germany": [
+      {
+        "id": "p-germany-a",
+        "国": "germany",
+        "短い題": "前半（項目1〜6）",
+        "タイトル": "ドイツと組むには：前半（項目1〜6）",
+        "項目": [
+          "1. 「太平洋の島々も見逃さない」から気候クラブへ：独豪の約束の歩み",
+          "2. ドイツの高炉に届くオーストラリアの石炭と、菜種・鉱物・水素のこれから",
+          "3. 「世界でいちばん長い水素の橋」はどこまで架かったか：協定と共同事業の点検",
+          "4. 学生、島、研究者：政府の約束より長く続く独豪のつながり",
+          "5. 村を1つ壊し、村を5つ残した：石炭・鉄・ガス・リチウムの現場から",
+          "6. 交渉団の後ろにいる人たち：連立3党、裁判所、州、そして疲れた世論"
+        ],
+        "動画ファイル": "videos/p-germany-a.mp4",
+        "サムネイル": "videos/posters/p-germany-a.jpg",
+        "外部URL": "",
+        "長さ": "8分59秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:23 1 「太平洋の島々も」から気候クラブへ",
+          "1:42 2 高炉に届く石炭と、菜種・鉱物・水素",
+          "2:59 3 「いちばん長い水素の橋」の進み具合",
+          "4:19 4 学生、島、研究者",
+          "5:33 5 村を1つ壊し、村を5つ残した",
+          "6:45 6 交渉団の後ろにいる人たち",
+          "8:13 まとめ",
+          "8:34 会議での注意",
+          "8:50 出典"
+        ],
+        "出典": [
+          {
+            "名前": "オーストラリア外務貿易省（DFAT）「Germany country brief」（2022年ごろの版、PDF）",
+            "URL": "https://dfat.gov.au/sites/default/files/germany-country-brief.pdf"
+          },
+          {
+            "名前": "ドイツ外務省「Australia：二国間関係」",
+            "URL": "https://www.auswaertiges-amt.de/en/aussenpolitik/laenderinformationen/australien-node/australia/229486"
+          },
+          {
+            "名前": "ドイツ連邦政府「Speech by Federal Chancellor Angela Merkel at the Lowy Institute」（2014年11月17日）",
+            "URL": "https://www.bundesregierung.de/breg-en/chancellor/speech-by-federal-chancellor-angela-merkel-at-the-lowy-institute-for-international-policy-601928"
+          },
+          {
+            "名前": "独豪諮問グループ「Progress Report」（2016年12月、PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/progress-report-australia-germany-advisory-group.pdf"
+          },
+          {
+            "名前": "ドイツ連邦経済・気候保護省「独豪のエネルギー・気候協力を強化へ」（2023年1月27日・ドイツ語）",
+            "URL": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2023/01/20230127-deutsch-australische-energie-und-klimakooperation-soll-verstarkt-werden.html"
+          },
+          {
+            "名前": "DFAT「Enhanced Strategic Partnership between Australia and the Federal Republic of Germany」（2021年6月10日）",
+            "URL": "https://www.dfat.gov.au/about-us/publications/international-relations/enhanced-strategic-partnership-between-australia-and-federal-republic-germany"
+          },
+          {
+            "名前": "オーストラリア首相府「Joint press statements」（2023年7月10日、ベルリン）",
+            "URL": "https://www.pm.gov.au/media/joint-press-statements"
+          },
+          {
+            "名前": "ドイツ外務省「ベアボック外相のローウィー研究所での演説（オンライン）」（2023年8月22日）",
+            "URL": "https://www.auswaertiges-amt.de/en/newsroom/news/baerbock-lowy-institute-sydney/2613702"
+          },
+          {
+            "名前": "DFAT「Australia's goods and services by top 15 partners 2023」（PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/australias-goods-and-services-by-top-15-partners-2023.pdf"
+          },
+          {
+            "名前": "DFAT「Germany market insight」（2019年10月、PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/germany-market-insight.pdf"
+          },
+          {
+            "名前": "Clean Energy Wire「Coal imports from Colombia rise as Germany bolsters supply substitutes for Russia」（2023年9月14日）",
+            "URL": "https://www.cleanenergywire.org/node/12491"
+          },
+          {
+            "名前": "ドイツ石炭輸入業者協会（VDKi）「Annual Report 2023」（PDF）",
+            "URL": "https://public.euracoal.eu/download/Public-Archive/Library/Member-Publications/VDKi/VDKi-Annual-Report-2023.pdf"
+          },
+          {
+            "名前": "Biobased Diesel「Tonnage of German rapeseed imports unchanged, Australian share nearly doubles」（2023年4月28日）",
+            "URL": "https://www.biobased-diesel.com/post/tonnage-of-german-rapeseed-imports-unchanged-from-previous-year-australian-share-nearly-doubles"
+          },
+          {
+            "名前": "Euronews「Once again, talks on a EU-Australia free trade deal have collapsed」（2023年10月30日）",
+            "URL": "https://www.euronews.com/my-europe/2023/10/30/once-again-talks-on-a-eu-australia-free-trade-deal-have-collapsed-this-is-why"
+          },
+          {
+            "名前": "オーストラリア貿易相「Statement on AU-EU Free Trade Agreement」（2023年10月30日）",
+            "URL": "https://www.trademinister.gov.au/minister/don-farrell/statements/statement-au-eu-free-trade-agreement"
+          },
+          {
+            "名前": "（参考の数字）DFAT「Germany – fact sheet」（PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/fgmy-cef.pdf"
+          },
+          {
+            "名前": "KPMG「Carbon Leakage Review への意見書」（2023年12月、PDF）",
+            "URL": "https://assets.kpmg.com/content/dam/kpmg/au/pdf/2023/carbon-leakage-review-kpmg-submission.pdf"
+          },
+          {
+            "名前": "ドイツ産業連盟（BDI）「HySupply」",
+            "URL": "https://english.bdi.eu/article/news/hysupply"
+          },
+          {
+            "名前": "CSIRO HyResearch「Australia-Germany Hydrogen from Renewable Energy Supply Chain Feasibility Study」（2023年4月更新）",
+            "URL": "https://research.csiro.au/hyresearch/feasibility-study-on-australia-germany-trade-investment-in-hydrogen-produced-from-renewables"
+          },
+          {
+            "名前": "BDI「Australia-Germany hydrogen value chain feasibility study」（2023年4月3日）",
+            "URL": "https://bdi.eu/de/publications/publications/australia-germany-hydrogen-value-chain-feasibility-study"
+          },
+          {
+            "名前": "DFAT「独豪水素協定の共同宣言」（2021年6月）",
+            "URL": "https://www.dfat.gov.au/geo/germany/joint-declaration-intent-australian-german-supply-chain-feasibility-study-hydrogen-produced-renewables"
+          },
+          {
+            "名前": "ARENA「Recipients announced for Australia-Germany HyGATE Initiative」（2023年1月27日）",
+            "URL": "https://arena.gov.au/news/recipients-announced-for-australia-germany-hygate-initiative"
+          },
+          {
+            "名前": "Clean Energy Wire「Germany and Australia to strengthen energy and climate ties」（2023年1月27日）",
+            "URL": "https://www.cleanenergywire.org/news/germany-and-australia-strengthen-energy-and-climate-ties-focus-hydrogen"
+          },
+          {
+            "名前": "E.ON・FFI 共同発表（2022年3月29日、PDF）",
+            "URL": "https://www.presseportal.de/download/document/6242f4ed270000fd2c83361b-20220329-pm-e-on-ffi-en.pdf"
+          },
+          {
+            "名前": "オーストラリア産業科学資源省「重要鉱物の共同調査の宣言」（2023年4月6日）",
+            "URL": "https://www.industry.gov.au/publications/joint-declaration-intent-between-australia-and-germany-critical-minerals-value-chain-feasibility-study"
+          },
+          {
+            "名前": "ドイツ連邦政府「ショルツ首相のCOP28演説（気候クラブ）」（2023年12月1日）",
+            "URL": "https://www.bundesregierung.de/breg-en/service/archive/speech-by-federal-chancellor-olaf-scholz-at-the-28th-climate-change-conference-dubai-2247304"
+          },
+          {
+            "名前": "OECD「Development Co-operation Profiles 2023：Germany」",
+            "URL": "https://www.oecd.org/en/publications/2023/06/development-co-operation-profiles_17afa013/full-report/germany_e77e4c33.html"
+          },
+          {
+            "名前": "OECD「Development Co-operation Profiles 2023：Australia」",
+            "URL": "https://www.oecd.org/en/publications/2023/06/development-co-operation-profiles_17afa013/full-report/australia_b0ce7e40.html"
+          },
+          {
+            "名前": "メルボルン大学「新しいエネルギー転換ハブを主導」（2017年7月7日）",
+            "URL": "https://www.unimelb.edu.au/newsroom/news/2017/july/university-of-melbourne-anu-to-lead-new-energy-transition-hub"
+          },
+          {
+            "名前": "RenewEconomy「政府が独豪エネルギー転換ハブの資金を削減」（2020年3月9日）",
+            "URL": "https://reneweconomy.com.au/morrison-government-cuts-funds-to-australian-german-energy-transition-hub-67996"
+          },
+          {
+            "名前": "フランス国際関係研究所（IFRI）「Germany and the Pacific Island Countries」（2022年12月21日）",
+            "URL": "https://www.ifri.org/en/publications/editoriaux-de-lifri/lettre-centre-asie/attention-periphery-germany-and-pacific-island"
+          },
+          {
+            "名前": "ドイツ外務省「スバの大使館開設に寄せたビデオメッセージ」（2023年8月19日）",
+            "URL": "https://www.auswaertiges-amt.de/en/newsroom/news/2613316-2613316"
+          },
+          {
+            "名前": "ドイツ経済協力開発省（BMZ）「太平洋地域の例：NDCハブ」（2023年11月1日時点）",
+            "URL": "https://bmz.de/en/issues/climate-change-and-development/ndc-partnership/example-pacific-region-96414"
+          },
+          {
+            "名前": "国際気候イニシアティブ（IKI）「インドネシアのエネルギー転換：独豪の教訓」（2022年5月31日）",
+            "URL": "https://www.international-climate-initiative.com/en/iki-media/news/energy-transition-in-indonesia-lessons-learned-from-germany-and-australia/"
+          },
+          {
+            "名前": "ドイツ外務省「Germany's cooperation with the Pacific Island States」（PDF）",
+            "URL": "https://www.auswaertiges-amt.de/resource/blob/2754500/654bf50135dde6e10935a8a784bb02ff/germany-s-cooperation-with-the-pacific-island-states-data.pdf"
+          },
+          {
+            "名前": "ドイツ連邦議会「石炭火力の終わりを可決」（2020年7月3日・ドイツ語）",
+            "URL": "https://www.bundestag.de/dokumente/textarchiv/2020/kw27-de-kohleausstieg-701804"
+          },
+          {
+            "名前": "RWE「Agreement on coal phase-out 2030」（2022年10月4日）",
+            "URL": "https://www.rwe.com/en/press/rwe-ag/2022-10-04-agreement-on-coal-phase-out-2030-and-strengthening-security-of-supply-in-the-energy-crisis/"
+          },
+          {
+            "名前": "International IDEA「Democracy Tracker: Germany, January 2023」",
+            "URL": "https://www.idea.int/democracytracker/report/germany/january-2023"
+          },
+          {
+            "名前": "世界経済フォーラム（ロイター配信）「東ドイツの炭鉱地帯の転換」（2023年6月20日）",
+            "URL": "https://www.weforum.org/stories/2023/06/east-german-mining-belt-green-energy-transition/"
+          },
+          {
+            "名前": "Clean Energy Wire「LEAG \"very optimistic\" to run lignite mines past 2030」（2023年12月11日）",
+            "URL": "https://www.cleanenergywire.org/node/12845"
+          },
+          {
+            "名前": "欧州委員会 プレスリリース IP/23/3928（2023年7月20日、PDF）",
+            "URL": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_23_3928/IP_23_3928_EN.pdf"
+          },
+          {
+            "名前": "OSW（ポーランド東方研究所）「Germany: amendment to special LNG law」（2023年7月7日）",
+            "URL": "https://osw.waw.pl/en/publikacje/analyses/2023-07-07/germany-amendment-to-special-lng-law"
+          },
+          {
+            "名前": "Vulcan Energy「Lithium Extraction Optimisation Plant opening」（2023年11月23日）",
+            "URL": "https://v-er.eu/blog/zero-carbon-lithium-optimisation-plant-opening/"
+          },
+          {
+            "名前": "Stockhead「Vulcan Energy（ASX: VUL）の試験工場」（2023年11月）",
+            "URL": "https://stockhead.com.au/resources/vulcan-energy-set-to-produce-europes-first-locally-sourced-lithium-chemicals"
+          },
+          {
+            "名前": "RWE「オーストラリアの入札で長時間の蓄電池が選ばれる」（2023年5月1日）",
+            "URL": "https://www.rwe.com/en/press/rwe-renewables/2023-05-01-rwe-successful-in-australian-tender-with-long-duration-battery-storage-project/"
+          },
+          {
+            "名前": "LTO「連邦議会が暖房法を可決」（2023年9月8日・ドイツ語）",
+            "URL": "https://www.lto.de/recht/nachrichten/n/heizungsgesetz-bundestag-beschlossen-erneuerbare-energien"
+          },
+          {
+            "名前": "Clean Energy Wire「Q&A: What the top court's debt brake ruling means for climate policy」（2023年11〜12月）",
+            "URL": "https://www.cleanenergywire.org/factsheets/qa-what-german-top-courts-debt-brake-ruling-means-climate-policy"
+          },
+          {
+            "名前": "ベルリン・ブランデンブルク上級行政裁判所 発表（2023年11月30日・ドイツ語）",
+            "URL": "https://www.berlin.de/gerichte/oberverwaltungsgericht/presse/pressemitteilungen/2023/pressemitteilung.1391003.php"
+          },
+          {
+            "名前": "infratest dimap「ARD-DeutschlandTREND」（2023年12月・ドイツ語、PDF）",
+            "URL": "https://www.infratest-dimap.de/fileadmin/user_upload/DT2312_Report.pdf"
+          },
+          {
+            "名前": "ドイツ外務省「気候外交戦略」（2023年12月6日）",
+            "URL": "https://www.auswaertiges-amt.de/en/aussenpolitik/themen/KlimaEnergie/klimaaussenpolitikstrategie/2634736"
+          },
+          {
+            "名前": "Table.Media「Germany makes climate core of foreign policy」（2023年12月6日、要約だけ読めた）",
+            "URL": "https://table.media/en/climate/feature/germany-makes-climate-core-of-foreign-policy-and-weakens-its-position-at-cop28"
+          },
+          {
+            "名前": "Clean Energy Wire「Expert council: govt overestimates its climate programme」（2023年8月）",
+            "URL": "https://www.cleanenergywire.org/news/germany-could-face-costly-eu-target-miss-govt-overestimates-its-climate-programme-expert-council"
+          },
+          {
+            "名前": "WindEurope「German Parliament adopts new onshore wind law」（2022年7月11日）",
+            "URL": "https://windeurope.org/news/10-gw-of-new-wind-farms-a-year-german-parliament-adopts-new-onshore-wind-law/"
+          },
+          {
+            "名前": "ドイツ連邦政治教育センター（bpb）「Deutschland hat eine neue Regierung」（2021年12月10日・ドイツ語）",
+            "URL": "https://www.bpb.de/themen/politisches-system/politik-einfach-fuer-alle/344694/deutschland-hat-eine-neue-regierung/"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      },
+      {
+        "id": "p-germany-b",
+        "国": "germany",
+        "短い題": "後半（項目7〜12）",
+        "タイトル": "ドイツと組むには：後半（項目7〜12）",
+        "項目": [
+          "7. 水が多すぎる夏と少なすぎる夏：ドイツが国内で受けた気候の被害",
+          "8. 60億ユーロの約束を3年早く果たした国：ドイツの気候資金の中身",
+          "9. 2つの帽子をかぶる国：ドイツの誓約と、COP28会期中の動き",
+          "10. 「段階的廃止」を望む相手と、「移行」の文案をどう通すか：論点①",
+          "11. 出し手を増やしたい2つの国、枠の決め方で差が出る：論点②",
+          "12. ドイツの席へ行く前に：最初の一言から休憩時間まで"
+        ],
+        "動画ファイル": "videos/p-germany-b.mp4",
+        "サムネイル": "videos/posters/p-germany-b.jpg",
+        "外部URL": "",
+        "長さ": "7分51秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:22 7 水が多すぎる夏と少なすぎる夏",
+          "1:27 8 60億ユーロの約束を3年早く果たした",
+          "2:33 9 2つの帽子をかぶる国",
+          "3:44 10 論点①「移行」の文案の通し方",
+          "4:52 11 論点②「出し手」と「枠」",
+          "6:07 12 ドイツの席へ行く前に",
+          "7:10 まとめ",
+          "7:29 会議での注意",
+          "7:43 出典"
+        ],
+        "出典": [
+          {
+            "名前": "ドイツ連邦経済・気候保護省「気候変動の被害額の調査」（2023年3月6日・ドイツ語）",
+            "URL": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2023/03/20230306-konsequenter-klimaschutz-und-vorsorgende-klimaanpassung-verhindern-milliardenschaeden.html"
+          },
+          {
+            "名前": "Mohrほか「A multi-disciplinary analysis of the exceptional flood event of July 2021 in central Europe – Part 1」NHESS 23巻（2023年2月）",
+            "URL": "https://nhess.copernicus.org/articles/23/525/2023/nhess-23-525-2023.html"
+          },
+          {
+            "名前": "ポツダム大学「Better to Have a Warning」（2023年3月10日）",
+            "URL": "https://uni-potsdam.de/en/pressreleases/detail/2023-03-10-better-to-have-a-warning-researchers-examine-2021-flooding-catastrophe-from-the-perspective"
+          },
+          {
+            "名前": "ドイツ連邦政治教育センター（bpb）「Nach der Flut an der Ahr 2021」（2023年7月10日・ドイツ語）",
+            "URL": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/522893/nach-der-flut-an-der-ahr-2021/"
+          },
+          {
+            "名前": "キール世界経済研究所「Extreme weather events and economic activity: The case of low water levels on the Rhine river」（ワーキングペーパー2155）",
+            "URL": "https://www.kielinstitut.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/859784e9-2447-4878-87b9-4014cb0d356a-KWP_2155_low_water_econ_activity.pdf"
+          },
+          {
+            "名前": "Reuters（Yahoo Finance掲載）「German industry changes tack as river Rhine runs drier」（2023年7月25日）",
+            "URL": "https://sg.finance.yahoo.com/news/analysis-german-industry-changes-tack-044116454.html"
+          },
+          {
+            "名前": "ドイツ連邦議会「気候適応法の可決」（2023年11月16日・ドイツ語）",
+            "URL": "https://www.bundestag.de/dokumente/textarchiv/2023/kw46-de-bundesklimaanpassungsgesetz-976584"
+          },
+          {
+            "名前": "オーストラリア首相府「Northern Rivers' voluntary home buy backs to start」（2022年10月28日）",
+            "URL": "https://www.pm.gov.au/media/northern-rivers-voluntary-home-buy-backs-start"
+          },
+          {
+            "名前": "カナダ環境・気候変動相とドイツ国際気候政策特使の書簡「1,000億ドル目標の進み具合」（2023年11月）",
+            "URL": "https://www.auswaertiges-amt.de/blob/2631906/69e228a6516291b93b5286b8e03da555/231116-deu-can-bnrief-data.pdf"
+          },
+          {
+            "名前": "ドイツ連邦経済・気候保護省「Germany exceeds climate finance target」（2023年9月29日）",
+            "URL": "https://www.bundeswirtschaftsministerium.de/Redaktion/EN/Pressemitteilungen/2023/09/20230929-germany-exceeds-climate-finance-target-for-developing-countries-and-emerging-economies.html"
+          },
+          {
+            "名前": "緑の気候基金「Germany makes record EUR 2 billion pledge」（2023年5月3日）",
+            "URL": "https://www.greenclimate.fund/news/germany-makes-record-eur-2-billion-pledge-green-climate-fund"
+          },
+          {
+            "名前": "緑の気候基金「GCF-2 pledging conference」（2023年10月5日）",
+            "URL": "https://www.greenclimate.fund/about/news-and-updates/gcf2-pledging-conference-replenishment"
+          },
+          {
+            "名前": "Clean Energy Wire「Germany's econ min calls off COP28 trip over budget crisis」（2023年12月4日）",
+            "URL": "https://www.cleanenergywire.org/news/germanys-econ-min-calls-cop28-trip-over-budget-crisis-scholz-calls-end-fossil-fuels"
+          },
+          {
+            "名前": "ODI「A fair share of climate finance? The adaptation edition」（2023年9月）",
+            "URL": "https://media.odi.org/documents/ODI-OM-FairShare-WP-Aug23-Proof06_urGrtOo.pdf"
+          },
+          {
+            "名前": "BMZ「COP28での開発政策の重点」（2023年11月27日・ドイツ語）",
+            "URL": "https://www.bmz.de/resource/blob/195042/cop28-entwicklungspolitische-schwerpunkte.pdf"
+          },
+          {
+            "名前": "EU理事会「COP28に向けた結論文書（ST 14285/23）」（2023年10月16日）",
+            "URL": "https://data.consilium.europa.eu/doc/document/ST-14285-2023-INIT/en/pdf"
+          },
+          {
+            "名前": "ドイツ外務省「Petersberg Climate Dialogue 2023 共同議長のまとめ」（2023年5月4日）",
+            "URL": "https://auswaertiges-amt.de/blob/2595566/5324a0a6dcaa4c989e13eb3618560c09/230504-pcd-co-chairs-summary-data.pdf"
+          },
+          {
+            "名前": "Islands Business「モーガン特使のシドニーでの発言」（2023年11月8日）",
+            "URL": "https://islandsbusiness.com/news-break/cop-fossil/"
+          },
+          {
+            "名前": "ドイツ外務省「COP28に向けた4省共同発表」（2023年11月29日）",
+            "URL": "https://www.auswaertiges-amt.de/en/newsroom/news/-/2633786"
+          },
+          {
+            "名前": "ドイツ連邦政府「COP28のまとめ」（2023年12月13日・ドイツ語）",
+            "URL": "https://www.bundesregierung.de/breg-de/service/archiv-bundesregierung/cop-28-2247402"
+          },
+          {
+            "名前": "UNFCCC「ドイツの首脳級演説」（2023年12月2日・ドイツ語）",
+            "URL": "https://unfccc.int/sites/default/files/resource/GERMANY_cop28cmp18cma5_HLS_DE.pdf"
+          },
+          {
+            "名前": "ドイツ外務省「ベアボック外相の声明」（2023年12月7日）",
+            "URL": "https://www.auswaertiges-amt.de/en/newsroom/news/2634966-2634966"
+          },
+          {
+            "名前": "アメリカ・エネルギー省「Declaration to Triple Nuclear Energy Capacity by 2050」（2023年12月1日）",
+            "URL": "https://www.energy.gov/articles/cop28-countries-launch-declaration-triple-nuclear-energy-capacity-2050-recognizing-key"
+          },
+          {
+            "名前": "Clean Energy Wire「Germany joins 31 nations in coal phase-out alliance」（2019年9月）",
+            "URL": "https://www.cleanenergywire.org/news/germany-joins-31-nations-coal-phaseout-alliance-ppca"
+          },
+          {
+            "名前": "COP28「Global Renewables and Energy Efficiency Pledge」参加国の名簿",
+            "URL": "https://www.cop28.com/en/global-renewables-and-energy-efficiency-pledge"
+          },
+          {
+            "名前": "COP28「Global Cooling Pledge」参加国の名簿",
+            "URL": "https://www.cop28.com/en/global-cooling-pledge-for-cop28"
+          },
+          {
+            "名前": "COP28「Declaration on Climate, Relief, Recovery and Peace」参加国の名簿",
+            "URL": "https://www.cop28.com/en/cop28-declaration-on-climate-relief-recovery-and-peace"
+          },
+          {
+            "名前": "DFAT「Clean Energy Transition Partnership」",
+            "URL": "https://www.dfat.gov.au/publications/international-relations/clean-energy-transition-partnership-cetp"
+          },
+          {
+            "名前": "SBS「冷房の誓約、63か国が支持、オーストラリアは不参加」（2023年12月9日）",
+            "URL": "https://www.sbs.com.au/news/podcast-episode/interview-global-cooling-pledge-backed-by-63-nations-but-not-australia/073bzd4fu"
+          },
+          {
+            "名前": "UNFCCC「How Germany Is Supporting COP 23」（2017年2月6日）",
+            "URL": "https://unfccc.int/node/12893"
+          },
+          {
+            "名前": "イギリス政府「End of coal in sight at COP26」（2021年11月）",
+            "URL": "https://www.gov.uk/government/news/end-of-coal-in-sight-as-uk-secures-ambitious-commitments-at-cop26-summit"
+          },
+          {
+            "名前": "オランダ政府「Joint statement on fossil fuel subsidies」（2023年12月9日）",
+            "URL": "https://www.rijksoverheid.nl/documenten/publicaties/2023/12/09/joint-statement-on-fossil-fuel-subsidies"
+          },
+          {
+            "名前": "COP28「農業・食料の宣言」参加国の名簿",
+            "URL": "https://www.cop28.com/en/food-and-agriculture"
+          },
+          {
+            "名前": "アメリカ・エネルギー省「水素の認証の相互承認に関する意図の宣言」（2023年12月）",
+            "URL": "https://www.energy.gov/node/4835813"
+          },
+          {
+            "名前": "「世界メタン誓約の発足」アメリカ・EUなどの共同発表（2021年11月2日）",
+            "URL": "https://images.connaissancedesenergies.org/articles/pdf-actualites/launch-by-united-states-the-european-union-and-partners-of-the-global-methane-pledge-to-keep-1.5c-within-reach.pdf"
+          },
+          {
+            "名前": "脱石炭国際連盟（PPCA）「Our Network」加盟者の名簿  ／「PPCA Declaration」（PDF）",
+            "URL": "https://poweringpastcoal.org/our-network/"
+          },
+          {
+            "名前": "ドイツ連邦政府「Climate Foreign Policy Strategy」（2023年12月）",
+            "URL": "https://www.auswaertiges-amt.de/blob/2633116/8ea71a517304862954bff70434c3994e/kap-strategie-en-data.pdf"
+          },
+          {
+            "名前": "Clean Energy Wire「Germany and UAE kickstart new climate loss and damage fund」（2023年11月30日）",
+            "URL": "https://www.cleanenergywire.org/news/cop28-germany-and-uae-kickstart-new-climate-loss-and-damage-fund-100-mln-usd-each"
+          },
+          {
+            "名前": "UNFCCC「EU出身の移行委員（フランス、ドイツ・アイルランド、デンマーク・オランダ）の提出文書」（2023年）",
+            "URL": "https://unfccc.int/sites/default/files/resource/Submission%20of%20the%20EU%20TC%20members%20%28France%2C%20Germany-Ireland%2C%20Denmark-Netherlands%29.pdf"
+          },
+          {
+            "名前": "BMZ「V20 and G7 launch Global Shield against Climate Risks」（2022年11月14日）",
+            "URL": "https://www.bmz.de/en/news/archive-press-releases/v20-g7-launch-global-shield-against-cllimate-risks-at-cop27-128244"
+          },
+          {
+            "名前": "BMZ「New fund responding to loss and damage taking shape」（2023年12月、COP28会期中）",
+            "URL": "https://bmz.de/en/news/press-releases/new-fund-responding-to-loss-and-damage-taking-shape-195146"
+          },
+          {
+            "名前": "UNFCCC「移行委員会の報告と勧告（FCCC/CP/2023/9）」（2023年11月）",
+            "URL": "https://unfccc.int/sites/default/files/resource/cp2023_09_cma2023_09.pdf"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      }
+    ]
+  }
 }

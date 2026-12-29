@@ -5,7 +5,8 @@
 MUN.boot("partners", function (d) {
   var M = MUN, esc = M.esc, main = document.getElementById("main");
   var FIRST = [10, 11, 12]; /* 会議の前に先に読む項目 */
-  return M.loadJSON("partner_index").then(function (list) {
+  return Promise.all([M.loadJSON("partner_index"), M.loadJSON("videos").catch(function () { return {}; })]).then(function (r) {
+    var list = r[0], PL = window.MUNPL ? window.MUNPL.lists(r[1]) : {};
     var byId = {}, line = {}, shown = "", pos = {}, cur = "", clicked = false;
     list.forEach(function (c) { byId[c.id] = c; });
     d.countries.forEach(function (c) { line[c.id] = c["ひとこと"] || ""; });
@@ -40,7 +41,10 @@ MUN.boot("partners", function (d) {
         '<h1 class="pt-h">' + flag(c, 64) + "<span>" + esc(c.name) + "と組むには</span></h1><p>" + M.md(line[c.id]) + "</p>" +
         '<p class="pt-chips no-print"><a class="btn primary" href="pdf/partners/' + esc(c.id) + '.pdf" target="_blank" rel="noopener">A4のPDFで読む（' + c.pages + "ページ）</a>" +
         '<a class="btn" href="country.html#' + esc(c.id) + '">' + esc(c.name) + 'の国別ページ</a><a class="btn" href="australia.html#nego">国ごとの対応表</a></p>' +
+        (PL[c.id] ? '<h2 id="pt-video">動画で見る（続けて再生）</h2><p class="muted small">' + PL[c.id].length + "本を順に流します。1本目は国の概要、続いてこのガイドの項目1〜6、項目7〜12です。字幕のみ（音楽あり）。</p>" + window.MUNPL.html(false) : "") +
         "<h2>会議の前に読む</h2>" + cards(first) + "<h2>根拠と背景</h2>" + cards(function (x) { return !first(x); }) + others(c);
+      var pl = main.querySelector(".vpl");
+      if (pl) window.MUNPL.start(pl, PL, {}, c.id);
     }
     /* 国の切り替え */
     function others(c) {

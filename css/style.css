@@ -596,3 +596,19 @@ body.partners .aus-item .meta{line-height:1.6;margin:-2px 0 14px}
   .pt-meta{font-size:12px}
   .pt-line{font-size:13px}
 }
+/* 組む国の動画：国ごとに続けて再生する枠（js/vplaylist.js） */
+.vpl{margin:8px 0 20px;max-width:900px}
+.vpl-sel{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 8px;font-weight:700}
+.vpl-sel select{font:inherit;font-size:16px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);min-width:min(100%,260px)}
+.vpl-cover[hidden]{display:none}
+.vpl-bar{display:flex;gap:8px 16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:8px 0}
+.vpl-now{margin:0;font-size:15px}
+.vpl-auto{white-space:nowrap;font-size:14px;display:flex;align-items:center;gap:6px}
+.vpl-auto input{width:18px;height:18px}
+.vpl-list{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:6px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.vpl-list button{display:flex;gap:10px;align-items:center;width:100%;text-align:left;font:inherit;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:6px;cursor:pointer;min-height:44px}
+.vpl-list button img{width:96px;height:54px;object-fit:cover;border-radius:6px;flex:none;background:#0b2a40}
+.vpl-list button>span{display:flex;flex-direction:column;gap:2px;min-width:0}
+.vpl-list button.on{border-color:var(--un);box-shadow:0 0 0 2px var(--un) inset;background:var(--sky)}
+.vpl-more summary{cursor:pointer;font-weight:700}
+@media print{.vpl{display:none}}
