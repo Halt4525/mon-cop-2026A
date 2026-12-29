@@ -4840,6 +4840,1122 @@ window.MUN_DATA["videos"] = {
         ],
         "音声": "字幕のみ（音楽あり）"
       }
+    ],
+    "tuvalu": [
+      {
+        "id": "p-tuvalu-a",
+        "国": "tuvalu",
+        "短い題": "前半（項目1〜6）",
+        "タイトル": "ツバルと組むには：前半（項目1〜6）",
+        "項目": [
+          "1. 「聞いてもらえない隣人」から条約の相手へ：豪ツバル36年の歩み",
+          "2. 魚とドメインで稼ぎ、石油に払う：ツバルの家計とエネルギー",
+          "3. 条約の「動かし方」と、護岸・港・海底ケーブルの進み具合",
+          "4. 潮位計から介護の仕事まで：援助・人・研究と、同じ席につく場",
+          "5. 太陽光の割合が下がった島：電池が弱り、ディーゼルが戻る",
+          "6. 政党のない16人の議会：交渉団の後ろにいる人たち"
+        ],
+        "動画ファイル": "videos/p-tuvalu-a.mp4",
+        "サムネイル": "videos/posters/p-tuvalu-a.jpg",
+        "外部URL": "",
+        "長さ": "8分19秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:25 1 「聞いてもらえない隣人」から条約の相手へ",
+          "1:36 2 魚とドメインで稼ぎ、石油に払う",
+          "2:49 3 条約の「動かし方」と護岸・港の進み具合",
+          "3:57 4 潮位計から介護の仕事まで",
+          "5:11 5 太陽光の割合が下がった島",
+          "6:23 6 政党のない16人の議会",
+          "7:35 まとめ",
+          "7:57 会議での注意",
+          "8:11 出典"
+        ],
+        "出典": [
+          {
+            "名前": "IMF「Tuvalu: 2023 Article IV Consultation—Staff Report」（2023年7月）",
+            "URL": "https://www.imf.org/-/media/files/publications/cr/2023/english/1tuvea2023001.pdf.md"
+          },
+          {
+            "名前": "太平洋諸島条約データベース（PacLII）「Agreement concerning an International Trust Fund for Tuvalu」（1987年6月16日）",
+            "URL": "https://pacliirms.austlii.edu.au/pits/en/treaty_database/1987/1.html"
+          },
+          {
+            "名前": "豪外務貿易省「Tuvalu and Australia」（2023年8月の資料）",
+            "URL": "https://dfat.gov.au/sites/default/files/tuvalu-australia-factsheet.docx"
+          },
+          {
+            "名前": "The Conversation「26 years ago, Howard chose fossil fuels over the Pacific. What will Albanese choose?」（2023年11月）",
+            "URL": "https://theconversation.com/26-years-ago-howard-chose-fossil-fuels-over-the-pacific-what-will-albanese-choose-217258"
+          },
+          {
+            "名前": "NZ Herald「Tiny Tuvalu sues United States over rising sea level」（2002年）",
+            "URL": "https://nzherald.co.nz/world/tiny-tuvalu-sues-united-states-over-rising-sea-level/IG7EKELGPDSDUS4ILC54CT3GAM"
+          },
+          {
+            "名前": "The Conversation「See you in court: the rising tide of international climate litigation」",
+            "URL": "https://theconversation.com/see-you-in-court-the-rising-tide-of-international-climate-litigation-3542"
+          },
+          {
+            "名前": "豪外相「High Commissioner to Tuvalu」（2018年10月26日）",
+            "URL": "https://www.foreignminister.gov.au/minister/marise-payne/media-release/high-commissioner-tuvalu"
+          },
+          {
+            "名前": "豪国際開発・太平洋担当相「Supporting critical infrastructure projects in Tuvalu」（2023年8月29日）",
+            "URL": "https://ministers.dfat.gov.au/minister/pat-conroy/media-release/supporting-critical-infrastructure-projects-tuvalu"
+          },
+          {
+            "名前": "豪首相府「Press conference - Rarotonga, Cook Islands」（2023年11月10日）",
+            "URL": "https://pmtranscripts.pmc.gov.au/node/41171"
+          },
+          {
+            "名前": "豪外務貿易省「Joint Statement on the Falepili Union」（2023年11月）",
+            "URL": "https://www.dfat.gov.au/geo/tuvalu/joint-statement-falepili-union-between-tuvalu-and-australia"
+          },
+          {
+            "名前": "Devpolicy「Tuvalu's parliament debates the Falepili Union」（2023年11月29日）",
+            "URL": "https://devpolicy.org/tuvalus-parliament-debates-the-falepili-union-20231129/"
+          },
+          {
+            "名前": "ツバル水産局「Annual Report 2022」（2023年7月の最終案）",
+            "URL": "https://tuvalufisheries.tv/wp-content/uploads/2023/08/TFD-AR-2022_final-draft14Jul2023.pdf"
+          },
+          {
+            "名前": "Phys.org「Climate change threat to 'tuna dependent' Pacific Islands economies」（2021年7月、Nature Sustainability掲載論文の紹介）",
+            "URL": "https://phys.org/news/2021-07-climate-threat-tuna-pacific-islands.html"
+          },
+          {
+            "名前": "The World「Tuvalu cashes in on coveted internet domain .tv」（2022年1月24日）",
+            "URL": "https://theworld.org/stories/2022/01/24/tuvalu-cashes-coveted-internet-domain-twitch-tv"
+          },
+          {
+            "名前": "Domain Incite「GoDaddy wins .tv contract after Verisign blows off 20-year deal」（2021年12月14日）",
+            "URL": "https://domainincite.com/?p=27298"
+          },
+          {
+            "名前": "OEC「Tuvalu」（2022年の貿易）",
+            "URL": "https://oec.world/profile/country/tuv"
+          },
+          {
+            "名前": "UNCTAD「State of Commodity Dependence: Tuvalu」（2012〜2014年ほか）",
+            "URL": "https://unctad.org/system/files/information-document/SCD_TV.pdf"
+          },
+          {
+            "名前": "OEC「Australia–Tuvalu」（2023年の貿易）",
+            "URL": "https://oec.world/en/profile/bilateral-country/aus/partner/tuv"
+          },
+          {
+            "名前": "太平洋諸島フォーラム「Declaration on Preserving Maritime Zones in the Face of Climate Change-related Sea-Level Rise」（2021年8月6日）",
+            "URL": "https://forumsec.org/publications/declaration-preserving-maritime-zones-face-climate-change-related-sea-level-rise"
+          },
+          {
+            "名前": "豪外務貿易省「Treaty text – Falepili Union」（2023年11月9日署名）",
+            "URL": "https://www.dfat.gov.au/countries/tuvalu/treaty-text-falepili-union"
+          },
+          {
+            "名前": "Cambridge Core ファレピリ連合条約を法律の面から解説した論文",
+            "URL": "https://www.cambridge.org/core/product/8507F3DC6E01DB1D2156FC6EB98AEC4E/core-reader"
+          },
+          {
+            "名前": "National Indigenous Times／AAP「Tuvalu ex-foreign minister seeks Australia pact changes」（2023年12月11日）",
+            "URL": "https://nit.com.au/11-12-2023/8992/tuvalu-ex-foreign-minister-seeks-australia-pact-changes"
+          },
+          {
+            "名前": "UNDP「Landmark moment: Tuvalu lifted above sea level」（2023年11月30日）",
+            "URL": "https://www.undp.org/pacific/stories/landmark-moment-tuvalu-lifted-above-sea-level"
+          },
+          {
+            "名前": "豪首相府 PM Transcripts 第41170号（第52回PIF首脳会議に関する発表、2023年11月10日）",
+            "URL": "https://pmtranscripts.pmc.gov.au/node/41170"
+          },
+          {
+            "名前": "豪太平洋インフラ融資機構（AIFFP）「Tuvalu Vaka Cable」（参考）",
+            "URL": "https://www.aiffp.gov.au/investments/investment-list/connecting-tuvalu-internet-submarine-cable-0"
+          },
+          {
+            "名前": "豪国防省「Guardian Class Patrol Boat Gifted to Tuvalu」（2019年4月7日）",
+            "URL": "https://www.minister.defence.gov.au/media-releases/2019-04-07/guardian-class-patrol-boat-gifted-tuvalu"
+          },
+          {
+            "名前": "AIFFP「AIFFP funds released to improve maritime transport infrastructure in Nui and Niutao outer islands, Tuvalu」（参考）",
+            "URL": "https://aiffp.gov.au/news/aiffp-funds-released-improve-maritime-transport-infrastructure-nui-and-niutao-outer-islands-tuvalu"
+          },
+          {
+            "名前": "RNZ「Australia-Tuvalu Falepili Union 'shameful' - former Tuvalu PM」（2023年11月ごろ、ページに日付なし。ソポアンガ元首相の寄稿）",
+            "URL": "https://www.rnz.co.nz/news/pacific/503354/australia-tuvalu-falepili-union-shameful-former-tuvalu-pm"
+          },
+          {
+            "名前": "豪国際開発・太平洋担当相「Drought assistance for Tuvalu」（2022年9月2日）",
+            "URL": "https://ministers.dfat.gov.au/minister/pat-conroy/media-release/drought-assistance-tuvalu"
+          },
+          {
+            "名前": "豪国際開発・太平洋担当相「Interview with Temese Teloko, Tuvalu Broadcasting」（2023年8月30日）",
+            "URL": "https://ministers.dfat.gov.au/minister/pat-conroy/transcript/interview-temese-teloko-tuvalu-broadcasting-funafuti-tuvalu"
+          },
+          {
+            "名前": "豪気象局「Rising knowledge: How sea-level monitoring is uniting the Pacific Islands」",
+            "URL": "https://media.bom.gov.au/social/blog/683/rising-knowledge-how-sea-level-monitoring-is-uniting-the-pacific-islands"
+          },
+          {
+            "名前": "豪気象局「Pacific Sea Level and Geodetic Monitoring Project – Monthly data」",
+            "URL": "https://www.bom.gov.au/oceanography/projects/spslcmp/data/monthly.shtml"
+          },
+          {
+            "名前": "豪外務貿易省「Tuvalu – Australia's commitment to strengthening climate and disaster resilience in the Pacific」",
+            "URL": "https://www.dfat.gov.au/geo/tuvalu/development-assistance/development-assistance-in-tuvalu/tuvalu-australias-commitment-strengthening-climate-and-disaster-resilience-pacific"
+          },
+          {
+            "名前": "ニュージーランド移民局「The 2023 Pacific Access Category and Samoan Quota ballots open in August」（2023年）",
+            "URL": "https://www.immigration.govt.nz/about-us/news-centre/the-2023-pacific-access-category-and-samoan-quota-ballots-open-in-august/"
+          },
+          {
+            "名前": "豪外務貿易省「Tuvalu COVID-19 Development Response Plan」（2020年）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/covid-response-plan-tuvalu.pdf"
+          },
+          {
+            "名前": "世界銀行 理事会グループ（EDS09）「Constituency Newsletter 47」（2021年4月）",
+            "URL": "https://thedocs.worldbank.org/en/doc/4363e68f43020a18a9ca277b24d6c965-0330162021/original/EDS09-Constituency-Newsletter-47-April-2021.pdf"
+          },
+          {
+            "名前": "UNDP「FASNETT Project Terminal Evaluation」（2023年4月）",
+            "URL": "https://erc.undp.org/evaluation/documents/download/22290"
+          },
+          {
+            "名前": "ツバル政府「Updated Nationally Determined Contribution」（2022年11月）",
+            "URL": "https://unfccc.int/sites/default/files/NDC/2023-02/Tuvalus%20Updated%20NDC%20for%20UNFCCC%20Submission.pdf"
+          },
+          {
+            "名前": "太平洋再エネ・省エネセンター（PCREEE）研修「Tuvalu mini-grids」（2023年8月4日）",
+            "URL": "https://www.pcreee.org/sites/default/files/event/files/presentations/Day%205%20Tuvalu%20mini-grids.pdf"
+          },
+          {
+            "名前": "同「Overview on Tuvalu Energy Sector」（2023年8月3日）",
+            "URL": "https://pcreee.org/sites/default/files/event/files/presentations/Day%204_Session%202.2%20Overview%20of%20the%20Energy%20Sector%20v7.pdf"
+          },
+          {
+            "名前": "世界銀行「Tuvalu Energy Sector Development Project – Project Appraisal Document」（2014年12月30日）",
+            "URL": "https://ewsdata.rightsindevelopment.org/files/documents/73/WB-P144573_KbeBKOo.pdf"
+          },
+          {
+            "名前": "ADB「Increasing Access to Renewable Energy Project – Project Data Sheet」",
+            "URL": "https://ewsdata.rightsindevelopment.org/files/documents/15/ADB-49450-015.pdf"
+          },
+          {
+            "名前": "Early Warning System「ADB-49450-032 Additional Financing」（2023年12月8日承認）",
+            "URL": "https://ewsdata.rightsindevelopment.org/projects/ADB-49450-032/"
+          },
+          {
+            "名前": "UNDP「Floating Solar Photovoltaic System Installation Completed in Tuvalu」（2023年9月4日）",
+            "URL": "https://www.undp.org/pacific/press-releases/floating-solar-photovoltaic-system-installation-completed-tuvalu"
+          },
+          {
+            "名前": "Early Warning System「Tuvalu Energy Sector Development Follow-up Project」（参考）",
+            "URL": "https://ewsdata.rightsindevelopment.org/projects/p519939-tuvalu-energy-sector-development-follow-up-project/"
+          },
+          {
+            "名前": "Freedom House「Tuvalu: Freedom in the World 2023」（2023年）",
+            "URL": "https://freedomhouse.org/country/tuvalu/freedom-world/2023"
+          },
+          {
+            "名前": "Devpolicy「Tuvalu constitution updated: culture, climate change and decolonisation」（2023年9月21日）",
+            "URL": "https://devpolicy.org/tuvalu-constitution-updated-culture-climate-change-and-decolonisation-20230921/"
+          },
+          {
+            "名前": "ツバル政府「Te Vaka Fenua o Tuvalu – National Climate Change Policy 2021–2030」",
+            "URL": "https://tuvalu.pacificclimatechange.net/sites/default/files/documents/Climate%20Change%20Policy_FINAl_0.pdf"
+          },
+          {
+            "名前": "BenarNews「Tuvalu seeks more than $1 billion for land reclamation」（2023年12月12日）",
+            "URL": "https://www.benarnews.org/english/news/pacific/tuvalu-seeks-1-billion-for-land-reclamation-12122023032813.html"
+          },
+          {
+            "名前": "太平洋諸島法令データベース（PacLII）「Climate Change Resilience Act 2019」",
+            "URL": "https://paclii.org/tv/legis/num_act/ccra2019198"
+          },
+          {
+            "名前": "RNZ「COP28: Tuvalu negotiator travelled 8,000 miles to save her home. Can she?」（2023年12月10日）",
+            "URL": "https://www.rnz.co.nz/news/world/504377/cop28-tuvalu-negotiator-travelled-8-000-miles-to-save-her-home-can-she"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      },
+      {
+        "id": "p-tuvalu-b",
+        "国": "tuvalu",
+        "短い題": "後半（項目7〜12）",
+        "タイトル": "ツバルと組むには：後半（項目7〜12）",
+        "項目": [
+          "7. 1,000km先の嵐でも国の半分が動く：パム、ティノ、2022年の干ばつ",
+          "8. 申請から入金まで21か月：小さな国に気候のお金が届くまで",
+          "9. 交渉の部屋の外にも道をつくる：COP21からCOP28までのツバル",
+          "10. 同じ「化石燃料」でも、出口か入口か：論点①でのツバルとオーストラリア",
+          "11. 最低限の枠を一緒に出す：論点②は二国のいちばん強い共同提案",
+          "12. ツバル代表との話し方：最初の一言から休憩時間まで"
+        ],
+        "動画ファイル": "videos/p-tuvalu-b.mp4",
+        "サムネイル": "videos/posters/p-tuvalu-b.jpg",
+        "外部URL": "",
+        "長さ": "8分11秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:22 7 1,000km先の嵐でも国の半分が動く",
+          "1:35 8 申請から入金まで21か月",
+          "2:53 9 交渉の部屋の外にも道をつくる",
+          "4:10 10 同じ「化石燃料」でも、出口か入口か",
+          "5:15 11 最低限の枠を一緒に出す",
+          "6:23 12 ツバル代表との話し方",
+          "7:28 まとめ",
+          "7:48 会議での注意",
+          "8:03 出典"
+        ],
+        "出典": [
+          {
+            "名前": "豪外務貿易省「Australia helps Tuvalu recover from Cyclone Pam」（2015年4月）",
+            "URL": "https://www.dfat.gov.au/news/news/Pages/australia-helps-tuvalu-recover-from-cyclone-pam"
+          },
+          {
+            "名前": "RNZ「45 percent of Tuvalu population displaced - PM」（2015年3月15日）",
+            "URL": "https://www.rnz.co.nz/international/pacific-news/268686/45-percent-of-tuvalu-population-displaced-pm"
+          },
+          {
+            "名前": "ReliefWeb「Tuvalu: Tropical Cyclone Pam Situation Report No. 2」（2015年3月30日）",
+            "URL": "https://reliefweb.int/report/tuvalu/tuvalu-tropical-cyclone-pam-situation-report-no-2-30-march-2015"
+          },
+          {
+            "名前": "世界銀行「World Bank Provides US$11.5 Million Grant to Boost Tuvalu's Climate and Disaster Resilience」（2023年9月26日）",
+            "URL": "https://www.worldbank.org/en/news/press-release/2023/09/26/-world-bank-provides-us-11-5-million-grant-to-boost-tuvalu-s-climate-and-disaster-resilience-preparedness-and-response"
+          },
+          {
+            "名前": "国際海洋法裁判所「Verbatim Record ITLOS/PV.23/C31/1/Rev.1」（2023年9月11日）",
+            "URL": "https://www.itlos.org/fileadmin/itlos/documents/cases/31/Oral_proceedings/verbatim_records_rev/ITLOS_PV23_C31_1_Rev.1_E.pdf"
+          },
+          {
+            "名前": "RNZ「Post-cyclone state of emergency remains for Tuvalu」（2020年2月3日）",
+            "URL": "https://www.rnz.co.nz/international/pacific-news/408724/post-cyclone-state-of-emergency-remains-for-tuvalu"
+          },
+          {
+            "名前": "世界銀行「World Bank Emergency Support for Tuvalu」（2020年2月5日）",
+            "URL": "https://www.worldbank.org/en/news/press-release/2020/02/05/world-bank-emergency-support-for-tuvalu"
+          },
+          {
+            "名前": "UNICEF「Pacific Islands Humanitarian Situation Report No. 1 (Drought in Kiribati and Tuvalu)」（2022年8月8日）",
+            "URL": "https://m.reliefweb.int/report/3873889/kiribati/unicef-pacific-islands-humanitarian-situation-report-no-1-drought-kiribati-and-tuvalu-08-august-2022"
+          },
+          {
+            "名前": "RNZ「Tuvalu declares state of public emergency for ongoing drought」（2022年11月9日）",
+            "URL": "https://www.rnz.co.nz/international/pacific-news/478370/tuvalu-declares-state-of-public-emergency-for-ongoing-drought"
+          },
+          {
+            "名前": "PINA「As world gathers for COP27, Tuvalu declares state of emergency for extreme droughts」（2022年11月10日）",
+            "URL": "https://pina.com.fj/2022/11/10/as-world-gathers-for-cop27-tuvalu-declares-state-of-emergency-for-extreme-droughts/"
+          },
+          {
+            "名前": "豪国際開発・太平洋担当相「Drought assistance for Tuvalu」（2022年9月2日）",
+            "URL": "https://ministers.dfat.gov.au/minister/pat-conroy/media-release/drought-assistance-tuvalu"
+          },
+          {
+            "名前": "緑の気候基金「FP015 Annual Performance Report CY2023」（2023年分）",
+            "URL": "https://www.greenclimate.fund/sites/default/files/document/fp015-annual-performance-report-cy2023.pdf"
+          },
+          {
+            "名前": "TCAP「Tuvalu unveils Long-Term Adaptation Plan at COP27」（2022年11月14日）",
+            "URL": "https://tcap.tv/news/2022/11/14/tuvalu-presents-long-term-adaptation-plan-ltap"
+          },
+          {
+            "名前": "太平洋地域環境計画事務局（SPREP）「Hon. Seve Paeniu」（2023年12月5日）",
+            "URL": "https://www.sprep.org/node/68933"
+          },
+          {
+            "名前": "NASA「NASA-UN Partnership Gauges Sea Level Threat to Tuvalu」（2023年8月15日）",
+            "URL": "https://sealevel.nasa.gov/news/265/nasa-un-partnership-gauges-sea-level-threat-to-tuvalu"
+          },
+          {
+            "名前": "国連ニュース「Australia violated Torres Strait Islanders' rights to enjoy culture and family life」（2022年9月23日）",
+            "URL": "https://news.un.org/en/story/2022/09/1127761"
+          },
+          {
+            "名前": "Hoekeほか「Severe Flooding in the Atoll Nations of Tuvalu and Kiribati Triggered by a Distant Tropical Cyclone Pam」（2021年1月22日）",
+            "URL": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2020.539646/full"
+          },
+          {
+            "名前": "IMF「Tuvalu: 2023 Article IV Consultation—Staff Report」（2023年7月）",
+            "URL": "https://www.imf.org/-/media/files/publications/cr/2023/english/1tuvea2023001.pdf.md"
+          },
+          {
+            "名前": "緑の気候基金「FP015: Tuvalu Coastal Adaptation Project」",
+            "URL": "https://www.greenclimate.fund/project/fp015"
+          },
+          {
+            "名前": "GCF独立評価部門「Independent Evaluation of the Relevance and Effectiveness of the GCF's Investments in SIDS」（2020年）",
+            "URL": "https://ieu.greenclimate.fund/sites/default/files/document/201123-sids-final-report-top-web.pdf"
+          },
+          {
+            "名前": "太平洋諸島法令データベース（PacLII）「Climate Change and Disaster Survival Fund Act 2015」",
+            "URL": "https://pacliirms.paclii.org/tv/legis/num_act/ccadsfa2015369"
+          },
+          {
+            "名前": "豪外相「Supporting the Pacific family at COP28 to respond to climate change」（2023年12月8日）",
+            "URL": "https://www.foreignminister.gov.au/minister/penny-wong/media-release/supporting-pacific-family-cop28-respond-climate-change"
+          },
+          {
+            "名前": "豪首相府「Press conference - Rarotonga, Cook Islands」（2023年11月10日）",
+            "URL": "https://pmtranscripts.pmc.gov.au/node/41171"
+          },
+          {
+            "名前": "UNFCCC「COP21 Leaders Event: Statement by Tuvalu」（2015年11月30日）",
+            "URL": "https://unfccc.int/sites/default/files/cop21cmp11_leaders_event_tuvalu.pdf"
+          },
+          {
+            "名前": "PINA「Tuvalu to remain a state if it is submerged by sea level rise」（2021年11月10日）",
+            "URL": "https://pina.com.fj/2021/11/10/tuvalu-to-remain-a-state-if-it-is-submerged-by-sea-level-rise/"
+          },
+          {
+            "名前": "Pacific Islands Forum「52nd PIF Leaders Communiqué」（2023年11月9日）",
+            "URL": "https://pacificsecurity.net/wp-content/uploads/2023/11/52nd-PIF-Communique-9-November-2023-1.pdf"
+          },
+          {
+            "名前": "世界経済フォーラム「Sinking nation Tuvalu calls for treaty ending fossil fuel use at COP27」（2022年11月11日）",
+            "URL": "https://www.weforum.org/stories/2022/11/tuvalu-calls-for-treaty-ending-fossil-fuel-use-cop27/"
+          },
+          {
+            "名前": "RNZ「COP27: Pacific nations join alliance dedicated to ditching fossil fuels」（2022年11月18日）",
+            "URL": "https://www.rnz.co.nz/international/pacific-news/478987/cop27-pacific-nations-join-alliance-dedicated-to-ditching-fossil-fuels"
+          },
+          {
+            "名前": "国連「A/77/L.58（ICJへの諮問決議案と共同提案国）」（2023年3月1日）",
+            "URL": "https://digitallibrary.un.org/record/4005227/files/A_77_L.58-EN.pdf"
+          },
+          {
+            "名前": "国際海洋法裁判所「Written Statement of Australia」（2023年）",
+            "URL": "https://itlos.org/fileadmin/itlos/documents/cases/31/written_statements/1/C31-WS-1-11-Australia.PDF"
+          },
+          {
+            "名前": "UNFCCC「ツバル首相の国別演説 COP28」（2023年12月）",
+            "URL": "https://unfccc.int/sites/default/files/resource/TUVALU_cop28cmp18cma5_HLS_ENG.pdf"
+          },
+          {
+            "名前": "Fossil Fuel Treaty Initiative「Colombia press release」（2023年12月2日）",
+            "URL": "https://fossilfueltreaty.org/colombia-press-release"
+          },
+          {
+            "名前": "AAP「Australia won't sign 'death certificate' climate deal」（2023年12月12日）",
+            "URL": "https://aapnews.aap.com.au/news/australia-won-t-sign-death-certificate-climate-deal"
+          },
+          {
+            "名前": "COP28「Global Renewables and Energy Efficiency Pledge」（参加国名簿）",
+            "URL": "https://www.cop28.com/en/global-renewables-and-energy-efficiency-pledge"
+          },
+          {
+            "名前": "COP28「COP28 Declaration on Climate and Health: Annex」（参加国名簿）",
+            "URL": "https://climahealth.info/wp-content/uploads/2023/12/COP28-Declaration-on-Climate-and-Health-Annex.pdf"
+          },
+          {
+            "名前": "COP28「Declaration on Sustainable Agriculture, Resilient Food Systems, and Climate Action」（参加国名簿）",
+            "URL": "https://www.cop28.com/en/food-and-agriculture"
+          },
+          {
+            "名前": "High Ambition Coalition「2023 Leaders' Statement」（2023年9月19日、12月1日更新）",
+            "URL": "https://highambitioncoalition.org/statements/hac2023-leaders-meeting"
+          },
+          {
+            "名前": "BOGA「COP28 Call to Action」（2023年12月）",
+            "URL": "https://www.ecologie.gouv.fr/sites/default/files/202312%5FBeyondOilandGasAllianceCOP28%5FCall%20to%20Action.pdf"
+          },
+          {
+            "名前": "Argus「COP: Australia to stop financing overseas fossil fuels」（2023年12月5日）",
+            "URL": "https://argusmedia.com/en/news/2515962-cop-australia-to-stop-financing-overseas-fossil-fuels"
+          },
+          {
+            "名前": "Global Methane Pledge「Participants」（現在の名簿）",
+            "URL": "https://www.globalmethanepledge.org/"
+          },
+          {
+            "名前": "国連「A/77/PV.64（決議採択時の議事録）」（2023年3月29日）",
+            "URL": "https://digitallibrary.un.org/record/4013262/files/A_77_PV.64-EN.pdf"
+          },
+          {
+            "名前": "ツバル国連代表部「Statement at the 78th UN General Assembly (long version)」（2023年9月）",
+            "URL": "https://www.un.int/tuvalu/sites/www.un.int/files/Tuvalu/tuvalu_statement_-_78th_unga_final_long-version.pdf"
+          },
+          {
+            "名前": "SPREP「Hon. Seve Paeniu」（2023年12月11日）",
+            "URL": "https://www.sprep.org/node/68975"
+          },
+          {
+            "名前": "ボーエン気候変動・エネルギー相「National Statement – COP28」（2023年12月、ページに日付なし）",
+            "URL": "https://minister.dcceew.gov.au/bowen/speeches/national-statement-cop28"
+          },
+          {
+            "名前": "AOSIS「AOSIS On Draft COP Presidency GST Text: This COP Cannot Kill 1.5」（2023年12月11日）",
+            "URL": "https://www.aosis.org/aosis-on-draft-cop-presidency-gst-text-this-cop-cannot-kill-1-5/"
+          },
+          {
+            "名前": "ガーディアン（Yahoo掲載）「Chris Bowen backs 'a big step forward' on phasing out fossil fuels at Cop28」（2023年12月9日）",
+            "URL": "https://uk.news.yahoo.com/chris-bowen-backs-big-step-150724116.html"
+          },
+          {
+            "名前": "アイリッシュ・タイムズ「Cop28: Australia, US and UK say they won't sign draft agreement」（2023年12月12日）",
+            "URL": "https://www.irishtimes.com/environment/climate-crisis/2023/12/12/cop28-australia-us-and-uk-say-they-wont-sign-draft-agreement-as-opposition-to-uae-proposal-hardens/"
+          },
+          {
+            "名前": "ツバル「第78回国連総会 一般討論演説」（2023年9月22日）",
+            "URL": "https://gadebate.un.org/sites/default/files/gastatements/78/tv_en.pdf"
+          },
+          {
+            "名前": "PINA「Port Vila Call for a Just Transition to a Fossil Fuel Free Pacific」（2023年3月17日）",
+            "URL": "https://pina.com.fj/2023/03/17/port-vila-call-for-a-just-transition-to-a-fossil-fuel-free-pacific/"
+          },
+          {
+            "名前": "The Canary「Pacific Islands leaders speak out against Australia's fossil fuel reliance」（2023年6月2日）",
+            "URL": "https://www.thecanary.co/global/world-analysis/2023/06/02/pacific-islands-leaders-speak-out-against-australias-fossil-fuel-reliance/"
+          },
+          {
+            "名前": "ハインリヒ・ベル財団「Compromise by Transitional Committee: Outcome falls short of expectations and climate justice」（2023年11月15日）",
+            "URL": "https://www.boell.de/en/2023/11/15/compromise-transitional-committee-outcome-falls-short-expectations-and-climate-justice"
+          },
+          {
+            "名前": "ボーエン気候変動・エネルギー相「Press conference at COP28, Dubai」（2023年12月、ページに日付なし）",
+            "URL": "https://minister.dcceew.gov.au/bowen/transcripts/press-conference-cop28-dubai"
+          },
+          {
+            "名前": "太平洋SIDSハイレベル対話「Outcomes Document & Calls to Action」（2023年8月21〜22日）",
+            "URL": "https://unfccc.int/sites/default/files/resource/PSIDS%20HLDialogue_Outcomes%20Document%20%26%20Calls%20to%20Action-FINAL.pdf"
+          },
+          {
+            "名前": "AOSIS「移行委員会への提案書」（2023年5月23日）",
+            "URL": "https://unfccc.int/sites/default/files/resource/AOSIS%20-%20CC%20Finance%20-%20LDF%20Scope%20and%20TC%20Process%20Outputs%20-%20Submission%20-%202023-05-23.pdf"
+          },
+          {
+            "名前": "PINA「Vulnerable Pacific countries must get maximum benefit from Loss and Damage Fund」（2023年11月22日）",
+            "URL": "https://pina.com.fj/2023/11/22/vulnerable-pacific-countries-must-get-maximum-benefit-from-loss-and-damage-fund-australian-climate-minister-says/"
+          },
+          {
+            "名前": "移行委員会「ロス＆ダメージ基金に関する報告」（2023年11月）",
+            "URL": "https://unfccc.int/sites/default/files/resource/cp2023_09_cma2023_09.pdf"
+          },
+          {
+            "名前": "ハインリヒ・ベル財団「Moving from the Technical to the Political, the Transitional Committee Struggles to Bridge Fundamental Differences」（2023年9月28日）",
+            "URL": "https://us.boell.org/en/2023/09/28/moving-political-transitional-committee-struggles-bridge-fundamental-differences"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      }
+    ],
+    "kenya": [
+      {
+        "id": "p-kenya-a",
+        "国": "kenya",
+        "短い題": "前半（項目1〜6）",
+        "タイトル": "ケニアと組むには：前半（項目1〜6）",
+        "項目": [
+          "1. 同じ海の会議には26年、気候の約束はまだ薄い：豪州とケニアの歩み",
+          "2. 石炭もガスも主役ではない貿易：小麦、教室、花、そして閉山する鉱山",
+          "3. 地熱の肥料工場、鉱山の跡地の畑：発表された約束と、止まる場所",
+          "4. 学生と種と衛星でつながる：援助の額が小さい国の、長い仕事",
+          "5. 風車は立った、線がなかった：再エネ大国ケニアの5つの現場",
+          "6. 大統領が決めても、裁判所が止める：ケニアの約束を支える人たち"
+        ],
+        "動画ファイル": "videos/p-kenya-a.mp4",
+        "サムネイル": "videos/posters/p-kenya-a.jpg",
+        "外部URL": "",
+        "長さ": "9分25秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:25 1 同じ海の会議に26年、気候の約束は薄い",
+          "1:46 2 石炭もガスも主役ではない貿易",
+          "3:12 3 地熱の肥料工場、鉱山の跡地の畑",
+          "4:31 4 学生と種と衛星でつながる",
+          "5:52 5 風車は立った、線がなかった",
+          "7:15 6 大統領が決めても、裁判所が止める",
+          "8:38 まとめ",
+          "9:02 会議での注意",
+          "9:17 出典"
+        ],
+        "出典": [
+          {
+            "名前": "オーストラリア高等弁務官事務所（ナイロビ）「商工会議所の覚書での演説メモ」（2015年9月30日、PDF）",
+            "URL": "https://kenya.embassy.gov.au/files/nair/Speaking%20notes%20-%20MOU%20signing%20-%2030%20September%202015.pdf"
+          },
+          {
+            "名前": "オーストラリア外相「High Commissioner to the Republic of Kenya」（2023年11月12日）",
+            "URL": "https://www.foreignminister.gov.au/minister/penny-wong/media-release/high-commissioner-republic-kenya"
+          },
+          {
+            "名前": "オーストラリア議会 合同委員会「Inquiry into Australia's relationship with the countries of Africa」第2章",
+            "URL": "https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Completed_Inquiries/jfadt/africa_09/report/chapter2"
+          },
+          {
+            "名前": "オーストラリア外務貿易省（DFAT）「Visit to Ethiopia and Kenya」（2023年2月16日）",
+            "URL": "https://ministers.dfat.gov.au/minister/tim-watts/media-release/visit-ethiopia-and-kenya"
+          },
+          {
+            "名前": "ケニア外務省「Australian Assistant Minister for Foreign Affairs visits Kenya」（2023年2月20日）",
+            "URL": "https://mfa.go.ke/author/caro/page/8/"
+          },
+          {
+            "名前": "DFAT「Opening of the Australian High Commission Chancery in Nairobi」（演説、掲載は2023年2月24日）",
+            "URL": "https://ministers.dfat.gov.au/minister/tim-watts/speech/opening-australian-high-commission-chancery-nairobi-kenya"
+          },
+          {
+            "名前": "The Standard「Why new Australia government is on a charm offensive in Africa」（2023年2月22日。無料で読める冒頭と説明文だけを確認）",
+            "URL": "https://standardmedia.co.ke/africa/article/2001467654/why-new-australia-government-in-on-a-charm-offensive-in-africa"
+          },
+          {
+            "名前": "ケニア通信「Kenya and Australia sign MOU for bilateral cooperation」（2023年8月9日）  ／ The Brief「Australia, Kenya sign MOU on cooperation」（日付の記載なし）",
+            "URL": "https://www.kenyanews.go.ke/kenya-and-australia-sign-mou-for-bilateral-cooperation/"
+          },
+          {
+            "名前": "The Standard「Kenya to strengthen Parliamentary partnership with Australia」（2023年7月25日）",
+            "URL": "https://www.standardmedia.co.ke/politics/article/2001477998/kenya-to-strengthen-parliamentary-partnership-with-australia"
+          },
+          {
+            "名前": "DFAT「Address to the Africa Down Under Conference 2023」（2023年9月8日）",
+            "URL": "https://ministers.dfat.gov.au/minister/tim-watts/speech/address-africa-down-under-conference-2023"
+          },
+          {
+            "名前": "IORA「Colombo Communiqué」（2023年10月11日、PDF）",
+            "URL": "https://www.iora.int/sites/default/files/2024-03/colombo-communique-final.pdf"
+          },
+          {
+            "名前": "DFAT「IORA Council of Ministers meeting – Country statement」（2023年10月11日）",
+            "URL": "https://ministers.dfat.gov.au/minister/tim-watts/speech/iora-council-ministers-meeting-country-statement"
+          },
+          {
+            "名前": "アデレード大学図書館「Sir Walter Crocker：Chronology」",
+            "URL": "https://www.adelaide.edu.au/library/special/mss/crocker/crocker_chron.html"
+          },
+          {
+            "名前": "オーストラリア総督府「Monday 30 March 2009, Nairobi」",
+            "URL": "https://www.gg.gov.au/about-governor-general/governor-generals-program/monday-30-march-2009-nairobi-republic-kenya-governor-general-ms-quentin-bryce-ac-and"
+          },
+          {
+            "名前": "DFAT「Australia's goods and services by top 25 exports 2022-23」（PDF）",
+            "URL": "https://dfat.gov.au/sites/default/files/australias-goods-services-by-top-25-exports-2022-23.pdf"
+          },
+          {
+            "名前": "（参考の数字）DFAT「Kenya – fact sheet」（PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/keny-cef.pdf"
+          },
+          {
+            "名前": "The EastAfrican「Kenya faces ban on cut flower exports to Australia」（2019年9月2日）",
+            "URL": "https://www.theeastafrican.co.ke/tea/business/kenya-faces-ban-on-cut-flower-exports-to-australia-1426226"
+          },
+          {
+            "名前": "オーストラリア上院委員会「Trade and investment with Africa」第2章（2018年）",
+            "URL": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Foreign_Affairs_Defence_and_Trade/TradeinvestmentAfrica/Report/c02"
+          },
+          {
+            "名前": "ベース・リソーシズ「2023年度の決算報告」（2023年8月28日、PDF）",
+            "URL": "https://announcements.asx.com.au/asxpdf/20230828/pdf/05t3ryqh6xfp4j.pdf"
+          },
+          {
+            "名前": "ケニア・エネルギー石油規制庁（EPRA）「Annual Report 2022-2023」（PDF）",
+            "URL": "https://epra.go.ke/sites/default/files/2026-08/EPRA%20Annual%20Report%202022-%202023.pdf"
+          },
+          {
+            "名前": "ケニア政府・EU「Green Hydrogen Strategy and Roadmap for Kenya」（2023年、PDF）",
+            "URL": "https://www.eeas.europa.eu/sites/default/files/documents/2023/Green%20Hydrogen%20Strategy%20and%20Road%20Map%20for%20Kenya%20Nov15.pdf"
+          },
+          {
+            "名前": "フォーテスキュー「FFI to join forces with the Government of Kenya」（2022年11月14日掲載）",
+            "URL": "https://fortescue.com/news-and-media/news/2022/11/14/fortescue-future-industries-to-join-forces-with-the-government-of-kenya-to-eliminate-fossil-fuels-from-kenya's-fertiliser-supply-chain"
+          },
+          {
+            "名前": "ケニア大統領府「Kenya signs deal on green energy fertiliser factory」（2023年3月15日）",
+            "URL": "https://president.go.ke/?p=6415"
+          },
+          {
+            "名前": "H2 Tech「Kenya and FFI take major step forward on green energy and ammonia projects」（2023年4月3日）",
+            "URL": "https://www.h2-tech.com/news/2023/04-2023/kenya-and-ffi-take-major-step-forward-on-green-energy-and-ammonia-projects/"
+          },
+          {
+            "名前": "Mining Weekly「Fortescue approves $750m in green projects」（2023年11月21日）",
+            "URL": "https://www.miningweekly.com/article/fortescue-approves-750m-in-green-projects-2023-11-21"
+          },
+          {
+            "名前": "Mirage News（ACIARの発表）「ACIAR invests in Kenya to turn mining site into food bowl」（2023年5月9日）",
+            "URL": "https://www.miragenews.com/aciar-invests-in-kenya-to-turn-mining-site-into-1001941/"
+          },
+          {
+            "名前": "ACIAR「AGB/2021/123」（事業の概要、PDF）",
+            "URL": "https://aciar.gov.au/sites/default/files/pdf/project/agb-2021-123.pdf"
+          },
+          {
+            "名前": "ACIAR「LS/2022/144 乾燥地の強靱性の研究」（事業の概要、PDF）",
+            "URL": "https://aciar.gov.au/sites/default/files/pdf/project/ls-2022-144.pdf"
+          },
+          {
+            "名前": "BHP「BHP Billiton and IFC collaborate on new Forests Bond」（2016年10月31日）",
+            "URL": "https://www.bhp.com/news/media-centre/releases/2016/10/bhp-billiton-and-ifc-collaborate-on-new-forests-bond"
+          },
+          {
+            "名前": "SOMO「Systemic sexual abuse at celebrated carbon offset project in Kenya」（2023年11月6日）",
+            "URL": "https://www.somo.nl/systemic-sexual-abuse-at-celebrated-carbon-offset-project-in-kenya/"
+          },
+          {
+            "名前": "Energy-Storage.news「Kenya signs MoU for potential 80MW solar-wind-storage plant」（2019年9月3日）",
+            "URL": "https://www.energy-storage.news/kenya-signs-mou-for-potential-80mw-solar-wind-storage-plant-with-japans-eurus-energy/"
+          },
+          {
+            "名前": "Austrade「East Africa seeks Australian METS know-how」（2023年10月24日）",
+            "URL": "https://austrade.gov.au/en/news-and-analysis/analysis/east-africa-seeks-australian-mets-know-how"
+          },
+          {
+            "名前": "豪外務貿易省（DFAT）「ODA Statistical Summary 2023-24」表5（2022-23年度の値を使用、PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/australias-official-development-assistance-statistical-summary-2023-24.pdf"
+          },
+          {
+            "名前": "豪統計局「2021 Census：People in Australia who were born in Kenya」",
+            "URL": "https://www.abs.gov.au/census/find-census-data/quickstats/2021/9208_AUS"
+          },
+          {
+            "名前": "豪教育省「International students studying in Australia 2005-2023」（PDF）",
+            "URL": "https://education.gov.au/download/14794/international-students-studying-australia-2005-2023/36972/international-students-studying-australia-2002-2022/pdf"
+          },
+          {
+            "名前": "ICEF Monitor「Kenya's demographic boom」（2023年6月）",
+            "URL": "https://monitor.icef.com/2023/06/kenyas-demographic-boom-will-have-profound-impacts-on-economy-and-education/"
+          },
+          {
+            "名前": "DFAT「2022-23 Africa Development Program Progress Report」",
+            "URL": "https://www.dfat.gov.au/sites/default/files/2022-23-africa-development-program-progress-report.docx"
+          },
+          {
+            "名前": "DFAT「Australia Awards Global Tracer Facility：Kenya alumni case study」（2017年5月、PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/kenya-alumni-case-study.pdf"
+          },
+          {
+            "名前": "ACIAR「Annual Operational Plan 2022-23：Eastern and Southern Africa」（PDF）",
+            "URL": "https://www.aciar.gov.au/sites/default/files/2022-11/ACIAR_AOP-2022-23_05-4-0_E%26S-Africa.pdf"
+          },
+          {
+            "名前": "ACIAR「Australia invests in insect research centre」（2022年11月2日）",
+            "URL": "https://www.aciar.gov.au/media-search/news/australia-invests-insect-research-centre"
+          },
+          {
+            "名前": "DFAT「Digital Earth Africa Independent Evaluation」（2023年、PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/digital-earth-africa-independent-evaluation.pdf"
+          },
+          {
+            "名前": "DFAT 外務副大臣ほか「Humanitarian assistance to fight global hunger」（2023年2月11日）",
+            "URL": "https://ministers.dfat.gov.au/minister/tim-watts/media-release/humanitarian-assistance-fight-global-hunger"
+          },
+          {
+            "名前": "The New Daily「Famine relief boost」（2023年5月29日）",
+            "URL": "https://thenewdaily.com.au/news/world/africa-news/2023/05/29/famine-relief-boost-australia-africa-mideast/"
+          },
+          {
+            "名前": "UNHCR「Kenya Statistics Package」（2023年11月30日、PDF）",
+            "URL": "https://www.unhcr.org/docs/ke/legacy-pdf/Kenya-Statistics-Package-_30_November_2023.pdf"
+          },
+          {
+            "名前": "UNEP「How Nairobi came to host UNEP's headquarters」",
+            "URL": "https://www.unep.org/news-and-stories/story/how-nairobi-came-host-uneps-headquarters"
+          },
+          {
+            "名前": "Earth Negotiations Bulletin「INC-3 Summary」（2023年11月）",
+            "URL": "https://enb.iisd.org/plastic-pollution-marine-environment-negotiating-committee-inc3-summary"
+          },
+          {
+            "名前": "東アフリカ共同体「気候に強い農業と再エネについての首脳の会合」（2023年11月24日）",
+            "URL": "https://eac.int/press-releases/144-environment-natural-resources/2974-climate-smart-agriculture-and-green-renewable-energy-the-way-to-go-to-mitigate-climate-change-and-boost-food-security"
+          },
+          {
+            "名前": "DFAT「Indian Ocean Rim Association」",
+            "URL": "https://www.dfat.gov.au/international-relations/regional-architecture/indian-ocean/indian-ocean-rim-association"
+          },
+          {
+            "名前": "EPRA「Energy & Petroleum Statistics Report」（2023年7〜12月分、PDF）",
+            "URL": "https://www.epra.go.ke/sites/default/files/2025-02/EPRA%20Statistics%20Report%20-%20January%20-%20December%202023.pdf"
+          },
+          {
+            "名前": "The Standard「Kenya Power system losses rise to 23pc on meter tender disputes」（2023年）",
+            "URL": "https://www.standardmedia.co.ke/business/amp/financial-standard/article/2001486223/kenya-power-system-losses-rise-to-23pc-on-meter-tender-disputes"
+          },
+          {
+            "名前": "国際協力機構（JICA）「Olkaria V and Olkaria I Additional Unit 6」（2022年7月26日）",
+            "URL": "https://www.jica.go.jp/english/overseas/kenya/information/topics/2022/220726.html"
+          },
+          {
+            "名前": "Business Daily（Business & Human Rights Centre掲載）「World Bank faults resettlement plan」（2015年11月18日）",
+            "URL": "https://www.business-humanrights.org/en/kenya-world-bank-faults-resettlement-plan-for-locals-displaced-to-pave-way-for-kengens-project"
+          },
+          {
+            "名前": "欧州投資銀行 苦情処理部門「SG/E/2014/07 Olkaria」（2021年11月25日終了）  ／ 同部門の調査報告（PDF。4つの村の記述）",
+            "URL": "https://www.eib.org/de/about/accountability/complaints/cases/sg-e-2014-07-olkaria-a?lang=en"
+          },
+          {
+            "名前": "Daily Sabah「Kenya launches biggest wind farm in Africa」（2019年7月20日）",
+            "URL": "https://www.dailysabah.com/energy/2019/07/20/kenya-launches-biggest-wind-farm-in-africa-providing-one-fifth-of-energy-demand"
+          },
+          {
+            "名前": "The EastAfrican「Lake Turkana Wind Power $52.5m fine pushed to consumers」（2018年10月27日）  ／ The Standard「Kenya pays Sh5.7 billion penalty for Turkana wind power line delay」（2017年10月22日。冒頭だけ確認）",
+            "URL": "https://www.theeastafrican.co.ke/tea/business/lake-turkana-wind-power-52-5m-fine-pushed-to-consumers--1405350"
+          },
+          {
+            "名前": "Nation「Multi-million Turkana wind power project in limbo」（2023年5月）",
+            "URL": "https://nation.africa/kenya/counties/marsabit/multi-millionturkana-wind-power-project-in-limbo-land-acquired-irregularly-4246328"
+          },
+          {
+            "名前": "ハインリッヒ・ベル財団ナイロビ事務所「Tribunal halts construction of Amu coal power plant」（2019年6月28日）",
+            "URL": "https://ke.boell.org/en/node/731"
+          },
+          {
+            "名前": "UNEP「Lamu coal plant case reveals tips for other community-led campaigns」（2019年8月22日）",
+            "URL": "https://www.unep.org/news-and-stories/story/lamu-coal-plant-case-reveals-tips-other-community-led-campaigns"
+          },
+          {
+            "名前": "Daily Nation（Business & Human Rights Centre掲載）「Tribunal cancels proposed coal power project licence」（2019年6月27日）",
+            "URL": "https://www.business-humanrights.org/en/kenya-tribunal-cancels-proposed-coal-power-project-licence-says-project-ignored-public-participation-climate-change-legislation"
+          },
+          {
+            "名前": "Enerdata「TotalEnergies and Africa Oil will exit oil project in Kenya」（2023年5月）",
+            "URL": "https://www.enerdata.net/publications/daily-energy-news/totalenergies-and-africa-oil-will-exit-150-kbd-oil-project-kenya.html"
+          },
+          {
+            "名前": "POWER「Dispute Brews About Wind Farm's Role in Kenya's Nationwide Blackout」（2023年8月31日）",
+            "URL": "https://www.powermag.com/dispute-brews-about-wind-farms-role-in-kenyas-nationwide-blackout/"
+          },
+          {
+            "名前": "The Standard（VOA配信）「Kenya suffers third nationwide power blackout in 3 months」（2023年12月11日）",
+            "URL": "https://www.standardmedia.co.ke/sports/amp/national/article/2001487074/kenya-suffers-third-nationwide-power-blackout-in-3-months"
+          },
+          {
+            "名前": "豪環境擁護者事務所（EDO）「Historic win for Tiwi Traditional Owner upheld」（2022年12月2日）",
+            "URL": "https://www.edo.org.au/2022/12/02/historic-win-for-tiwi-traditional-owner-over-santos-barossa-gas-project-upheld-in-federal-court/"
+          },
+          {
+            "名前": "クイーンズランド大学 法学部「Landmark Rocky Hill ruling」（2019年2月11日）",
+            "URL": "https://law.uq.edu.au/node/11524"
+          },
+          {
+            "名前": "Al Jazeera「Kenya's Supreme Court upholds Ruto's win」（2022年9月5日）",
+            "URL": "https://www.aljazeera.com/news/2022/9/5/kenyas-supreme-court-upholds-rutos-win-in-presidential-election"
+          },
+          {
+            "名前": "英連邦地方政府フォーラム（CLGF）「Kenya Country Profile」（PDF）",
+            "URL": "https://www.clgf.org.uk/default/assets/File/Country_profiles/Kenya.pdf"
+          },
+          {
+            "名前": "Climate Change Laws of the World「Kenya：Climate Change Act」（2016年、2023年改正）",
+            "URL": "https://climate-laws.org/document/climate-change-act_e5f8"
+          },
+          {
+            "名前": "The Star「Convene council to lead climate action」（寄稿、2023年4月4日）",
+            "URL": "https://the-star.co.ke/opinion/2023-04-04-jamah-convene-council-to-lead-climate-action"
+          },
+          {
+            "名前": "ケニア政府「Climate Change (Amendment) Act, 2023」（FAOLEX掲載、PDF）",
+            "URL": "https://faolex.fao.org/docs/pdf/ken220092.pdf"
+          },
+          {
+            "名前": "AP通信（KSAT掲載）「Kenya court strikes out key clauses of a finance law」（2023年11月28日）",
+            "URL": "https://www.ksat.com/business/2023/11/28/kenya-court-strikes-out-key-clauses-of-a-finance-law-as-economic-woes-deepen-from-rising-public-debt/"
+          },
+          {
+            "名前": "国連人権高等弁務官事務所（ReliefWeb掲載）「Comment by UN Human Rights Office spokesperson on Kenya protests」（2023年7月）  ／ The Star「UN statement on protests was misleading – CS Mutua」（2023年7月19日）",
+            "URL": "https://reliefweb.int/report/kenya/comment-un-human-rights-office-spokesperson-jeremy-laurence-kenya-protests"
+          },
+          {
+            "名前": "Al Jazeera「Kenya reinstates fuel subsidy」（2023年8月15日）",
+            "URL": "https://www.aljazeera.com/news/2023/8/15/kenya-reinstates-fuel-subsidy-after-months-of-violent-protests"
+          },
+          {
+            "名前": "Africanews「Fuel prices hit all-time high in Kenya」（2023年9月15日）",
+            "URL": "https://www.africanews.com/2023/09/15/fuel-prices-hit-all-time-high-in-kenya/"
+          },
+          {
+            "名前": "Kenyans.co.ke「National Dialogue Committee retains housing levy and 16% fuel VAT」（2023年11月）",
+            "URL": "https://www.kenyans.co.ke/news/95038-national-dialogue-committee-retains-housing-levy-and-16-fuel-vat"
+          },
+          {
+            "名前": "The Star「Ruto order lifting ban on logging unconstitutional」（2023年10月12日）",
+            "URL": "https://www.the-star.co.ke/news/2023-10-12-ruto-order-lifting-ban-on-logging-unconstitutional-court"
+          },
+          {
+            "名前": "Mongabay「Violent evictions are latest ordeal for Kenya's Ogiek」（2023年12月）",
+            "URL": "https://news.mongabay.com/2023/12/violent-evictions-are-latest-ordeal-for-kenyas-ogiek-seeking-land-rights"
+          },
+          {
+            "名前": "Kenyans.co.ke「Over 100 groups issue demands ahead of Africa Climate Summit」（2023年8月22日）",
+            "URL": "https://www.kenyans.co.ke/news/92300-over-100-groups-issue-demands-ruto-ahead-africa-climate-summit"
+          },
+          {
+            "名前": "D+C「Africa Climate Summit in Nairobi and civil society」（2023年）",
+            "URL": "https://www.dandc.eu/en/article/while-governments-agreed-important-issues-africa-climate-summit-nairobi-civil-society?page=254"
+          },
+          {
+            "名前": "KEPSA「Submissions on Climate Change Amendment Bill 2023」（2023年8月21日）",
+            "URL": "https://kepsa.or.ke/kepsanews/kepsa-presents-submissions-on-climate-change-amendment-bill-2023-to-the-national-assembly"
+          },
+          {
+            "名前": "Afrobarometer「AD696」（2023年8月31日公表、2021年11〜12月に2,400人を調査、PDF）",
+            "URL": "https://www.afrobarometer.org/wp-content/uploads/2023/09/AD696-Kenyans-want-more-government-action-to-fight-climate-change-Afrobarometer-1sept23.pdf"
+          },
+          {
+            "名前": "Citizen Digital「Govt only cleared 51 people to attend UAE climate summit」（2023年12月4日）",
+            "URL": "https://citizen.digital/article/hussein-mohamed-govt-only-cleared-51-people-to-attend-uae-climate-summit-n332508"
+          },
+          {
+            "名前": "The Standard「President Ruto told to convene climate council to unlock funds」（2022年10月2日）",
+            "URL": "https://www.standardmedia.co.ke/sports/amp/national/article/2001457217/president-ruto-told-to-convene-climate-council-to-unlock-funds"
+          },
+          {
+            "名前": "KPMG「Kenya: Direct and indirect tax measures in Finance Act 2023」（2023年8月）",
+            "URL": "https://kpmg.com/us/en/home/insights/2023/08/tnf-kenya-direct-indirect-tax-measures-in-finance-act-2023.html"
+          },
+          {
+            "名前": "オーストラリア議会「Clean Energy Legislation (Carbon Tax Repeal) Bill 2014」（2014年7月17日成立）",
+            "URL": "https://aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r5311"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      },
+      {
+        "id": "p-kenya-b",
+        "国": "kenya",
+        "短い題": "後半（項目7〜12）",
+        "タイトル": "ケニアと組むには：後半（項目7〜12）",
+        "項目": [
+          "7. 同じ海が、片方を乾かし、片方を濡らす：インド洋でつながるケニアとオーストラリアの災害",
+          "8. 承認から2年たっても届かないお金：ケニアの気候資金と借金",
+          "9. 誓約に名前を書き、お金の仕組みは自分で提案する：ケニアの外交の二本立て",
+          "10. 天井は1.5℃、足りないのは投資：論点①でのケニアとオーストラリア",
+          "11. 線の外に置かれる不安：論点②で「特に脆弱」をどう書くか",
+          "12. ケニア代表との話し方：最初の一言から休憩時間まで"
+        ],
+        "動画ファイル": "videos/p-kenya-b.mp4",
+        "サムネイル": "videos/posters/p-kenya-b.jpg",
+        "外部URL": "",
+        "長さ": "8分29秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:23 7 同じ海が、片方を乾かし、片方を濡らす",
+          "1:48 8 承認から2年たっても届かないお金",
+          "3:09 9 誓約に名を連ね、お金の仕組みを提案",
+          "4:26 10 天井は1.5℃、足りないのは投資",
+          "5:38 11 線の外に置かれる不安",
+          "6:41 12 ケニア代表との話し方",
+          "7:46 まとめ",
+          "8:06 会議での注意",
+          "8:21 出典"
+        ],
+        "出典": [
+          {
+            "名前": "OCHA（ReliefWeb）「Kenya: 2022 Drought Response in Review」（2023年）",
+            "URL": "https://reliefweb.int/report/kenya/kenya-2022-drought-response-review"
+          },
+          {
+            "名前": "The Star「2.6m livestock deaths reported due to prolonged drought - NDMA」（2023年2月22日）",
+            "URL": "https://www.the-star.co.ke/news/africa/2023-02-22-26m-livestock-deaths-reported-due-to-prolonged-drought-ndma"
+          },
+          {
+            "名前": "UNICEF「Kenya Humanitarian Situation Report No.1（El Niño Floods）」（2023年10月1日〜12月15日）",
+            "URL": "https://www.unicef.org/sites/default/files/2024-01/KenyaHumanitarianSitRepNo1%28ElNinoFloods%291Oct-15Dec2023.pdf"
+          },
+          {
+            "名前": "カリフォルニア大学デービス校「Policy Brief: Assessing the Impacts of Livestock Insurance in Kenya」（2011年の調査）",
+            "URL": "https://basis.ucdavis.edu/publication/policy-brief-assessing-impacts-livestock-insurance-kenya"
+          },
+          {
+            "名前": "Citizen Digital「El Nino: How the Met Dept became a punching bag for politicians」（2023年11月）",
+            "URL": "https://citizen.digital/article/el-nino-how-the-met-dept-became-a-punching-bag-for-politicians-despite-issuing-warnings-for-months-n331437"
+          },
+          {
+            "名前": "WWA「アフリカの角の洪水の分析」（2023年12月7日）",
+            "URL": "https://www.worldweatherattribution.org/climate-change-indian-ocean-dipole-compounding-natural-hazards-and-high-vulnerability-increased-severity-of-flooding-in-the-horn-of-africa"
+          },
+          {
+            "名前": "豪農業省「History of drought policy」",
+            "URL": "https://www.agriculture.gov.au/agriculture-land/farm-food-drought/drought/drought-policy/history"
+          },
+          {
+            "名前": "豪生産性委員会「Government Drought Support」（2009年）",
+            "URL": "https://pc.gov.au/inquiries/completed/drought/report"
+          },
+          {
+            "名前": "米海洋大気庁 Climate.gov「Meet ENSO's neighbor, the Indian Ocean Dipole」",
+            "URL": "https://www.climate.gov/news-features/blogs/enso/meet-enso%E2%80%99s-neighbor-indian-ocean-dipole"
+          },
+          {
+            "名前": "豪気象局「Annual climate statement 2019」",
+            "URL": "https://www.bom.gov.au/climate/current/annual/aus/2019/"
+          },
+          {
+            "名前": "豪気象局「Annual climate statement 2022」",
+            "URL": "https://www.bom.gov.au/climate/current/annual/aus/2022/"
+          },
+          {
+            "名前": "豪気象局「Climate Driver Update」（2023年9月19日）",
+            "URL": "https://www.bom.gov.au/climate/enso/wrap-up/archive/20230919.archive.shtml"
+          },
+          {
+            "名前": "Wainwrightほか「2019年の東アフリカの短い雨季」（Weather誌）",
+            "URL": "https://eprints.whiterose.ac.uk/203304/1/Weather%20-%202020%20-%20Wainwright.pdf"
+          },
+          {
+            "名前": "ケニア財務省ほか「The Landscape of Climate Finance in Kenya」（2021年）",
+            "URL": "https://www.sbfnetwork.org/wp-content/assets/policy-library/1058_Kenya_The-Landscape-of-Climate-Finance-in-Kenya_2021_National_Treasury.pdf"
+          },
+          {
+            "名前": "GCF独立評価部門「Second Performance Review: Kenya Country Case Study Report」（2023年5月）",
+            "URL": "https://ieu.greenclimate.fund/sites/default/files/evaluation/10-kenya-country-case-study-report-top.pdf"
+          },
+          {
+            "名前": "GCF「FP175 Enhancing community resilience and water security in the Upper Athi River Catchment Area」",
+            "URL": "https://www.greenclimate.fund/project/fp175"
+          },
+          {
+            "名前": "世界銀行「New US$150 Million Program to Strengthen Kenya's Resilience to Climate Change」（2021年10月26日）",
+            "URL": "https://www.worldbank.org/en/news/press-release/2021/10/26/new-us-150-million-program-to-strengthen-kenya-s-resilience-to-climate-change"
+          },
+          {
+            "名前": "Nation「Nairobi among three counties flagged for inaction on climate change」（2023年、ページに日付なし）",
+            "URL": "https://nation.africa/kenya/news/nairobi-among-three-counties-flagged-for-inaction-on-climate-change-4343710"
+          },
+          {
+            "名前": "IMF「Press Release No. 23/265」（2023年7月17日）",
+            "URL": "https://www.imf.org/en/News/Articles/2023/07/17/pr23265-kenya-imf-executive-board-completed-fifth-reviews-eff-ecf-approves-rsf"
+          },
+          {
+            "名前": "BNPパリバ「Kenya: Walking a tightrope」（2023年7月11日）",
+            "URL": "https://economic-research.bnpparibas.com/pdf/en-US/Kenya-Walking-tightrope-7/11/2023,48767"
+          },
+          {
+            "名前": "IMF「Press Release No. 23/395」（2023年11月15日）",
+            "URL": "https://www.imf.org/en/news/articles/2023/11/15/pr23395-kenya-imf-reaches-sla-sixth-rev-eff-ecf-first-rev-rsf-concludes-2023-aiv-consultation"
+          },
+          {
+            "名前": "Africanews「Kenya is \"not asking for help\" but to be part of the solution, says William Ruto」（2023年6月23日）",
+            "URL": "https://www.africanews.com/2023/06/23/kenya-is-not-asking-for-help-but-to-be-part-of-the-solution-says-william-ruto//"
+          },
+          {
+            "名前": "UNFCCC「ケニア大統領の演説 COP27」（2022年11月7日）",
+            "URL": "https://unfccc.int/sites/default/files/resource/KENYA_cop27cmp17cma4_HLS_ENG.pdf"
+          },
+          {
+            "名前": "アフリカ連合「ナイロビ宣言」（2023年9月6日）",
+            "URL": "https://au.int/sites/default/files/decisions/43124-Nairobi_Declaration_06092023.pdf"
+          },
+          {
+            "名前": "High Ambition Coalition「2023 Leaders' Statement」（2023年9月19日、12月1日更新）",
+            "URL": "https://highambitioncoalition.org/statements/hac2023-leaders-meeting"
+          },
+          {
+            "名前": "ケニア大統領府「Remarks at the Opening Plenary of COP28」（2023年12月1日）",
+            "URL": "https://kntsite.president.go.ke/wp-content/uploads/REMARKS-BY-HIS-EXCELLENCY-DR.-WILLIAM-SAMOEI-RUTO-PH.D.-C.G.H.-PRESIDENT-OF-THE-REPUBLIC-OF-KENYA-AND-COMMANDER-IN-CHIEF-OF-THE-DEFENCE-FORCES-AT-THE-OPENING-PLENARY-OF-COP28-1.pdf"
+          },
+          {
+            "名前": "Zawya「At COP28, Kenya's President Ruto convenes African leaders to launch green industrialization initiative」（2023年12月2日）",
+            "URL": "https://www.zawya.com/press-release/events-and-conferences/at-cop28-kenyas-president-ruto-convenes-african-leaders-to-launch-green-industrialization-initiative-l2t6sh5p"
+          },
+          {
+            "名前": "IRENA「Heads of State Accelerate the Partnership for Renewables in Africa at COP28」（2023年12月）",
+            "URL": "https://www.irena.org/News/pressreleases/2023/Dec/Heads-of-State-Accelerate-the-Partnership-for-Renewables-in-Africa-at-COP28"
+          },
+          {
+            "名前": "フランス大統領府「国際課税タスクフォースの発足」（2023年12月2日・フランス語）",
+            "URL": "https://www.elysee.fr/emmanuel-macron/2023/12/02/lancement-de-la-taskforce-sur-la-fiscalite-internationale-pour-renforcer-laction-en-faveur-du-developpement-du-climat-et-de-la-nature"
+          },
+          {
+            "名前": "Down To Earth「New Initiative to tackle debt & climate change launched by Kenya, Colombia, France」（2023年12月）",
+            "URL": "https://www.downtoearth.org.in/news/world/cop28-new-initiative-to-tackle-debt-climate-change-launched-by-kenya-colombia-france-93347"
+          },
+          {
+            "名前": "COP28「再エネ・省エネの誓約」参加国の名簿",
+            "URL": "https://www.cop28.com/en/global-renewables-and-energy-efficiency-pledge"
+          },
+          {
+            "名前": "Global Methane Pledge 参加国の名簿（現在）",
+            "URL": "https://www.globalmethanepledge.org/"
+          },
+          {
+            "名前": "ドイツ連邦政府「COP28のまとめ（気候クラブの参加国）」（2023年12月13日・ドイツ語）",
+            "URL": "https://www.bundesregierung.de/breg-de/service/archiv-bundesregierung/cop-28-2247402"
+          },
+          {
+            "名前": "COP28「農業・食料の宣言」参加国の名簿",
+            "URL": "https://www.cop28.com/en/food-and-agriculture"
+          },
+          {
+            "名前": "COP28「気候と健康の宣言」附属書",
+            "URL": "https://climahealth.info/wp-content/uploads/2023/12/COP28-Declaration-on-Climate-and-Health-Annex.pdf"
+          },
+          {
+            "名前": "CHAMP 参加国の名簿",
+            "URL": "https://cities-and-regions.org/wp-content/uploads/champ-info-pack-endorsers.pdf"
+          },
+          {
+            "名前": "COP28「冷房の誓約」参加国の名簿",
+            "URL": "https://www.cop28.com/en/global-cooling-pledge-for-cop28"
+          },
+          {
+            "名前": "COP28「救援・復興・平和の宣言」参加国の名簿",
+            "URL": "https://www.cop28.com/en/cop28-declaration-on-climate-relief-recovery-and-peace"
+          },
+          {
+            "名前": "Argus「Cop: Australia to stop financing overseas fossil fuels」（2023年12月5日）",
+            "URL": "https://argusmedia.com/en/news/2515962-cop-australia-to-stop-financing-overseas-fossil-fuels"
+          },
+          {
+            "名前": "ケニア政府「COP26閉会声明」（2021年11月13日）",
+            "URL": "https://www.nema.go.ke/images/featured/REVISED_-_REPUBLIC_OF_KENYA_CLOSING_STATEMENT__COP_26CMP16CMA1_1.pdf"
+          },
+          {
+            "名前": "Climate Home News「African leaders skirt over fossil fuels in climate summit declaration」（2023年9月6日）",
+            "URL": "https://climatechangenews.com/2023/09/06/african-leaders-skirt-over-fossil-fuels-in-climate-summit-declaration/"
+          },
+          {
+            "名前": "ケニア「COP28 首脳級会合での演説」（2023年12月1日）",
+            "URL": "https://www.unfccc.int/sites/default/files/resource/KENYA_cop28cmp18cma5_HLS_ENG.pdf"
+          },
+          {
+            "名前": "太平洋諸島フォーラム「第52回首脳会議コミュニケ」（2023年11月9日）",
+            "URL": "https://pacificsecurity.net/wp-content/uploads/2023/11/52nd-PIF-Communique-9-November-2023-1.pdf"
+          },
+          {
+            "名前": "アイリッシュ・タイムズ「Cop28: Australia, US and UK say they won't sign draft agreement」（2023年12月12日）",
+            "URL": "https://www.irishtimes.com/environment/climate-crisis/2023/12/12/cop28-australia-us-and-uk-say-they-wont-sign-draft-agreement-as-opposition-to-uae-proposal-hardens/"
+          },
+          {
+            "名前": "Citizen Digital「COP28: Kenya's unhinged luck in the rush for loss & damage fund billions」（2023年12月1日）",
+            "URL": "https://citizen.digital/article/cop28-kenyas-unhinged-luck-in-the-rush-for-loss-damage-fund-billions-n332384"
+          },
+          {
+            "名前": "PINA「Vulnerable Pacific countries must get maximum benefit from Loss and Damage Fund」（2023年11月22日）",
+            "URL": "https://pina.com.fj/2023/11/22/vulnerable-pacific-countries-must-get-maximum-benefit-from-loss-and-damage-fund-australian-climate-minister-says/"
+          },
+          {
+            "名前": "ボーエン気候変動・エネルギー相「Press conference at COP28, Dubai」（2023年12月、ページに日付なし）",
+            "URL": "https://minister.dcceew.gov.au/bowen/transcripts/press-conference-cop28-dubai"
+          },
+          {
+            "名前": "Citizen Digital「Climate change: Why Kenya might not benefit from Loss and Damage Fund」（2023年11月1日）",
+            "URL": "https://citizen.digital/article/climate-change-why-kenya-might-not-benefit-from-loss-and-damage-fund-n330416"
+          },
+          {
+            "名前": "移行委員会「ロス＆ダメージ基金に関する報告」附属書II（2023年11月）",
+            "URL": "https://unfccc.int/sites/default/files/resource/cp2023_09_cma2023_09.pdf"
+          },
+          {
+            "名前": "The Star「Hardline positions take centre stage as climate talks enter homestretch」（2023年12月11日）",
+            "URL": "https://www.the-star.co.ke/news/2023-12-11-hardline-positions-take-centre-stage-as-climate-talks-enter-homestretch"
+          },
+          {
+            "名前": "Down To Earth「Without adoption of a robust GGA, COP28 would fail: African negotiators」（2023年12月9日）",
+            "URL": "https://www.downtoearth.org.in/news/africa/without-adoption-of-a-robust-gga-cop28-would-fail-african-negotiators-93287"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      }
     ]
   }
 };
