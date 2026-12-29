@@ -8166,6 +8166,1286 @@
         ],
         "音声": "字幕のみ（音楽あり）"
       }
+    ],
+    "india": [
+      {
+        "id": "p-india-a",
+        "国": "india",
+        "短い題": "前半（項目1〜6）",
+        "タイトル": "インドと組むには：前半（項目1〜6）",
+        "項目": [
+          "1. 石炭の作業部会から、石炭と書かない共同声明へ：豪印の歩み",
+          "2. インドの高炉を動かすオーストラリアの石炭と、下がり始めた「頼られ方」",
+          "3. 作業部会は5つ、動いた事業はいくつ：豪印の気候協力を点検する",
+          "4. わら焼きを減らす小さな機械と、97万人の家族：政府の外にある豪印の結びつき",
+          "5. 砂漠の太陽光、燃え続ける炭田、無料の電気でくみ上げる井戸：インドの5つの現場",
+          "6. 石炭のお金は州へ、選挙は春に：インドの交渉団が国内に抱えるもの"
+        ],
+        "動画ファイル": "videos/p-india-a.mp4",
+        "サムネイル": "videos/posters/p-india-a.jpg",
+        "外部URL": "",
+        "長さ": "8分24秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:23 1 石炭の作業部会から、石炭と書かない声明へ",
+          "1:37 2 高炉を動かす豪州の石炭と「頼られ方」",
+          "2:49 3 作業部会は5つ、動いた事業はいくつ",
+          "4:01 4 わら焼きを減らす小さな機械と、97万人の家族",
+          "5:17 5 砂漠の太陽光、燃える炭田、井戸",
+          "6:27 6 石炭のお金は州へ、選挙は春に",
+          "7:40 まとめ",
+          "8:02 会議での注意",
+          "8:16 出典"
+        ],
+        "出典": [
+          {
+            "名前": "オーストラリア議会 外交防衛貿易合同委員会「インド調査報告 第2章」",
+            "URL": "https://aph.gov.au/Parliamentary_Business/Committees/Joint/Completed_Inquiries/jfadt/india/Indch2"
+          },
+          {
+            "名前": "オーストラリア上院 外交防衛貿易委員会「南アジアの核実験への対応 第6章」（1999年）",
+            "URL": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Foreign_Affairs_Defence_and_Trade/Completed_inquiries/1999-02/nuclear/report/c06"
+          },
+          {
+            "名前": "オーストラリア外相「Tabling and Statement in Parliament - Australia-India Civil Nuclear Cooperation Agreement」（2014年10月28日）",
+            "URL": "https://www.foreignminister.gov.au/minister/julie-bishop/speech/tabling-and-statement-parliament-australia-india-civil-nuclear-cooperation-agreement"
+          },
+          {
+            "名前": "Arms Control Association「Australia Ships Uranium to India」（2017年9月）",
+            "URL": "https://www.armscontrol.org/act/2017-09/news/australia-ships-uranium-india"
+          },
+          {
+            "名前": "オーストラリア外務貿易省「Joint Statement on a Comprehensive Strategic Partnership」（2020年6月4日）",
+            "URL": "https://www.dfat.gov.au/geo/india/joint-statement-comprehensive-strategic-partnership-between-republic-india-and-australia"
+          },
+          {
+            "名前": "オーストラリア首相府「Joint Statement - 1st Australia-India Annual Summit」（2023年3月11日）",
+            "URL": "https://www.pm.gov.au/media/joint-statement-1st-australia-india-annual-summit"
+          },
+          {
+            "名前": "オーストラリア首相府「Press statements - Sydney」（2023年5月24日）",
+            "URL": "https://www.pm.gov.au/media/press-statements-sydney"
+          },
+          {
+            "名前": "オーストラリア国防省「Joint Statement: Second India-Australia 2+2 Ministerial Dialogue」（2023年11月20日）",
+            "URL": "https://www.minister.defence.gov.au/statements/2023-11-20/joint-statement-second-india-australia-22-ministerial-dialogue-new-delhi"
+          },
+          {
+            "名前": "DFAT「Australia's goods and services by top 15 partners 2023」（PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/australias-goods-and-services-by-top-15-partners-2023.pdf"
+          },
+          {
+            "名前": "インド商工省「豪印ECTAの説明」（2023年1月8日）",
+            "URL": "https://pib.gov.in/PressReleasePage.aspx?PRID=1889525"
+          },
+          {
+            "名前": "在インド・オーストラリア高等弁務官事務所「Australia-India Relations」",
+            "URL": "https://india.embassy.gov.au/ndli/Australia-India_Relations.html"
+          },
+          {
+            "名前": "インド鉄鋼省「Lok Sabha Unstarred Question No. 2846」（2023年12月20日、PDF。単位は一部の表に「百万トン」とあり、ほかは記載がない。値の大きさから千トンと読んだ）",
+            "URL": "https://steel.gov.in/sites/default/files/lu%202846.pdf"
+          },
+          {
+            "名前": "SteelOrbis「Indian steel mills succeed in reducing coking coal import dependency on Australia」（2023年9月25日）",
+            "URL": "https://www.steelorbis.com/steel-news/latest-news/indian-steel-mills-succeed-in-reducing-coking-coal-import-dependency-on-australia-1307715.htm"
+          },
+          {
+            "名前": "S&P Global「India power regulator proposes to cut Australian impact on imported coal price index」（2023年6月15日）",
+            "URL": "https://www.spglobal.com/energy/en/news-research/latest-news/coal/061523-india-power-regulator-proposes-to-cut-australian-impact-on-imported-coal-price-index"
+          },
+          {
+            "名前": "インド石炭省の議会答弁（2023年12月6日、PDF）",
+            "URL": "https://www.coal.nic.in/sites/default/files/2023-12/PIB1983065.pdf"
+          },
+          {
+            "名前": "Deccan Herald（Bloomberg配信）「Billionaire Gautam Adani's disputed mine shows ditching coal isn't easy」（2021年12月3日）",
+            "URL": "https://www.deccanherald.com/business/billionaire-gautam-adani-s-disputed-mine-shows-ditching-coal-isn-t-easy-1057093.html"
+          },
+          {
+            "名前": "InDaily Queensland「Bravus talks up Carmichael's coal targets but bottom line sees red」（2023年7月31日）",
+            "URL": "https://www.indailyqld.com.au/news/archive/2023/07/31/bravus-talks-up-carmichaels-coal-targets-but-its-bottom-line-sees-red"
+          },
+          {
+            "名前": "DFAT「AI-ECTA: Benefits for Australia overview」（PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/aiecta-benefits-for-australia-overview.pdf"
+          },
+          {
+            "名前": "DFAT「An India Economic Strategy to 2035 第5章」",
+            "URL": "https://www.dfat.gov.au/publications/trade-and-investment/india-economic-strategy/ies/chapter-5.html"
+          },
+          {
+            "名前": "オーストラリア産業科学資源省「Resources and Energy Quarterly December 2023」（PDF）",
+            "URL": "https://www.industry.gov.au/sites/default/files/2023-12/resources-and-energy-quarterly-december-2023.pdf"
+          },
+          {
+            "名前": "Hellenic Shipping News（IEEFAの分析）「Steel decarbonisation in India」（2023年9月18日）",
+            "URL": "https://www.hellenicshippingnews.com/?p=1003584"
+          },
+          {
+            "名前": "オーストラリア産業相「Australia enters into sixth bilateral low emissions technology partnership」（2022年2月）",
+            "URL": "https://www.minister.industry.gov.au/ministers/taylor/media-releases/australia-enters-sixth-bilateral-low-emissions-technology-partnership"
+          },
+          {
+            "名前": "RenewEconomy「Albanese talks up solar module making as PV pioneer heads to Australia-India taskforce」（2023年3月13日）",
+            "URL": "https://reneweconomy.com.au/albanese-talks-up-solar-module-making-as-pv-pioneer-heads-toausralia-india-taskforce/?nb=1"
+          },
+          {
+            "名前": "IEEFA「How India and Australia can help each other on the renewable energy journey」（2023年5月22日）",
+            "URL": "https://ieefa.org/resources/how-india-and-australia-can-help-each-other-renewable-energy-journey"
+          },
+          {
+            "名前": "インド電力省「第4回インド・オーストラリア エネルギー対話」（2022年2月15日）",
+            "URL": "https://pib.gov.in/PressReleasePage.aspx?PRID=1798522"
+          },
+          {
+            "名前": "CSIRO「India-Australia Green Hydrogen Taskforce」（2023年10月2日更新）",
+            "URL": "https://www.csiro.au/en/about/challenges-missions/hydrogen/india-australia-green-hydrogen-taskforce"
+          },
+          {
+            "名前": "インド外務省「India-Australia Relations」（2023年、PDF）",
+            "URL": "https://meacms.mea.gov.in/Portal/ForeignRelation/Aus-brief-2023.pdf"
+          },
+          {
+            "名前": "インド首相府「Cabinet approves National Green Hydrogen Mission」（2023年1月4日）",
+            "URL": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-national-green-hydrogen-mission/"
+          },
+          {
+            "名前": "インド鉱山省「KABILとオーストラリアの覚書」（2022年3月29日）",
+            "URL": "https://pib.gov.in/PressReleasePage.aspx?PRID=1810948"
+          },
+          {
+            "名前": "オーストラリア資源相「Milestone in India and Australia critical minerals investment partnership」（2023年3月）",
+            "URL": "https://www.minister.industry.gov.au/ministers/king/media-releases/milestone-india-and-australia-critical-minerals-investment-partnership"
+          },
+          {
+            "名前": "East Asia Forum「No market for Australian uranium in India」（2020年6月23日）",
+            "URL": "https://eastasiaforum.org/2020/06/23/no-market-for-australian-uranium-in-india/"
+          },
+          {
+            "名前": "インド新・再生可能エネルギー省「国際太陽光同盟 第6回総会」（2023年10月18日）",
+            "URL": "https://pib.gov.in/PressReleasePage.aspx?PRID=1968881"
+          },
+          {
+            "名前": "在インド・オーストラリア高等弁務官事務所「ISA総会での声明」（2020年10月14日）",
+            "URL": "https://india.highcommission.gov.au/ndli/16102020HOMStatementatISO.html"
+          },
+          {
+            "名前": "DFAT「Building climate resilient infrastructure」",
+            "URL": "https://www.dfat.gov.au/international-relations/themes/climate-change/supporting-indo-pacific-tackle-climate-change/building-climate-resilient-infrastructure"
+          },
+          {
+            "名前": "国連「Infrastructure for Resilient Island States (IRIS)」",
+            "URL": "https://sdgs.un.org/partnerships/infrastructure-resilient-island-states-iris"
+          },
+          {
+            "名前": "在インド・オーストラリア高等弁務官事務所「Development Cooperation」",
+            "URL": "https://india.embassy.gov.au/ndli/Dc.html"
+          },
+          {
+            "名前": "SBS News「Australian universities ban students from parts of India」（2023年4月22日）",
+            "URL": "https://www.sbs.com.au/news/article/australian-universities-ban-students-from-parts-of-india/gx0gv6vb3"
+          },
+          {
+            "名前": "ACIAR「Annual Operational Plan 2022-23: India」（PDF）",
+            "URL": "https://www.aciar.gov.au/sites/default/files/2022-11/ACIAR_AOP-2022-23_05-3-2_India.pdf"
+          },
+          {
+            "名前": "ACIAR「The next step in the Happy revolution」（2017年12月4日）",
+            "URL": "https://www.aciar.gov.au/media-search/blogs/next-step-happy-revolution"
+          },
+          {
+            "名前": "オーストラリア産業相「Australia-India strategic research grants now open」（2023年1月。15回目の募集の発表）",
+            "URL": "https://www.minister.industry.gov.au/ministers/husic/media-releases/australia-india-strategic-research-grants-now-open"
+          },
+          {
+            "名前": "オーストラリア産業省「AISRF Evaluation 2018 Executive Summary」（PDF）",
+            "URL": "https://www.industry.gov.au/sites/default/files/2019-06/aisrf-evaluation-2018-executive-summary.pdf"
+          },
+          {
+            "名前": "オーストラリア首相内閣省「Quad Leaders' Summit 2023: Climate」",
+            "URL": "https://www.pmc.gov.au/resources/quad-leaders-summit-2023/climate"
+          },
+          {
+            "名前": "オーストラリア気候変動・エネルギー相「$50 million to boost clean energy supply chains in the Indo-Pacific」（2023年7月）",
+            "URL": "https://minister.dcceew.gov.au/bowen/media-releases/50-million-boost-clean-energy-supply-chains-indo-pacific"
+          },
+          {
+            "名前": "インド首相府「FIPIC III 開会の発言」（2023年5月22日）",
+            "URL": "https://pib.gov.in/PressReleasePage.aspx?PRID=1926239"
+          },
+          {
+            "名前": "インド首相府「FIPIC III 閉会の発言」（2023年5月22日）",
+            "URL": "https://pib.gov.in/PressReleasePage.aspx?PRID=1926273"
+          },
+          {
+            "名前": "インド環境・森林・気候変動省「わら焼きの件数」（2023年11月30日）",
+            "URL": "https://pib.gov.in/PressReleasePage.aspx?PRID=1981276"
+          },
+          {
+            "名前": "CGIAR「Alternatives to burning can increase Indian farmers' profits and cut pollution」（2019年8月9日）",
+            "URL": "https://cgiar.org/news-events/news/alternatives-to-burning-can-increase-indian-farmers-profits-and-cut-pollution-new-study-shows"
+          },
+          {
+            "名前": "IEEFA・JMK Research「POWERup 3Q 2023」（2023年10月、PDF。石炭は褐炭を含む）",
+            "URL": "https://ieefa.org/sites/default/files/2023-10/powerup-3Q-2023.pdf"
+          },
+          {
+            "名前": "国際金融公社（IFC）の事業資料「Bhadla Solar Power Park」（PDF）",
+            "URL": "https://ewsdata.rightsindevelopment.org/files/documents/94/IFC-42694.pdf"
+          },
+          {
+            "名前": "PV Tech「Yet another India solar tariff record of 2.44 rupees in Rajasthan」（2017年5月12日）",
+            "URL": "https://www.pv-tech.org/yet-another-india-solar-tariff-record-of-2.44-rupees-in-rajasthan"
+          },
+          {
+            "名前": "Context（トムソン・ロイター財団）「India's solar energy boom fuels local struggle for green justice」（2022年2月）",
+            "URL": "https://www.context.news/climate-justice/long-read/indias-solar-energy-boom-fuels-local-struggle-for-green-justice"
+          },
+          {
+            "名前": "AP通信（Arab News掲載）「In the salt deserts bordering Pakistan, India builds its largest renewable energy project」（2023年12月5日）",
+            "URL": "https://www.arabnews.pk/pakistan/in-the-salt-deserts-bordering-pakistan-india-builds-its-largest-renewable-energy-project-2420431"
+          },
+          {
+            "名前": "インド電力省「2030年に向けた送電計画」（2022年12月7日）",
+            "URL": "https://pib.gov.in/PressReleasePage.aspx?PRID=1881484"
+          },
+          {
+            "名前": "ADB Law and Policy Reform Program「M.K. Ranjitsinh v. Union of India」",
+            "URL": "https://lpr.adb.org/resource/mk-ranjitsinh-v-union-india-writ-petition-civil-no-838-2019"
+          },
+          {
+            "名前": "インド石炭省「2023年のまとめ」（2023年12月29日。2022年度の生産は暫定値）",
+            "URL": "https://pib.gov.in/PressReleasePage.aspx?PRID=1991598"
+          },
+          {
+            "名前": "インド石炭省「年次報告2022-23 第8章」（PDF）",
+            "URL": "https://coal.nic.in/sites/default/files/2023-03/chap8AnnualReport2023en.pdf"
+          },
+          {
+            "名前": "インド石炭省「ジャリアの基本計画」（2023年9月25日）",
+            "URL": "https://pib.gov.in/PressReleasePage.aspx?PRID=1960543"
+          },
+          {
+            "名前": "インド新・再生可能エネルギー省「PM-KUSUMの進み具合」（2023年12月12日）",
+            "URL": "https://pib.gov.in/PressReleasePage.aspx?PRID=1985576"
+          },
+          {
+            "名前": "アルジャジーラ「India's BJP leads in 3 of 4 states in key regional elections」（2023年12月3日）",
+            "URL": "https://www.aljazeera.com/news/2023/12/3/indias-bjp-leads-in-3-of-4-states-in-key-regional-elections"
+          },
+          {
+            "名前": "インド電力省「電気に関する憲法の規定」",
+            "URL": "https://powermin.gov.in/en/content/constitution-provision-relating-%E2%80%9Celectricity%E2%80%9D"
+          },
+          {
+            "名前": "インド石炭省の議会答弁（石炭のロイヤリティの率、2022年3月30日、PDF）",
+            "URL": "https://coal.gov.in/sites/default/files/2022-09/1648619833_4460_English.pdf"
+          },
+          {
+            "名前": "インド石炭省「州ごとの炭鉱と、ロイヤリティなどの額」（2023年12月、PDF）",
+            "URL": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/dec/doc2023126280301.pdf"
+          },
+          {
+            "名前": "ブルッキングス研究所「Indian Railways and coal」（2018年7月17日）",
+            "URL": "https://www.brookings.edu/articles/indian-railways-and-coal"
+          },
+          {
+            "名前": "Renewable Watch「NTPC会長グルディープ・シン氏へのインタビュー」（2023年12月2日）",
+            "URL": "https://renewablewatch.in/2023/12/02/interview-with-gurdeep-singh-our-goal-for-this-fiscal-year-is-the-addition-of-3-5-gw-of-capacity/"
+          },
+          {
+            "名前": "インド電力省「火力発電の追加についての会合」（2023年11月22日）",
+            "URL": "https://pib.gov.in/PressReleasePage.aspx?PRID=1978680"
+          },
+          {
+            "名前": "PRS Legislative Research「The Energy Conservation (Amendment) Bill, 2022」",
+            "URL": "https://prsindia.org/billtrack/the-energy-conservation-amendment-bill-2022"
+          },
+          {
+            "名前": "国際エネルギー機関（IEA）「Carbon Credit Trading Scheme, 2023」",
+            "URL": "https://www.iea.org/policies/25639-carbon-credit-trading-scheme-2023"
+          },
+          {
+            "名前": "Down To Earth「Samyukt Kisan Morcha 'suspends' farm protests after letter from Centre」（2021年12月）",
+            "URL": "https://www.downtoearth.org.in/agriculture/samyukt-kisan-morcha-suspends-farm-protests-after-letter-from-centre-80625"
+          },
+          {
+            "名前": "The Tribune「Electricity Amendment Bill tabled in LS amid Opposition」（2022年8月8日）",
+            "URL": "https://www.tribuneindia.com/news/nation/electricity-amendment-bill-tabled-in-ls-amid-opposition-420143/amp"
+          },
+          {
+            "名前": "LiveLaw「Delhi Air Pollution: Stop Stubble Burning Forthwith」（2023年11月7日）",
+            "URL": "https://www.livelaw.in/amp/top-stories/delhi-air-pollution-stubble-burning-must-be-stopped-forthwith-supreme-court-directs-punjab-haryana-rajasthan-241790"
+          },
+          {
+            "名前": "Supreme Court Observer「Ridhima Pandey v Union of India」",
+            "URL": "https://www.scobserver.in/cases/climate-change-obligations-of-the-state-ridhima-pandey-v-union-of-india/"
+          },
+          {
+            "名前": "イェール大学気候変動コミュニケーション・プログラム「Climate Change in the Indian Mind, 2022」",
+            "URL": "https://climatecommunication.yale.edu/publications/climate-change-in-the-indian-mind-2022/toc/2"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      },
+      {
+        "id": "p-india-b",
+        "国": "india",
+        "短い題": "後半（項目7〜12）",
+        "タイトル": "インドと組むには：後半（項目7〜12）",
+        "項目": [
+          "7. 嵐の死者は減らせた、熱と氷河湖はまだこれから：インドの被害と備え",
+          "8. 8割以上を自分で払う国：インドの気候のお金と、「定義」へのこだわり",
+          "9. 名簿にいない議長国：インドが入った約束、入らなかった約束",
+          "10. 「石炭だけ」をやめれば、いちばん広く組める相手：論点①",
+          "11. 基金に出さず、受け取る側に立つ国と、出し手を広げたい国：論点②",
+          "12. 「石炭の話から始めない」：インドの席での話し方と想定問答"
+        ],
+        "動画ファイル": "videos/p-india-b.mp4",
+        "サムネイル": "videos/posters/p-india-b.jpg",
+        "外部URL": "",
+        "長さ": "8分34秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:22 7 嵐の死者は減らせた、熱と氷河湖はこれから",
+          "1:44 8 8割以上を自分で払う国",
+          "2:57 9 名簿にいない議長国",
+          "4:10 10 「石炭だけ」をやめれば広く組める",
+          "5:24 11 受け取る側の国と、出し手を広げたい国",
+          "6:38 12 「石炭の話から始めない」",
+          "7:50 まとめ",
+          "8:12 会議での注意",
+          "8:26 出典"
+        ],
+        "出典": [
+          {
+            "名前": "The News Minute「Chennai December deluge: More rainfall in 2023 compared to 2015」（2023年12月）",
+            "URL": "https://www.thenewsminute.com/tamil-nadu/chennai-received-more-rainfall-in-2023-compared-to-2015-a-look-at-rainfall-statistics"
+          },
+          {
+            "名前": "CBS News「Cyclone Michaung」（2023年12月）",
+            "URL": "https://www.cbsnews.com/news/cyclone-michaung-chennai-india-landfall-andhra-pradesh-deaths-evacuations-today"
+          },
+          {
+            "名前": "ThePrint（Reuters）「Early warnings and timely evacuation help India avert casualties from cyclone」（2023年6月16日）",
+            "URL": "https://theprint.in/environment/early-warnings-and-timely-evacuation-help-india-avert-casualties-from-cyclone/1629258"
+          },
+          {
+            "名前": "Business Standard「Study warned about threat of South Lhonak lake bursting」（2023年10月5日）",
+            "URL": "https://www.business-standard.com/india-news/sikkim-flash-flood-study-warned-about-threat-of-south-lhonak-lake-bursting-123100500481_1.html"
+          },
+          {
+            "名前": "The Tribune「Received 6.40 per cent from Centre for total calamity loss of Rs 9,905 crore: Himachal CM」（2023年12月20日）",
+            "URL": "https://www.tribuneindia.com/news/himachal/received-6-40-per-cent-from-centre-for-total-calamity-loss-of-rs-9-905-crore-himachal-cm-sukhu-573811"
+          },
+          {
+            "名前": "Nature India「ジョシマートの地盤沈下」（2023年1月）",
+            "URL": "https://www.nature.com/articles/d44151-023-00002-6"
+          },
+          {
+            "名前": "World Weather Attribution「Climate change made devastating early heat in India and Pakistan 30 times more likely」（2022年5月23日）",
+            "URL": "https://www.worldweatherattribution.org/climate-change-made-devastating-early-heat-in-india-and-pakistan-30-times-more-likely/"
+          },
+          {
+            "名前": "S&P Global「India bans wheat exports, adding to global supply crunch」（2022年5月14日）",
+            "URL": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/051422-india-bans-wheat-exports-adding-to-global-supply-crunch"
+          },
+          {
+            "名前": "Hessほか「Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality」（2018年）",
+            "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/"
+          },
+          {
+            "名前": "Down To Earth「Most heat action plans in India are not suited to local contexts」（2023年3月29日）",
+            "URL": "https://www.downtoearth.org.in/amp/story/climate-change/most-heat-action-plans-in-india-are-not-suited-to-local-contexts-study-88515"
+          },
+          {
+            "名前": "ビクトリア州会計検査院「Heatwave Management: Reducing the Risk to Public Health」（2014年）",
+            "URL": "https://www.audit.vic.gov.au//node/32502"
+          },
+          {
+            "名前": "PINA「Pacific states to benefit from new IRIS initiative」（2021年11月3日）",
+            "URL": "https://pina.com.fj/2021/11/03/pacific-states-to-benefit-from-new-iris-initiative/"
+          },
+          {
+            "名前": "豪外務貿易省「Building climate-resilient infrastructure」",
+            "URL": "https://www.dfat.gov.au/international-relations/themes/climate-change/supporting-indo-pacific-tackle-climate-change/building-climate-resilient-infrastructure"
+          },
+          {
+            "名前": "ThePrint（ANI配信の発表文）「CDRI Awards 11 Projects in 13 SIDS」（2023年11月2日）",
+            "URL": "https://theprint.in/ani-press-releases/cdri-awards-11-projects-in-13-sids-across-the-caribbean-pacific-and-indian-ocean-regions/1829207"
+          },
+          {
+            "名前": "Climate Policy Initiative「Landscape of Green Finance in India 2022」（2022年8月）",
+            "URL": "https://www.climatepolicyinitiative.org/publication/landscape-of-green-finance-in-india-2022/"
+          },
+          {
+            "名前": "Down To Earth「COP28: India spent about Rs 13.35 lakh crore in 2021-22 on climate adaptation」（2023年12月12日）",
+            "URL": "https://www.downtoearth.org.in/amp/story/climate-change/cop28-india-spent-about-rs-13-35-lakh-crore-in-2021-22-on-climate-adaptation-93339"
+          },
+          {
+            "名前": "インド政府報道局（PIB）「気候資金についての環境相の発言」（2023年12月8日）",
+            "URL": "https://pib.gov.in/PressReleasePage.aspx?PRID=1984158"
+          },
+          {
+            "名前": "Reed Smith「India raises $2bn in first sovereign green bond issuances」（2023年）  ／PIB「緑の国債の発行」",
+            "URL": "https://www.reedsmith.com/our-insights/blogs/structured-finance-in-brief/102k6lz/india-raises-2bn-in-first-sovereign-green-bond-issuances/"
+          },
+          {
+            "名前": "India Briefing「India Finalizes INR 160 Billion Sovereign Green Bonds Framework」（2022年11月）",
+            "URL": "https://www.india-briefing.com/news/india-finalizes-inr-160-billion-sovereign-green-bonds-framework-to-fund-green-projects-26456.html/"
+          },
+          {
+            "名前": "緑の気候基金「NABARD」",
+            "URL": "https://www.greenclimate.fund/partners/accredited-entities/nabard"
+          },
+          {
+            "名前": "緑の気候基金「FP045」  ／「FP081」  ／「FP084」",
+            "URL": "https://www.greenclimate.fund/project/fp045"
+          },
+          {
+            "名前": "世界銀行「World Bank Approves $1.5 Billion in Financing to Support India's Low-Carbon Transition」（2023年6月29日）",
+            "URL": "https://www.worldbank.org/en/news/press-release/2023/06/29/world-bank-approves-1-5-billion-in-financing-to-support-india-s-low-carbon-transition"
+          },
+          {
+            "名前": "G20独立専門家グループ「The Triple Agenda」第1巻（2023年）",
+            "URL": "https://www.cgdev.org/sites/default/files/The_Triple_Agenda_G20-IEG_Report_Volume1_2023.pdf"
+          },
+          {
+            "名前": "G20ニューデリー首脳宣言（2023年9月）",
+            "URL": "https://www.mofa.go.jp/files/100550684.pdf"
+          },
+          {
+            "名前": "PIB「グリーン・クレジット」（2023年10月13日）",
+            "URL": "https://pib.gov.in/PressReleasePage.aspx?PRID=1967476"
+          },
+          {
+            "名前": "PIB「モディ首相のCOP28での演説（英訳）」（2023年12月1日）",
+            "URL": "https://pib.gov.in/PressReleasePage.aspx?PRID=1981612"
+          },
+          {
+            "名前": "国連南南協力事務所「India-UN Fund Report 2023」（2023年11月）",
+            "URL": "https://www.southsouth-galaxy.org/wp-content/uploads/2023/11/India-UN-Fund-Report-2023.pdf"
+          },
+          {
+            "名前": "オックスファム「True value of climate finance just a third of what rich countries report」（2023年6月）",
+            "URL": "https://oxfam.org.uk/media/press-releases/true-value-of-climate-finance-just-a-third-of-what-rich-countries-report"
+          },
+          {
+            "名前": "UNFCCC「交渉グループの一覧」",
+            "URL": "https://unfccc.int/sites/default/files/resource/list_of_unfccc_negotiating_groups_april_web_version.pdf"
+          },
+          {
+            "名前": "IISD「Earth Negotiations Bulletin」（2023年12月10日）",
+            "URL": "https://enb.iisd.org/united-arab-emirates-climate-change-conference-cop28-daily-report-10dec2023"
+          },
+          {
+            "名前": "Climate Home News「G20 leaders strike renewables deal, stall on fossil fuels」（2023年9月9日）",
+            "URL": "https://www.climatechangenews.com/2023/09/09/g20-leaders-strike-renewables-deal-stall-on-fossil-fuels/"
+          },
+          {
+            "名前": "インド政府報道局（PIB）「世界バイオ燃料同盟」（2023年9月9日）",
+            "URL": "https://pib.gov.in/PressReleasePage.aspx?PRID=1955836"
+          },
+          {
+            "名前": "Business Standard「Unilateral carbon border taxes are coercive trade measures: BASIC nations」（2023年11月28日）",
+            "URL": "https://business-standard.com/economy/news/unilateral-carbon-border-taxes-are-coercive-trade-measures-basic-nations-123112801040_1.html"
+          },
+          {
+            "名前": "LeadIT「インドとスウェーデンの産業移行パートナーシップ」（2023年12月）  ／「加盟国の名簿」",
+            "URL": "https://www.industrytransition.org/insights/india-sweden-partnership-cop28-leadit-2-0"
+          },
+          {
+            "名前": "PIB「COP28でのインドの国別声明」（2023年12月9日）",
+            "URL": "https://pib.gov.in/PressReleasePage.aspx?PRID=1984434"
+          },
+          {
+            "名前": "COP28「Global Renewables and Energy Efficiency Pledge」本文と名簿",
+            "URL": "https://www.cop28.com/en/global-renewables-and-energy-efficiency-pledge"
+          },
+          {
+            "名前": "Business Standard「India refrains from signing health and climate declaration at COP28」（2023年12月3日）",
+            "URL": "https://www.business-standard.com/world-news/india-refrains-from-signing-health-and-climate-declaration-at-cop28-123120300945_1.html"
+          },
+          {
+            "名前": "COP28「農業・食料の宣言」名簿  ／Mongabay India（2023年12月）",
+            "URL": "https://www.cop28.com/en/food-and-agriculture"
+          },
+          {
+            "名前": "The Poultry Site（ロイター）「Fears for farming and trade stopped India signing COP26 forest, methane pledges」（2021年11月4日）",
+            "URL": "https://thepoultrysite.com/news/2021/11/fears-for-farming-and-trade-stopped-india-signing-cop26-forest-methane-pledges"
+          },
+          {
+            "名前": "COP28「冷房の誓約」名簿  ／「救援・復興・平和の宣言」名簿",
+            "URL": "https://www.cop28.com/en/global-cooling-pledge-for-cop28"
+          },
+          {
+            "名前": "「COP28 Declaration on Climate and Health」署名国の付属表",
+            "URL": "https://climahealth.info/wp-content/uploads/2023/12/COP28-Declaration-on-Climate-and-Health-Annex.pdf"
+          },
+          {
+            "名前": "世界メタン誓約  ／オーストラリア政府「Australia joins Global Methane Pledge」（2022年10月）",
+            "URL": "https://www.globalmethanepledge.org/"
+          },
+          {
+            "名前": "ドイツ連邦政府「COP28のまとめ」（気候クラブの参加国。ドイツ語）",
+            "URL": "https://www.bundesregierung.de/breg-de/service/archiv-bundesregierung/cop-28-2247402"
+          },
+          {
+            "名前": "アメリカ・エネルギー省「水素の認証の相互承認に関する意図の宣言」  ／「原子力3倍の宣言」",
+            "URL": "https://www.energy.gov/node/4835813"
+          },
+          {
+            "名前": "Outlook India「What is Mangrove Alliance for Climate launched at COP27」（2022年11月11日）",
+            "URL": "https://www.outlookindia.com/international/explained-what-is-mangrove-alliance-for-climate-launched-at-cop27-in-partnership-with-india--news-236447"
+          },
+          {
+            "名前": "Scientific American（E&E News）「Why India Defended Coal at the Close of the COP26 Climate Summit」（2021年11月）",
+            "URL": "https://www.scientificamerican.com/article/why-india-defended-coal-at-the-close-of-the-cop26-climate-summit/"
+          },
+          {
+            "名前": "Climate Home News「Late-night fossil fuel fight leaves bitter taste after Cop27」（2022年11月24日）",
+            "URL": "https://www.climatechangenews.com/2022/11/24/late-night-fossil-fuel-fight-leaves-bitter-taste-after-cop27/"
+          },
+          {
+            "名前": "S&P Global「COP28: India doubles down on right to increase climate emissions」（2023年11月29日）  ／PIB「電力相の会議での発言」（2023年11月6日）",
+            "URL": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/112923-cop28-india-doubles-down-on-right-to-increase-climate-emissions"
+          },
+          {
+            "名前": "Mongabay India「Many nations join India's call to phase down all fossil fuels」（2022年11月16日）",
+            "URL": "https://india.mongabay.com/2022/11/many-nations-join-indias-call-to-phase-down-all-fossil-fuels/amp/"
+          },
+          {
+            "名前": "インド政府報道局（PIB）「更新したNDC」（2022年8月3日）",
+            "URL": "https://pib.gov.in/PressReleasePage.aspx?PRID=1847812"
+          },
+          {
+            "名前": "Down To Earth「India opposed rapid coal phaseout part in GST text」（2023年12月12日）",
+            "URL": "https://www.downtoearth.org.in/amp/story/climate-change/india-opposed-rapid-coal-phaseout-part-in-gst-text-demanded-entire-operative-part-on-fossil-fuel-be-modified-93350"
+          },
+          {
+            "名前": "UNFCCC「BASICによる議題の提案」（2023年）",
+            "URL": "https://unfccc.int/sites/default/files/resource/COP28_BASIC-Agenda%20proposal.pdf"
+          },
+          {
+            "名前": "EY「Australia considers CBAM to address carbon leakage」（2023年8月21日）",
+            "URL": "https://www.ey.com/en_gl/technical/tax-alerts/australia-considers-cbam-to-address-carbon-leakage"
+          },
+          {
+            "名前": "Down To Earth「COP27: India happy with loss and damage outcome」（2022年11月20日）  ／Business Standard「Explained: Loss and damage fund and India's take on it」（2022年11月23日）",
+            "URL": "https://www.downtoearth.org.in/amp/story/climate-change/cop27-india-happy-with-loss-and-damage-outcome-wary-on-agriculture-hints-centre-86090"
+          },
+          {
+            "名前": "The National「Indian experts fear New Delhi could suffer from Cop27 loss and damage deal」（2022年11月22日）",
+            "URL": "https://www.thenationalnews.com/world/2022/11/22/indian-experts-fear-new-delhi-could-suffer-from-cop27-loss-and-damage-deal"
+          },
+          {
+            "名前": "Deccan Herald「COP28: India, Global South hail operationalisation of loss and damage fund」（2023年11月30日）",
+            "URL": "https://www.deccanherald.com/amp/story/india%2Fcop28-india-global-south-hail-operationalisation-of-loss-and-damage-fund-2791690"
+          },
+          {
+            "名前": "ボーエン大臣「ローウィー研究所での講演」（2023年11月）",
+            "URL": "https://minister.dcceew.gov.au/bowen/speeches/speech-lowy-institute"
+          },
+          {
+            "名前": "Third World Network「移行委員会の第3回会合の報告」（2023年9月）",
+            "URL": "https://twn.my/title2/climate/info.service/2023/cc230906.htm"
+          },
+          {
+            "名前": "Down To Earth「Libya floods 2023: Why the Loss and Damage Fund should be operationalised equitably」（2023年9月13日）",
+            "URL": "https://www.downtoearth.org.in/amp/story/governance/libya-floods-2023-why-the-loss-and-damage-fund-should-be-operationalised-equitably-91731"
+          },
+          {
+            "名前": "UNFCCC「移行委員会の報告と勧告（FCCC/CP/2023/9）」（2023年11月）",
+            "URL": "https://unfccc.int/sites/default/files/resource/cp2023_09_cma2023_09.pdf"
+          },
+          {
+            "名前": "インド政府報道局（PIB）「FIPIC首脳会議での発表」（2023年5月22日）",
+            "URL": "https://pib.gov.in/PressReleasePage.aspx?PRID=1926273"
+          },
+          {
+            "名前": "UNFCCC「移行委員会の委員の名簿」（2023年11月3日時点）  ／「第1回会合の参加者の一覧」（2023年3月）",
+            "URL": "https://unfccc.int/node/624646"
+          },
+          {
+            "名前": "The National「Coal still 'critical' to India despite global calls to cut fossil fuels」（2023年12月10日）",
+            "URL": "https://www.thenationalnews.com/climate/cop28/2023/12/10/coal-still-critical-to-india-despite-global-calls-to-cut-fossil-fuels"
+          },
+          {
+            "名前": "Al Jazeera「Australia beat India by six wickets for sixth ICC Cricket World Cup title」（2023年11月19日）",
+            "URL": "https://www.aljazeera.com/sports/2023/11/19/icc-cricket-world-cup-2023-final-australia-beat-india-for-sixth-title"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      }
+    ],
+    "china": [
+      {
+        "id": "p-china-a",
+        "国": "china",
+        "短い題": "前半（項目1〜6）",
+        "タイトル": "中国と組むには：前半（項目1〜6）",
+        "項目": [
+          "1. 気候の約束は2008年に始まり、2017年で途切れた：豪中の半世紀",
+          "2. 鉄鉱石は頼られ、太陽光パネルは頼る：おたがいを手放せない貿易",
+          "3. 政府の約束は止まり、鉄の会社の約束は動いた：協定と共同事業の点検",
+          "4. 140万人のつながりと、消えた海の研究所：人・研究・太平洋",
+          "5. 砂漠の風、減らない石炭の許可、炭鉱の町：中国の中の5つの現場",
+          "6. 目標は北京、許可は省、訴えるのは市民団体：中国の気候政策を動かす人たち"
+        ],
+        "動画ファイル": "videos/p-china-a.mp4",
+        "サムネイル": "videos/posters/p-china-a.jpg",
+        "外部URL": "",
+        "長さ": "8分39秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:25 1 2008年に始まり、2017年で途切れた約束",
+          "1:42 2 鉄鉱石は頼られ、太陽光パネルは頼る",
+          "2:52 3 政府の約束は止まり、鉄の会社は動いた",
+          "4:14 4 139万人のつながりと、消えた海の研究所",
+          "5:19 5 砂漠の風、石炭の許可、炭鉱の町",
+          "6:38 6 目標は北京、許可は省、訴えるのは市民団体",
+          "7:57 まとめ",
+          "8:17 会議での注意",
+          "8:31 出典"
+        ],
+        "出典": [
+          {
+            "名前": "オーストラリア外務貿易省（DFAT）「China country brief」",
+            "URL": "https://www.dfat.gov.au/geo/china/china-country-brief"
+          },
+          {
+            "名前": "オーストラリア首相記録「気候変動のより緊密な協力に関する共同声明」（2008年4月10日）  ／北京週報の英語全文",
+            "URL": "https://pmtranscripts.pmc.gov.au/node/24422"
+          },
+          {
+            "名前": "在中国オーストラリア大使館「ウォン気候変動・水担当相の訪中」（2009年10月12日）",
+            "URL": "https://china.embassy.gov.au/bjng/mr00910.html"
+          },
+          {
+            "名前": "オーストラリア外相「Australia-China Ministerial Dialogue on Climate Change」（2014年11月10日）",
+            "URL": "https://www.foreignminister.gov.au/minister/julie-bishop/media-release/australia-china-ministerial-dialogue-climate-change"
+          },
+          {
+            "名前": "オーストラリア外相「Australia-China MOU on Climate Change Cooperation」（2014年11月17日）",
+            "URL": "https://www.foreignminister.gov.au/minister/julie-bishop/media-release/australia-china-mou-climate-change-cooperation"
+          },
+          {
+            "名前": "中国国家発展改革委員会の声明（2021年5月6日・中国語）",
+            "URL": "https://www.ndrc.gov.cn/xwdt/xwfb/202105/t20210506_1279171_ext.html"
+          },
+          {
+            "名前": "オーストラリア首相府「Meeting with China's President Xi Jinping」（2022年11月15日）",
+            "URL": "https://www.pm.gov.au/media/meeting-chinas-president-xi-jinping"
+          },
+          {
+            "名前": "中国政府網「習主席とアルバニージー首相の会談」（2022年11月15日・英語）",
+            "URL": "https://english.www.gov.cn/news/topnews/202211/15/content_WS63738cbac6d0a757729e3362.html"
+          },
+          {
+            "名前": "オーストラリア外相「Australia-China Foreign and Strategic Dialogue Joint Outcomes Statement」（2022年12月21日）",
+            "URL": "https://www.foreignminister.gov.au/minister/penny-wong/media-release/australia-china-foreign-and-strategic-dialogue-joint-outcomes-statement"
+          },
+          {
+            "名前": "オーストラリア首相府「Statement on joint outcomes of the China-Australia annual leaders' meeting」（2023年11月7日）",
+            "URL": "https://www.pm.gov.au/media/statement-joint-outcomes-china-australia-annual-leaders-meeting"
+          },
+          {
+            "名前": "中国政府網「同・全文」（2023年11月7日・英語）",
+            "URL": "https://english.www.gov.cn/news/202311/07/content_WS654a1c8fc6d0868f4e8e10c6.html"
+          },
+          {
+            "名前": "オーストラリア首相府「Remarks - Meeting with Premier Li - Beijing」（2023年11月7日の会談）",
+            "URL": "https://www.pm.gov.au/media/remarks-meeting-premier-li-beijing-peoples-republic-china"
+          },
+          {
+            "名前": "人民網「習主席とアルバニージー首相の会談」（2023年11月7日・英語）",
+            "URL": "https://en.people.cn/n3/2023/1107/c90000-20093802.html"
+          },
+          {
+            "名前": "シドニー工科大学 豪中関係研究所（ACRI）「Australia-China monthly wrap-up: November 2023」",
+            "URL": "https://www.uts.edu.au/acri/research-and-opinion/briefs-and-working-papers/australia-china-monthly-wrap-november-2023"
+          },
+          {
+            "名前": "DFAT「Australia's goods and services by top 15 partners 2023」（PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/australias-goods-and-services-by-top-15-partners-2023.pdf"
+          },
+          {
+            "名前": "ACRI「The resilience advantage in Australia's trade with China」（2023年7月）",
+            "URL": "https://www.uts.edu.au/acri/research-and-opinion/commentary/resilience-advantage-australias-trade-china"
+          },
+          {
+            "名前": "ACRI「Australian reliance on Chinese exports an economic reality」（2023年2月22日）",
+            "URL": "https://uts.edu.au/node/388911"
+          },
+          {
+            "名前": "西オーストラリア州「WA Iron Ore Profile」（2023年6月、PDF）",
+            "URL": "https://www.watc.wa.gov.au/media/wugd33zn/wa-iron-ore-profile-june-2023.pdf"
+          },
+          {
+            "名前": "オーストラリア産業・科学・資源省「Resources and Energy Quarterly December 2023」（PDF）",
+            "URL": "https://www.industry.gov.au/sites/default/files/2023-12/resources-and-energy-quarterly-december-2023.pdf"
+          },
+          {
+            "名前": "ローウィー研究所「Chinese coercion, Australian resilience」",
+            "URL": "https://www.lowyinstitute.org/publications/chinese-coercion-australian-resilience"
+          },
+          {
+            "名前": "Argus「Australia's February coal exports to China pass 2mn t」（2023年3月7日）",
+            "URL": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2426639-australia-s-february-coal-exports-to-china-pass-2mn-t"
+          },
+          {
+            "名前": "S&P Global「China's 2021 natural gas imports」（2022年1月20日）",
+            "URL": "https://www.spglobal.com/energy/en/news-research/latest-news/lng/012022-china-data-total-natural-gas-imports-rose-20-in-2021-on-strong-energy-demand"
+          },
+          {
+            "名前": "Hellenic Shipping News「LNG Shipping: China's Imports Post Strong Increase During 2023」（2022年の値を使用）",
+            "URL": "https://www.hellenicshippingnews.com/?p=1022654"
+          },
+          {
+            "名前": "西オーストラリア州「WA Battery and Critical Minerals Profile」（2023年6月、PDF）",
+            "URL": "https://www.watc.wa.gov.au/media/c4hon1z5/wa-battery-and-critical-minerals-profile-june-2023.pdf"
+          },
+          {
+            "名前": "ARENA「Silicon to Solar：市場評価報告」（2023年、PDF）",
+            "URL": "https://arena.gov.au/assets/2023/07/silicon-to-solar-phas-1-market-assessment-report.pdf"
+          },
+          {
+            "名前": "Taipei Times（Guardian配信）「オーストラリアの太陽光と中国」（2022年9月26日）",
+            "URL": "https://www.taipeitimes.com/News/world/archives/2022/09/26/2003785958"
+          },
+          {
+            "名前": "Global Times「China resumes Australian barley imports in October」（2023年11月21日）",
+            "URL": "https://globaltimes.cn/page/202311/1302201.shtml"
+          },
+          {
+            "名前": "DFAT「China-Australia Free Trade Agreement」",
+            "URL": "https://www.dfat.gov.au/trade/agreements/in-force/chafta/Pages/australia-china-fta"
+          },
+          {
+            "名前": "DFAT「ChAFTA fact sheet: Resources, energy and manufacturing」",
+            "URL": "https://dfat.gov.au/trade/agreements/in-force/chafta/fact-sheets/Pages/chafta-fact-sheet-resources-energy-and-manufacturing"
+          },
+          {
+            "名前": "オーストラリア上院 外交・防衛・貿易委員会「ChAFTA報告書：緑の党の反対意見」（2015年11月）",
+            "URL": "https://aph.gov.au/Parliamentary_Business/Committees/Senate/Foreign_Affairs_Defence_and_Trade/China-Aust_Free_Trade/Report/d01"
+          },
+          {
+            "名前": "CSIRO（EurekAlert掲載）「北京の試験設備が稼働」（2008年7月31日）",
+            "URL": "https://www.eurekalert.org/news-releases/469354"
+          },
+          {
+            "名前": "在中国オーストラリア大使館「CCSの共同の実現可能性調査に合意」（2010年12月17日）",
+            "URL": "https://china.embassy.gov.au/bjng/mrccs.html"
+          },
+          {
+            "名前": "オーストラリア会計検査院「Low Emissions Technologies for Fossil Fuels」（2017年度報告第20号、PDF）",
+            "URL": "https://anao.gov.au/sites/default/files/ANAO_Report_2017-2018_20a.pdf"
+          },
+          {
+            "名前": "Sustainability Matters「Australia and China strengthen carbon market collaboration」（2013年4月11日）",
+            "URL": "https://www.sustainabilitymatters.net.au/content/sustainability/news/australia-and-china-strengthen-carbon-market-collaboration-156723829"
+          },
+          {
+            "名前": "BHP「BHP partners with China Baowu to address the challenges of climate change」（2020年11月6日）",
+            "URL": "https://www.bhp.com/news/media-centre/releases/2020/11/bhp-partners-with-china-baowu-to-address-the-challenges-of-climate-change"
+          },
+          {
+            "名前": "BHP「BHP strengthens partnership with China's HBIS Group」（2023年12月8日）",
+            "URL": "https://www.bhp.com/news/media-centre/releases/2023/12/bhp-strengthens-partnership-with-chinas-hbis-group"
+          },
+          {
+            "名前": "リオ・ティント「China Baowu and Rio Tinto extend climate partnership」（2023年6月12日）",
+            "URL": "https://www.riotinto.com/en/news/releases/2023/china-baowu-and-rio-tinto-extend-climate-partnership-to-decarbonise-the-steel-value-chain"
+          },
+          {
+            "名前": "Kitco（ロイター配信）「Australia blocks Chinese investment in rare earth firm」（2023年2月28日）",
+            "URL": "https://www.kitco.com/news/off-the-wire/2023-02-28/australia-blocks-chinese-investment-rare-earth-firm-citing-national"
+          },
+          {
+            "名前": "ThePrint「Australia blocks Chinese bid twice in 6 months in critical sector」（2023年7月22日）",
+            "URL": "https://theprint.in/world/no-to-lithium-mine-acquisition-australia-blocks-chinese-bid-twice-in-6-months-in-critical-sector/1681161"
+          },
+          {
+            "名前": "エネルギー経済・財務分析研究所（IEEFA）「Iron Ore Quality a Potential Headwind to Green Steelmaking」（2022年6月、PDF）",
+            "URL": "https://ieefa.org/sites/default/files/2022-06/IEEFA_IRON_ORE_REPORT_JUNE2022%20%281%29.pdf"
+          },
+          {
+            "名前": "ACRI「Australia-China monthly wrap-up: July 2023」",
+            "URL": "https://uts.edu.au/node/402986"
+          },
+          {
+            "名前": "オーストラリア統計局「2021 Census: Nearly half of Australians have a parent born overseas」（2022年6月）",
+            "URL": "https://www.abs.gov.au/media-centre/media-releases/2021-census-nearly-half-australians-have-parent-born-overseas"
+          },
+          {
+            "名前": "オーストラリア統計局「People in Australia who were born in China」（2021年国勢調査）",
+            "URL": "https://www.abs.gov.au/census/find-census-data/quickstats/2021/6101_AUS"
+          },
+          {
+            "名前": "ICEF Monitor「International students are returning to Australia in numbers」（2023年4月19日）",
+            "URL": "https://monitor.icef.com/2023/04/international-students-are-returning-to-australia-in-numbers-but-not-yet-at-pre-pandemic-levels/"
+          },
+          {
+            "名前": "（参考の数字）DFAT「China – fact sheet」（2023〜24年度、PDF）",
+            "URL": "https://www.dfat.gov.au/sites/default/files/chin-cef.pdf"
+          },
+          {
+            "名前": "オーストラリア産業省「豪中科学研究基金で選ばれた共同研究センター」（PDF）",
+            "URL": "https://www.industry.gov.au/sites/default/files/2018-11/successful-joint-research-centre-projects-funded-under-australia-china-science-research-fund.pdf"
+          },
+          {
+            "名前": "CSIRO「Centre for Southern Hemisphere Oceans Research」（2017年5月22日）",
+            "URL": "https://www.csiro.au/en/news/All/Articles/2017/May/cshor"
+          },
+          {
+            "名前": "Research Professional News「海洋の共同研究を更新しないのは安全保障が理由ではない、とCSIRO」（2021年6月）",
+            "URL": "https://www.researchprofessionalnews.com/?p=336975"
+          },
+          {
+            "名前": "inkl「Australian science agency nixes tie-up with Chinese lab」（2021年6月）",
+            "URL": "https://www.inkl.com/news/australian-science-agency-nixes-tie-up-with-chinese-lab-over-submarine-warfare-concerns"
+          },
+          {
+            "名前": "DFAT「Asian Infrastructure Investment Bank」",
+            "URL": "https://www.dfat.gov.au/international-relations/international-organisations/multilateral-development-banks/asian-infrastructure-investment-bank"
+          },
+          {
+            "名前": "Mongabay「Countries fail again to protect Antarctic waters」（2023年10月）",
+            "URL": "https://news.mongabay.com/2023/10/amid-record-melting-countries-fail-again-to-protect-antarctic-waters/"
+          },
+          {
+            "名前": "ローウィー研究所「2023 Pacific Aid Map Reveals Chinese Aid in Retreat」（2023年10月31日）",
+            "URL": "https://www.lowyinstitute.org/newsroom/2023-pacific-aid-map-reveals-chinese-aid-retreat"
+          },
+          {
+            "名前": "中国「一帯一路」網「気候変動対策協力センターが発足」（2022年4月29日・英語）",
+            "URL": "https://eng.yidaiyilu.gov.cn/p/239569.html"
+          },
+          {
+            "名前": "China Daily「Nation helps islands tackle climate challenges」（2022年7月4日）",
+            "URL": "https://global.chinadaily.com.cn/a/202207/04/WS62c22e6aa310fd2b29e6a170.html"
+          },
+          {
+            "名前": "中国外務省「中国・ソロモン諸島の包括的戦略パートナーシップの共同声明」（2023年7月10日・英語）",
+            "URL": "https://www.fmprc.gov.cn/eng/zy/gb/202405/t20240531_11367495.html"
+          },
+          {
+            "名前": "Physics World「Once a physicist: Zhengrong Shi」（2009年2月2日）",
+            "URL": "https://physicsworld.com/a/once-a-physicist-zhengrong-shi/"
+          },
+          {
+            "名前": "オーストラリア統計局「2021 Census QuickStats: Australia」",
+            "URL": "https://abs.gov.au/census/find-census-data/quickstats/2021/AUS"
+          },
+          {
+            "名前": "中国「一帯一路」網（新華社配信）「China-Solomon Islands security pact not aimed at any third party」（2022年4月20日・英語）",
+            "URL": "https://eng.yidaiyilu.gov.cn/p/236612.html"
+          },
+          {
+            "名前": "Climate Home News「China plans huge wind and solar power rollout in Gobi desert」（2022年3月9日）",
+            "URL": "https://www.climatechangenews.com/2022/03/09/china-plans-huge-wind-and-solar-power-rollout-in-gobi-desert/"
+          },
+          {
+            "名前": "Yicai Global「China to Add 455 GW of Solar, Wind Power via Northern Projects by 2030」（2022年2月28日）",
+            "URL": "https://yicaiglobal.com/news/china-to-add-455-gw-of-solar-wind-power-via-northern-projects-by-2030-"
+          },
+          {
+            "名前": "CREA・GEM「China coal power briefing 2023 H1」（2023年8月、PDF）",
+            "URL": "https://energyandcleanair.org/wp/wp-content/uploads/2023/08/CREA_GEM_China-coal-power-briefing-2023H1_08.2023.pdf"
+          },
+          {
+            "名前": "CREA「China's new coal power spree continues as more provinces jump on the bandwagon」（2023年8月）",
+            "URL": "https://energyandcleanair.org/publication/chinas-new-coal-power-spree-continues-as-more-provinces-jump-on-the-bandwagon/"
+          },
+          {
+            "名前": "Carbon Brief「How power shortages might 'accelerate' China's climate action」（2021年10月）",
+            "URL": "https://www.carbonbrief.org/analysis-how-power-shortages-might-accelerate-chinas-climate-action"
+          },
+          {
+            "名前": "National Geographic「Can China's coal capital transform itself into a solar mecca?」（2022年4月18日）",
+            "URL": "https://www.nationalgeographic.com/magazine/article/can-china-coal-capital-transform-into-solar-mecca"
+          },
+          {
+            "名前": "IEA「China's coal and steel capacity cuts and worker re-employment」（2016〜2020年の政策）",
+            "URL": "https://www.iea.org/policies/17837-chinas-coal-and-steel-capacity-cuts-and-worker-re-employment?page=243"
+          },
+          {
+            "名前": "NPR「China Has Promised To Go Carbon-Neutral By 2060, But Coal Is Still King」（2021年6月14日）",
+            "URL": "https://www.npr.org/2021/06/14/1000464866/china-has-promised-to-go-carbon-neutral-by-2060-but-coal-is-still-king"
+          },
+          {
+            "名前": "SteelOrbis「Baowu Group starts construction on hydrogen shaft furnace project」（2022年2月24日）",
+            "URL": "https://www.steelorbis.com/steel-news/latest-news/baowu-group-starts-construction-on-hydrogen-shaft-furnace-project-1234715.htm"
+          },
+          {
+            "名前": "AIST「Tenova to Build Largest Hydrogen DRI Plant in China for Baowu Group」（2022年3月3日）",
+            "URL": "https://www.aist.org/tenova-to-build-largest-hydrogen-dri-plant-in-china-for-baowu-group"
+          },
+          {
+            "名前": "electrive「China marks 6.9 million NEVs sold over 2022」（2023年1月13日）",
+            "URL": "https://www.electrive.com/2023/01/13/china-marks-6-9-million-nevs-sold-over-2022"
+          },
+          {
+            "名前": "Carbon Brief「China creates new 'leaders group' to help deliver its climate goals」（2021年6月3日）",
+            "URL": "https://www.carbonbrief.org/explainer-china-creates-new-leaders-group-to-help-deliver-its-climate-goals"
+          },
+          {
+            "名前": "Carbon Brief「China glossary」",
+            "URL": "https://interactive.carbonbrief.org/glossary/china/"
+          },
+          {
+            "名前": "Carbon Brief「Q&A: What does China's 14th 'five year plan' mean for climate change?」（2021年3月）",
+            "URL": "https://www.carbonbrief.org/qa-what-does-chinas-14th-five-year-plan-mean-for-climate-change"
+          },
+          {
+            "名前": "ICAP「China: ETS under new Ministry of Ecology and Environment」（2018年3月19日）",
+            "URL": "https://icapcarbonaction.com/en/news/china-ets-under-new-ministry-ecology-and-environment"
+          },
+          {
+            "名前": "Carbon Brief「The Carbon Brief Profile: China」",
+            "URL": "https://interactive.carbonbrief.org/the-carbon-brief-profile-china/"
+          },
+          {
+            "名前": "Carbon Brief「Why China's provinces are so important for action on climate change」（2022年10月10日）",
+            "URL": "https://www.carbonbrief.org/explainer-why-chinas-provinces-are-so-important-for-action-on-climate-change"
+          },
+          {
+            "名前": "Eco-Business「A year on, China's national carbon market still plagued by serious data issues and delays」（2022年8月30日）",
+            "URL": "https://www.eco-business.com/news/a-year-on-chinas-national-carbon-market-still-plagued-by-serious-data-issues-and-delays"
+          },
+          {
+            "名前": "Dialogue Earth「Better data key to success of China carbon market」（2022年9月20日）",
+            "URL": "https://dialogue.earth/en/business/better-data-key-to-success-of-china-carbon-market/"
+          },
+          {
+            "名前": "Linklaters「Final regulations published for the China Certified Emission Reduction scheme」（2023年）",
+            "URL": "https://sustainablefutures.linklaters.com/post/102irbn/final-regulations-published-for-the-china-certified-emission-reduction-scheme"
+          },
+          {
+            "名前": "Climate Case Chart「The Friends of Nature Institute v. Gansu State Grid」",
+            "URL": "https://www.climatecasechart.com/document/the-friends-of-nature-institute-v-gansu-state-grid_f8b0"
+          },
+          {
+            "名前": "Caixin Global「Xie Zhenhua Is Back as China's Top Climate Envoy」（2021年2月27日）",
+            "URL": "https://www.caixinglobal.com/2021-02-27/xie-zhenhua-is-back-as-chinas-top-climate-envoy-101667970.html"
+          },
+          {
+            "名前": "Carbon Brief「China Briefing, 27 July: Kerry in Beijing; Collapsing hydro; Soaring solar」（2023年7月27日）",
+            "URL": "https://www.carbonbrief.org/china-briefing-27-july-kerry-in-beijing-collapsing-hydro-soaring-solar"
+          },
+          {
+            "名前": "オーストラリア クリーンエネルギー規制機関「Safeguard baselines」",
+            "URL": "https://cer.gov.au/schemes/safeguard-mechanism/safeguard-baselines"
+          },
+          {
+            "名前": "コロンビア大学 サビン気候変動法センター「August 2023 Updates to the Climate Case Charts」",
+            "URL": "https://climate.law.columbia.edu/news/august-2023-updates-climate-case-charts"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      },
+      {
+        "id": "p-china-b",
+        "国": "china",
+        "短い題": "後半（項目7〜12）",
+        "タイトル": "中国と組むには：後半（項目7〜12）",
+        "項目": [
+          "7. 1時間に202mmの雨、止まった川の発電所：中国が受けた被害と備え",
+          "8. 払う義務はないと言い、実はもう払っている国：中国の気候のお金",
+          "9. 食料、健康、平和には入り、数字の誓約には入らない：国際の場の中国",
+          "10. 期限はいや、向きには乗る：論点①で中国と文を作る",
+          "11. 受け取りの列には並ばない、でも義務は負わない：論点②で中国と文を作る",
+          "12. 中国の席へ行く前に：最初の一言から休憩時間まで"
+        ],
+        "動画ファイル": "videos/p-china-b.mp4",
+        "サムネイル": "videos/posters/p-china-b.jpg",
+        "外部URL": "",
+        "長さ": "8分17秒",
+        "情報の時点": "2023年12月13日（COP28閉幕日）",
+        "字幕のみ": true,
+        "動画の流れ": [
+          "0:00 はじめに",
+          "0:22 7 202mmの雨と止まった水力",
+          "1:38 8 払う義務はないが、もう払っている国",
+          "2:48 9 中国は何に入り、何に入らないか",
+          "3:58 10 論点① 期限はいや、向きには乗る",
+          "5:18 11 論点② 受け取りの列には並ばない",
+          "6:32 12 中国の席へ行く前に",
+          "7:35 まとめ",
+          "7:56 会議での注意",
+          "8:09 出典"
+        ],
+        "出典": [
+          {
+            "名前": "Dialogue Earth「How climate change exacerbated the 2021 Henan floods」（2023年1月）",
+            "URL": "https://dialogue.earth/en/climate/how-climate-change-exacerbated-the-2021-henan-floods/"
+          },
+          {
+            "名前": "Sixth Tone「Officials Deliberately Hid Deaths During Henan Floods, Report Finds」（2022年1月）",
+            "URL": "https://www.sixthtone.com/news/1009524"
+          },
+          {
+            "名前": "中国政府網（新華社）「河南省の豪雨災害の調査報告」（2022年1月22日）",
+            "URL": "https://english.www.gov.cn/news/topnews/202201/22/content_WS61eb59ebc6d09c94e48a417d.html"
+          },
+          {
+            "名前": "VOA（Reuters）「What Are China's 'Sponge Cities' and Why Aren't They Stopping the Floods?」（2023年8月）",
+            "URL": "https://www.voanews.com/amp/7219213.html"
+          },
+          {
+            "名前": "Dialogue Earth「China's power system needs to modernise」（2022年11月8日）",
+            "URL": "https://dialogue.earth/en/energy/chinas-power-system-needs-to-modernise/"
+          },
+          {
+            "名前": "S&P Global「Sichuan drought jeopardizes hydropower in China's decarbonization roadmap」（2022年8月22日）",
+            "URL": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/082222-sichuan-drought-jeopardizes-hydropower-in-chinas-decarbonization-roadmap"
+          },
+          {
+            "名前": "Hong Kong Free Press（AFP）「涿州市の洪水と『首都の堀』の発言」（2023年8月3日）",
+            "URL": "https://hongkongfp.com/2023/08/03/small-city-southeast-of-beijing-typifies-plight-of-flood-hit-region-as-top-official-vows-to-serve-as-moat-for-the-capital/"
+          },
+          {
+            "名前": "PBS NewsHour（AP）「Severe floods in China's northern province killed 29」（2023年8月11日）",
+            "URL": "https://www.pbs.org/newshour/world/severe-floods-in-china-killed-29-and-caused-tens-of-billions-of-economic-losses"
+          },
+          {
+            "名前": "中国政府網「China unveils national climate change adaptation strategy」（2022年6月14日）",
+            "URL": "https://english.www.gov.cn/statecouncil/ministries/202206/14/content_WS62a8342cc6d02e533532c23a.html"
+          },
+          {
+            "名前": "中国政府網「1兆元の国債の追加発行」（2023年10月25日）",
+            "URL": "https://english.www.gov.cn/news/202310/25/content_WS65385352c6d0868f4e8e09af.html"
+          },
+          {
+            "名前": "水に配慮した都市の共同研究センター（CRCWSC）「江蘇省の海綿都市の取り組みを支援」（2017年3月）",
+            "URL": "https://watersensitivecities.org.au/content/crc-water-sensitive-cities-support-jiangsu-province-ecological-sponge-city-initiative-china/"
+          },
+          {
+            "名前": "毎日経済新聞「鄭州の海綿都市の計画」（2021年7月29日・中国語）",
+            "URL": "https://www.nbd.com.cn/articles/2021-07-29/1857230.html"
+          },
+          {
+            "名前": "鳳凰網「調査報告が伝えた鄭州の海綿都市の投資」（2022年1月21日・中国語）",
+            "URL": "https://news.ifeng.com/c/8CzL4vj8DIA"
+          },
+          {
+            "名前": "Climate Home News「Confusion surrounds China's pledged climate finance towards the Global South」（2023年6月7日）",
+            "URL": "https://www.climatechangenews.com/2023/06/07/china-climate-finance-global-south-southsouth-xi-jinping/"
+          },
+          {
+            "名前": "中国生態環境部「COP28の南南協力の会合」（2023年12月9日・中国語）",
+            "URL": "https://www.mee.gov.cn/ywgz/ydqhbh/qhbhlf/202312/t20231209_1058594.shtml"
+          },
+          {
+            "名前": "UNDP中国「気候変動の国際開発協力に関する調査報告」（2023年8月公開）",
+            "URL": "https://www.undp.org/sites/g/files/zskgke326/files/2023-08/scoping_paper_on_idccc_0.pdf"
+          },
+          {
+            "名前": "E3G「Follow the Money: Chinese climate-related finance to the Global South」（2023年4月）",
+            "URL": "https://www.e3g.org/wp-content/uploads/E3G-Briefing-Follow-the-Money-Chinese-climate-related-finance-to-the-Global-South.pdf"
+          },
+          {
+            "名前": "CREA「2 years later: China's ban on overseas coal power projects」（2023年10月16日）",
+            "URL": "https://energyandcleanair.org/?p=7972"
+          },
+          {
+            "名前": "Reuters（Zawya掲載）「China's Belt and Road energy projects set for 'greenest' year」（2023年8月）",
+            "URL": "https://www.zawya.com/en/world/china-and-asia-pacific/chinas-belt-and-road-energy-projects-set-for-greenest-year-research-e3ckytt1"
+          },
+          {
+            "名前": "中国人民銀行「炭素排出削減支援ツールの開始」（2021年11月）",
+            "URL": "https://camlmac.pbc.gov.cn/en/3688229/3688299/3688305/2025080817511482349/index.html"
+          },
+          {
+            "名前": "中国政府網「グリーン融資の残高に関する人民銀行総裁の説明」（2023年6月9日）",
+            "URL": "https://english.www.gov.cn/news/202306/09/content_WS648290eac6d0868f4e8dcb84.html"
+          },
+          {
+            "名前": "Climate Bonds Initiative「中国のグリーン債市場2022年」（2023年6月9日）",
+            "URL": "https://www.climatebonds.net/files/releases/mediarelease_2022_china_sotm_final_english.pdf"
+          },
+          {
+            "名前": "世界銀行「GEF Trustee Report」（2022年11月）",
+            "URL": "https://fiftrustee.worldbank.org/content/dam/fif/funds/gef/TrusteeReports/GEF%20Trustee%20report-%20November%207,%202022.pdf"
+          },
+          {
+            "名前": "緑の気候基金「FP082 Catalyzing Climate Finance (Shandong Green Development Fund)」",
+            "URL": "https://www.greenclimate.fund/project/fp082"
+          },
+          {
+            "名前": "Global Trade Review「AIIB launches with China behind the wheel」（2015年）",
+            "URL": "https://www.gtreview.com/news/asia/aiib-launches-with-china-behind-the-wheel/"
+          },
+          {
+            "名前": "AIIB「AIIB Unveils Climate Action Plan」（2023年9月25日）",
+            "URL": "https://aiib.org/en/news-events/news/2023/AIIB-Unveils-Climate-Action-Plan-Reinforces-Commitment-to-Tackle-Climate-Change.html"
+          },
+          {
+            "名前": "人民日報「丁薛祥副首相の世界気候行動サミットでの演説」（2023年12月2日・中国語）",
+            "URL": "https://paper.people.com.cn/rmrb/html/2023-12/02/nw.D110000renmrb_20231202_1-03.htm"
+          },
+          {
+            "名前": "Carbon Brief「Q&A: What does China's new methane plan mean for its climate goals?」（2023年11月23日）",
+            "URL": "https://carbonbrief.org/qa-what-does-chinas-new-methane-plan-mean-for-its-climate-goals"
+          },
+          {
+            "名前": "南カリフォルニア大学米中研究所「Sunnylands Statement（全文）」（2023年11月14日）",
+            "URL": "https://china.usc.edu/node/21230"
+          },
+          {
+            "名前": "UNFCCC「BASICの議題の提案（一方的な貿易措置）」（2023年）",
+            "URL": "https://unfccc.int/sites/default/files/resource/COP28_BASIC-Agenda%20proposal.pdf"
+          },
+          {
+            "名前": "Carbon Brief「China Briefing 30 November 2023」",
+            "URL": "https://carbonbrief.org/china-briefing-30-november-china-at-cop28-xis-unwavering-climate-commitment-voluntary-carbon-market-restart"
+          },
+          {
+            "名前": "Carbon Brief「China Briefing 14 December 2023: COP28 special edition」",
+            "URL": "https://www.carbonbrief.org/china-briefing-14-december-cop28-special-edition/"
+          },
+          {
+            "名前": "Reuters（Malay Mail掲載）「China says not much chance of success at COP28 without a solution on fossil fuels」（2023年12月9日）",
+            "URL": "https://www.malaymail.com/news/world/2023/12/09/china-says-not-much-chance-of-success-at-cop28-without-a-solution-on-fossil-fuels/106752"
+          },
+          {
+            "名前": "Third World Network「12月10日のマジュリス（全体の話し合い）の記録」（2023年12月20日）",
+            "URL": "https://twn.my/title2/climate/info.service/2023/cc231220.htm"
+          },
+          {
+            "名前": "COP28「再エネ・省エネの誓約」参加国の名簿",
+            "URL": "https://www.cop28.com/en/global-renewables-and-energy-efficiency-pledge"
+          },
+          {
+            "名前": "COP28「農業・食料の宣言」参加国の名簿",
+            "URL": "https://www.cop28.com/en/food-and-agriculture"
+          },
+          {
+            "名前": "COP28「気候と健康の宣言」参加国の名簿",
+            "URL": "https://www.cop28.com/en/cop28-uae-declaration-on-climate-and-health"
+          },
+          {
+            "名前": "COP28「気候・救援・復興・平和の宣言」参加国の名簿",
+            "URL": "https://www.cop28.com/en/cop28-declaration-on-climate-relief-recovery-and-peace"
+          },
+          {
+            "名前": "国連環境計画（UNEP）「The Buildings Breakthrough」（2023年12月6日）",
+            "URL": "https://www.unep.org/news-and-stories/press-release/buildings-breakthrough-global-push-near-zero-emission-and-resilient"
+          },
+          {
+            "名前": "COP28「冷房の誓約」参加国の名簿",
+            "URL": "https://www.cop28.com/en/global-cooling-pledge-for-cop28"
+          },
+          {
+            "名前": "CHAMP 参加国の名簿",
+            "URL": "https://cities-and-regions.org/wp-content/uploads/champ-info-pack-endorsers.pdf"
+          },
+          {
+            "名前": "アメリカ・エネルギー省「水素の認証の相互承認に関する意図の宣言」（2023年12月）",
+            "URL": "https://www.energy.gov/node/4835813"
+          },
+          {
+            "名前": "ドイツ連邦政府「COP28のまとめ（気候クラブの参加国）」（ドイツ語）",
+            "URL": "https://www.bundesregierung.de/breg-de/service/archiv-bundesregierung/cop-28-2247402"
+          },
+          {
+            "名前": "アメリカ・エネルギー省「原子力3倍の宣言」（2023年12月1日）",
+            "URL": "https://www.energy.gov/articles/cop28-countries-launch-declaration-triple-nuclear-energy-capacity-2050-recognizing-key"
+          },
+          {
+            "名前": "G77＋中国「COP28閣僚級会合の演説（キューバ）」（2023年12月9日）",
+            "URL": "https://www.g77.org/statement/getstatement.php?id=231209"
+          },
+          {
+            "名前": "中国政府網「炭素の頂点と実質ゼロに向けた基本の文書の発表」（2021年10月24日）",
+            "URL": "https://english.www.gov.cn/policies/latestreleases/202110/24/content_WS61755fe9c6d0df57f98e3bed.html"
+          },
+          {
+            "名前": "S&P Global「COP28: China supports substituting fossil fuels with renewables, criticizes trade protectionism」（2023年12月11日）",
+            "URL": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/121123-cop28-china-supports-substituting-fossil-fuels-with-renewables-criticizes-trade-protectionism"
+          },
+          {
+            "名前": "Global Times「解振華特使の会見（12月9日）」（2023年12月10日）",
+            "URL": "https://globaltimes.cn/page/202312/1303354.shtml"
+          },
+          {
+            "名前": "S&P Global「COP28: Developed countries should reach net zero much earlier than 2050: China」（2023年11月30日）",
+            "URL": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/113023-cop28-developed-countries-should-reach-net-zero-much-earlier-than-2050-china"
+          },
+          {
+            "名前": "UNFCCC「中国の発言の要点（世界全体の進み具合の点検、技術対話の削減の会）」（2023年6月7日）",
+            "URL": "https://unfccc.int/sites/default/files/resource/230607%20China-%20Key%20points%20in%20the%20Roundtable%20on%20Mitigation%20of%20GST%20TD1.3.pdf"
+          },
+          {
+            "名前": "Global CCS Institute「China Continues to Advance CCUS in 2023」（2023年）",
+            "URL": "https://www.globalccsinstitute.com/china-continues-to-advance-ccus-in-2023/"
+          },
+          {
+            "名前": "ジェトロ「中国は炭素国境調整メカニズム（CBAM）に批判的な見方、WTO規則の順守を求める」（2023年9月29日）",
+            "URL": "https://www.jetro.go.jp/biznews/2023/09/5f4bcd57bb38c5a1.html"
+          },
+          {
+            "名前": "オーストラリア気候変動・エネルギー相「重工業の競争力を守る見直し（Carbon Leakage Review）」（2023年11月）",
+            "URL": "https://minister.dcceew.gov.au/bowen/media-releases/albanese-government-working-heavy-industry-keep-australia-competitive-decarbonising-global-economy"
+          },
+          {
+            "名前": "オーストラリア気候変動・エネルギー・環境・水資源省「炭素リーケージの見直し：1回目の意見募集」（2023年11月13日〜12月12日）",
+            "URL": "https://consult.dcceew.gov.au/consultation-proposed-approach-carbon-leakage-risk-as-part-of-the-carbon-leakage-review"
+          },
+          {
+            "名前": "UNFCCC「移行委員会の委員の名簿」（2023年11月3日時点）",
+            "URL": "https://unfccc.int/node/624646"
+          },
+          {
+            "名前": "Third World Network「移行委員会第3回会合の記録」（2023年9月4日）",
+            "URL": "https://www.twn.my/title2/finance/2023/fi230902.htm"
+          },
+          {
+            "名前": "China Daily「解振華特使の南南協力の会合での発言」（2023年12月8日）",
+            "URL": "https://www.chinadaily.com.cn/a/202312/08/WS657319d6a31040ac301a6e9a.html"
+          },
+          {
+            "名前": "Al Jazeera「China willing to contribute to climate damage compensation」（2022年11月9日）",
+            "URL": "https://www.aljazeera.com/news/2022/11/9/china-willing-to-contribute-to-climate-damage-compensation"
+          },
+          {
+            "名前": "South China Morning Post「COP27: island nations want China and India to pay for climate damage」（2022年11月）",
+            "URL": "https://www.scmp.com/news/world/article/3198940/cop27-island-nations-want-china-and-india-pay-climate-damage"
+          },
+          {
+            "名前": "E&E News「Eye-catching climate donations put spotlight on China」（2023年12月1日）",
+            "URL": "https://www.eenews.net/articles/eye-catching-climate-donations-put-spotlight-on-china-at-cop-climate-talks/"
+          },
+          {
+            "名前": "UNFCCC「移行委員会の報告と勧告」（FCCC/CP/2023/9）",
+            "URL": "https://unfccc.int/sites/default/files/resource/cp2023_09_cma2023_09.pdf"
+          },
+          {
+            "名前": "ハインリヒ・ベル財団「Moving from the Technical to the Political: the Transitional Committee Struggles to Bridge Fundamental Differences」（2023年9月28日）",
+            "URL": "https://us.boell.org/en/2023/09/28/moving-political-transitional-committee-struggles-bridge-fundamental-differences"
+          },
+          {
+            "名前": "Reuters（Malay Mail掲載）「China's veteran climate envoy Xie to step down in December」（2023年11月1日）",
+            "URL": "https://www.malaymail.com/news/world/2023/11/01/govt-source-chinas-veteran-climate-envoy-xie-to-step-down-in-december/99638"
+          },
+          {
+            "名前": "新華社（北京週報掲載）「解振華特使の会見（12月9日）」（2023年12月11日）",
+            "URL": "https://www.bjreview.com/World/202312/t20231211_800351403.html"
+          },
+          {
+            "名前": "河南省政府（China Daily）「Chinese pavilion to host more than 100 events on sidelines of COP28」（2023年11月30日）",
+            "URL": "https://english.henan.gov.cn/2023/11-30/2857500.html"
+          }
+        ],
+        "音声": "字幕のみ（音楽あり）"
+      }
     ]
   }
 }
