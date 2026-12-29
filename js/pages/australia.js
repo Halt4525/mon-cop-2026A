@@ -10,7 +10,7 @@ MUN.boot("australia", function () {
   /* 画面での節の名前と順番（要点と会議での使い方を先に出す） */
   /* 会議カードの中の4つの切り替え。speech・draft・nego の中身は data/aus_speech.json */
   var SUB = [["cards", "交渉カード"], ["speech", "2分スピーチ"], ["draft", "成果文書の案"], ["nego", "国ごとの対応表"]];
-  var ORDER = ["num", "aim", "back", "pre", "deep", "other", "eval"];
+  var ORDER = ["num", "aim", "back", "pre", "deep", "other", "part", "eval"];
   var state = { "本冊": { q: "", pick: "" }, "別冊": { q: "", pick: "" } };
 
   var W = window.AUSW;
@@ -123,7 +123,10 @@ MUN.boot("australia", function () {
           b.addEventListener("click", function () {
             var el = document.getElementById(b.getAttribute("data-to"));
             if (el.tagName === "DETAILS") el.open = true;
-            el.scrollIntoView();
+            /* 本文の「出典3」のような番号からは、その出典の行へ */
+            var li = b.getAttribute("data-n") && el.querySelectorAll("li")[b.getAttribute("data-n") - 1];
+            el.querySelectorAll("li.focus").forEach(function (z) { z.classList.remove("focus"); });
+            if (li) { li.classList.add("focus"); li.scrollIntoView({ block: "center" }); } else el.scrollIntoView();
           });
         });
         var vb = document.getElementById("ausvid");

@@ -5484,7 +5484,7 @@ window.MUN_DATA["countries"] = [
           "強く切るカード：**「排出を減らせ、燃料を狙うな」**。OPECの書簡と同じ論理で、化石燃料を名指しする文言を外させる（[Carbon Brief](https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/)）。（参考・2024年のCOP29：サウジの交渉官がアラブ・グループを代表し「化石燃料を含め、特定の部門を狙う文言は一切受け入れない」と述べた（[Investment Monitor](https://www.investmentmonitor.ai/?p=119698)）。）",
           "その他のタイプ：**「対応措置（response measures）」**。気候対策が産油国の経済に与える打撃に配慮せよ、という条約上の論点。",
           "**「技術型」**：CCSやCO2除去で排出を相殺すればよいという主張。オーバーシュート議論は「後で回収すればいい」という論理につなげやすく、サウジにとっては実は使いやすいテーマ（これは分析としての見方）。",
-          "先進国の歴史的責任も主張し、途上国グループの側に立つ。アラムコのナセル会長は「途上国は同じ対策をとれない」と述べた（[Al-Monitor](https://www.al-monitor.com/originals/2023/12/saudi-arabia-says-absolutely-not-oil-phaseout-cop28)）。",
+          "先進国の歴史的責任も主張し、途上国グループの側に立つ。アラムコのルマイヤン会長は「途上国は同じ対策をとれない」と述べた（[Al-Monitor](https://www.al-monitor.com/originals/2023/12/saudi-arabia-says-absolutely-not-oil-phaseout-cop28)）。",
           "**※アウトオブアジェンダとの境目**：サウジの立場は議題の外に出やすいので、言い方に注意する。",
           {
             "箇条書き": [
@@ -7347,7 +7347,7 @@ window.MUN_DATA["countries"] = [
       "担当の難しさ": "低〜中"
     },
     "交渉での立場": [
-      "**1. 基本スタンス：1.5℃支持（被害国として）、化石燃料は途上国の立場で慎重** 2021年10月に更新したNDCで、2030年までに予測される排出（成り行き）の50%を減らすとしました。自力分は15%、残り35%は国際支援が条件です。2030年に再エネ60%、新車の30%を電気自動車にし、新しい石炭火力は造らないとし、エネルギー転換に2030年までに1010億ドルが必要としています（[Dialogue Earth 2021年](https://dialogue.earth/en/climate/pakistan-ndc-commits-to-halving-emissions-finance-key/)）。（参考・2025年9月：新しいNDCは2035年までに50%削減（自力17%、国際支援が条件33%）とし、5657億ドルが必要と試算（[Dialogue Earth](https://dialogue.earth/en/climate/qa-climate-finance-should-not-aggravate-pakistans-debt-burden/)）。）",
+      "**1. 基本スタンス：1.5℃支持（被害国として）、化石燃料は途上国の立場で慎重** 2021年10月に更新したNDCで、2030年までに予測される排出（成り行き）の50%を減らすとしました。自力分は15%、残り35%は国際支援が条件です。2030年に再エネ60%、新車の30%を電気自動車にし、新しい石炭火力は2020年から一時停止とし（約束ずみの国産炭の発電所は除く）、エネルギー転換に2030年までに1010億ドルが必要としています（[Dialogue Earth 2021年](https://dialogue.earth/en/climate/pakistan-ndc-commits-to-halving-emissions-finance-key/)）。（参考・2025年9月：新しいNDCは2035年までに50%削減（自力17%、国際支援が条件33%）とし、5657億ドルが必要と試算（[Dialogue Earth](https://dialogue.earth/en/climate/qa-climate-finance-should-not-aggravate-pakistans-debt-burden/)）。）",
       {
         "小見出し": "2. 国の事情と利害（サイトの分析）"
       },
@@ -7364,7 +7364,7 @@ window.MUN_DATA["countries"] = [
       },
       {
         "箇条書き": [
-          "**論点①「1.5℃目標」の達成手段（火力発電の範囲・廃絶）**：自国では新しい石炭火力を造らない、輸入石炭による発電をしないと約束している（[Dialogue Earth 2021年](https://dialogue.earth/en/climate/pakistan-ndc-commits-to-halving-emissions-finance-key/)）。ただし輸入LNGや国内の石炭火力も使っており、化石燃料全体の廃止の時期を約束してはいない（サイトの分析）。",
+          "**論点①「1.5℃目標」の達成手段（火力発電の範囲・廃絶）**：NDCで、新しい石炭火力の一時停止と、輸入石炭による発電を認めないことを約束している（[Dialogue Earth 2021年](https://dialogue.earth/en/climate/pakistan-ndc-commits-to-halving-emissions-finance-key/)）。ただし国産の石炭を使う約束ずみの発電所は建設が続き、輸入LNGも使っており、化石燃料全体の廃止の時期を約束してはいない（サイトの分析）。",
           "**論点①（再エネ・資金・削減目標）**：2030年に再エネ60%を目指すが、削減目標の大部分（35%分）は国際支援が条件（[Dialogue Earth 2021年](https://dialogue.earth/en/climate/pakistan-ndc-commits-to-halving-emissions-finance-key/)）。目標の引き上げより先に、先進国の資金と、借金にならない支援を求める立場。",
           "**論点②ロス＆ダメージ基金（支援対象）**：会議ガイドが例に挙げるとおり、排出がわずかなのに国土の3分の1が被災した国。2022年にG77（134か国）の議長国として、COP27でロス＆ダメージを議題に入れ、基金の創設を実現させた（[Arab News](https://www.arabnews.com/node/2222936/world)）。COP28でカカル暫定首相は、基金の運用開始を「よいスタート」と評価し、排出していない国が補償されるべきだと述べた（[Dawn 2023年12月3日](https://www.dawn.com/news/1794746)）。パキスタンのような島国でない途上国も対象に入るよう、支援対象を「すべての途上国」とするG77の主張に立つ（[ハインリッヒ・ベル財団 2023年11月19日](https://www.boell.de/en/2023/11/19/what-know-about-transitional-committees-final-meeting)）。",
           "**論点②ロス＆ダメージ基金（拠出源）**：歴史的責任のある先進国が出すべきという途上国の立場（[ハインリッヒ・ベル財団](https://www.boell.de/en/2023/11/19/what-know-about-transitional-committees-final-meeting)）。先進国は中国や湾岸諸国にも拠出を求めた（[Carbon Brief](https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/)）が、G77の議長国だったパキスタンは途上国の連帯を重んじる（サイトの分析）。"
@@ -7725,7 +7725,7 @@ window.MUN_DATA["countries"] = [
                   ],
                   [
                     "エネルギー",
-                    "2030年に再エネ60%、新車の30%を電気自動車に。新しい石炭火力と輸入石炭による発電はしない"
+                    "2030年に再エネ60%、新車の30%を電気自動車に。新しい石炭火力は一時停止（約束ずみの国産炭の発電所は除く）、輸入石炭による発電は認めない"
                   ],
                   [
                     "必要な資金",
@@ -7884,7 +7884,7 @@ window.MUN_DATA["countries"] = [
               "箇条書き": [
                 "**基本スタンス**：1.5℃支持（被害国として）。化石燃料は途上国の立場で慎重。",
                 "**一番強いカード**：ロス＆ダメージの救済と、「借金ではなく無償の支援を」。2022年の大洪水と、G77議長国として基金を実現させた実績。",
-                "**会議ガイドの論点での使い方**：論点②の主役。「排出がわずかな国が国土の3分の1を失った」事実で、基金の早い運用と、島国以外の脆弱な途上国も対象に入れることを求める（金額は出さない）。論点①では「新しい石炭火力は造らないが、目標の引き上げには支援が先」と主張する。",
+                "**会議ガイドの論点での使い方**：論点②の主役。「排出がわずかな国が国土の3分の1を失った」事実で、基金の早い運用と、島国以外の脆弱な途上国も対象に入れることを求める（金額は出さない）。論点①では「新しい石炭火力は一時停止している。目標の引き上げには支援が先」と主張する。",
                 "**オーバーシュート議論での使い方**：「氷河は一度溶ければ、気温を戻しても何百年も戻らない」。超過の期間中に起きる被害は取り返せないことを、自国の洪水と氷河で具体的に示せる。超過を許すなら「その間の被害を誰が払うのか」を問える。",
                 "**最大の弱点**：途上国グループの連帯（中国などとの関係）と、脆弱国としての利益がぶつかる。"
               ]

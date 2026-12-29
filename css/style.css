@@ -427,7 +427,7 @@ a.ooa:hover,a.ooa:focus{text-decoration:underline}
 .aus-card:hover{border-color:var(--un);background:var(--bg2)}
 .aus-card b{font-size:16px;line-height:1.45;color:var(--un-dk)}
 .aus-c-lead{grid-column:1/-1;font-size:14px;line-height:1.65;margin-top:6px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
-.aus-no{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:28px;padding:0 7px;border-radius:8px;background:var(--un-dk);color:#fff;font-weight:800;font-size:15px;font-variant-numeric:tabular-nums}
+.aus-no{display:inline-flex;flex:none;align-items:center;justify-content:center;min-width:34px;height:28px;padding:0 7px;border-radius:8px;background:var(--un-dk);color:#fff;font-weight:800;font-size:15px;font-variant-numeric:tabular-nums}
 .aus-crumb{font-size:14px;margin:6px 0 10px}
 .aus-item{max-width:860px;scroll-margin-top:calc(var(--head-h) + 60px)}
 .aus-item p,.aus-item li{line-height:1.85}
@@ -453,6 +453,7 @@ a.ooa:hover,a.ooa:focus{text-decoration:underline}
 .aus-src{border:1px solid var(--line);border-radius:12px;padding:4px 16px;margin:24px 0;font-size:14.5px;scroll-margin-top:calc(var(--head-h) + 14px)}
 .aus-src summary{cursor:pointer;font-weight:800;color:var(--un-dk);min-height:44px;display:flex;align-items:center}
 .aus-src li{overflow-wrap:anywhere}
+.acite{font:inherit;color:var(--un-dk);background:none;border:0;padding:0 2px;text-decoration:underline;cursor:pointer}
 .aus-vid .player{max-width:860px}
 .aus-pn a{flex:0 1 48%;border:1px solid var(--line);border-radius:12px;padding:10px 14px;line-height:1.5}
 .aus-pn a:hover{background:var(--bg2)}
@@ -576,10 +577,10 @@ a.pt-card .pt-top b{color:var(--un-dk)}
 .pt-draft p{margin:2px 0 0;font-weight:600}
 .cite{padding:0 2px;text-underline-offset:3px}
 body.partners main{padding-top:10px;padding-bottom:48px}
-body.partners .aus-item h4{font-size:17px;line-height:1.5;margin:26px 0 6px;padding-left:10px;border-left:4px solid var(--un)}
+body.partners .aus-item h4,body.australia .aus-item h4{font-size:17px;line-height:1.5;margin:26px 0 6px;padding-left:10px;border-left:4px solid var(--un)}
 body.partners .aus-item td{line-height:1.65}
 body.partners .aus-item .meta{line-height:1.6;margin:-2px 0 14px}
-body.partners .aus-src li.focus{background:#fff4c2;box-shadow:0 0 0 4px #fff4c2;border-radius:4px}
+.aus-src li.focus{background:#fff4c2;box-shadow:0 0 0 4px #fff4c2;border-radius:4px}
 @media(max-width:600px){
   /* 表は積まずに、表の中だけ横にスクロールする。1列目は残す */
   body.partners .tw table{min-width:0}
