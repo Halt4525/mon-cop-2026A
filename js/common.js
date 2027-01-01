@@ -5,14 +5,14 @@
 
   var PAGES = [
     { href: "index.html", name: "トップ", key: "index", words: "早見表 13か国 国の性格 4分類 入門動画" },
-    { href: "index.html#meeting", name: "会議で使う", key: "meeting", words: "会議中 早見表 スピーチ原稿メモ 交渉での立場 担当国 一番強いカード" },
+    { href: "index.html#meeting", name: "会議で使う", key: "meeting", words: "会議中 当日に持つ4枚 完成版のスピーチ 早見表 スピーチの下書き（古い版） スピーチ原稿メモ 交渉での立場 担当国 一番強いカード" },
     { href: "basics.html", name: "議題の基礎", key: "basics", words: "配布資料 オーバーシュート 1.5℃ CO2除去 気象 科学" },
     { href: "additional.html", name: "COP28と科学", key: "additional", words: "COP28の結果と科学 2023年時点 COP28 ドバイ UAEコンセンサス グローバル・ストックテイク GST 損失と損害基金 世界の適応目標 科学の数字 追加情報" },
     { href: "data.html", name: "データ比較", key: "data", words: "ランキング 累積排出 年間排出 一人あたり 削減 除去 方法" },
     { href: "conflicts.html", name: "対立軸と派閥", key: "conflicts", words: "2軸 交渉グループ 交渉の派閥 主戦場 落としどころ" },
     { href: "country.html", name: "13か国", key: "country", words: "国別 基本情報 立場 準備シート" },
     { href: "level45.html", name: "専門の深掘り", key: "level45", words: "難易度4 難易度5 レベル4 レベル5 専門 深掘り 根拠 反論 返し 一言 武器" },
-    { href: "australia.html", name: "オーストラリア深掘り", key: "australia", words: "担当国 豪州 本冊 50項目 別冊 COP28での動き 20項目 交渉カード 会議カード スピーチ 成果文書 対応表 用語 略語" },
+    { href: "australia.html", name: "オーストラリア深掘り", key: "australia", words: "担当国 豪州 本冊 50項目 別冊 COP28での動き 20項目 交渉カード 会議カード 当日に持つ4枚 返し 読み替え表 スピーチ 成果文書 対応表 用語 略語" },
     { href: "partners.html", name: "組む国ガイド", key: "partners", words: "組む国 パートナー 協力 二国間 共同提案 想定問答 論点 話し方 オーストラリアと組む" },
     { href: "videos.html", name: "動画", key: "videos", words: "動画 入門編 解説" },
     { href: "glossary.html", name: "キーワード", key: "glossary", words: "用語 キーワード" },
@@ -301,6 +301,7 @@
     var foot = document.createElement("footer");
     foot.className = "site-foot";
     foot.innerHTML = '<div class="wrap">' + esc(site["サイト名"]) + "　／　議題：" + esc(site["議題"]) + "<br>情報の時点：" + ASOF +
+      "<p class=\"foot-note\">このサイトは模擬国連の学習用に、AIを使って作ったものです。どの政府の公式な見解でもありません。</p>" +
       "<p>議論はCOP28（2023年12月13日閉幕）までの情報で行います。2024〜2026年のできごとや数字は、議論の土台にせず「（参考・年：…）」のように（）で閉じて示しています。" +
       "各国の立場は「その国の主張」として紹介しています。特定の政治家や政党を評価するものではありません。数値には年と出典を添えています。ガイドに加えて調べたことには「追加情報」の印を付けています。</p></div>";
     document.body.appendChild(foot);
@@ -526,6 +527,10 @@
         }).catch(function () {});
         loadJSON("aus_speech").then(function (d) {
           [["speech", "2分スピーチ"], ["draft", "成果文書の案"], ["nego", "国ごとの対応表"]].forEach(function (x) { addName(x[1], "オーストラリア深掘り・会議カード", "australia.html#" + x[0], [x[1]], strip(x[0] === "nego" ? d.nego.h.split('<section id="n-')[0] : d[x[0]].h), ["語", x[1]], 1); });
+          if (d.sheets) {
+            addName("当日に持つ4枚", "オーストラリア深掘り・会議カード", "australia.html#sheets", ["当日に持つ4枚", "当日の4枚", "4枚の紙", "読み替え表"], strip(d.sheets.h), ["語", "当日に持つ4枚"], 1);
+            addName("聞かれたときの返し（輸出・ガス火力・補助金など）", "オーストラリア深掘り・当日に持つ4枚", "australia.html#sheets", ["返し", "輸出しているのに", "矛盾", "脆弱", "ガス火力", "石油火力", "火力発電", "補助金", "いちばん痛い質問", "短い答え"], "", ["語", "返し"], 1);
+          }
           d.nego.h.split('<section id="n-').slice(1).forEach(function (h, i) { add("対応表" + (i + 1) + "：" + d.nego.items[i].t, "オーストラリア深掘り・会議カード", "australia.html#n-" + (i + 1), strip(h.replace(/^[^>]*>/, "").split("<h2>")[0]), 1); });
           if (q.value.trim()) run();
         }).catch(function () {});
@@ -714,7 +719,7 @@
       } else a.removeAttribute("aria-current");
     });
   }
-  /* 会議で使う入口（トップ）：担当国を選ぶと「交渉での立場」「スピーチ原稿メモ」「準備シート」に1回で飛べる。選んだ国はこの端末に覚える */
+  /* 会議で使う入口（トップ）：担当国を選ぶと、オーストラリアなら「当日に持つ4枚」「2分スピーチ（完成版）」「成果文書の案」を先頭に、ほかの国は「交渉での立場」などに1回で飛べる。選んだ国はこの端末に覚える */
   function meetingBox(countries) {
     var my = "";
     try { my = localStorage.getItem("mun_my_country") || ""; } catch (err) {}
@@ -722,22 +727,25 @@
       '<div class="meet-row"><label for="mycountry" class="meet-lbl">担当国</label><select id="mycountry"><option value="">選んでください</option>' +
       countries.map(function (c) { return '<option value="' + esc(c.id) + '"' + (c.id === my ? " selected" : "") + ">" + esc(c["国旗"] + " " + c["国名"]) + "</option>"; }).join("") +
       '</select></div><div class="meet-btns" id="meetbtns"></div>' +
-      '<p class="meet-links"><a class="btn" href="index.html#quick">13か国の早見表</a><a class="btn" href="glossary.html">キーワード</a><a class="btn" href="conflicts.html">対立軸と派閥</a></p></section>';
+      '<p class="meet-links"><a class="btn" href="australia.html#sheets">当日に持つ4枚（オーストラリア）</a><a class="btn" href="index.html#quick">13か国の早見表</a><a class="btn" href="glossary.html">キーワード</a><a class="btn" href="conflicts.html">対立軸と派閥</a></p></section>';
   }
   function meetingButtons() {
     var sel = document.getElementById("mycountry"), box = document.getElementById("meetbtns");
     if (!sel || !box) return;
     var id = sel.value;
     try { if (id) localStorage.setItem("mun_my_country", id); } catch (err) {}
-    box.innerHTML = id ? '<a class="btn primary" href="country.html#' + esc(id) + '">交渉での立場</a>' +
-      '<a class="btn primary" href="country.html?to=speech#' + esc(id) + '-prep">スピーチ原稿メモ</a>' +
-      '<a class="btn" href="country.html#' + esc(id) + '-prep">準備シート</a>' : '<span class="meta">担当国を選ぶと、交渉での立場とスピーチ原稿メモへのボタンが出ます。</span>';
+    box.innerHTML = id ? (id === "australia" ? '<a class="btn primary" href="australia.html#sheets">当日に持つ4枚</a>' +
+      '<a class="btn primary" href="australia.html#speech">2分スピーチ（完成版）</a>' +
+      '<a class="btn primary" href="australia.html#draft">成果文書の案</a>' : "") +
+      '<a class="btn' + (id === "australia" ? "" : " primary") + '" href="country.html#' + esc(id) + '">交渉での立場</a>' +
+      '<a class="btn" href="country.html?to=speech#' + esc(id) + '-prep">スピーチの下書き（古い版）</a>' +
+      '<a class="btn" href="country.html#' + esc(id) + '-prep">準備シート</a>' : '<span class="meta">担当国を選ぶと、その国のページへのボタンが出ます。オーストラリアなら、当日に持つ4枚と完成版のスピーチが先頭です。</span>';
   }
 
   /* 描画のあとの仕上げ（各ページのJSが中身を書きかえるたびに呼ぶ）
      ・表：スマホで右の列が隠れないように、並べ替えのない表は縦に積む（.stack）。並べ替えの表は1列目を固定して横スクロール。
      ・数字だけのセルは右寄せ。
-     ・国のページ：各タブの頭に「このタブの目次」、準備シートの「スピーチ原稿メモ」へのボタン。 */
+     ・国のページ：各タブの頭に「このタブの目次」、準備シートの「スピーチの下書き（古い版）」へのボタン。 */
   var NUMRE = /^[\s約]*[-−+]?[\d,]+(\.\d+)?\s*(%|％|倍|t|トン|億t|万t)?\s*$/;
   function enhanceTables(root) {
     root.querySelectorAll("table").forEach(function (t) {
@@ -804,7 +812,7 @@
         nav.className = "intoc";
         nav.setAttribute("aria-label", "このタブの目次");
         nav.innerHTML = "<b>このタブの目次</b>" + major.map(function (h) {
-          var sp = /スピーチ原稿/.test(h.textContent);
+          var sp = /スピーチの下書き|スピーチ原稿/.test(h.textContent);
           return '<button type="button" class="jump' + (sp ? " speech" : "") + '" data-jump="' + h.id + '">' + esc(h.getAttribute("data-toc") || h.textContent.trim()) + "</button>";
         }).join("");
         pn.insertBefore(nav, pn.firstChild);
@@ -817,12 +825,12 @@
         pn.appendChild(pp);
       }
     });
-    /* 国の見出しの下に「スピーチ原稿メモへ」 */
+    /* 国の見出しの下に「スピーチの下書き（古い版）へ」 */
     var tabs = main.querySelector(".tabs");
     if (tabs && !main.querySelector(".quickjump") && main.querySelector("#t-prep")) {
       var qj = document.createElement("p");
       qj.className = "quickjump no-print";
-      qj.innerHTML = '<button type="button" class="btn primary" data-speech="1">スピーチ原稿メモへ</button><button type="button" class="btn" data-goto="stance">交渉での立場</button>';
+      qj.innerHTML = '<button type="button" class="btn primary" data-speech="1">スピーチの下書き（古い版）へ</button><button type="button" class="btn" data-goto="stance">交渉での立場</button>';
       tabs.parentNode.insertBefore(qj, tabs);
     }
   }
@@ -830,7 +838,7 @@
     var pn = document.getElementById("p-prep");
     if (!pn) return null;
     var hs = pn.querySelectorAll("h2, h3, h4"), t = null;
-    Array.prototype.forEach.call(hs, function (h) { if (!t && /スピーチ原稿/.test(h.textContent)) t = h; });
+    Array.prototype.forEach.call(hs, function (h) { if (!t && /スピーチの下書き|スピーチ原稿/.test(h.textContent)) t = h; });
     return t;
   }
   function openTab(key) {

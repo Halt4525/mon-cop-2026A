@@ -44,7 +44,7 @@ window.MUN_DATA["countries"] = [
       {
         "箇条書き": [
           "**論点①「1.5℃目標」の達成手段**：火力発電の削減範囲は石炭だけでなく石油・ガスも含めるべきで、最終目標は「排出削減対策のない化石燃料」の段階的廃止（アンブレラ・グループの声明、[The Guardian（2023年12月9日）](https://uk.news.yahoo.com/chris-bowen-backs-big-step-150724116.html)）。ただし「対策のない（unabated）」を付けることで、CO2回収を付けたガス火力などは残す余地がある。再エネ容量3倍・省エネ改善率2倍の誓約に参加した。排出削減目標は2030年に2005年比50〜52%減（[UNFCCC：米国のNDC（2021年4月）](https://unfccc.int/sites/default/files/NDC/2022-06/United%20States%20NDC%20April%2021%202021%20Final.pdf)）。",
-          "**論点②ロス＆ダメージ基金**：基金の設立と運用開始には賛成し、COP28初日に拠出を表明した（[Carbon Brief：COP28の主な成果（2023年12月13日）](https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/)）。拠出は自発的であるべきだと主張し（[ハインリッヒ・ベル財団：移行委員会の最終会合（2023年11月19日）](https://us.boell.org/en/2023/11/19/what-know-about-transitional-committees-final-meeting)）、拠出国については「誰が拠出するかに制限はない」（ケリー特使、[Carbon Brief：COP28の主な成果（2023年12月13日）](https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/)）として中国など資金力のある新興国にも出してほしい立場。支援対象は、先進国側として小島嶼国や後発開発途上国など「特に脆弱な国々」に絞る考えに近い（先進国側の主張、[ハインリッヒ・ベル財団：移行委員会の最終会合（2023年11月19日）](https://us.boell.org/en/2023/11/19/what-know-about-transitional-committees-final-meeting)）。"
+          "**論点②ロス＆ダメージ基金**：基金の設立に賛成し、早く動き出すことも支持して、COP28初日に拠出を表明した（[Carbon Brief：COP28の主な成果（2023年12月13日）](https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/)）。拠出は自発的であるべきだと主張し（[ハインリッヒ・ベル財団：移行委員会の最終会合（2023年11月19日）](https://us.boell.org/en/2023/11/19/what-know-about-transitional-committees-final-meeting)）、拠出国については「誰が拠出するかに制限はない」（ケリー特使、[Carbon Brief：COP28の主な成果（2023年12月13日）](https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/)）として中国など資金力のある新興国にも出してほしい立場。支援対象は、先進国側として小島嶼国や後発開発途上国など「特に脆弱な国々」に絞る考えに近い（先進国側の主張、[ハインリッヒ・ベル財団：移行委員会の最終会合（2023年11月19日）](https://us.boell.org/en/2023/11/19/what-know-about-transitional-committees-final-meeting)）。"
         ]
       },
       {
@@ -73,7 +73,7 @@ window.MUN_DATA["countries"] = [
     },
     "追加情報": [
       {
-        "文": "COP28の初日（2023年11月30日）、ロス＆ダメージ基金の運用開始が決まり、米国は1750万ドルの拠出を表明した。この額はアイルランドやスペインより少なく、議会の承認が必要とされた。※アウトオブアジェンダ②（会議では金額は議論しない）",
+        "文": "COP28の初日（2023年11月30日）、ロス＆ダメージ基金の運用開始が決まり（※実際のCOP28の結果。会議では決まったこととして使わない）、米国は1750万ドルの拠出を表明した。この額はアイルランドやスペインより少なく、議会の承認が必要とされた。※アウトオブアジェンダ②（会議では金額は議論しない）",
         "年": "2023年12月",
         "出典名": "Carbon Brief：COP28の主な成果",
         "URL": "https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/",
@@ -515,7 +515,7 @@ window.MUN_DATA["countries"] = [
               "箇条書き": [
                 "**基本スタンス（2023年）**：1.5℃は支持。「排出削減対策のない化石燃料」の段階的廃止を支持し、COP28で脱石炭連盟に加わった。",
                 "**一番強いカード**：「全排出国の削減努力」。これからの排出の主役は中国だと主張する。",
-                "**ロス＆ダメージ基金**：設立・運用開始には賛成。拠出は自発的で「賠償」ではない、拠出国は中国なども含めて広げるべきという立場。",
+                "**ロス＆ダメージ基金**：設立に賛成し、早く動き出すことも支持。拠出は自発的で「賠償」ではない、拠出国は中国なども含めて広げるべきという立場。",
                 "**オーバーシュート議論での使い方**：CO2除去の技術を最も持つ国として、技術協力を軸に関与を示すことができる。",
                 "**最大の弱点**：歴史的な累積排出が世界1位で、世界最大の産油国。どの国からも責任を突かれる。"
               ]
@@ -673,7 +673,7 @@ window.MUN_DATA["countries"] = [
       {
         "箇条書き": [
           "**論点①「1.5℃目標」の達成手段**：火力発電の削減範囲は、石炭だけでなく化石燃料全体の「対策のない」ものの段階的廃止を加速する（G7広島首脳コミュニケ、[外務省：G7広島首脳コミュニケ（2023年5月20日）](https://www.mofa.go.jp/files/100507035.pdf)）。日本が入るアンブレラ・グループも「排出削減対策のない化石燃料の世界的な段階的廃止」を求めた（[The Guardian（2023年12月9日）](https://uk.news.yahoo.com/chris-bowen-backs-big-step-150724116.html)）。ただし石炭火力の廃止期限は示さず、アンモニア混焼・CCSで「対策のある」火力として残す余地を持つ。再エネ容量3倍・省エネ改善率2倍の誓約に参加。排出削減目標は2030年度46%減（[環境白書（令和5年版）](https://www.env.go.jp/policy/hakusyo/r05/html/hj23020101.html)）。途上国の資金不足には、JCMやアジア・ゼロエミッション共同体（AZEC）で技術と資金を出すと主張。",
-          "**論点②ロス＆ダメージ基金**：基金の運用開始に賛成し、COP28で拠出を表明した（[CleanTechnica：COP28の拠出表明の一覧（2023年12月11日）](https://cleantechnica.com/2023/12/11/cop28-climate-funds-pledge-tracker/)）。拠出は自発的で、先進国以外の資金力のある国にも出してほしい立場（先進国側の主張、[ハインリッヒ・ベル財団（2023年11月19日）](https://us.boell.org/en/2023/11/19/what-know-about-transitional-committees-final-meeting)）。G7広島首脳コミュニケは、新しい基金を「最も脆弱な開発途上国」のためのものと書いた（[外務省：G7広島首脳コミュニケ（2023年5月20日）](https://www.mofa.go.jp/files/100507035.pdf)）。支援対象を「特に脆弱な国々」に絞る側。"
+          "**論点②ロス＆ダメージ基金**：基金が早く動き出すことに賛成し、COP28で拠出を表明した（[CleanTechnica：COP28の拠出表明の一覧（2023年12月11日）](https://cleantechnica.com/2023/12/11/cop28-climate-funds-pledge-tracker/)）。拠出は自発的で、先進国以外の資金力のある国にも出してほしい立場（先進国側の主張、[ハインリッヒ・ベル財団（2023年11月19日）](https://us.boell.org/en/2023/11/19/what-know-about-transitional-committees-final-meeting)）。G7広島首脳コミュニケは、新しい基金を「最も脆弱な開発途上国」のためのものと書いた（[外務省：G7広島首脳コミュニケ（2023年5月20日）](https://www.mofa.go.jp/files/100507035.pdf)）。支援対象を「特に脆弱な国々」に絞る側。"
         ]
       },
       {
@@ -1137,7 +1137,7 @@ window.MUN_DATA["countries"] = [
               "箇条書き": [
                 "**基本スタンス（2023年）**：1.5℃は支持。「対策のない化石燃料」のフェーズアウト加速には賛成（G7広島）、新規の国内石炭火力の建設は終了へ。ただし既存の石炭火力の廃止期限は示さない。",
                 "**一番強いカード**：「多様な道筋」と市場メカニズム（JCM）。中国など新興国にも拠出を求める。",
-                "**ロス＆ダメージ基金**：運用開始に賛成し拠出も表明。拠出は自発的、対象は「特に脆弱な国々」に絞る側。",
+                "**ロス＆ダメージ基金**：基金が早く動き出すことに賛成し、拠出も表明。拠出は自発的、対象は「特に脆弱な国々」に絞る側。",
                 "**オーバーシュート議論での使い方**：豪雨の強まりを毎年経験している国として、ひまわりのデータや早期警報で太平洋の被害対応を支える提案ができる。CO2除去のクレジットのルール作りも得意分野。",
                 "**最大の弱点**：石炭火力の継続を、ツバルやドイツから突かれる。"
               ]
@@ -1308,7 +1308,7 @@ window.MUN_DATA["countries"] = [
     },
     "追加情報": [
       {
-        "文": "COP28の初日、ロス＆ダメージ基金の運用開始が決まり、UAEとドイツがそれぞれ1億ドルの拠出を表明した。※アウトオブアジェンダ②（会議では金額は議論しない）",
+        "文": "COP28の初日、ロス＆ダメージ基金の運用開始が決まり（※実際のCOP28の結果。会議では決まったこととして使わない）、UAEとドイツがそれぞれ1億ドルの拠出を表明した。※アウトオブアジェンダ②（会議では金額は議論しない）",
         "年": "2023年12月",
         "出典名": "Carbon Brief：COP28の主な成果",
         "URL": "https://www.carbonbrief.org/cop28-key-outcomes-agreed-at-the-un-climate-talks-in-dubai/",
@@ -2445,7 +2445,7 @@ window.MUN_DATA["countries"] = [
         "箇条書き": [
           "世界有数の化石燃料輸出国。2023年12月の報道では世界3位の化石燃料輸出国とされる（[The Guardian（Yahooニュース掲載）2023年12月9日](https://uk.news.yahoo.com/chris-bowen-backs-big-step-150724116.html)）。2023年前半のLNG輸出は米国に次ぐ世界2位だった（[Oil & Gas Journal（米エネルギー情報局EIAの分析を紹介、2023年）](https://www.ogj.com/general-interest/economics-markets/article/14298834/eia-us-was-top-lng-exporter-globally-in-first-half-2023)）。（参考・2025年：輸出した石炭・ガスが海外で燃えた分の排出は国内排出の約2.5倍、2022年以降31件の化石燃料事業を承認、[Climate Council](https://www.climatecouncil.org.au/resources/australias-2035-climate-target-is-one-of-the-most-critical-decisions-were-making/)）",
           "太平洋の島国は安全保障上の「裏庭」。中国の影響力に対抗するためにも、島国の信頼を失えない。",
-          "2023年11月、ツバルと「ファレピリ連合条約」を結んだ。海面上昇で国土が失われてもツバルの国家としての存続を認め、年に最大280人の移住枠を設ける（[豪外務貿易省：ファレピリ連合条約](https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty)、[豪首相の記者会見（2023年11月10日）](https://pmtranscripts.pmc.gov.au/node/41171)）。",
+          "2023年11月、ツバルと「ファレピリ連合条約」に署名した（署名した段階で、まだ効いていない）。海面上昇で国土が失われてもツバルの国家としての存続を認め、年に最大280人の移住枠を設ける（[豪外務貿易省：ファレピリ連合条約](https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty)、[豪首相の記者会見（2023年11月10日）](https://pmtranscripts.pmc.gov.au/node/41171)）。",
           "2019〜20年の大規模森林火災（資料第3章）のように、気候災害の被害も大きい。"
         ]
       },
@@ -2465,7 +2465,7 @@ window.MUN_DATA["countries"] = [
       {
         "箇条書き": [
           "**論点①「1.5℃目標」の達成手段**：火力発電の削減範囲は石炭だけでなく化石燃料全体。最終目標は「対策のない化石燃料」の世界的な段階的廃止。アンブレラ・グループとして、世界の排出を2025年までにピークアウトさせ、2019年比で2030年に43%、2035年に60%減らすことを求めた（[The Guardian（Yahooニュース掲載）2023年12月9日](https://uk.news.yahoo.com/chris-bowen-backs-big-step-150724116.html)）。国内では2030年に再エネ82%を目指す（2022年の再エネ発電は32%、[気候変動庁（CCA）2023年11月30日](https://www.climatechangeauthority.gov.au/sites/default/files/documents/2023-11/CCA%20APR%20Media%20Release_1.pdf)）。資金では、2023年にCOP28で緑の気候基金（GCF）に再加盟し5000万豪ドルを出すと発表した（[豪外務貿易省（2023年12月8日）](https://ministers.dfat.gov.au/minister/pat-conroy/media-release/supporting-pacific-family-cop28-respond-climate-change)）。",
-          "**論点②ロス＆ダメージ基金**：COP28で基金の運用開始が決まったことを歓迎し、特に脆弱な国々を支える基金だと説明したが、自国の拠出額は示さなかった（[豪外務貿易省（2023年12月8日）](https://ministers.dfat.gov.au/minister/pat-conroy/media-release/supporting-pacific-family-cop28-respond-climate-change)）。支援対象は太平洋の島国など特に脆弱な国を重視する、先進国側の考えに近い。"
+          "**論点②ロス＆ダメージ基金**：COP28で基金の運用開始が決まったこと（※実際のCOP28の結果。会議では決まったこととして使わない）を歓迎し、特に脆弱な国々を支える基金だと説明したが、自国の拠出額は示さなかった（[豪外務貿易省（2023年12月8日）](https://ministers.dfat.gov.au/minister/pat-conroy/media-release/supporting-pacific-family-cop28-respond-climate-change)）。支援対象は太平洋の島国など特に脆弱な国を重視する、先進国側の考えに近い。"
         ]
       },
       {
@@ -2722,7 +2722,7 @@ window.MUN_DATA["countries"] = [
                   ],
                   [
                     "森林火災",
-                    "2019〜20年の火災で34人が死亡、約10億匹の動物が死んだとされる（[VOA](https://voanews.com/a/east-asia-pacific_scientists-climate-change-increased-risk-australian-wildfires-3/6185299.html)）。火災を起こす天候は温暖化で少なくとも30%起きやすくなった",
+                    "2019〜20年の火災で33人が死亡（国の王立委員会。会議ガイドは34人）、約10億匹の動物が死んだとされる（[VOA](https://voanews.com/a/east-asia-pacific_scientists-climate-change-increased-risk-australian-wildfires-3/6185299.html)）。火災を起こす天候は温暖化で少なくとも30%起きやすくなった",
                     "高温・乾燥、インド洋ダイポール、長い火災シーズン"
                   ],
                   [
@@ -2846,7 +2846,7 @@ window.MUN_DATA["countries"] = [
             {
               "箇条書き": [
                 "**アンブレラ・グループの議長**：日本・米国・カナダなどEU以外の先進国のグループをまとめ、COP28では化石燃料の段階的廃止を求める声明を出した（[The Guardian（Yahooニュース掲載）2023年12月9日](https://uk.news.yahoo.com/chris-bowen-backs-big-step-150724116.html)）。（参考・2025年：COP31はトルコ開催で、オーストラリアが交渉議長を担う）",
-                "**太平洋との関係**：2023年11月、ツバルとファレピリ連合条約を結んだ。海面上昇で国土が失われてもツバルの国家としての存続を法的に認め、年に最大280人の移住枠を設けた（[豪外務貿易省：ファレピリ連合条約](https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty)、[豪首相の記者会見（2023年11月10日）](https://pmtranscripts.pmc.gov.au/node/41171)）。COP28では太平洋強靭化ファシリティに1億豪ドル、緑の気候基金に5000万豪ドルを出すと発表（[豪外務貿易省（2023年12月8日）](https://ministers.dfat.gov.au/minister/pat-conroy/media-release/supporting-pacific-family-cop28-respond-climate-change)）。",
+                "**太平洋との関係**：2023年11月、ツバルとファレピリ連合条約に署名した（署名した段階で、まだ効いていない）。海面上昇で国土が失われてもツバルの国家としての存続を法的に認め、年に最大280人の移住枠を設ける（[豪外務貿易省：ファレピリ連合条約](https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty)、[豪首相の記者会見（2023年11月10日）](https://pmtranscripts.pmc.gov.au/node/41171)）。COP28では太平洋強靭化ファシリティに1億豪ドル、緑の気候基金に5000万豪ドルを出すと発表（[豪外務貿易省（2023年12月8日）](https://ministers.dfat.gov.au/minister/pat-conroy/media-release/supporting-pacific-family-cop28-respond-climate-change)）。",
                 "**政権交代で大きく変わった歴史**：前政権（2013〜2022年）は気候対策に消極的と批判されたが、2022年の政権交代で目標を大幅に引き上げた。"
               ]
             }
@@ -3648,7 +3648,7 @@ window.MUN_DATA["countries"] = [
       {
         "箇条書き": [
           "**論点①「1.5℃目標」の達成手段**：インドは石炭を使い続ける必要があるとして、石炭火力の「急速な」段階的削減の文言に反対し、化石燃料の部分の書き直しを求めた（[Down To Earth（2023年12月12日）](https://www.downtoearth.org.in/amp/story/climate-change/india-opposed-rapid-coal-phaseout-part-in-gst-text-demanded-entire-operative-part-on-fossil-fuel-be-modified-93350)）。COP28の再エネ3倍・省エネ2倍の誓約にも署名しなかった（[Down To Earth（2023年12月12日）](https://www.downtoearth.org.in/amp/story/climate-change/india-opposed-rapid-coal-phaseout-part-in-gst-text-demanded-entire-operative-part-on-fossil-fuel-be-modified-93350)）。世界全体の目標は「公平と気候正義」に基づくべきで、先進国が先に実質ゼロとネット・マイナスに達するべきだとする（[インド政府報道局（PIB）：COP28での国別声明（2023年12月9日）](https://pib.gov.in/PressReleasePage.aspx?PRID=1984434)、[Down To Earth（2023年12月12日）](https://www.downtoearth.org.in/amp/story/climate-change/india-opposed-rapid-coal-phaseout-part-in-gst-text-demanded-entire-operative-part-on-fossil-fuel-be-modified-93350)）。途上国の移行には先進国からの資金と技術が必要だとし、2025年以降の新しい資金目標は途上国の必要に合わせるべきだと主張する（[インド政府報道局（PIB）：COP28での国別声明（2023年12月9日）](https://pib.gov.in/PressReleasePage.aspx?PRID=1984434)）。",
-          "**論点②ロス＆ダメージ基金**：COP28で基金の運用開始が決まったことを歓迎した（[インド政府報道局（PIB）：COP28での国別声明（2023年12月9日）](https://pib.gov.in/PressReleasePage.aspx?PRID=1984434)）。拠出源について、BASICの声明は先進国がロス＆ダメージと基金のための資金を出すべきだとする（[BASIC閣僚共同声明（2023年9月20日）](https://www.mee.gov.cn/ywdt/hjywnews/202310/t20231018_1043472.shtml)）。支援対象は、途上国側は「すべての途上国」を対象にすべきだと主張していた（[ハインリヒ・ベル財団（2023年11月19日）](https://www.boell.de/en/2023/11/19/what-know-about-transitional-committees-final-meeting)）。"
+          "**論点②ロス＆ダメージ基金**：COP28で基金の運用開始が決まったこと（※実際のCOP28の結果。会議では決まったこととして使わない）を歓迎した（[インド政府報道局（PIB）：COP28での国別声明（2023年12月9日）](https://pib.gov.in/PressReleasePage.aspx?PRID=1984434)）。拠出源について、BASICの声明は先進国がロス＆ダメージと基金のための資金を出すべきだとする（[BASIC閣僚共同声明（2023年9月20日）](https://www.mee.gov.cn/ywdt/hjywnews/202310/t20231018_1043472.shtml)）。支援対象は、途上国側は「すべての途上国」を対象にすべきだと主張していた（[ハインリヒ・ベル財団（2023年11月19日）](https://www.boell.de/en/2023/11/19/what-know-about-transitional-committees-final-meeting)）。"
         ]
       },
       {
@@ -4089,7 +4089,7 @@ window.MUN_DATA["countries"] = [
               "箇条書き": [
                 "**基本スタンス（2023年）**：慎重。石炭の「急速な」段階的削減に反対し、先進国が先に実質ゼロとネット・マイナスに達するべきだと主張。",
                 "**一番強いカード**：「先進国の歴史的責任」と炭素予算の公平な配分。",
-                "**ロス＆ダメージ基金**：運用開始を歓迎。資金は先進国が出すべきで、対象はすべての途上国に広く。",
+                "**ロス＆ダメージ基金**：基金が早く動き出すことを歓迎。資金は先進国が出すべきで、対象はすべての途上国に広く。",
                 "**オーバーシュート議論での使い方**：「超えたのは誰のせいか、戻す責任は誰にあるか」という論理で、先進国のネット・マイナス排出を求める。熱波と大気汚染の被害で、脆弱国の顔も持てる。",
                 "**最大の弱点**：石炭への依存と、総排出が増え続けることを突かれる。"
               ]
@@ -6771,7 +6771,7 @@ window.MUN_DATA["countries"] = [
         "箇条書き": [
           "国土は約26km²で、最も高い地点でも海抜5m未満（[ツバルの更新版NDC](https://unfccc.int/sites/default/files/NDC/2023-02/Tuvalus%20Updated%20NDC%20for%20UNFCCC%20Submission.pdf)）。首相はCOP28で「最も高い所でも海抜2m」と述べ、満潮の時期には首都フナフティの約4割が海水につかると訴えた（[ツバル首相演説 COP28](https://unfccc.int/sites/default/files/resource/TUVALU_cop28cmp18cma5_HLS_ENG.pdf)）。海面上昇で国土そのものが消える恐れがある（会議ガイドは平均の海抜を1.5mと紹介している）。",
           "2023年9月に憲法を改正し（10月施行）、海面上昇で土地が失われても国家としての地位と海の境界は永久に続くと定めた（[Devpolicy 2023年9月](https://devpolicy.org/tuvalu-constitution-updated-culture-climate-change-and-decolonisation-20230921/)）。",
-          "2023年11月に豪州と「ファレピリ連合条約」に署名し、豪州がツバルの国家としての存続を認め、年に最大280人が豪州に移住できる枠を設けた（[豪外務貿易省](https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty)、[豪首相の記者会見（2023年11月10日）](https://pmtranscripts.pmc.gov.au/node/41171)）。首相はこれを「計画的で尊厳ある、自発的な移住」と説明した（[ツバル首相演説 COP28](https://unfccc.int/sites/default/files/resource/TUVALU_cop28cmp18cma5_HLS_ENG.pdf)）。（参考・2024年に発効、2025年12月に最初の280人が到着（[PINA](https://pina.com.fj/2026/06/01/understanding-the-climate-change-statelessness-nexus-in-the-asia-pacific-and-what-to-do-about-it/)）。）",
+          "2023年11月に豪州と「ファレピリ連合条約」に署名し（署名した段階で、まだ効いていない）、豪州がツバルの国家としての存続を認め、年に最大280人が豪州に移住できる枠を設ける（[豪外務貿易省](https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty)、[豪首相の記者会見（2023年11月10日）](https://pmtranscripts.pmc.gov.au/node/41171)）。首相はこれを「計画的で尊厳ある、自発的な移住」と説明した（[ツバル首相演説 COP28](https://unfccc.int/sites/default/files/resource/TUVALU_cop28cmp18cma5_HLS_ENG.pdf)）。（参考・2024年に発効、2025年12月に最初の280人が到着（[PINA](https://pina.com.fj/2026/06/01/understanding-the-climate-change-statelessness-nexus-in-the-asia-pacific-and-what-to-do-about-it/)）。）",
           "経済規模は極めて小さく、お金も交渉官の人数もない。あるのは「道義的な力」と「法」。"
         ]
       },
@@ -7151,7 +7151,7 @@ window.MUN_DATA["countries"] = [
               "箇条書き": [
                 "**小島嶼国連合（AOSIS）**：COP28で1.5℃の範囲にとどまることと、大排出国が率先する化石燃料の段階的廃止を求めた（[AOSIS](https://www.aosis.org/aosis-chair-statement-on-sids-priorities-at-cop28/)）。（参考・2026年9月：1.5℃をあきらめることは許されず、1.5℃は約束であり法的な義務だと声明（[CNC3](https://www.cnc3.co.tt/aosis-rejects-calls-to-abandon-1-5c-goal-amid-overshoot-warning/)）。）",
                 "**国際裁判所の勧告的意見を求める動き**：2023年3月に国連総会がICJへの諮問を決議し（[国連](https://press.un.org/en/2023/ga12497.doc.htm)）、2023年9月には小島嶼国の委員会の求めでITLOSが審理した（[DLA Piper](https://www.dlapiper.com/en/insights/publications/2023/11/climate-change-in-the-spotlight-the-advisory-opinion-proceedings-of-the-international-courts)）。（参考・2025年7月：ICJは1.5℃をパリ協定の「主たる温度目標」と認め、化石燃料の生産や補助金が国際法違反になりうること、国土が失われても国家としての地位は必ずしも失われないことも示した（[ENB/IISD](https://enb.iisd.org/international-court-justice-advisory-opinion-climate-change-briefing-note)）。）",
-                "**ファレピリ連合条約（2023年11月署名、豪州と）**：豪州がツバルの国家としての存続を認め、年に最大280人が豪州に移住できる（[豪外務貿易省](https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty)、[豪首相の記者会見（2023年11月10日）](https://pmtranscripts.pmc.gov.au/node/41171)）。（参考・2025年12月に最初の280人が到着（[PINA](https://pina.com.fj/2026/06/01/understanding-the-climate-change-statelessness-nexus-in-the-asia-pacific-and-what-to-do-about-it/)）。）",
+                "**ファレピリ連合条約（2023年11月署名、豪州と。まだ効いていない）**：豪州がツバルの国家としての存続を認め、年に最大280人が豪州に移住できるようになる（[豪外務貿易省](https://www.dfat.gov.au/geo/tuvalu/australia-tuvalu-falepili-union-treaty)、[豪首相の記者会見（2023年11月10日）](https://pmtranscripts.pmc.gov.au/node/41171)）。（参考・2025年12月に最初の280人が到着（[PINA](https://pina.com.fj/2026/06/01/understanding-the-climate-change-statelessness-nexus-in-the-asia-pacific-and-what-to-do-about-it/)）。）",
                 "**化石燃料の段階的廃止**：首相はCOP28で化石燃料の世界的な段階的廃止を支持した（[ツバル首相演説 COP28](https://unfccc.int/sites/default/files/resource/TUVALU_cop28cmp18cma5_HLS_ENG.pdf)）。（参考・2025年の報道：化石燃料の新規開発を止める「化石燃料不拡散条約」を主導している（[Al Jazeera](https://www.aljazeera.com/news/2025/10/10/we-dont-want-to-disappear-tuvalu-fights-for-climate-action-and-survival)）。）"
               ]
             }
@@ -7238,7 +7238,7 @@ window.MUN_DATA["countries"] = [
                 "**基本スタンス**：1.5℃厳守・化石燃料フェーズアウトに大賛成。",
                 "**一番強いカード**：「国が沈む」当事者の声。満潮の時期には首都の約4割が海水につかる現実と、IPCCの「海面は戻らない」という科学。",
                 "**会議ガイドの論点での使い方**：論点①では「石炭だけでなく化石燃料全体の段階的廃止を」と主張する。論点②では「基金は島しょ国など特に脆弱な国に確実に届く形に」と求める（金額は出さない）。",
-                "**オーバーシュート議論での使い方**：「気温はいつか戻せても、海面は何百年も戻らない。超過の期間だけ海は上がり続け、私たちの島は戻ってこない」。超過の「規模と期間を最小に」を決議に入れさせるのが目標。",
+                "**オーバーシュート議論での使い方**：「気温はいつか戻せても、海面は何百年も戻らない。超過の期間だけ海は上がり続け、私たちの島は戻ってこない」。超過の「規模と期間を最小に」を成果文書案に入れさせるのが目標。",
                 "**最大の弱点**：経済的な交渉材料がないこと。感情に訴えるだけでなく、IPCCの数字や自国の被害の事実で詰める準備が必要。"
               ]
             }

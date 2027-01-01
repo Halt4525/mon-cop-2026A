@@ -9,7 +9,7 @@ MUN.boot("australia", function () {
   };
   /* 画面での節の名前と順番（要点と会議での使い方を先に出す） */
   /* 会議カードの中の4つの切り替え。speech・draft・nego の中身は data/aus_speech.json */
-  var SUB = [["cards", "交渉カード"], ["speech", "2分スピーチ"], ["draft", "成果文書の案"], ["nego", "国ごとの対応表"]];
+  var SUB = [["cards", "交渉カード"], ["sheets", "当日に持つ4枚"], ["speech", "2分スピーチ"], ["draft", "成果文書の案"], ["nego", "国ごとの対応表"]];
   var ORDER = ["num", "aim", "back", "pre", "deep", "other", "part", "eval"];
   var state = { "本冊": { q: "", pick: "" }, "別冊": { q: "", pick: "" } };
 
@@ -66,7 +66,7 @@ MUN.boot("australia", function () {
     function listPage(book, tab) {
       var st = state[book];
       var h = head(tab);
-      if (book === "別冊") h += '<p class="lead">2023年のCOP28で、オーストラリアの政府・州・企業・市民が何を発表し、どう評価されたか。会期中にオーストラリアが自分で発表したこと（誓約への参加や資金の発表など）は、そのまま発言の根拠に使えます。会期末の成果文書（GSTの決定など）や初日のロス＆ダメージ基金の運用開始の決定など、COP28で実際に決まったことは、会議ではまだ決まっていないこととして扱います。</p>';
+      if (book === "別冊") h += '<p class="lead">2023年のCOP28で、オーストラリアの政府・州・企業・市民が何を発表し、どう評価されたか。会期中にオーストラリアが自分で発表したこと（誓約への参加や資金の発表など）は、会議の設定の日より前のものなら、発言の根拠に使えます。設定の日がわからないうちは、11月30日までのものだけで話せるようにしておくと安全です。会期末の成果文書（GSTの決定など）と、初日のロス＆ダメージ基金の運用開始の決定は、会議ではまだ決まっていないこととして扱います。基金は「設立はCOP27で合意済み。動かし方はこれから話す」と言います。</p>';
       h += '<div class="aus-find no-print"><input class="gq" id="ausq" type="search" value="' + esc(st.q) + '" placeholder="題と要点からしぼり込む" aria-label="項目をしぼり込む">' +
         '<div class="filters"><div class="row">' + SHORT[book].map(function (s) {
           return '<button type="button" data-pick="' + esc(s[0]) + '" aria-pressed="' + (st.pick === s[0]) + '">' + esc(s[0]) + "</button>";
@@ -185,7 +185,7 @@ MUN.boot("australia", function () {
     function pages(tab) {
       return M.loadJSON("aus_pages").then(function (p) {
         var h = head(tab === "summary" ? "cop28" : tab);
-        if (tab === "cards") h += subNav("cards") + videosOf("cards").map(function (v) { return '<p><a class="btn" href="#v-' + esc(v.id) + '">会議カードと用語の動画を見る（' + esc(v["長さ"]) + "）</a></p>"; }).join("") + '<section id="cards"><p class="note-claim">「譲れる線」「譲れない線」と「◎○△×」は、公表された発言をもとにこのレポートで整理したもので、オーストラリア政府の公式な立場ではありません。</p>' + partners + p.cards.h + "<h2>" + esc(p.hayami.t) + "</h2>" + p.hayami.h + "</section>";
+        if (tab === "cards") h += subNav("cards") + videosOf("cards").map(function (v) { return '<p><a class="btn" href="#v-' + esc(v.id) + '">会議カードと用語の動画を見る（' + esc(v["長さ"]) + "）</a></p>"; }).join("") + '<section id="cards"><p class="note-claim">「譲れる線」「譲れない線」「譲る順番」と「◎○△×」は、公表された発言をもとにこのレポートで整理したもので、オーストラリア政府の公式な立場ではありません。</p>' + partners + p.cards.h + "<h2>" + esc(p.hayami.t) + "</h2>" + p.hayami.h + "</section>";
         if (tab === "guide") h += '<section id="guide">' + p.front.concat(p.front2).map(function (x) { return "<h2>" + esc(x.t) + "</h2>" + x.h.replace(/<(\/?)h2>/g, "<$1h3>"); }).join("") + "</section>";
         if (tab === "summary") h += '<section id="summary"><h2>' + esc(p.summary2[0].t) + "</h2>" + p.summary2[0].h + '<p><a class="btn" href="#cop28">20項目の一覧へ</a></p></section>';
         if (tab === "words" && r[2]) h += W.listHTML(p.abbr);
@@ -234,7 +234,7 @@ MUN.boot("australia", function () {
       else if (chap[id]) { listPage(chap[id].book, chap[id].book === "本冊" ? "main" : "cop28"); target = id; }
       else if (id === "cop28") listPage("別冊", "cop28");
       else if (id === "cards" || id === "words" || id === "guide" || id === "summary") p = pages(id);
-      else if (id === "speech" || id === "draft" || id === "nego") p = speechPage(id);
+      else if (id === "sheets" || id === "speech" || id === "draft" || id === "nego") p = speechPage(id);
       else if (/^[kn]-\d+$/.test(id)) {
         var doc = id.charAt(0) === "k" ? "draft" : "nego";
         target = id;
